@@ -8588,3 +8588,775 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 12: lessons 328–363 ----
+Object.assign(window.LESSONS_EN, {
+ "328": {
+  "t": "The Coppock Curve",
+  "s": "A momentum gauge originally designed for long-term buy signals",
+  "cards": [
+   {
+    "t": "What was the Coppock Curve's original purpose?",
+    "b": "<p>Edwin Coppock originally designed the indicator for buy signals on <strong style=\"color:#CC66FF\">long-term, monthly charts</strong>, to identify turns after bear markets.</p>"
+   },
+   {
+    "t": "What is the Coppock Curve calculated from?",
+    "b": "<p>From a weighted average of two <strong style=\"color:#CC66FF\">momentum measures</strong> of different periods, then smoothed.</p>"
+   },
+   {
+    "t": "Why is it less relevant to pure day trading?",
+    "b": "<p>The original Coppock Curve was designed for the <strong style=\"color:#CC66FF\">monthly timeframe</strong> — for intraday trading its signal is too slow to be practical.</p>"
+   },
+   {
+    "t": "Why is it still worth knowing this indicator?",
+    "b": "<p>It's a good example that some tools were designed for a <strong style=\"color:#CC66FF\">specific time horizon</strong> — what's useful on one timeframe can be useless on another.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What was the Coppock Curve's original purpose?",
+    "o": [
+     "Giving buy signals on long-term monthly charts after bear markets",
+     "Generating fast intraday trading signals exclusively",
+     "Giving short-term, minute-level scalping signals",
+     "Producing scalping cues for range-bound sessions"
+    ],
+    "e": "Edwin Coppock designed it for buy signals on long-term monthly charts, to identify turns after bear markets."
+   },
+   {
+    "q": "What is the Coppock Curve calculated from?",
+    "o": [
+     "Solely the broker's commission, using no other data",
+     "Solely daily volume, ignoring every other factor",
+     "The exact length of the market's official opening hours, in minutes",
+     "A smoothed weighted average of two momentum measures of different periods"
+    ],
+    "e": "The Coppock Curve is calculated from a weighted average of two momentum measures of different periods, then smoothed."
+   },
+   {
+    "q": "Why is the Coppock Curve less relevant to pure day trading?",
+    "o": [
+     "Because the Coppock Curve can never be applied to any asset in practice",
+     "Because it's restricted to digital coins alone",
+     "It was designed for the monthly timeframe; its signal is too slow intraday",
+     "It isn't, it's perfectly suited to intraday trading too"
+    ],
+    "e": "The original Coppock Curve was designed for the monthly timeframe, so its signal is too slow for intraday trading."
+   },
+   {
+    "q": "Why is it still worth knowing the Coppock Curve?",
+    "o": [
+     "Because every day trader is required to use this indicator actively",
+     "It's a good example that some tools were built for a specific time horizon",
+     "It's useless, completely needless knowledge for every day trader",
+     "Because the Coppock Curve is the only truly reliable momentum gauge"
+    ],
+    "e": "It's a good example that some tools were designed for a specific horizon: useful on one timeframe, useless on another."
+   }
+  ]
+ },
+ "333": {
+  "t": "The Trend Intensity Index (TII)",
+  "s": "Measures the statistical strength of price's deviation from a moving average",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Trend Intensity Index?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">TII</strong> measures what percentage of prices lie above the moving average over a given period — giving the trend a statistical strength reading.</p>"
+   },
+   {
+    "t": "What range does the TII move in?",
+    "b": "<p>On a 0–100 scale — <strong style=\"color:#CC66FF\">above 80</strong> can signal a strong uptrend, <strong style=\"color:#CC66FF\">below 20</strong> a strong downtrend.</p>"
+   },
+   {
+    "t": "How does it differ from ADX?",
+    "b": "<p>While ADX focuses on <strong style=\"color:#CC66FF\">the size of price movement</strong>, the TII looks at how many periods sit on a given side of the moving average — measuring strength from another angle.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>It can help distinguish a <strong style=\"color:#CC66FF\">strong, consistent trend</strong> from choppy, uncertain movement, complementing other trend-strength measures.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Trend Intensity Index?",
+    "o": [
+     "The average width of the daily price range, in points",
+     "The ratio of average daily volume to the moving average",
+     "It measures what percentage of prices lie above the moving average over a period",
+     "It measures only daily volume, ignoring every other factor"
+    ],
+    "e": "The TII measures what percentage of prices lie above the moving average over a period, giving the trend a statistical strength."
+   },
+   {
+    "q": "Which level can signal a strong uptrend on the TII?",
+    "o": [
+     "A TII value above 80",
+     "A negative value, which in theory can never occur in a real calculation",
+     "A value below 20, which would rather signal a downtrend",
+     "Exactly 50, which would be the scale's neutral midpoint"
+    ],
+    "e": "A TII value above 80 can traditionally signal a strong uptrend."
+   },
+   {
+    "q": "How does the TII differ from ADX?",
+    "o": [
+     "ADX never measures trend strength, unlike the TII",
+     "ADX focuses on the size of moves, the TII on position relative to the moving average",
+     "The TII measures volume, ADX measures price",
+     "The TII always gives the same result as ADX in every case"
+    ],
+    "e": "ADX focuses on the size of price movement, while the TII looks at how many periods sit on a given side of the average."
+   },
+   {
+    "q": "What can the TII be used for in practice?",
+    "o": [
+     "Precisely forecasting the daily price range",
+     "Precisely forecasting when daily volume peaks occur",
+     "Distinguishing a strong, consistent trend from choppy, uncertain movement",
+     "Setting leverage"
+    ],
+    "e": "The TII can help distinguish a strong, consistent trend from choppy, uncertain movement."
+   }
+  ]
+ },
+ "338": {
+  "t": "The Mass Index Indicator",
+  "s": "Measures changes in range width, signalling trend reversals",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Mass Index?",
+    "b": "<p>Donald Dorsey's <strong style=\"color:#CC66FF\">Mass Index</strong> measures the <strong style=\"color:#CC66FF\">widening of the range</strong> between the daily high and low, not the direction.</p>"
+   },
+   {
+    "t": "What does the 'reversal bulge' signal?",
+    "b": "<p>If the Mass Index <strong style=\"color:#CC66FF\">rises above a set threshold</strong> and then falls back below it, that can signal a potential trend reversal.</p>"
+   },
+   {
+    "t": "Why doesn't it give direction on its own?",
+    "b": "<p>The Mass Index only signals <strong style=\"color:#CC66FF\">that</strong> a reversal may be coming, not in which direction — it needs another tool to determine direction.</p>"
+   },
+   {
+    "t": "Why is this tool less widespread?",
+    "b": "<p>The Mass Index is <strong style=\"color:#CC66FF\">more complex and less intuitive</strong> than many other indicators, which limits its wider adoption.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Mass Index?",
+    "o": [
+     "It measures price direction, like most trend-following tools",
+     "It measures the widening of the daily range, not the direction",
+     "It shows trend direction with a single arrow",
+     "It shows trend direction and strength with a single number"
+    ],
+    "e": "The Mass Index measures the widening of the range between the daily high and low, not the direction."
+   },
+   {
+    "q": "What does the 'reversal bulge' signal on the Mass Index?",
+    "o": [
+     "Trend strengthening, with no change of direction",
+     "Nothing, the reversal bulge concept never has real meaning in analysis",
+     "A potential reversal, when the index rises above a threshold then falls back",
+     "A continuing one-way trend, ruling out any reversal"
+    ],
+    "e": "If the Mass Index rises above a set threshold and then falls back below it, that can signal a potential reversal."
+   },
+   {
+    "q": "Why doesn't the Mass Index give direction on its own?",
+    "o": [
+     "Because it always clearly shows direction too, without any other tool",
+     "Because the Mass Index measures only daily volume and has no other function",
+     "It only signals that a reversal may come, not in which direction",
+     "Because the Mass Index never relates to the concept of a trend reversal"
+    ],
+    "e": "The Mass Index only signals that a reversal may come, not which way, so it needs another tool."
+   },
+   {
+    "q": "Why is the Mass Index less widespread than other indicators?",
+    "o": [
+     "Because the Mass Index can never be applied to any asset in practice",
+     "Because it's only available on paid premium platforms, nowhere else",
+     "It's more complex and less intuitive than many other indicators",
+     "Because the law restricts its use on most trading platforms"
+    ],
+    "e": "The Mass Index is more complex and less intuitive than many other indicators, limiting its adoption."
+   }
+  ]
+ },
+ "341": {
+  "t": "The Tri-Star Pattern",
+  "s": "Three consecutive Dojis — a rare and strong reversal signal",
+  "cards": [
+   {
+    "t": "What characterises the Tri-Star pattern?",
+    "b": "<p>An extremely rare pattern: <strong style=\"color:#CC66FF\">three consecutive Dojis</strong>, where the middle Doji sits isolated from the other two by a gap.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"94.9\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"111.4\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"45.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"28.6\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"94.9\" x2=\"182.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"111.4\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Tri-Star: three consecutive Dojis, with the middle one standing out</p>"
+   },
+   {
+    "t": "Why does this pattern signal a strong reversal?",
+    "b": "<p>Three consecutive Dojis signal <strong style=\"color:#CC66FF\">extreme, prolonged indecision</strong> — the trend's momentum may have run out completely.</p>"
+   },
+   {
+    "t": "Why is it rarer than a plain Doji?",
+    "b": "<p>The exact conditions (three consecutive Dojis, <strong style=\"color:#CC66FF\">separated by gaps</strong>) are rarely all met at once in real market data.</p>"
+   },
+   {
+    "t": "Why know rare patterns to understand the spectrum?",
+    "b": "<p>The Tri-Star is a good example that <strong style=\"color:#CC66FF\">several weaker signals</strong> (individually uncertain Dojis) together can give a much stronger signal.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Tri-Star pattern?",
+    "o": [
+     "One isolated Doji on its own",
+     "Four equal-sized candles in the same direction, in a row",
+     "Three green candles with ever-larger bodies",
+     "Three consecutive Dojis, the middle one isolated by gaps"
+    ],
+    "e": "The Tri-Star is an extremely rare pattern: three consecutive Dojis, with the middle one separated by gaps."
+   },
+   {
+    "q": "Why does the Tri-Star signal a strong reversal?",
+    "o": [
+     "Because it's just chart decoration with no real meaning in practice",
+     "It doesn't give a strong signal; traders can often ignore it",
+     "Because it always signals an immediate, guaranteed trend continuation",
+     "Three consecutive Dojis signal extreme, prolonged indecision"
+    ],
+    "e": "Three consecutive Dojis signal extreme, prolonged indecision, suggesting the trend's momentum may be exhausted."
+   },
+   {
+    "q": "Why is the Tri-Star rarer than a plain Doji?",
+    "o": [
+     "Because the Tri-Star is only theoretical and never occurs in practice",
+     "It isn't rarer; it's as common as a plain Doji in real markets",
+     "Because the Tri-Star occurs only in forex, never in other asset classes",
+     "Its exact conditions (three consecutive, gap-separated Dojis) are rarely met"
+    ],
+    "e": "The exact conditions (three consecutive Dojis separated by gaps) are rarely all met at once in real data."
+   },
+   {
+    "q": "What is the Tri-Star's lesson about combining patterns?",
+    "o": [
+     "Combining weak signals never improves a signal's reliability",
+     "Several weaker signals (individually uncertain Dojis) together can give a much stronger signal",
+     "Doji patterns can never be combined with each other in real analysis",
+     "One weak signal is always stronger than a combination of several"
+    ],
+    "e": "The Tri-Star shows that several weaker signals (individually uncertain Dojis) together can give a much stronger signal."
+   }
+  ]
+ },
+ "344": {
+  "t": "The Significance of the 78.6% Fibonacci Level",
+  "s": "A lesser-known but often strong retracement level",
+  "cards": [
+   {
+    "t": "Which levels do traders focus on most?",
+    "b": "<p>The most commonly cited levels are <strong style=\"color:#CC66FF\">38.2%, 50% and 61.8%</strong> — 78.6% is less well known, but still an important level.</p>"
+   },
+   {
+    "t": "Why is 78.6% still a strong level?",
+    "b": "<p>78.6% is the <strong style=\"color:#CC66FF\">square root of 61.8%</strong>, mathematically linked to the golden ratio — it can signal a deep but still within-trend retracement.</p>"
+   },
+   {
+    "t": "What does it signal if price retraces beyond 78.6%?",
+    "b": "<p>If the retracement <strong style=\"color:#CC66FF\">exceeds 78.6%</strong>, that often suggests the whole original move may be called into question, not just a correction.</p>"
+   },
+   {
+    "t": "Why is it worth considering this level too?",
+    "b": "<p>78.6% is <strong style=\"color:#CC66FF\">often the last reasonable point</strong> where a trend-follower can still sensibly look for an entry before the trend becomes invalid.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Which Fibonacci levels do traders focus on most?",
+    "o": [
+     "38.2%, 50% and 61.8%",
+     "Whatever the broker charges per session",
+     "Only 100%, ignoring every other retracement level entirely",
+     "Only 78.6%, completely ignoring every other level"
+    ],
+    "e": "The most commonly cited levels are 38.2%, 50% and 61.8% — 78.6% is less well known but important."
+   },
+   {
+    "q": "Why is 78.6% still a strong level?",
+    "o": [
+     "Because the broker randomly marked this level as important",
+     "It's the square root of 61.8%, mathematically linked to the golden ratio",
+     "Because it's always the highest possible Fibonacci level",
+     "It has no mathematical basis; it's a completely arbitrary level"
+    ],
+    "e": "78.6% is the square root of 61.8%, linked to the golden ratio, signalling a deep but within-trend retracement."
+   },
+   {
+    "q": "What can it signal if price retraces beyond 78.6%?",
+    "o": [
+     "That the correction has certainly ended",
+     "The whole original move may be called into question, not just a correction",
+     "Nothing, moves beyond 78.6% never have real meaning",
+     "It always guarantees the trend continues, without exception"
+    ],
+    "e": "If the retracement exceeds 78.6%, it often suggests the whole original move may be called into question."
+   },
+   {
+    "q": "Why is the 78.6% level worth considering?",
+    "o": [
+     "It's often the last reasonable point where a trend-follower can still enter",
+     "Because this level always guarantees profit in every case",
+     "Because it always marks the end of the trend",
+     "It isn't, it's a completely needless level with no practical use"
+    ],
+    "e": "78.6% is often the last reasonable point where a trend-follower can still sensibly look for an entry."
+   }
+  ]
+ },
+ "346": {
+  "t": "Pivot Points — The Camarilla Method",
+  "s": "An alternative pivot calculation with tighter, targeted levels",
+  "cards": [
+   {
+    "t": "What's special about the Camarilla pivot method?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Camarilla</strong> method uses a different formula from classic pivot points to calculate <strong style=\"color:#CC66FF\">eight levels</strong> that often track daily price more closely.</p>"
+   },
+   {
+    "t": "What are Camarilla levels mainly used for?",
+    "b": "<p>Many use them as <strong style=\"color:#CC66FF\">intraday, short-term</strong> bounce or breakout levels, more targeted than classic pivots.</p>"
+   },
+   {
+    "t": "How does it differ from classic pivot points?",
+    "b": "<p>Camarilla levels cluster <strong style=\"color:#CC66FF\">more tightly</strong> around the previous day's close, while classic pivots cover a wider range.</p>"
+   },
+   {
+    "t": "Why does your own testing matter here too?",
+    "b": "<p>As with every mathematical indicator, Camarilla levels can work <strong style=\"color:#CC66FF\">with different reliability on different assets</strong> — worth checking on your own data.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What's special about the Camarilla pivot method?",
+    "o": [
+     "It relies solely on daily volume, using no other price data",
+     "It calculates the broker's exact daily commission in forints",
+     "It uses a different formula for eight levels that track daily price more closely",
+     "It uses the same formula as classic pivots, with no difference"
+    ],
+    "e": "The Camarilla method uses a different formula from classic pivots to calculate eight levels that often track daily price more closely."
+   },
+   {
+    "q": "What are Camarilla levels mainly used for?",
+    "o": [
+     "Solely long-term monthly analysis, never intraday trading",
+     "As intraday, short-term bounce or breakout levels",
+     "As long-term, annual investment targets",
+     "Solely for determining the broker's commission"
+    ],
+    "e": "Many use Camarilla levels as intraday, short-term bounce or breakout levels."
+   },
+   {
+    "q": "How does Camarilla differ from classic pivot points?",
+    "o": [
+     "The Camarilla method can never be applied in real market conditions",
+     "Camarilla levels cluster more tightly around the previous day's close",
+     "Classic pivots are always tighter than Camarilla in every case",
+     "Camarilla levels sit further out, at the edges of the daily range"
+    ],
+    "e": "Camarilla levels cluster more tightly around the previous day's close, while classic pivots cover a wider range."
+   },
+   {
+    "q": "Why does your own testing matter for Camarilla levels too?",
+    "o": [
+     "Because the Camarilla method never works on any asset in practice",
+     "The levels can work with different reliability per asset, so test them",
+     "Because your own testing never improves the levels' reliability",
+     "It doesn't, every mathematical indicator is always equally reliable"
+    ],
+    "e": "As with every mathematical indicator, Camarilla levels can vary in reliability by asset, so it's worth testing."
+   }
+  ]
+ },
+ "349": {
+  "t": "Multiple Inside Bars",
+  "s": "When several consecutive Inside Bars signal even stronger consolidation",
+  "cards": [
+   {
+    "t": "What characterises a series of Inside Bars?",
+    "b": "<p>Several consecutive <strong style=\"color:#CC66FF\">Inside Bars</strong>, each inside the previous one — showing an ever-narrowing price range.</p>"
+   },
+   {
+    "t": "Why is it a stronger signal than a single Inside Bar?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">more consecutive</strong> Inside Bars appear, the more pent-up energy there is to be released on a breakout.</p>"
+   },
+   {
+    "t": "How does it relate to the triangle patterns learned earlier?",
+    "b": "<p>An Inside Bar series is essentially a <strong style=\"color:#CC66FF\">microscopic, candle-level</strong> consolidation, with similar logic to larger-scale triangle patterns.</p>"
+   },
+   {
+    "t": "What should you watch for at the breakout after the series?",
+    "b": "<p>As with every post-consolidation breakout, <strong style=\"color:#CC66FF\">volume confirmation</strong> matters here — false breakouts can happen here too.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises an Inside Bar series?",
+    "o": [
+     "Several consecutive Inside Bars, with an ever-narrowing price range",
+     "A series of candles with ever-widening price ranges",
+     "A single candle with a very wide price range",
+     "A single standalone Inside Bar, with no other candle in the pattern"
+    ],
+    "e": "An Inside Bar series consists of several consecutive Inside Bars, each inside the previous, with an ever-narrowing range."
+   },
+   {
+    "q": "Why is an Inside Bar series a stronger signal than a single Inside Bar?",
+    "o": [
+     "Because several Inside Bars mark the certain end of the trend",
+     "Because the series always weakens the breakout's validity",
+     "Because an Inside Bar series never signals any future movement",
+     "The more consecutive Inside Bars appear, the more pent-up energy there is"
+    ],
+    "e": "The more consecutive Inside Bars appear, the more pent-up energy there is to be released on a breakout."
+   },
+   {
+    "q": "How does an Inside Bar series relate to the triangle patterns learned earlier?",
+    "o": [
+     "The Inside Bar is the exclusive signal of a triangle breakout",
+     "Triangle patterns never relate to any candlestick pattern",
+     "It's a microscopic, candle-level consolidation with logic similar to triangles",
+     "An Inside Bar series is always larger-scale than any triangle pattern"
+    ],
+    "e": "An Inside Bar series is essentially a microscopic, candle-level consolidation, with logic similar to larger triangle patterns."
+   },
+   {
+    "q": "What is important to watch at the breakout after the series?",
+    "o": [
+     "Only the daily average price; no other factor is worth considering",
+     "Volume confirmation, because false breakouts can happen here too",
+     "Only the breakout direction, ignoring volume entirely",
+     "Nothing, every breakout is automatically genuine and reliable"
+    ],
+    "e": "As with every post-consolidation breakout, volume confirmation matters, since false breakouts can occur here too."
+   }
+  ]
+ },
+ "352": {
+  "t": "The Detrended Price Oscillator (DPO)",
+  "s": "Removes the long-term trend to focus on cyclical movement",
+  "cards": [
+   {
+    "t": "What is the basic idea of the DPO?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Detrended Price Oscillator</strong> deliberately <strong style=\"color:#CC66FF\">removes the long-term trend</strong> from price to focus on shorter-term, cyclical movement.</p>"
+   },
+   {
+    "t": "Why is this approach useful?",
+    "b": "<p>Removing the trend makes it easier to identify <strong style=\"color:#CC66FF\">recurring cycles</strong> that a raw price trend would obscure.</p>"
+   },
+   {
+    "t": "Why isn't the DPO suitable for fresh, real-time signals?",
+    "b": "<p>The DPO's calculation uses a <strong style=\"color:#CC66FF\">shifted-back moving average</strong>, so the latest data is missing from the end of the chart — an inherent limitation.</p>"
+   },
+   {
+    "t": "What is it still useful for in practice?",
+    "b": "<p>It's a useful tool for analysing <strong style=\"color:#CC66FF\">past cycle length</strong>, which can help estimate when a future turn might come.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Detrended Price Oscillator (DPO)?",
+    "o": [
+     "Highlighting the long-term trend while dropping short cycles",
+     "It emphasises the long-run trend and discards the cycles",
+     "It amplifies the long-term trend, leaving out the cycles",
+     "It deliberately removes the long-term trend to focus on cyclical movement"
+    ],
+    "e": "The DPO deliberately removes the long-term trend from price to focus on shorter-term, cyclical movement."
+   },
+   {
+    "q": "Why is removing the trend useful for the DPO?",
+    "o": [
+     "Because removing the trend never affects how visible the cycles are",
+     "Because it makes the long-term trend more visible",
+     "Because the DPO always shows the same regardless of the trend",
+     "Recurring cycles that the raw trend would hide become easier to spot"
+    ],
+    "e": "Removing the trend makes it easier to identify recurring cycles that a raw price trend would obscure."
+   },
+   {
+    "q": "Why isn't the DPO suitable for fresh, real-time signals?",
+    "o": [
+     "Because the DPO can only be applied on the weekly timeframe",
+     "It is, it always gives immediate, real-time signals in every case",
+     "It uses a shifted-back moving average, so the latest data is missing at the chart's end",
+     "Because the DPO never uses a moving average in its calculation"
+    ],
+    "e": "The DPO's calculation uses a shifted-back moving average, so the latest data is missing at the chart's end."
+   },
+   {
+    "q": "What can the DPO be used for in practice?",
+    "o": [
+     "Confirming the direction of the long-term trend",
+     "Measuring trend strength",
+     "Analysing past cycle length, helping estimate a future turn",
+     "Forecasting daily volume"
+    ],
+    "e": "The DPO is useful for analysing past cycle length, which can help estimate when a future turn might come."
+   }
+  ]
+ },
+ "354": {
+  "t": "Upside/Downside Gap Two Crows",
+  "s": "A two-candle pattern after a gap that questions the breakout",
+  "cards": [
+   {
+    "t": "What characterises the Upside Gap Two Crows pattern?",
+    "b": "<p>After an upward gap come <strong style=\"color:#CC66FF\">two red candles</strong>, where the second extends into the first but doesn't fully fill the gap.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"62.4\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"72.5\" width=\"16\" height=\"50.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"72.5\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"22.1\" width=\"16\" height=\"45.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Simplified illustration: an upward gap, then two consecutive red candles</p>"
+   },
+   {
+    "t": "What does this pattern signal?",
+    "b": "<p>The pattern <strong style=\"color:#CC66FF\">questions</strong> whether the original upward gap was genuine — the two red candles suggest weakening buying strength.</p>"
+   },
+   {
+    "t": "Why does the gap's context matter for this pattern?",
+    "b": "<p>Without that gap, the two red candles <strong style=\"color:#CC66FF\">would be less significant on their own</strong> — the context gives the pattern its real weight.</p>"
+   },
+   {
+    "t": "Which principle learned earlier does this pattern relate to?",
+    "b": "<p>This pattern is one concrete appearance of the <strong style=\"color:#CC66FF\">gap-fill theory</strong> learned earlier, where traders watch whether the gap gets filled.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Upside Gap Two Crows pattern?",
+    "o": [
+     "Three green candles after an upward gap",
+     "Two green candles after a downward gap, contradicting the description",
+     "A pair of green candles following a gap down",
+     "Two red candles after an upward gap, the second extending into the first"
+    ],
+    "e": "Upside Gap Two Crows is two red candles after an upward gap, the second extending into the first without filling the gap."
+   },
+   {
+    "q": "What does the Upside Gap Two Crows pattern signal?",
+    "o": [
+     "It questions the upward gap's validity, with weakening buying strength",
+     "An assured further climb in the coming sessions",
+     "Confirmation of the upward gap and strong buying pressure",
+     "A certain continuation of the uptrend"
+    ],
+    "e": "The pattern questions the original gap's validity, as the two red candles suggest weakening buying strength."
+   },
+   {
+    "q": "Why does the gap's context matter for this pattern?",
+    "o": [
+     "It doesn't, the signal would be just as strong without the gap",
+     "Because the gap never affects the pattern's real meaning",
+     "Without the gap, the two red candles would be less significant on their own",
+     "Because the gap always weakens the pattern's signal, never strengthens it"
+    ],
+    "e": "Without the gap, the two red candles would be less significant; the context gives the pattern its weight."
+   },
+   {
+    "q": "Which principle learned earlier does this pattern relate to?",
+    "o": [
+     "The R-multiple concept",
+     "Dow Theory",
+     "Elliott Wave Theory",
+     "Gap-fill theory"
+    ],
+    "e": "This pattern is one concrete appearance of the gap-fill theory learned earlier, watching whether the gap fills."
+   }
+  ]
+ },
+ "358": {
+  "t": "The Qstick Indicator",
+  "s": "A simple measure that sums up the direction of candle bodies",
+  "cards": [
+   {
+    "t": "What is the basic idea of Qstick?",
+    "b": "<p><strong style=\"color:#CC66FF\">Qstick</strong> simply calculates a <strong style=\"color:#CC66FF\">moving average</strong> of the differences between close and open — showing the average direction of candle bodies.</p>"
+   },
+   {
+    "t": "What does a positive Qstick value signal?",
+    "b": "<p>A positive value shows that recently there have been <strong style=\"color:#CC66FF\">more/bigger green candles</strong> than red ones — suggesting bullish sentiment.</p>"
+   },
+   {
+    "t": "How does it differ from moving averages?",
+    "b": "<p>Qstick doesn't smooth <strong style=\"color:#CC66FF\">price itself</strong> but the direction of candle bodies — showing market sentiment from another angle.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">crossover</strong> of the zero line can serve as a signal, like other momentum-based tools.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of Qstick?",
+    "o": [
+     "The average difference between the daily high and low",
+     "A moving average of wick lengths",
+     "The average length of upper and lower wicks",
+     "A moving average of close-minus-open differences, showing candle body direction"
+    ],
+    "e": "Qstick calculates a moving average of close-minus-open differences, showing the average direction of candle bodies."
+   },
+   {
+    "q": "What does a positive Qstick value signal?",
+    "o": [
+     "More/bigger red candles recently, suggesting bearish sentiment",
+     "More/bigger green candles recently, suggesting bullish sentiment",
+     "Nothing, the Qstick value never has real meaning in the market",
+     "A predominance of red bodies and a bearish mood"
+    ],
+    "e": "A positive Qstick value shows more/bigger green candles than red recently, suggesting bullish sentiment."
+   },
+   {
+    "q": "How does Qstick differ from classic moving averages?",
+    "o": [
+     "Moving averages never smooth any data, unlike Qstick",
+     "Qstick smooths price, the moving average smooths candle bodies",
+     "Qstick always gives the same result as any moving average",
+     "It smooths the direction of candle bodies rather than price, giving another view"
+    ],
+    "e": "Qstick smooths the direction of candle bodies rather than price itself, showing sentiment from another angle."
+   },
+   {
+    "q": "What can Qstick be used for in practice?",
+    "o": [
+     "Watching zero-line crossovers, like other momentum tools",
+     "Measuring volatility",
+     "Precisely forecasting the end of the trend",
+     "It measures the length of candle wicks"
+    ],
+    "e": "A Qstick zero-line crossover can serve as a signal, like other momentum-based tools."
+   }
+  ]
+ },
+ "362": {
+  "t": "The Vortex Indicator",
+  "s": "Two lines measuring positive and negative trend movement separately",
+  "cards": [
+   {
+    "t": "What is the Vortex Indicator based on?",
+    "b": "<p>It consists of two lines: <strong style=\"color:#CC66FF\">VI+</strong> (positive trend movement) and <strong style=\"color:#CC66FF\">VI-</strong> (negative trend movement), measuring direction separately.</p>"
+   },
+   {
+    "t": "What does a VI+/VI- crossover signal?",
+    "b": "<p>If <strong style=\"color:#CC66FF\">VI+ moves above</strong> VI-, that can be a bullish signal; the reverse bearish — like other two-line systems.</p>"
+   },
+   {
+    "t": "Why is it called 'vortex'?",
+    "b": "<p>Its inventor drew inspiration from <strong style=\"color:#CC66FF\">vortex motion in nature</strong>, where two forces spin around each other in opposite directions.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>Many treat the crossover as an early <strong style=\"color:#CC66FF\">signal</strong> of a trend change, combining it with other tools to increase reliability.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Vortex Indicator based on?",
+    "o": [
+     "A single cumulative line, with no other component in the system",
+     "Two lines: VI+ (positive trend movement) and VI- (negative trend movement)",
+     "A single line showing the direction of volume",
+     "One line that plots volume alone"
+    ],
+    "e": "The Vortex Indicator has two lines, VI+ (positive trend movement) and VI- (negative trend movement), measuring direction separately."
+   },
+   {
+    "q": "What does a VI+/VI- crossover signal?",
+    "o": [
+     "If VI+ moves above VI-, it can be bullish; the reverse bearish",
+     "Only rising volatility, with no direction",
+     "Nothing, crossovers never have real meaning for this indicator",
+     "Falling volatility, with no direction"
+    ],
+    "e": "If VI+ moves above VI-, that can be bullish; the reverse bearish, like other two-line systems."
+   },
+   {
+    "q": "Why is this indicator called 'vortex'?",
+    "o": [
+     "Because its inventor happened to be called Vortex",
+     "Because the indicator applies only to swirling markets",
+     "Its inventor drew inspiration from vortex motion in nature",
+     "Because the word Vortex comes from the broker's official product name"
+    ],
+    "e": "Its inventor drew inspiration from natural vortex motion, where two forces spin around each other in opposite directions."
+   },
+   {
+    "q": "What can the Vortex Indicator be used for in practice?",
+    "o": [
+     "Solely for spotting volume divergence",
+     "Predicting how much will trade each day",
+     "Calculating the daily price range",
+     "As an early trend-change signal, combined with other tools for reliability"
+    ],
+    "e": "Many treat the VI+/VI- crossover as an early trend-change signal, combined with other tools for reliability."
+   }
+  ]
+ },
+ "363": {
+  "t": "The Homing Pigeon Pattern",
+  "s": "The Harami's relative where both candles are red",
+  "cards": [
+   {
+    "t": "What characterises the Homing Pigeon pattern?",
+    "b": "<p>Two <strong style=\"color:#CC66FF\">red candles</strong> in a downtrend, where the second, smaller candle's body sits inside the first's body — both pointing the same way.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"22.5\" width=\"16\" height=\"94.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"75.3\" x2=\"166.0\" y2=\"122.7\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"85.8\" width=\"16\" height=\"26.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Homing Pigeon: two red candles, the second inside the first</p>"
+   },
+   {
+    "t": "How does it differ from the classic (Bullish) Harami?",
+    "b": "<p>The classic Bullish Harami consists of <strong style=\"color:#CC66FF\">opposite-coloured</strong> candles — both Homing Pigeon candles are red, yet it can still give a bullish signal.</p>"
+   },
+   {
+    "t": "What does the Homing Pigeon signal?",
+    "b": "<p>Although both candles are red, it can signal <strong style=\"color:#CC66FF\">fading downward momentum</strong> — the second, smaller red candle shows less selling pressure.</p>"
+   },
+   {
+    "t": "Why does confirmation matter here too?",
+    "b": "<p>As with most Harami-type patterns, it counts as a <strong style=\"color:#CC66FF\">weaker signal</strong> on its own and needs confirmation.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Homing Pigeon pattern?",
+    "o": [
+     "A single long red candle with no wicks",
+     "Two green candles in an uptrend, contradicting the bearish context",
+     "Two green candles in an uptrend, the second larger",
+     "Two red candles in a downtrend, the second smaller and inside the first's body"
+    ],
+    "e": "The Homing Pigeon is two red candles in a downtrend, the second, smaller one's body inside the first's."
+   },
+   {
+    "q": "How does the Homing Pigeon differ from the classic Bullish Harami?",
+    "o": [
+     "The Bullish Harami has opposite-coloured candles; both Homing Pigeon candles are red",
+     "Both Homing Pigeon candles are green",
+     "The Homing Pigeon always has a bigger body than any Harami",
+     "The Bullish Harami never actually occurs in real market practice"
+    ],
+    "e": "The classic Bullish Harami has opposite-coloured candles, while both Homing Pigeon candles are red, yet it can still be bullish."
+   },
+   {
+    "q": "What can the Homing Pigeon pattern signal?",
+    "o": [
+     "Fading downward momentum, as the smaller second candle shows less selling pressure",
+     "The start of a new, strong selling wave",
+     "A strengthening downtrend",
+     "An accelerating fall and growing selling pressure"
+    ],
+    "e": "The Homing Pigeon can signal fading downward momentum, since the smaller second red candle shows less selling pressure."
+   },
+   {
+    "q": "Why does confirmation matter for the Homing Pigeon too?",
+    "o": [
+     "Because the Homing Pigeon always gives a false signal and should always be ignored",
+     "Because confirmation always weakens the original signal, never strengthens it",
+     "Like most Harami-type patterns, it counts as a weaker signal on its own",
+     "Because the Homing Pigeon is always a strong, standalone signal"
+    ],
+    "e": "Like most Harami-type patterns, the Homing Pigeon counts as a weaker signal on its own and needs confirmation."
+   }
+  ]
+ }
+});
