@@ -10904,3 +10904,711 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 15: lessons 446–473 ----
+Object.assign(window.LESSONS_EN, {
+ "446": {
+  "t": "Wilder Smoothing",
+  "s": "The classic smoothing technique behind many other indicators",
+  "cards": [
+   {
+    "t": "What is Wilder Smoothing?",
+    "b": "<p>J. Welles Wilder developed a special, <strong style=\"color:#CC66FF\">exponential-like smoothing</strong> technique that he used in several of his own indicators (RSI, ATR).</p>"
+   },
+   {
+    "t": "How does it differ from the classic EMA?",
+    "b": "<p>Wilder Smoothing uses a slightly <strong style=\"color:#CC66FF\">different weighting formula</strong>, reacting more slowly than a standard EMA of the same period.</p>"
+   },
+   {
+    "t": "Why is it important to know this technique?",
+    "b": "<p>Because <strong style=\"color:#CC66FF\">several indicators learned earlier</strong> (RSI, ATR) use it, understanding Wilder Smoothing helps you understand those tools more deeply.</p>"
+   },
+   {
+    "t": "Why is it sometimes called 'Wilder's Moving Average'?",
+    "b": "<p>Although <strong style=\"color:#CC66FF\">technically different</strong> from a classic moving average, its function is similar — it gives a smoothed, lagging average value.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is Wilder Smoothing?",
+    "o": [
+     "The simplest, unweighted arithmetic mean",
+     "A special, exponential-like smoothing technique Wilder used in several indicators",
+     "A simple, unweighted moving average",
+     "The name of one specific indicator, a tool with no other function"
+    ],
+    "e": "J. Welles Wilder developed a special, exponential-like smoothing technique used in several of his indicators (RSI, ATR)."
+   },
+   {
+    "q": "How does Wilder Smoothing differ from the classic EMA?",
+    "o": [
+     "It uses a different weighting formula, reacting more slowly than a standard EMA",
+     "Wilder Smoothing always reacts faster than any EMA in every case",
+     "It reacts faster than a standard EMA",
+     "The EMA never uses any weighting technique, unlike Wilder Smoothing"
+    ],
+    "e": "Wilder Smoothing uses a slightly different weighting formula, reacting more slowly than a standard EMA of the same period."
+   },
+   {
+    "q": "Why is it important to know the Wilder Smoothing technique?",
+    "o": [
+     "Because Wilder Smoothing is the only truly reliable smoothing method",
+     "Because every trader is required to apply this technique actively",
+     "Several indicators learned earlier (RSI, ATR) use it, so knowing it deepens understanding",
+     "It doesn't matter; it's needless knowledge for every trader alike"
+    ],
+    "e": "Because several indicators learned earlier (RSI, ATR) use it, understanding Wilder Smoothing deepens your understanding of them."
+   },
+   {
+    "q": "Why is the technique sometimes called 'Wilder's Moving Average'?",
+    "o": [
+     "Because the concept of a moving average never relates to any smoothing technique",
+     "Although technically different from a classic moving average, its function is similar",
+     "Because Wilder Smoothing never gives a smoothed, lagging average value",
+     "Because it's exactly the same as a classic moving average, with no difference"
+    ],
+    "e": "Although technically different from a classic moving average, its function is similar: a smoothed, lagging average value."
+   }
+  ]
+ },
+ "448": {
+  "t": "Guppy Multiple Moving Average (GMMA)",
+  "s": "Two groups of moving averages showing short- and long-term traders' behaviour together",
+  "cards": [
+   {
+    "t": "What is the basic idea of the GMMA?",
+    "b": "<p>Daryl Guppy draws <strong style=\"color:#CC66FF\">two groups</strong> of moving averages at once: a short-term group (active traders) and a long-term group (investors).</p>"
+   },
+   {
+    "t": "What does it signal if the two groups separate?",
+    "b": "<p>If <strong style=\"color:#CC66FF\">the two groups clearly separate</strong> and move the same way, that can signal strong, broad agreement on the trend.</p>"
+   },
+   {
+    "t": "What does it signal if the groups intertwine?",
+    "b": "<p><strong style=\"color:#CC66FF\">Intertwining</strong> (the short- and long-term groups mixing) can signal uncertainty or a trend change.</p>"
+   },
+   {
+    "t": "Why is it useful for analysing types of market participants?",
+    "b": "<p>The GMMA shows visually whether the short- and long-term trader communities <strong style=\"color:#CC66FF\">agree</strong> on direction, which can give stronger confirmation.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the GMMA?",
+    "o": [
+     "A single standalone moving average, with no other group in the system",
+     "Two groups of moving averages at once: short-term and long-term traders",
+     "One fast and one slow EMA",
+     "A single fast and a single slow moving average"
+    ],
+    "e": "The GMMA draws two groups of moving averages at once: a short-term (active traders) and a long-term (investors) group."
+   },
+   {
+    "q": "What does it signal if the two GMMA groups clearly separate?",
+    "o": [
+     "Uncertainty or a trend change, contradicting what separation means",
+     "Complete uncertainty among traders",
+     "Strong, broad agreement on the trend, if they move the same way",
+     "Nothing, the groups separating never has real meaning in the market"
+    ],
+    "e": "If the two groups clearly separate and move the same way, that can signal strong, broad trend agreement."
+   },
+   {
+    "q": "What does it signal if the GMMA groups intertwine?",
+    "o": [
+     "Uncertainty or a trend change",
+     "Nothing, intertwining never has real meaning in the market",
+     "Strong, clear trend agreement, contradicting what intertwining means",
+     "A strong, continuing trend"
+    ],
+    "e": "Intertwining (short- and long-term groups mixing) can signal uncertainty or a trend change."
+   },
+   {
+    "q": "Why is the GMMA useful for analysing types of market participants?",
+    "o": [
+     "Because the GMMA never distinguishes short- from long-term traders",
+     "It shows visually whether short- and long-term traders agree on direction",
+     "Because the GMMA is suitable solely for calculating the broker's commission",
+     "It isn't; the GMMA never relates to market participants' behaviour"
+    ],
+    "e": "The GMMA shows visually whether short- and long-term traders agree on direction, which can give stronger confirmation."
+   }
+  ]
+ },
+ "449": {
+  "t": "The Three Outside Down Pattern",
+  "s": "The confirmed, three-candle version of the Bearish Engulfing",
+  "cards": [
+   {
+    "t": "What is the Three Outside Down pattern?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Bearish Engulfing</strong> followed by a third, <strong style=\"color:#CC66FF\">further falling</strong> red candle, confirming the reversal.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"80.5\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"22.5\" width=\"16\" height=\"52.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"17.3\" x2=\"150.0\" y2=\"101.6\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"22.5\" width=\"16\" height=\"68.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"85.8\" x2=\"182.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"91.1\" width=\"16\" height=\"26.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Three Outside Down: a green candle, an engulfing red candle, then a confirming drop</p>"
+   },
+   {
+    "t": "Why is it stronger than the Bearish Engulfing alone?",
+    "b": "<p>Like the <strong style=\"color:#CC66FF\">Three Outside Up</strong> pattern learned earlier, the third candle gives concrete confirmation.</p>"
+   },
+   {
+    "t": "How does it differ from Three Inside Down?",
+    "b": "<p>Three Inside Down is based on the <strong style=\"color:#CC66FF\">Harami</strong>, Three Outside Down on the <strong style=\"color:#CC66FF\">Engulfing</strong> — a different starting pattern.</p>"
+   },
+   {
+    "t": "Why does volume matter for this pattern too?",
+    "b": "<p>As with every candlestick pattern, <strong style=\"color:#CC66FF\">high volume</strong> on each candle increases the signal's reliability.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Three Outside Down pattern?",
+    "o": [
+     "A Bullish Engulfing followed by a green candle",
+     "A Bullish Harami never followed by any confirming candle",
+     "A Bullish Harami followed by a green candle",
+     "A Bearish Engulfing followed by a third, further falling red candle"
+    ],
+    "e": "Three Outside Down is a Bearish Engulfing followed by a third, further falling red candle, confirming the reversal."
+   },
+   {
+    "q": "Why is Three Outside Down a stronger signal than the Bearish Engulfing alone?",
+    "o": [
+     "Because the Engulfing always gives false signals, Three Outside Down never does",
+     "Like Three Outside Up, the third candle gives concrete confirmation",
+     "Because the third candle is always green",
+     "Because the third candle is always a Doji"
+    ],
+    "e": "Like the Three Outside Up learned earlier, the third candle gives the signal concrete confirmation."
+   },
+   {
+    "q": "How does Three Outside Down differ from Three Inside Down?",
+    "o": [
+     "Both are based on the Harami pattern",
+     "Three Outside Down is always smaller than any Three Inside Down",
+     "Three Inside Down is based on the Harami, Three Outside Down on the Engulfing",
+     "Three Inside Down never actually occurs in real market practice"
+    ],
+    "e": "Three Inside Down is based on the Harami (smaller second candle), Three Outside Down on the Engulfing (larger, engulfing second candle)."
+   },
+   {
+    "q": "Why does volume matter for Three Outside Down too?",
+    "o": [
+     "Because only the engulfing candle's volume is ever checked",
+     "It doesn't; volume never relates to this particular pattern",
+     "Because high volume always weakens the signal's validity",
+     "High volume on each candle increases the signal's reliability"
+    ],
+    "e": "As with every candlestick pattern, high volume on each candle increases Three Outside Down's reliability."
+   }
+  ]
+ },
+ "453": {
+  "t": "The McClellan Oscillator",
+  "s": "A market breadth measure calculated from advance-decline data",
+  "cards": [
+   {
+    "t": "What is the McClellan Oscillator based on?",
+    "b": "<p>It's calculated from <strong style=\"color:#CC66FF\">advance-decline</strong> data (how many stocks rose vs fell), measuring market breadth rather than a single asset's price.</p>"
+   },
+   {
+    "t": "What is the concept of market breadth?",
+    "b": "<p>Market breadth measures <strong style=\"color:#CC66FF\">how many assets</strong> take part in a trend, not just the index's bare price change.</p>"
+   },
+   {
+    "t": "Why does it matter if an index rises because of just a few big stocks?",
+    "b": "<p>If an index's rise is driven <strong style=\"color:#CC66FF\">by only a few heavyweight stocks</strong> while most others fall, that can signal a weak, risky trend.</p>"
+   },
+   {
+    "t": "Why is this relevant to day traders too?",
+    "b": "<p>Market breadth helps you understand how <strong style=\"color:#CC66FF\">broad-based</strong> a market move is, which can also affect how reliably individual assets behave.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the McClellan Oscillator based on?",
+    "o": [
+     "A single stock's daily price change",
+     "Advance-decline data: how many stocks rose vs fell",
+     "Solely a single asset's price change, with no other data",
+     "A single index's daily price change"
+    ],
+    "e": "The McClellan Oscillator is calculated from advance-decline data (how many stocks rose vs fell), measuring breadth."
+   },
+   {
+    "q": "What is the concept of market breadth?",
+    "o": [
+     "How many assets take part in a trend, not just the index's bare price change",
+     "How much a single index's price fluctuates during the day, nothing else",
+     "The index's daily percentage change",
+     "The percentage change in the index's daily close"
+    ],
+    "e": "Market breadth measures how many assets take part in a trend, not just the index's bare price change."
+   },
+   {
+    "q": "Why does it matter if an index's rise is driven by only a few big stocks?",
+    "o": [
+     "It can signal a weak, risky trend if a few heavyweights rise while most fall",
+     "Because then it always signals a strong, broad trend, without exception",
+     "Because market breadth never affects a trend's real strength",
+     "It doesn't; every index rise is equally strong, regardless of breadth"
+    ],
+    "e": "If a few heavyweight stocks drive the rise while most others fall, that can signal a weak, risky trend."
+   },
+   {
+    "q": "Why is market breadth relevant to day traders too?",
+    "o": [
+     "It isn't; this measure matters only to long-term investors",
+     "It shows how broad-based a move is, which can affect individual assets' behaviour",
+     "Because market breadth serves solely to calculate the broker's commission",
+     "Because day traders are never affected by any market breadth measure"
+    ],
+    "e": "Market breadth shows how broad-based a move is, which can also affect how reliably individual assets behave."
+   }
+  ]
+ },
+ "456": {
+  "t": "The Two Crows Pattern",
+  "s": "Two red candles at the top of an uptrend, reaching into the first",
+  "cards": [
+   {
+    "t": "What characterises the Two Crows pattern?",
+    "b": "<p>A strong green candle is followed by <strong style=\"color:#CC66FF\">two red candles</strong>, where the second <strong style=\"color:#CC66FF\">reaches into</strong> the first one's body, after a gap.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"29.8\" width=\"16\" height=\"89.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"119.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"29.8\" width=\"16\" height=\"80.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Simplified illustration: two red candles at nearly the same level</p>"
+   },
+   {
+    "t": "How does it differ from the Upside Gap Two Crows learned earlier?",
+    "b": "<p>The Upside Gap Two Crows also starts with a <strong style=\"color:#CC66FF\">gap</strong> between the two red candles — the plain Two Crows is a simpler variant without that gap.</p>"
+   },
+   {
+    "t": "What does the Two Crows pattern signal?",
+    "b": "<p><strong style=\"color:#CC66FF\">Two red candles</strong> appearing at the end of an uptrend can signal weakening buying momentum and a possible reversal.</p>"
+   },
+   {
+    "t": "Why does context (end of trend) matter here too?",
+    "b": "<p>The same two candles <strong style=\"color:#CC66FF\">in a sideways market</strong> are less significant — they become a truly relevant signal at the end of a trend.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Two Crows pattern?",
+    "o": [
+     "Three green candles after a strong red candle",
+     "Two green candles after a strong red candle",
+     "A strong red candle followed by two green candles, contradicting the name",
+     "A strong green candle followed by two red candles, the second reaching into the first"
+    ],
+    "e": "In Two Crows a strong green candle is followed by two red candles, the second reaching into the first's body after a gap."
+   },
+   {
+    "q": "How does Two Crows differ from the Upside Gap Two Crows learned earlier?",
+    "o": [
+     "The Upside Gap Two Crows never actually occurs in real market practice",
+     "Upside Gap Two Crows also gaps between the red candles; plain Two Crows is simpler",
+     "Two Crows always starts with a gap between the two red candles",
+     "Two Crows is always larger than any Upside Gap Two Crows"
+    ],
+    "e": "Upside Gap Two Crows also has a gap between the two red candles, while plain Two Crows is a simpler variant without it."
+   },
+   {
+    "q": "What does the Two Crows pattern signal?",
+    "o": [
+     "The rise accelerating, with new highs",
+     "Weakening buying momentum and a possible reversal at the end of an uptrend",
+     "Strengthening buying momentum at the end of a downtrend",
+     "The rise accelerating with growing buying pressure"
+    ],
+    "e": "Two red candles at the end of an uptrend can signal weakening buying momentum and a possible reversal."
+   },
+   {
+    "q": "Why does context (end of trend) matter for Two Crows too?",
+    "o": [
+     "Because context never affects this pattern's meaning",
+     "It doesn't; every Two Crows is always an equally strong signal",
+     "Because Two Crows never relates to any trend context",
+     "The same two candles matter less in a sideways market; at a trend's end they become relevant"
+    ],
+    "e": "The same two candles are less significant in a sideways market; at the end of a trend they become truly relevant."
+   }
+  ]
+ },
+ "458": {
+  "t": "Volume-Weighted MACD",
+  "s": "The classic MACD, but taking volume into account",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Volume-Weighted MACD?",
+    "b": "<p>The classic MACD is calculated with <strong style=\"color:#CC66FF\">volume-weighted</strong> moving averages instead of plain ones, giving extra weight to high-volume days.</p>"
+   },
+   {
+    "t": "Why can it be more accurate than the classic MACD?",
+    "b": "<p>A high-volume day reflects <strong style=\"color:#CC66FF\">greater real market consensus</strong> than a similar price change on a low-volume day.</p>"
+   },
+   {
+    "t": "How does it relate to the VWMA concept learned earlier?",
+    "b": "<p>It works on a similar principle to the <strong style=\"color:#CC66FF\">VWMA</strong> learned earlier — the volume-weighting idea applied to the MACD rather than a simple moving average.</p>"
+   },
+   {
+    "t": "Why is it less widespread than the classic MACD?",
+    "b": "<p>It needs a more complex <strong style=\"color:#CC66FF\">calculation</strong>, and not every platform offers it as a standard feature, which limits its adoption.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Volume-Weighted MACD?",
+    "o": [
+     "The classic MACD calculated with volume-weighted averages, giving high-volume days extra weight",
+     "A MACD where volume replaces the signal line",
+     "Exactly the same as the classic MACD, with no difference in calculation",
+     "A MACD that plots volume in place of the signal line"
+    ],
+    "e": "The Volume-Weighted MACD calculates the classic MACD with volume-weighted averages, giving high-volume days extra weight."
+   },
+   {
+    "q": "Why can the Volume-Weighted MACD be more accurate than the classic MACD?",
+    "o": [
+     "Because the Volume-Weighted MACD never takes volume into account, contrary to its name",
+     "Because the classic MACD is always more accurate than the volume-weighted version",
+     "It isn't; it always gives exactly as reliable a result as the classic version",
+     "A high-volume day reflects greater real market consensus than a low-volume day"
+    ],
+    "e": "A high-volume day reflects greater real market consensus than a similar change on a low-volume day."
+   },
+   {
+    "q": "How does the Volume-Weighted MACD relate to the VWMA concept learned earlier?",
+    "o": [
+     "The Volume-Weighted MACD always contradicts the VWMA concept",
+     "It works like the VWMA, applying volume weighting to the MACD",
+     "The VWMA never relates to any MACD-based indicator",
+     "The VWMA and the Volume-Weighted MACD use opposite weighting"
+    ],
+    "e": "It works on a similar principle to the VWMA, applying volume weighting to the MACD rather than a simple average."
+   },
+   {
+    "q": "Why is the Volume-Weighted MACD less widespread than the classic MACD?",
+    "o": [
+     "Because it can only be calculated on the weekly chart",
+     "Because the Volume-Weighted MACD can never be applied to any asset in practice",
+     "Because the classic MACD is always simpler and more accurate, making volume weighting pointless",
+     "It needs a more complex calculation, and not every platform offers it as standard"
+    ],
+    "e": "The Volume-Weighted MACD needs a more complex calculation and isn't a standard feature on every platform, limiting adoption."
+   }
+  ]
+ },
+ "462": {
+  "t": "Donchian Width",
+  "s": "The Donchian Channel's width as a standalone volatility measure",
+  "cards": [
+   {
+    "t": "What is the basic idea of Donchian Width?",
+    "b": "<p>The distance between the upper and lower bands of the <strong style=\"color:#CC66FF\">Donchian Channel</strong> learned earlier is measured as a standalone indicator, signalling volatility.</p>"
+   },
+   {
+    "t": "Why is it useful for identifying a squeeze?",
+    "b": "<p>Like the <strong style=\"color:#CC66FF\">Bollinger Band Width</strong> concept learned earlier, a narrowing Donchian Width can signal low volatility, possibly an upcoming breakout.</p>"
+   },
+   {
+    "t": "How does it differ from Bollinger Band Width?",
+    "b": "<p>Donchian is built on the <strong style=\"color:#CC66FF\">raw, extreme</strong> price range, Bollinger on standard deviation — measuring a similar concept on a different mathematical basis.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>As with other width-based measures, the <strong style=\"color:#CC66FF\">objective, numerical</strong> value makes it easier to identify a narrowing, compressed market state.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of Donchian Width?",
+    "o": [
+     "The slope of the channel's midline",
+     "The slope of the Donchian Channel's midline",
+     "The daily change in the channel's midline",
+     "It measures the distance between the Donchian Channel's bands, signalling volatility"
+    ],
+    "e": "Donchian Width measures the distance between the Donchian Channel's upper and lower bands as a standalone volatility indicator."
+   },
+   {
+    "q": "Why is Donchian Width useful for identifying a squeeze?",
+    "o": [
+     "Because Donchian Width always gives the opposite result to Bollinger Band Width",
+     "Because Donchian Width can never show narrowing, only widening",
+     "Like Bollinger Band Width, a narrowing value can signal low volatility",
+     "It isn't; squeeze identification never relates to any width measure"
+    ],
+    "e": "Like the Bollinger Band Width learned earlier, a narrowing Donchian Width can signal low volatility, possibly an upcoming breakout."
+   },
+   {
+    "q": "How does Donchian Width differ from Bollinger Band Width?",
+    "o": [
+     "Donchian Width always gives the same value as Bollinger Band Width",
+     "Donchian is built on standard deviation, Bollinger on the raw price range",
+     "Bollinger Band Width never relates to any volatility measurement",
+     "Donchian is built on the raw, extreme range; Bollinger on standard deviation"
+    ],
+    "e": "Donchian is built on the raw, extreme price range, Bollinger on standard deviation — a similar concept on a different basis."
+   },
+   {
+    "q": "What is Donchian Width used for in practice?",
+    "o": [
+     "Precisely forecasting trend direction",
+     "Determining trend direction",
+     "Precisely forecasting the breakout's direction",
+     "It makes it easier to identify a narrowing, compressed market state"
+    ],
+    "e": "As with other width measures, the objective numerical value makes a narrowing, compressed market state easier to identify."
+   }
+  ]
+ },
+ "464": {
+  "t": "The Ladder Top Pattern",
+  "s": "The bearish mirror of the Ladder Bottom, ending a gradual rise",
+  "cards": [
+   {
+    "t": "What is the Ladder Top pattern?",
+    "b": "<p>Four consecutive <strong style=\"color:#CC66FF\">green candles</strong>, each with a higher close (like a \"ladder\"), followed by a <strong style=\"color:#CC66FF\">strong, downward-turning</strong> red candle.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"102.0\" y1=\"89.3\" x2=\"102.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"94.9\" width=\"16\" height=\"5.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"50.7\" x2=\"134.0\" y2=\"100.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"56.2\" width=\"16\" height=\"38.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"61.7\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"17.5\" width=\"16\" height=\"38.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"12.0\" x2=\"198.0\" y2=\"72.8\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"17.5\" width=\"16\" height=\"44.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Ladder Top: a gradually climbing rise, then a strong reversal</p>"
+   },
+   {
+    "t": "How does it relate to the Ladder Bottom learned earlier?",
+    "b": "<p>The Ladder Top is the mirror image of the <strong style=\"color:#CC66FF\">Ladder Bottom</strong> learned earlier — the same logic, just at the end of an uptrend, with a bearish signal.</p>"
+   },
+   {
+    "t": "What does the Ladder Top signal?",
+    "b": "<p>A strong reversal after the gradual, stepwise rise can signal a <strong style=\"color:#CC66FF\">bearish reversal</strong>, showing buying strength running out.</p>"
+   },
+   {
+    "t": "Why does the fourth candle's size matter here too?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">bigger and stronger</strong> the closing, downward-turning candle, the more convincing the reversal signal.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Ladder Top pattern?",
+    "o": [
+     "Four equal-sized candles in the same direction in a row, with no change",
+     "Four consecutive red candles, then a green one",
+     "Four consecutive green candles, then a strong, downward-turning red candle",
+     "Four red candles, then a strong green candle"
+    ],
+    "e": "The Ladder Top is four consecutive green candles with ever-higher closes, followed by a strong, downward-turning red candle."
+   },
+   {
+    "q": "How does the Ladder Top relate to the Ladder Bottom learned earlier?",
+    "o": [
+     "There's no connection; they remain completely independent patterns",
+     "The Ladder Top is always much stronger than the Ladder Bottom",
+     "The Ladder Top mirrors the Ladder Bottom: same logic, at the end of an uptrend",
+     "The Ladder Bottom never actually occurs in real market practice"
+    ],
+    "e": "The Ladder Top mirrors the Ladder Bottom learned earlier: the same logic, at the end of an uptrend, with a bearish signal."
+   },
+   {
+    "q": "What does the Ladder Top pattern signal?",
+    "o": [
+     "A bearish reversal, showing buying strength running out",
+     "Bullish continuation, with buying strength growing",
+     "Bullish continuation",
+     "Bullish continuation after the fourth candle"
+    ],
+    "e": "The strong reversal after the gradual, stepwise rise can signal a bearish reversal, as buying strength runs out."
+   },
+   {
+    "q": "Why does the fourth candle's size matter in the Ladder Top too?",
+    "o": [
+     "Because only the first three candles' size counts",
+     "Because a smaller fourth candle is a stronger signal",
+     "Because the last bar must always be the smallest of the five",
+     "The bigger the downward-turning fourth candle, the more convincing the signal"
+    ],
+    "e": "The bigger and stronger the closing, downward-turning fourth candle, the more convincing the reversal signal."
+   }
+  ]
+ },
+ "467": {
+  "t": "The Chop Zone Indicator",
+  "s": "A simple, colour-coded measure that helps avoid sideways markets",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Chop Zone indicator?",
+    "b": "<p>It combines <strong style=\"color:#CC66FF\">ADX-like</strong> trend-strength measurement with a simple, colour-coded display, making a sideways market easy to recognise.</p>"
+   },
+   {
+    "t": "Why is it useful specifically for avoiding chop?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">choppy market</strong> learned earlier is a challenge for most trend-following strategies — this indicator specifically warns about it.</p>"
+   },
+   {
+    "t": "What colour coding does it typically use?",
+    "b": "<p>Typically <strong style=\"color:#CC66FF\">red/orange</strong> for a sideways market and green/blue for a strong trend, making the state visually clear.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>It helps decide when <strong style=\"color:#CC66FF\">it's worth applying a trend-following</strong> strategy and when a mean-reversion or sit-out approach is better.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Chop Zone indicator?",
+    "o": [
+     "It combines trend-strength measurement with colour coding, making sideways markets recognisable",
+     "It marks volume peaks with colours",
+     "It highlights volume spikes on the chart in colour",
+     "It colour-codes daily volume, regardless of trend"
+    ],
+    "e": "Chop Zone combines ADX-like trend-strength measurement with simple colour coding, making a sideways market easy to recognise."
+   },
+   {
+    "q": "Why is Chop Zone useful for avoiding chop?",
+    "o": [
+     "Because ADX can never be applied to identify a sideways market",
+     "Because Chop Zone always contradicts the real market state",
+     "A choppy market challenges most trend-following strategies, and this warns about it",
+     "It isn't; a sideways market never challenges any strategy"
+    ],
+    "e": "The choppy market learned earlier challenges most trend-following strategies, and this indicator specifically warns about it."
+   },
+   {
+    "q": "What colour coding does Chop Zone typically use?",
+    "o": [
+     "Only a black-and-white scale, never using any other colour",
+     "Always shades of grey, ignoring every other colour",
+     "Only gold, never using any other shade",
+     "Red/orange for a sideways market, green/blue for a strong trend"
+    ],
+    "e": "It typically uses red/orange for a sideways market and green/blue for a strong trend, making the state visually clear."
+   },
+   {
+    "q": "What can Chop Zone be used for in practice?",
+    "o": [
+     "Forecasting when daily volume will peak",
+     "Helping decide when to use a trend-following vs a mean-reversion strategy",
+     "Working out the precise fill price for an entry",
+     "Setting the exact stop-loss level"
+    ],
+    "e": "It helps decide when to apply a trend-following strategy and when a mean-reversion or sit-out approach is better."
+   }
+  ]
+ },
+ "470": {
+  "t": "The Breakaway Pattern",
+  "s": "A five-candle continuation pattern that starts with a gap",
+  "cards": [
+   {
+    "t": "What characterises the Breakaway pattern?",
+    "b": "<p>A long <strong style=\"color:#CC66FF\">candle</strong>, then a <strong style=\"color:#CC66FF\">gap</strong> followed by smaller candles, and finally a strong candle that \"fills\" the gap while continuing the original direction.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"102.0\" y1=\"12.0\" x2=\"102.0\" y2=\"41.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"19.2\" width=\"16\" height=\"18.1\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"41.0\" x2=\"134.0\" y2=\"70.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"44.6\" width=\"16\" height=\"21.8\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"48.2\" x2=\"166.0\" y2=\"80.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"55.5\" width=\"16\" height=\"21.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"84.5\" x2=\"198.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"99.0\" width=\"16\" height=\"21.8\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Simplified illustration: a gap start, then a continuing decline</p>"
+   },
+   {
+    "t": "Why is this a five-candle pattern?",
+    "b": "<p>The classic Breakaway requires <strong style=\"color:#CC66FF\">five candles</strong> — one of the longer, more complex classic patterns.</p>"
+   },
+   {
+    "t": "What does the Breakaway pattern signal?",
+    "b": "<p>Despite its name (which suggests \"breaking away\"), it is really a <strong style=\"color:#CC66FF\">continuation pattern</strong> — confirming the original trend continues.</p>"
+   },
+   {
+    "t": "Why is it rare in real market practice?",
+    "b": "<p>The exact five-candle <strong style=\"color:#CC66FF\">set of conditions</strong> is rarely met perfectly — as with other complex, multi-candle classic patterns.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Breakaway pattern?",
+    "o": [
+     "A long candle, a gap, smaller candles, then a continuing candle that fills the gap",
+     "One lone candle on its own",
+     "A single long candle, with no gap",
+     "Two identical candles, with no gap"
+    ],
+    "e": "The Breakaway is a long candle, a gap, smaller candles, then a strong candle that fills the gap and continues the direction."
+   },
+   {
+    "q": "How many candles make up the classic Breakaway pattern?",
+    "o": [
+     "Eight candles, far more than the actual pattern",
+     "Only three, fewer than the real, classic definition",
+     "Only two, contradicting the description of a complex pattern",
+     "Five candles"
+    ],
+    "e": "The classic Breakaway requires five candles — one of the longer, more complex classic patterns."
+   },
+   {
+    "q": "What does the Breakaway pattern really signal?",
+    "o": [
+     "A trend reversal, as the literal meaning of 'breaking away' suggests",
+     "An immediate trend reversal",
+     "An immediate, sharp turn",
+     "A continuation pattern confirming the original trend continues"
+    ],
+    "e": "Despite its name suggesting 'breaking away', it's really a continuation pattern, confirming the original trend."
+   },
+   {
+    "q": "Why is the Breakaway pattern rare in real market practice?",
+    "o": [
+     "Because the Breakaway is only theoretical and never used in practice",
+     "Because it can only be drawn on the weekly chart",
+     "Its exact five-candle set of conditions is rarely met perfectly",
+     "Because it occurs only with cryptocurrencies"
+    ],
+    "e": "The exact five-candle set of conditions is rarely met perfectly, as with other complex, multi-candle classic patterns."
+   }
+  ]
+ },
+ "473": {
+  "t": "Historical Volatility vs ATR",
+  "s": "Two similar concepts with different calculation methods",
+  "cards": [
+   {
+    "t": "What is Historical Volatility?",
+    "b": "<p><strong style=\"color:#CC66FF\">Historical Volatility</strong> measures the standard deviation of returns over a given period, calculated on a statistical basis.</p>"
+   },
+   {
+    "t": "How does it differ from the ATR learned earlier?",
+    "b": "<p>ATR measures the <strong style=\"color:#CC66FF\">daily range</strong> (high-low), Historical Volatility the <strong style=\"color:#CC66FF\">standard deviation of close-based returns</strong> — a different mathematical approach.</p>"
+   },
+   {
+    "t": "Which is better suited to options pricing?",
+    "b": "<p><strong style=\"color:#CC66FF\">Historical Volatility</strong> (and implied volatility) is the standard tool for options pricing, not ATR.</p>"
+   },
+   {
+    "t": "Which is better suited to sizing daily stop-losses?",
+    "b": "<p><strong style=\"color:#CC66FF\">ATR</strong> is more practical and more widely used for day-trading stop-losses and position sizing, thanks to its simpler interpretation.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is Historical Volatility?",
+    "o": [
+     "The standard deviation of returns over a period, calculated statistically",
+     "A measure of the daily price range, the gap between high and low",
+     "Forward-looking fluctuation backed out of option prices",
+     "Expected future swings derived from option premiums"
+    ],
+    "e": "Historical Volatility measures the standard deviation of returns over a given period, calculated on a statistical basis."
+   },
+   {
+    "q": "How does Historical Volatility differ from the ATR learned earlier?",
+    "o": [
+     "ATR measures the daily range; Historical Volatility the deviation of close-based returns",
+     "Historical Volatility always gives the same result as ATR",
+     "ATR never measures any volatility characteristic, contrary to its name",
+     "Both measure the daily price range the same way"
+    ],
+    "e": "ATR measures the daily range (high-low), Historical Volatility the standard deviation of close-based returns — a different approach."
+   },
+   {
+    "q": "Which is better suited to options pricing?",
+    "o": [
+     "Both are equally unsuitable for options pricing in every case",
+     "Only ATR; no other measure is ever used for options pricing",
+     "Historical Volatility (and implied volatility) is the standard options-pricing tool",
+     "Neither; options pricing uses other, completely unrelated measures"
+    ],
+    "e": "Historical Volatility (and implied volatility) is the standard tool for options pricing, not ATR."
+   },
+   {
+    "q": "Which is better suited to sizing daily stop-losses?",
+    "o": [
+     "Historical Volatility, which is far more widely used for day trading than ATR",
+     "ATR, which is more practical and widespread for day-trading stop-losses",
+     "Both are equally unsuitable for sizing stop-losses in every case",
+     "Neither; volatility measures are never used for sizing stop-losses"
+    ],
+    "e": "ATR is more practical and widely used for day-trading stop-losses and position sizing, thanks to its simpler interpretation."
+   }
+  ]
+ }
+});
