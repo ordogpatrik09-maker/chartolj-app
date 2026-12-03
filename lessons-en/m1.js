@@ -10132,3 +10132,775 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 14: lessons 411–443 ----
+Object.assign(window.LESSONS_EN, {
+ "411": {
+  "t": "The Meeting Lines Pattern",
+  "s": "Two candles with the same close, arriving from opposite directions",
+  "cards": [
+   {
+    "t": "What characterises the Meeting Lines pattern?",
+    "b": "<p>Two <strong style=\"color:#CC66FF\">opposite-coloured</strong> candles that \"meet\" at <strong style=\"color:#CC66FF\">the same close</strong> — one arriving from above, the other from below.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"31.3\" width=\"16\" height=\"77.3\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"108.7\" x2=\"166.0\" y2=\"12.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"31.3\" width=\"16\" height=\"96.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Meeting Lines: two opposite candles with the same close</p>"
+   },
+   {
+    "t": "How does it differ from the Matching Low/High learned earlier?",
+    "b": "<p>The Matching Low/High consists of <strong style=\"color:#CC66FF\">same-direction</strong> candles — Meeting Lines links opposite-coloured candles with the same close.</p>"
+   },
+   {
+    "t": "What does Bullish Meeting Lines signal?",
+    "b": "<p>In a downtrend, a green candle after a red one that <strong style=\"color:#CC66FF\">closes at the same level</strong> — the fall's momentum has stalled, signalling a possible reversal.</p>"
+   },
+   {
+    "t": "Why wait for confirmation?",
+    "b": "<p>As with many other <strong style=\"color:#CC66FF\">weaker signals</strong>, it's useful to watch for confirmation from the next candle before deciding.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Meeting Lines pattern?",
+    "o": [
+     "Two opposite-coloured candles meeting at the same close",
+     "Two same-coloured candles with opposite closes, independently",
+     "Two candles starting from the same open",
+     "Two same-coloured candles with different closes"
+    ],
+    "e": "Meeting Lines are two opposite-coloured candles that 'meet' at the same close, arriving from opposite directions."
+   },
+   {
+    "q": "How does Meeting Lines differ from the Matching Low/High?",
+    "o": [
+     "Meeting Lines is always bigger than any Matching pattern",
+     "Meeting Lines consists of same-coloured candles with different closes",
+     "The Matching Low/High never actually occurs in real market practice",
+     "Matching uses same-direction candles; Meeting Lines opposite colours with the same close"
+    ],
+    "e": "The Matching Low/High uses same-direction candles, while Meeting Lines links opposite-coloured candles with the same close."
+   },
+   {
+    "q": "What does Bullish Meeting Lines signal?",
+    "o": [
+     "Bearish continuation",
+     "The fall's momentum stalling, signalling a possible reversal",
+     "Complete seller dominance",
+     "The decline accelerating"
+    ],
+    "e": "In a downtrend, a green candle after a red one closing at the same level shows the fall's momentum stalling, a possible reversal."
+   },
+   {
+    "q": "Why is it worth waiting for confirmation after Meeting Lines?",
+    "o": [
+     "It isn't, on its own it's always a sufficient signal",
+     "As with many weaker signals, it helps to watch the next candle's confirmation",
+     "Because Meeting Lines always gives a false signal and should be ignored",
+     "Because Meeting Lines is always a strong, standalone signal"
+    ],
+    "e": "As with many weaker signals, it helps to watch for the next candle's confirmation before deciding."
+   }
+  ]
+ },
+ "414": {
+  "t": "The Ichimoku Kumo Twist (Cloud Twist)",
+  "s": "When the cloud's two boundary lines cross, foreshadowing a trend change",
+  "cards": [
+   {
+    "t": "What is a Kumo Twist?",
+    "b": "<p>The two boundary lines (Senkou Span A and B) of the <strong style=\"color:#CC66FF\">Ichimoku Cloud</strong> learned earlier cross each other — this phenomenon is called a Kumo Twist.</p>"
+   },
+   {
+    "t": "Why is it interesting that it can be seen in advance?",
+    "b": "<p>The cloud is <strong style=\"color:#CC66FF\">projected 26 periods ahead</strong>, so an upcoming Kumo Twist is visible today, before it actually happens.</p>"
+   },
+   {
+    "t": "What does a Kumo Twist from bearish to bullish signal?",
+    "b": "<p>If the cloud's <strong style=\"color:#CC66FF\">colour flips from red to green</strong> (or vice versa), it can indicate a potential trend change that can be anticipated.</p>"
+   },
+   {
+    "t": "Why is this forward visibility unique among indicators?",
+    "b": "<p>Most indicators show <strong style=\"color:#CC66FF\">only present or past</strong> data — the Ichimoku cloud specifically has a component projected into the future.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Which two lines crossing produce an Ichimoku Kumo Twist?",
+    "o": [
+     "The Chikou Span crossing price",
+     "The Ichimoku Cloud's two boundary lines (Senkou Span A and B)",
+     "The Tenkan-sen crossing the Kijun-sen",
+     "A standalone, completely new indicator unrelated to the Ichimoku system"
+    ],
+    "e": "A Kumo Twist is the crossing of the Ichimoku Cloud's two boundary lines, Senkou Span A and B."
+   },
+   {
+    "q": "Why is it interesting that a Kumo Twist can be seen in advance?",
+    "o": [
+     "The cloud is projected 26 periods ahead, so a future twist is visible today",
+     "It can't; a Kumo Twist can only ever be recognised afterwards",
+     "Because a Kumo Twist can be calculated only from past data, after the fact",
+     "Because no indicator's cloud can ever be projected forward, unlike Ichimoku's"
+    ],
+    "e": "The cloud is projected 26 periods ahead, so an upcoming Kumo Twist is visible today, before it happens."
+   },
+   {
+    "q": "What does it signal if the cloud's colour flips from red to green (or vice versa)?",
+    "o": [
+     "Always an immediate, guaranteed trend continuation within the next minute",
+     "Nothing, the cloud's colour never has real meaning in analysis",
+     "Only falling volatility",
+     "A potential trend change that can be anticipated in advance"
+    ],
+    "e": "A cloud colour flip from red to green (or vice versa) can indicate a potential trend change that can be anticipated."
+   },
+   {
+    "q": "Why is the Ichimoku cloud's forward visibility unique among indicators?",
+    "o": [
+     "Because the Ichimoku cloud never has any forward-projected element",
+     "Because every other indicator is also projected exactly 26 periods ahead",
+     "It isn't unique; every indicator has a forward-projected component",
+     "Most indicators show only present or past data; Ichimoku also projects forward"
+    ],
+    "e": "Most indicators show only present or past data, while the Ichimoku cloud specifically has a forward-projected component."
+   }
+  ]
+ },
+ "419": {
+  "t": "Relative Strength Comparative",
+  "s": "Measures an asset's performance relative to a benchmark",
+  "cards": [
+   {
+    "t": "What is the basic idea of Relative Strength Comparative?",
+    "b": "<p>This tool is <strong style=\"color:#CC66FF\">not the same as the RSI</strong> — it plots an asset's price as a ratio relative to another asset (e.g. an index).</p>"
+   },
+   {
+    "t": "What does it mean if the relative strength line rises?",
+    "b": "<p>If the line <strong style=\"color:#CC66FF\">rises</strong>, the asset is outperforming the benchmark, regardless of the raw price change.</p>"
+   },
+   {
+    "t": "Why is it useful in the screening process?",
+    "b": "<p>It helps identify which assets are <strong style=\"color:#CC66FF\">outperforming</strong> the market, even when the market itself is moving sideways or falling.</p>"
+   },
+   {
+    "t": "Why is it important to tell it apart from the RSI learned earlier?",
+    "b": "<p>Despite the similar name it's a <strong style=\"color:#CC66FF\">completely different</strong> concept — the RSI measures momentum, Relative Strength Comparative measures relative performance.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of Relative Strength Comparative?",
+    "o": [
+     "The same as the RSI, just under another name, with an identical calculation",
+     "A 7-day average of the asset's RSI value",
+     "The asset's own RSI value, with no comparison",
+     "It plots an asset's price as a ratio relative to another asset (a benchmark)"
+    ],
+    "e": "Relative Strength Comparative plots an asset's price as a ratio to another asset (e.g. an index); it's not the RSI."
+   },
+   {
+    "q": "What does it mean if the relative strength line rises?",
+    "o": [
+     "The asset is outperforming the benchmark, regardless of the raw price change",
+     "That the asset's price is always falling in absolute terms",
+     "Nothing, a rising line never has real meaning in market analysis",
+     "That the asset's price is rising in absolute terms"
+    ],
+    "e": "A rising line means the asset is outperforming the benchmark, regardless of the raw price change."
+   },
+   {
+    "q": "Why is Relative Strength Comparative useful for screening?",
+    "o": [
+     "It isn't; screening never uses relative performance measures",
+     "It shows the asset's daily volume",
+     "It helps spot assets outperforming the market, even in sideways or falling markets",
+     "It shows the daily change in the asset's absolute price"
+    ],
+    "e": "It helps identify which assets are outperforming the market, even when the market itself is sideways or falling."
+   },
+   {
+    "q": "Why distinguish Relative Strength Comparative from the RSI learned earlier?",
+    "o": [
+     "No need, both measure exactly the same thing under different names",
+     "Despite the similar name it's different: the RSI measures momentum, this relative performance",
+     "Because the RSI can never be measured against any benchmark",
+     "Because Relative Strength Comparative always gives the same value as the RSI"
+    ],
+    "e": "Despite the similar name it's a completely different concept: the RSI measures momentum, this measures performance against a benchmark."
+   }
+  ]
+ },
+ "420": {
+  "t": "Envelope Channels",
+  "s": "Fixed-percentage bands around a moving average — a simple volatility tool",
+  "cards": [
+   {
+    "t": "What is an Envelope channel?",
+    "b": "<p>An <strong style=\"color:#CC66FF\">Envelope</strong> is a fixed <strong style=\"color:#CC66FF\">percentage band</strong> (e.g. ±2%) drawn around a moving average, unlike the Bollinger Band's dynamic, deviation-based band.</p>"
+   },
+   {
+    "t": "How does it differ from Bollinger Bands?",
+    "b": "<p>Bollinger Band width <strong style=\"color:#CC66FF\">adapts to volatility</strong> dynamically, while the Envelope always keeps a fixed percentage distance, regardless of market conditions.</p>"
+   },
+   {
+    "t": "Why is the Envelope simpler but less flexible?",
+    "b": "<p>Its simplicity means it's <strong style=\"color:#CC66FF\">easy to understand</strong>, but the drawback is that it doesn't adapt automatically to changing volatility.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>Many use it to identify <strong style=\"color:#CC66FF\">overbought/oversold</strong> zones, much like Bollinger Bands, but with simpler logic.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is an Envelope channel?",
+    "o": [
+     "Two deviation-based, dynamically widening bands",
+     "A dynamic, deviation-based band around the average, exactly like Bollinger",
+     "A fixed-percentage band around a moving average, unlike Bollinger's dynamic band",
+     "A band that widens and narrows dynamically with standard deviation"
+    ],
+    "e": "An Envelope is a fixed-percentage band (e.g. ±2%) around a moving average, unlike the Bollinger Band's dynamic band."
+   },
+   {
+    "q": "How does the Envelope differ from Bollinger Bands?",
+    "o": [
+     "No meaningful difference; they're practically the same tool",
+     "Bollinger adapts to volatility dynamically; the Envelope keeps a fixed distance",
+     "Bollinger Bands never adapt to volatility, contrary to their purpose",
+     "The Envelope always adapts to volatility dynamically, like Bollinger"
+    ],
+    "e": "Bollinger Band width adapts dynamically to volatility, while the Envelope always keeps a fixed percentage distance."
+   },
+   {
+    "q": "Why is the Envelope simpler but less flexible?",
+    "o": [
+     "Because the Envelope can never be applied to any asset in practice",
+     "Because the Envelope is always more accurate than Bollinger Bands",
+     "It's easy to understand but doesn't adapt automatically to changing volatility",
+     "It isn't simpler; it's always more complicated than Bollinger Bands"
+    ],
+    "e": "Its simplicity makes it easy to understand, but it doesn't adapt automatically to changing volatility."
+   },
+   {
+    "q": "What is the Envelope channel used for in practice?",
+    "o": [
+     "Measuring volume",
+     "Identifying overbought/oversold zones, like Bollinger Bands but with simpler logic",
+     "Pinpointing exactly when a trend will finish",
+     "Calculating an exact target price"
+    ],
+    "e": "Many use it to identify overbought/oversold zones, like Bollinger Bands but with simpler logic."
+   }
+  ]
+ },
+ "422": {
+  "t": "Three Black Crows: Signs of Exhaustion",
+  "s": "When the third red candle's size reveals the odds of continuation",
+  "cards": [
+   {
+    "t": "A reminder of the Three Black Crows pattern",
+    "b": "<p>Three consecutive <strong style=\"color:#CC66FF\">red candles, each closing lower</strong> — the classic bearish continuation pattern learned earlier.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"52.3\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"22.1\" width=\"16\" height=\"25.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"47.3\" x2=\"150.0\" y2=\"87.7\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"82.6\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"82.6\" x2=\"182.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"87.7\" width=\"16\" height=\"35.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Three Black Crows: three descending red candles</p>"
+   },
+   {
+    "t": "What should you watch in the third candle's size?",
+    "b": "<p>If the <strong style=\"color:#CC66FF\">third candle has a bigger body</strong> than the previous two, that can signal a strong, continuing fall — if smaller, momentum may be fading.</p>"
+   },
+   {
+    "t": "Why does this refinement of the earlier pattern matter?",
+    "b": "<p>Simply identifying the pattern <strong style=\"color:#CC66FF\">isn't enough</strong> — the candles' relative size gives extra information about the state of momentum.</p>"
+   },
+   {
+    "t": "Which earlier pattern does this logic resemble?",
+    "b": "<p>It resembles the <strong style=\"color:#CC66FF\">Advance Block</strong> pattern learned earlier, just in reverse — analysing the falling candles' size helps spot exhaustion.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Three Black Crows pattern?",
+    "o": [
+     "Three consecutive green candles, each closing higher, contradicting the name",
+     "Three green candles with ever-higher closes",
+     "Three successive green bars each finishing above the last",
+     "A run of three red bars, every close below the prior one"
+    ],
+    "e": "Three Black Crows are three consecutive red candles, each closing lower — a classic bearish continuation pattern."
+   },
+   {
+    "q": "What should you watch in the third candle's size in Three Black Crows?",
+    "o": [
+     "It must always be the same size, otherwise it isn't a real Three Black Crows",
+     "If bigger than the previous ones it can signal strong continuation; if smaller, fading momentum",
+     "The third candle's size never affects the pattern's meaning",
+     "The third candle's size doesn't matter; it always means the same"
+    ],
+    "e": "If the third candle's body is bigger than the previous two, it can signal a strong continuing fall; if smaller, fading momentum."
+   },
+   {
+    "q": "Why does refining the earlier pattern by relative candle size matter?",
+    "o": [
+     "Relative candle size gives extra information about the state of momentum",
+     "Because the Three Black Crows pattern never needs any refinement",
+     "It doesn't; identifying the pattern alone is always enough",
+     "Because candle size never carries any extra information"
+    ],
+    "e": "Merely identifying the pattern isn't enough; relative candle size gives extra information about momentum."
+   },
+   {
+    "q": "Which earlier pattern does this size-based logic resemble?",
+    "o": [
+     "The Advance Block pattern, in reverse",
+     "The Hammer candle",
+     "The Bullish Engulfing pattern",
+     "The Morning Star pattern"
+    ],
+    "e": "It resembles the Advance Block pattern learned earlier, in reverse — analysing falling candles' size helps spot exhaustion."
+   }
+  ]
+ },
+ "425": {
+  "t": "The Rainbow Moving Average",
+  "s": "Many moving averages of different periods shown together visually",
+  "cards": [
+   {
+    "t": "What is the Rainbow Moving Average concept?",
+    "b": "<p>Many moving averages of <strong style=\"color:#CC66FF\">closely spaced periods</strong> are drawn on the chart at once, giving a rainbow-like, banded appearance.</p>"
+   },
+   {
+    "t": "What does it signal when the bands stay tightly together?",
+    "b": "<p>Tightly packed bands can signal <strong style=\"color:#CC66FF\">consolidation or sideways movement</strong>, much like the moving-average convergence learned earlier.</p>"
+   },
+   {
+    "t": "What does it signal when the bands fan out?",
+    "b": "<p>Fanning bands can signal a <strong style=\"color:#CC66FF\">strengthening trend</strong> — the wider the \"rainbow\", the stronger the momentum.</p>"
+   },
+   {
+    "t": "Why is this approach visually useful?",
+    "b": "<p>Trend strength and direction are <strong style=\"color:#CC66FF\">clear at a glance</strong>, without analysing each moving average separately.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Rainbow Moving Average concept?",
+    "o": [
+     "Many moving averages of closely spaced periods drawn at once, looking like a rainbow",
+     "A single colour-coded moving average showing trend direction",
+     "One moving average coloured by the trend",
+     "A single standalone moving average, with no other component"
+    ],
+    "e": "The Rainbow Moving Average draws many moving averages of closely spaced periods at once, giving a rainbow-like look."
+   },
+   {
+    "q": "What does it signal when the Rainbow bands stay tightly together?",
+    "o": [
+     "Consolidation or sideways movement, like moving-average convergence",
+     "A strong, accelerating trend",
+     "An intensifying, extreme trend per the formations learned earlier",
+     "Nothing, the bands' spacing never carries real meaning"
+    ],
+    "e": "Tightly packed bands can signal consolidation or sideways movement, like the moving-average convergence learned earlier."
+   },
+   {
+    "q": "What does it signal when the Rainbow bands fan out?",
+    "o": [
+     "Consolidation or sideways movement, contradicting what fanning means",
+     "A strengthening trend — the wider the 'rainbow', the stronger the momentum",
+     "Nothing, fanning bands never carry real meaning in the market",
+     "An approaching reversal and fading momentum"
+    ],
+    "e": "Fanning bands can signal a strengthening trend; the wider the 'rainbow', the stronger the momentum."
+   },
+   {
+    "q": "Why is the Rainbow Moving Average approach visually useful?",
+    "o": [
+     "Because the Rainbow Moving Average never gives useful visual information",
+     "It isn't; it's always harder to read than a single moving average",
+     "Trend strength and direction are clear at a glance, without analysing each average",
+     "Because many moving averages at once are always more confusing than one line"
+    ],
+    "e": "Trend strength and direction are clear at a glance, without analysing each moving average separately."
+   }
+  ]
+ },
+ "429": {
+  "t": "The Rickshaw Man Pattern",
+  "s": "A Doji with extremely long wicks and a balanced, central body",
+  "cards": [
+   {
+    "t": "What characterises the Rickshaw Man pattern?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Doji</strong> variant with extremely long, <strong style=\"color:#CC66FF\">roughly equal</strong> upper and lower wicks, its body exactly in the middle of the range.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"70.0\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Rickshaw Man: extremely long, symmetrical wicks with a tiny central body</p>"
+   },
+   {
+    "t": "How does it differ from the Long-Legged Doji?",
+    "b": "<p>The Rickshaw Man is <strong style=\"color:#CC66FF\">more specific</strong> — it requires not just long wicks but the body sitting precisely in the middle.</p>"
+   },
+   {
+    "t": "What does the Rickshaw Man signal?",
+    "b": "<p>Extreme <strong style=\"color:#CC66FF\">indecision</strong> and balance between buyers and sellers — the market can't move lastingly in either direction.</p>"
+   },
+   {
+    "t": "Why does context matter for this pattern too?",
+    "b": "<p>A Rickshaw Man appearing at an important level (support/resistance) is <strong style=\"color:#CC66FF\">more significant</strong> than at a random point, as with other Doji variants.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Rickshaw Man pattern?",
+    "o": [
+     "Only an upper wick with no lower one, giving the pattern an asymmetric shape",
+     "A Doji variant with extremely long, roughly equal upper and lower wicks",
+     "A large-bodied candle with short wicks",
+     "A long-bodied candle with no wicks"
+    ],
+    "e": "The Rickshaw Man is a Doji variant with extremely long, roughly equal wicks and the body exactly in the middle."
+   },
+   {
+    "q": "How does the Rickshaw Man differ from the Long-Legged Doji?",
+    "o": [
+     "The Rickshaw Man is always smaller than any Long-Legged Doji",
+     "It's more specific, requiring not just long wicks but a precisely central body",
+     "The Rickshaw Man requires short wicks",
+     "The Long-Legged Doji never actually occurs in real market practice"
+    ],
+    "e": "The Rickshaw Man is more specific: it requires not just long wicks but the body sitting precisely in the middle."
+   },
+   {
+    "q": "What does the Rickshaw Man pattern signal?",
+    "o": [
+     "Strong, one-way buying pressure",
+     "Extreme indecision and balance between buyers and sellers",
+     "One-sided, decisive seller dominance",
+     "A continuing strong trend over the next period, guaranteed"
+    ],
+    "e": "The Rickshaw Man signals extreme indecision and balance between buyers and sellers, as the market can't move lastingly either way."
+   },
+   {
+    "q": "Why does context matter for the Rickshaw Man too?",
+    "o": [
+     "A Rickshaw Man at an important level is more significant than at a random point",
+     "Because context never affects the meaning of Doji variants",
+     "Because the Rickshaw Man never relates to any technical level",
+     "It doesn't; every Rickshaw Man is always an equally strong signal"
+    ],
+    "e": "A Rickshaw Man at an important level (support/resistance) is more significant than at a random point, like other Doji variants."
+   }
+  ]
+ },
+ "432": {
+  "t": "The Zig Zag Indicator",
+  "s": "Filters out minor swings, showing only significant moves",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Zig Zag indicator?",
+    "b": "<p><strong style=\"color:#CC66FF\">Zig Zag</strong> draws only those price changes that exceed a <strong style=\"color:#CC66FF\">set threshold</strong>, filtering out smaller, noise-like swings.</p>"
+   },
+   {
+    "t": "Why is it useful for identifying chart patterns?",
+    "b": "<p>The simplified \"zigzag\" line <strong style=\"color:#CC66FF\">shows the significant highs and lows more clearly</strong>, making pattern recognition easier.</p>"
+   },
+   {
+    "t": "Why is it essentially a 'lagging' indicator?",
+    "b": "<p>Zig Zag draws turning points only <strong style=\"color:#CC66FF\">after the fact</strong>, once it's confirmed the move really was significant.</p>"
+   },
+   {
+    "t": "Why isn't it suitable as a trading signal on its own?",
+    "b": "<p>Because it's drawn <strong style=\"color:#CC66FF\">retroactively</strong>, Zig Zag doesn't give real-time entry signals — it's rather a visual, analytical aid.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Zig Zag indicator?",
+    "o": [
+     "It connects every tiny price change with a line",
+     "It draws every tiny price change, filtering nothing out of the movement",
+     "It draws only price changes exceeding a set threshold, filtering out noise",
+     "It links every small move without any filtering"
+    ],
+    "e": "Zig Zag draws only price changes that exceed a set threshold, filtering out smaller, noise-like swings."
+   },
+   {
+    "q": "Why is Zig Zag useful for identifying chart patterns?",
+    "o": [
+     "Because Zig Zag never relates to recognising any chart pattern",
+     "The simplified line shows the significant highs and lows more clearly",
+     "It isn't; it always makes patterns harder to recognise",
+     "Because Zig Zag always hides the significant highs and lows"
+    ],
+    "e": "The simplified zigzag line shows significant highs and lows more clearly, making pattern recognition easier."
+   },
+   {
+    "q": "Why is Zig Zag a 'lagging' indicator?",
+    "o": [
+     "It draws turning points only afterwards, once a significant move is confirmed",
+     "Because Zig Zag never draws any turning point on the chart",
+     "It isn't; it always draws turning points instantly, in real time",
+     "Because Zig Zag always predicts future turning points rather than drawing them after"
+    ],
+    "e": "Zig Zag draws turning points only afterwards, once it's confirmed the move really was significant."
+   },
+   {
+    "q": "Why isn't Zig Zag suitable as a trading signal on its own?",
+    "o": [
+     "It's drawn retroactively, so it doesn't give real-time entry signals",
+     "Because Zig Zag always gives wrong, unreliable signals",
+     "It is; it always gives accurate, real-time entry signals",
+     "Because Zig Zag never relates to any trading decision"
+    ],
+    "e": "Because it's drawn retroactively, Zig Zag gives no real-time entry signals; it's rather a visual, analytical aid."
+   }
+  ]
+ },
+ "435": {
+  "t": "The Elder Impulse System",
+  "s": "Colour-coded candles that combine two indicators visually",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Elder Impulse System?",
+    "b": "<p>Alexander Elder's system colours candles <strong style=\"color:#CC66FF\">green, red or blue</strong>, based on the combined state of the EMA trend and MACD histogram learned earlier.</p>"
+   },
+   {
+    "t": "What does a green candle mean in this system?",
+    "b": "<p>A green candle shows that <strong style=\"color:#CC66FF\">both trend and momentum</strong> point bullish — strong buying confluence.</p>"
+   },
+   {
+    "t": "What does a red candle mean?",
+    "b": "<p>A red candle shows that both trend and momentum point <strong style=\"color:#CC66FF\">bearish</strong> — strong selling confluence.</p>"
+   },
+   {
+    "t": "What does a blue candle mean?",
+    "b": "<p>With a blue candle <strong style=\"color:#CC66FF\">trend and momentum contradict</strong> each other — many traders then refrain from entering in that direction.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Elder Impulse System?",
+    "o": [
+     "It colours candles based on volume alone",
+     "It colours candles based only on open and close",
+     "It colours candles solely by volume",
+     "It colours candles by the combined state of the EMA trend and MACD histogram"
+    ],
+    "e": "The Elder Impulse System colours candles green, red or blue based on the combined state of the EMA trend and MACD histogram."
+   },
+   {
+    "q": "What does a green candle signal in the Elder Impulse System?",
+    "o": [
+     "Bearish confluence, contradicting what green usually means",
+     "A mixed signal: trend and momentum disagree",
+     "Both trend and momentum point bullish — strong buying confluence",
+     "Nothing, candle colour never has real meaning in this system"
+    ],
+    "e": "A green candle shows both trend and momentum point bullish, signalling strong buying confluence."
+   },
+   {
+    "q": "What does a red candle signal in the Elder Impulse System?",
+    "o": [
+     "A neutral state where trend and momentum disagree",
+     "A mixed signal: trend bullish, momentum bearish",
+     "Bullish confluence, contradicting what red usually means",
+     "Both trend and momentum point bearish — strong selling confluence"
+    ],
+    "e": "A red candle shows both trend and momentum point bearish, signalling strong selling confluence."
+   },
+   {
+    "q": "What does a blue candle signal in the Elder Impulse System?",
+    "o": [
+     "That trend and momentum always fully agree, giving a clear signal",
+     "Always immediate, extreme volatility within the next minute",
+     "Nothing, a blue candle never occurs in this system",
+     "Trend and momentum disagree, so many refrain from entering that way"
+    ],
+    "e": "With a blue candle trend and momentum contradict each other, so many traders refrain from entering in that direction."
+   }
+  ]
+ },
+ "437": {
+  "t": "The Three Outside Up Pattern",
+  "s": "The confirmed, three-candle version of the Bullish Engulfing",
+  "cards": [
+   {
+    "t": "What is the Three Outside Up pattern?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Bullish Engulfing</strong> followed by a third, <strong style=\"color:#CC66FF\">further rising</strong> green candle, confirming the reversal.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"56.2\" x2=\"118.0\" y2=\"122.5\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"67.2\" width=\"16\" height=\"44.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"39.6\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"50.7\" width=\"16\" height=\"71.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"56.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"23.0\" width=\"16\" height=\"27.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Three Outside Up: a red candle, an engulfing green candle, then a confirming rise</p>"
+   },
+   {
+    "t": "Why is it stronger than the Engulfing alone?",
+    "b": "<p>Like the <strong style=\"color:#CC66FF\">Three Inside Up</strong> pattern learned earlier, the third candle gives the signal concrete confirmation.</p>"
+   },
+   {
+    "t": "How does it differ from Three Inside Up?",
+    "b": "<p>Three Inside Up is based on the <strong style=\"color:#CC66FF\">Harami</strong> (a smaller second candle), Three Outside Up on the <strong style=\"color:#CC66FF\">Engulfing</strong> (a larger, engulfing second candle).</p>"
+   },
+   {
+    "t": "What is Three Outside Down?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">mirror image</strong> of Three Outside Up: a Bearish Engulfing followed by a third, further falling red candle, confirming the bearish reversal.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Three Outside Up pattern?",
+    "o": [
+     "A Bearish Harami never followed by any confirming candle",
+     "A Bullish Engulfing followed by a third, further rising green candle",
+     "A Bullish Harami followed by a red candle",
+     "A Bearish Engulfing followed by a third red candle"
+    ],
+    "e": "Three Outside Up is a Bullish Engulfing followed by a third, further rising green candle, confirming the reversal."
+   },
+   {
+    "q": "Why is Three Outside Up a stronger signal than the Engulfing alone?",
+    "o": [
+     "Because the third candle is always red",
+     "Like Three Inside Up, the third candle gives concrete confirmation",
+     "Because the Engulfing always gives false signals, Three Outside Up never does",
+     "Because the third candle is smaller than the first two"
+    ],
+    "e": "Like the Three Inside Up learned earlier, the third candle gives the signal concrete confirmation."
+   },
+   {
+    "q": "How does Three Outside Up differ from Three Inside Up?",
+    "o": [
+     "Three Inside Up is based on the Harami, Three Outside Up on the Engulfing",
+     "Three Outside Up is always smaller than any Three Inside Up",
+     "Three Inside Up never actually occurs in real market practice",
+     "Both are based on the Engulfing pattern"
+    ],
+    "e": "Three Inside Up is based on the Harami (smaller second candle), Three Outside Up on the Engulfing (larger, engulfing second candle)."
+   },
+   {
+    "q": "What is Three Outside Down?",
+    "o": [
+     "A Bullish Harami with a third green candle",
+     "A Bullish Engulfing with a third green candle",
+     "Exactly the same as Three Outside Up in every respect",
+     "The mirror image of Three Outside Up: a Bearish Engulfing with a confirming falling candle"
+    ],
+    "e": "Three Outside Down mirrors Three Outside Up: a Bearish Engulfing followed by a third, further falling red candle."
+   }
+  ]
+ },
+ "440": {
+  "t": "Twiggs Money Flow",
+  "s": "A blend of OBV and CMF with exponential smoothing",
+  "cards": [
+   {
+    "t": "What is the basic idea of Twiggs Money Flow?",
+    "b": "<p>Colin Twiggs's indicator combines the <strong style=\"color:#CC66FF\">CMF logic</strong> learned earlier with exponential smoothing, giving a smoother, less noisy signal.</p>"
+   },
+   {
+    "t": "Why is it smoother than the classic CMF?",
+    "b": "<p>Applying an <strong style=\"color:#CC66FF\">exponential moving average</strong> reduces noise from daily fluctuations, showing the trend more clearly.</p>"
+   },
+   {
+    "t": "What range does it move in?",
+    "b": "<p>Like the CMF, on a scale <strong style=\"color:#CC66FF\">from -1 to +1</strong> — a positive value signals buying pressure, a negative value selling pressure.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>Many use it for <strong style=\"color:#CC66FF\">spotting divergences</strong> and watching zero-line crossovers, with fewer false signals thanks to its smoother output.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of Twiggs Money Flow?",
+    "o": [
+     "It combines CMF logic with exponential smoothing for a smoother signal",
+     "A simple, unsmoothed version of the CMF",
+     "The CMF calculated with a simple, unweighted average",
+     "It measures only the daily average price, ignoring every other factor"
+    ],
+    "e": "Twiggs Money Flow combines the CMF logic learned earlier with exponential smoothing, giving a smoother, less noisy signal."
+   },
+   {
+    "q": "Why is Twiggs Money Flow smoother than the classic CMF?",
+    "o": [
+     "Because the CMF can never be noisy, unlike Twiggs Money Flow",
+     "It isn't; it stays just as noisy as the classic CMF",
+     "The exponential moving average reduces noise from daily fluctuations",
+     "Because Twiggs Money Flow never applies any smoothing technique"
+    ],
+    "e": "Applying an exponential moving average reduces noise from daily fluctuations, showing the trend more clearly."
+   },
+   {
+    "q": "What scale does Twiggs Money Flow move on?",
+    "o": [
+     "0 to 100, like the Stochastic",
+     "-100 to +100, like the Aroon",
+     "-1 to +1, like the CMF",
+     "0 to 1, with positive values only"
+    ],
+    "e": "Like the CMF, it moves from -1 to +1; positive means buying pressure, negative selling pressure."
+   },
+   {
+    "q": "What is Twiggs Money Flow used for in practice?",
+    "o": [
+     "Solely for identifying volume peaks",
+     "Forecasting candle colours",
+     "Precisely forecasting the end of a trend",
+     "Spotting divergences and watching zero-line crossovers, with fewer false signals"
+    ],
+    "e": "Many use it to spot divergences and watch zero-line crossovers, with fewer false signals thanks to its smoother output."
+   }
+  ]
+ },
+ "443": {
+  "t": "Elder Force Index Divergence",
+  "s": "When the Force Index doesn't confirm price's new high/low",
+  "cards": [
+   {
+    "t": "What is Force Index divergence?",
+    "b": "<p>Like other momentum oscillators, the <strong style=\"color:#CC66FF\">Force Index</strong> learned earlier can also show divergence against price.</p>"
+   },
+   {
+    "t": "What does bearish divergence mean on the Force Index?",
+    "b": "<p>If price makes a <strong style=\"color:#CC66FF\">new high</strong> but the Force Index shows a lower high, that can signal weakening buying strength.</p>"
+   },
+   {
+    "t": "Why is it an especially strong signal for the Force Index?",
+    "b": "<p>Because the Force Index <strong style=\"color:#CC66FF\">also builds in volume</strong>, its divergence signals weakening not only in price change but in the underlying market force.</p>"
+   },
+   {
+    "t": "How should you combine it with other signals?",
+    "b": "<p>By the confluence principle, if Force Index divergence <strong style=\"color:#CC66FF\">coincides with other signals</strong> (e.g. RSI divergence), the signal becomes more reliable.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What can Force Index divergence against price mean?",
+    "o": [
+     "Rising highs in both price and the Force Index signal strong buying",
+     "It can never happen; the Force Index always follows price perfectly",
+     "A new price high with a lower Force Index high can signal weakening buying strength",
+     "Strengthening buying pressure along with price"
+    ],
+    "e": "If price makes a new high but the Force Index shows a lower high, that can signal weakening buying strength."
+   },
+   {
+    "q": "Why is Force Index divergence an especially strong signal?",
+    "o": [
+     "Because Force Index divergence always gives false signals, without exception",
+     "Since it builds in volume, it signals weakening market force, not just price change",
+     "Because the Force Index never contains volume, contrary to its name",
+     "It isn't; it's always weaker than any other momentum divergence"
+    ],
+    "e": "Because it builds in volume, Force Index divergence signals weakening in the underlying market force, not just price change."
+   },
+   {
+    "q": "How should Force Index divergence be combined with other signals?",
+    "o": [
+     "By confluence: if it coincides with other signals, it becomes more reliable",
+     "Because Force Index divergence always overrides every other signal",
+     "It should never be combined; it's always sufficient on its own",
+     "Because combining never improves a signal's reliability"
+    ],
+    "e": "By confluence, if Force Index divergence coincides with other signals (e.g. RSI divergence), it becomes more reliable."
+   },
+   {
+    "q": "Which earlier indicators is Force Index divergence related to?",
+    "o": [
+     "Only the Force Index; it relates to no other momentum oscillator",
+     "Like other momentum oscillators, such as the RSI or MACD",
+     "Only average-price indicators, not momentum tools",
+     "Solely the broker's commission, no other indicator"
+    ],
+    "e": "Like other momentum oscillators (RSI, MACD), the Force Index can also show divergence against price."
+   }
+  ]
+ }
+});
