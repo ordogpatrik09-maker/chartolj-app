@@ -3406,3 +3406,895 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 6: lessons 138–161 ----
+Object.assign(window.LESSONS_EN, {
+ "138": {
+  "t": "Elliott Wave Theory Basics",
+  "s": "Five waves forward, three back — the market's rhythm",
+  "cards": [
+   {
+    "t": "What is the core idea of Elliott Wave Theory?",
+    "b": "<p>According to <strong style=\"color:#CC66FF\">Elliott Wave Theory</strong>, market prices move in repeating, identifiable wave patterns that reflect the rhythm of mass market psychology.</p>"
+   },
+   {
+    "t": "The 5-wave impulse phase",
+    "b": "<p>In the direction of the main trend the move consists of <strong style=\"color:#CC66FF\">5 waves</strong> (1, 2, 3, 4, 5 — where 1, 3 and 5 move with the trend, and 2 and 4 against it, as corrective waves).</p>"
+   },
+   {
+    "t": "The 3-wave corrective phase",
+    "b": "<p>The 5-wave impulse is followed by a <strong style=\"color:#CC66FF\">3-wave correction</strong> (labelled A, B, C) — it moves against the trend before a new impulse phase begins.</p>"
+   },
+   {
+    "t": "Why is this theory difficult and disputed in practice?",
+    "b": "<p>Elliott Wave counting is <strong style=\"color:#CC66FF\">extremely subjective</strong> — different traders can \"count\" the same chart differently, which makes objective, consistent application hard.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the core idea of Elliott Wave Theory?",
+    "o": [
+     "Market prices move in repeating, identifiable wave patterns",
+     "The market moves completely randomly, with no pattern ever",
+     "The market never shows any repeating structure in any case",
+     "Only volume determines price, no other factor"
+    ],
+    "e": "Elliott Wave Theory holds that market prices move in repeating, identifiable wave patterns."
+   },
+   {
+    "q": "How many waves make up the impulse phase in the main trend's direction?",
+    "o": [
+     "7 waves, the most common standard number for this phase",
+     "5 waves",
+     "3 waves, no other number ever occurs in this phase",
+     "Just 1 wave, with no other element at all in the impulse phase"
+    ],
+    "e": "In the main trend's direction the move has 5 waves: 1, 3 and 5 with the trend, 2 and 4 against it."
+   },
+   {
+    "q": "How many waves make up the corrective phase?",
+    "o": [
+     "Just 1 wave, with no other element at all in the corrective phase",
+     "3 waves (A, B, C)",
+     "5 waves, exactly as many as the impulse phase",
+     "10 waves, which would be extremely many for this phase"
+    ],
+    "e": "The corrective phase has 3 waves (labelled A, B, C), moving against the trend."
+   },
+   {
+    "q": "Why is applying Elliott Wave Theory in practice disputed?",
+    "o": [
+     "Because the theory can never be applied to any market in practice",
+     "Wave counting is highly subjective; traders can interpret it differently",
+     "It isn't disputed, it's always clear and objective for every trader",
+     "Because it only makes sense in forex, never in other asset classes"
+    ],
+    "e": "Elliott Wave counting is extremely subjective, which makes objective, consistent application hard."
+   },
+   {
+    "q": "Which waves move in the trend's direction in an impulse phase?",
+    "o": [
+     "No wave moves with the trend, they all move against it",
+     "Waves 1, 3 and 5",
+     "Only waves 2 and 4, no other wave moves in this direction",
+     "Only wave 5, no other wave ever moves with the trend"
+    ],
+    "e": "In the impulse phase waves 1, 3 and 5 move with the trend, while waves 2 and 4 are corrective."
+   }
+  ]
+ },
+ "139": {
+  "t": "Hammer and Shooting Star",
+  "s": "Two specific, named variants of the Pin Bar",
+  "cards": [
+   {
+    "t": "What is a Hammer?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Hammer</strong> is a candle with a long lower wick and a small upper body that appears at the END of a downtrend — it can signal a bullish reversal when it appears at the market's bottom.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"25.6\" width=\"16\" height=\"6.8\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Hammer: long lower wick, at the end of a downtrend</p>"
+   },
+   {
+    "t": "What is a Shooting Star?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Shooting Star</strong> is its mirror image: a candle with a long upper wick and a small lower body appearing at the END of an uptrend — it can signal a bearish reversal.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"109.7\" width=\"16\" height=\"12.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Shooting Star: long upper wick, at the end of an uptrend</p>"
+   },
+   {
+    "t": "How does it differ from an Inverted Hammer?",
+    "b": "<p>An <strong style=\"color:#CC66FF\">Inverted Hammer</strong> has the same shape as a Shooting Star (long upper wick) but appears at the END of a downtrend — the difference lies in the CONTEXT, not the candle's shape.</p>"
+   },
+   {
+    "t": "Why is trend position key, not just shape?",
+    "b": "<p>The same candle shape <strong style=\"color:#CC66FF\">can mean something completely different</strong> depending on where it appears in the trend — so the candle's shape is never enough; context (where we are in the trend) matters just as much.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Where does the Hammer pattern typically appear?",
+    "o": [
+     "In the middle of an uptrend, never in any other situation",
+     "Only in a sideways market, never with any other trend type",
+     "At the end of a downtrend",
+     "Only in the first minute of the day, never at another time"
+    ],
+    "e": "The Hammer typically appears at the end of a downtrend, signalling a bullish reversal."
+   },
+   {
+    "q": "Where does the Shooting Star typically appear?",
+    "o": [
+     "At the end of an uptrend",
+     "Only in the middle of the day, never forming at another time",
+     "At the end of a downtrend, never in any other situation",
+     "It never appears in any context, it's a purely theoretical pattern"
+    ],
+    "e": "The Shooting Star typically appears at the end of an uptrend, signalling a bearish reversal."
+   },
+   {
+    "q": "How does the Inverted Hammer differ from the Shooting Star?",
+    "o": [
+     "Not at all, the two are exactly the same in every respect",
+     "The Inverted Hammer is always bigger than the Shooting Star",
+     "Same shape, but a different context (position in the trend)",
+     "The Inverted Hammer occurs only in forex, never elsewhere"
+    ],
+    "e": "The Inverted Hammer has the same shape as the Shooting Star but appears at the end of a downtrend, in the opposite context."
+   },
+   {
+    "q": "Why does context sometimes matter more than the candle's shape?",
+    "o": [
+     "It doesn't, only shape ever matters, without exception",
+     "Because context never matters for any candlestick pattern",
+     "Because every candle shape always means the same, regardless of context",
+     "The same shape can mean different things depending on where it sits in the trend"
+    ],
+    "e": "The same candle shape can mean something completely different depending on where it appears in the trend."
+   },
+   {
+    "q": "Which pattern has a long lower wick at the end of a downtrend?",
+    "o": [
+     "Hammer",
+     "Engulfing, which always consists of two candles, not one",
+     "Shooting Star, which actually always appears at the end of an uptrend",
+     "Doji, which always has symmetrical wicks on both sides"
+    ],
+    "e": "The long-lower-wick pattern at the end of a downtrend is the Hammer, read as a bullish signal."
+   }
+  ]
+ },
+ "140": {
+  "t": "Tweezer Top and Tweezer Bottom",
+  "s": "Two candles with the same high or low",
+  "cards": [
+   {
+    "t": "What is a Tweezer Top?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Tweezer Top</strong> is a two-candle pattern where both candles' highs are ALMOST EXACTLY the same height — appearing at the end of an uptrend as a bearish signal.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"48.2\" width=\"16\" height=\"72.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"120.8\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"41.0\" width=\"16\" height=\"58.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Tweezer Top: two candles with the same high</p>"
+   },
+   {
+    "t": "What is a Tweezer Bottom?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Tweezer Bottom</strong> is its mirror image: two candles whose lows are almost exactly the same — at the end of a downtrend, as a bullish signal.</p>"
+   },
+   {
+    "t": "Why does it signal a strong level?",
+    "b": "<p>The fact that price <strong style=\"color:#CC66FF\">stopped at exactly the same level twice in a row</strong> strongly suggests there's real, significant support/resistance there — the market \"tried twice\" and stalled at the same place both times.</p>"
+   },
+   {
+    "t": "Why is the signal stronger if the two candles have opposite colours?",
+    "b": "<p>If in a Tweezer Top the first candle is <strong style=\"color:#CC66FF\">green and the second red</strong> (showing the shift in sentiment through the colour change too), the signal can be even more reliable than if both were the same colour.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises a Tweezer Top?",
+    "o": [
+     "Three equal-sized candles of the same colour in a row",
+     "Two candles with nearly identical highs at the end of an uptrend",
+     "A pattern of just one standalone candle on the chart",
+     "Two candles with completely different, mismatched heights"
+    ],
+    "e": "A Tweezer Top is two candles with nearly identical highs at the end of an uptrend."
+   },
+   {
+    "q": "Why does the Tweezer pattern signal a strong level?",
+    "o": [
+     "Price stalled at the same place twice, pointing to a real level",
+     "It signals nothing, it's just a meaningless coincidence",
+     "Because it consists of a single candle with no meaning of its own",
+     "Because the Tweezer pattern always gives a false, misleading signal"
+    ],
+    "e": "Price stalling twice at the same level can point to real support/resistance."
+   },
+   {
+    "q": "Why is it stronger if the two candles differ in colour?",
+    "o": [
+     "Because same-coloured candles always give a stronger signal",
+     "Because colour is purely an aesthetic, decorative matter",
+     "Opposite colours can also signal a shift in sentiment",
+     "It can't be stronger, colour never matters in any case"
+    ],
+    "e": "Opposite-coloured candles can also signal a shift in sentiment, strengthening the signal."
+   },
+   {
+    "q": "What is a Tweezer Bottom?",
+    "o": [
+     "The official, pre-announced close of the trading day",
+     "The Tweezer Top's mirror image, at the end of a downtrend, with a bullish signal",
+     "Two peaks at the same height, with a bearish signal",
+     "Exactly the same as a Tweezer Top in every respect"
+    ],
+    "e": "A Tweezer Bottom mirrors the Tweezer Top, at the end of a downtrend, with a bullish signal."
+   },
+   {
+    "q": "In which context is this pattern most significant?",
+    "o": [
+     "It's always insignificant, never worth taking into account",
+     "At an important level, at the end of a trend",
+     "In the middle of a sideways market, regardless of level",
+     "Only right in the middle of a sideways market, with no context"
+    ],
+    "e": "Like other signals, the Tweezer pattern is most significant at the end of a trend, at an important level."
+   }
+  ]
+ },
+ "141": {
+  "t": "Volume Climax (Buying/Selling Climax)",
+  "s": "When the highest volume may mark the end of a move",
+  "cards": [
+   {
+    "t": "What is a Buying Climax?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Buying Climax</strong> occurs when, at the end of a long rise, price reaches a new high on EXTREMELY high volume — many \"panic\" into the market then, afraid of missing out.</p>"
+   },
+   {
+    "t": "Why can it signal a reversal rather than continuation?",
+    "b": "<p>Extremely high volume at the end of a long move often means <strong style=\"color:#CC66FF\">the last, late buyers have also jumped in</strong> — if everyone who wanted in is already in, who's left to push the price higher?</p>"
+   },
+   {
+    "t": "What is a Selling Climax?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Selling Climax</strong> is its mirror image: at the end of a long fall, price reaches a new low on extremely high volume — the exhaustion of panic selling can often signal a reversal is near.</p>"
+   },
+   {
+    "t": "Why be careful with this signal too?",
+    "b": "<p>A climax <strong style=\"color:#CC66FF\">doesn't guarantee an immediate reversal</strong> — it's worth waiting for confirmation (e.g. falling volume over the following days, or an opposite-direction candle) before deciding on it alone.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a Buying Climax?",
+    "o": [
+     "A new high on extreme volume at the end of a long rise",
+     "A slow, low-volume rise after a sideways phase",
+     "The name of the daily opening price",
+     "A low-volume, slow rise"
+    ],
+    "e": "A Buying Climax is a new high reached on extreme volume at the end of a long rise."
+   },
+   {
+    "q": "Why can a Buying Climax signal a reversal?",
+    "o": [
+     "Because volume never matters",
+     "It only ever signals continuation",
+     "Because a climax is always false data",
+     "The last buyers have jumped in, leaving fewer to push further"
+    ],
+    "e": "Extreme volume can show the last buyers have jumped in, leaving fewer to push the price higher."
+   },
+   {
+    "q": "What is a Selling Climax?",
+    "o": [
+     "A low-volume, slow fall",
+     "Extreme volume at the end of a long fall, at a new low",
+     "The same as a Buying Climax",
+     "The broker's annual report"
+    ],
+    "e": "A Selling Climax is a new low reached on extreme volume at the end of a long fall."
+   },
+   {
+    "q": "Why wait for confirmation after a climax signal?",
+    "o": [
+     "No need, it can be traded immediately",
+     "Because a climax always lasts two weeks",
+     "Because the law requires waiting",
+     "An immediate reversal isn't guaranteed, so it's worth waiting"
+    ],
+    "e": "A climax doesn't guarantee an immediate reversal, so wait for confirmation (falling volume, an opposite candle)."
+   },
+   {
+    "q": "What links the two types of climax?",
+    "o": [
+     "Both are broker manipulation",
+     "Both are possible exhaustion signals driven by extreme volume",
+     "Nothing, they're completely unrelated phenomena",
+     "Both occur only on Fridays"
+    ],
+    "e": "Both climax types are events on extreme volume that signal a possible exhaustion of the move."
+   }
+  ]
+ },
+ "142": {
+  "t": "The Megaphone Pattern (Broadening Formation)",
+  "s": "When the market becomes ever more unpredictable",
+  "cards": [
+   {
+    "t": "What is the Megaphone pattern?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Megaphone (Broadening Formation)</strong> is the opposite of a triangle: price moves in an ever-WIDENING range, with highs getting higher and lows getting lower.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"86.0\" y1=\"61.7\" x2=\"86.0\" y2=\"78.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"67.2\" width=\"16\" height=\"5.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"53.4\" x2=\"118.0\" y2=\"89.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"61.7\" width=\"16\" height=\"19.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"39.6\" x2=\"150.0\" y2=\"100.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"53.4\" width=\"16\" height=\"41.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"25.8\" x2=\"182.0\" y2=\"114.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"45.1\" width=\"16\" height=\"63.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"12.0\" x2=\"214.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"34.1\" width=\"16\" height=\"88.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Megaphone: an ever-widening, less predictable price range</p>"
+   },
+   {
+    "t": "What does it signal about market sentiment?",
+    "b": "<p>The widening range signals <strong style=\"color:#CC66FF\">rising uncertainty and emotional mood swings</strong> among market participants — an ever-greater disagreement about the asset's real value.</p>"
+   },
+   {
+    "t": "Why is this pattern hard to trade?",
+    "b": "<p>Because the Megaphone <strong style=\"color:#CC66FF\">has no clear, narrowing breakout point</strong>, timing an entry is much harder than with a triangle — unpredictability is the very essence of the pattern.</p>"
+   },
+   {
+    "t": "Why is it riskier for most traders?",
+    "b": "<p>Because of the rising volatility, the Megaphone carries <strong style=\"color:#CC66FF\">greater risk</strong> than most other chart patterns — many experienced traders prefer to avoid markets with such unpredictable patterns.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Megaphone (Broadening Formation)?",
+    "o": [
+     "Only flat, unchanging movement with no other feature on the chart",
+     "Two parallel straight lines that never diverge at any point",
+     "An ever-narrowing price range that gradually tightens",
+     "An ever-widening range, with higher highs and lower lows"
+    ],
+    "e": "The Megaphone is an ever-widening price range, with highs getting higher and lows lower."
+   },
+   {
+    "q": "How is the Megaphone the opposite of a triangle?",
+    "o": [
+     "It isn't, the two are actually the same in every respect",
+     "A triangle narrows, a Megaphone widens",
+     "A Megaphone is always smaller than any triangle",
+     "Only their colours differ, every other trait is identical"
+    ],
+    "e": "The Megaphone is a triangle's opposite: a triangle shows a narrowing range, a Megaphone a widening one."
+   },
+   {
+    "q": "What does the Megaphone signal about market sentiment?",
+    "o": [
+     "Nothing, just random movement with no meaning on the chart",
+     "Rising uncertainty and disagreement among participants",
+     "Complete calm and agreement among market participants",
+     "Always an immediate trend reversal, without exception"
+    ],
+    "e": "The widening range signals rising uncertainty and growing disagreement among market participants."
+   },
+   {
+    "q": "Why is the Megaphone hard to trade?",
+    "o": [
+     "Because it's purely theoretical and never actually occurs in practice",
+     "It isn't, it's always as easy as any other pattern",
+     "There's no clear, narrowing breakout point, which makes timing hard",
+     "Because the Megaphone never moves, staying at a fixed price"
+    ],
+    "e": "The Megaphone has no clear, narrowing breakout point, making entry timing much harder."
+   },
+   {
+    "q": "Why do many experienced traders avoid Megaphone markets?",
+    "o": [
+     "Rising volatility means higher risk than with other patterns",
+     "Because the law bans trading such patterns in every jurisdiction",
+     "Because they always bring guaranteed profit, so they're too easy",
+     "Because the Megaphone never appears in real markets"
+    ],
+    "e": "Because of rising volatility, the Megaphone carries greater risk, so many experienced traders avoid it."
+   }
+  ]
+ },
+ "149": {
+  "t": "The Abandoned Baby Pattern",
+  "s": "The rare but very strong two-gap reversal pattern",
+  "cards": [
+   {
+    "t": "What is the Abandoned Baby pattern?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Abandoned Baby</strong> is a three-candle pattern: a strong directional candle is followed by a Doji separated from its neighbours by a GAP on both sides, then a strong candle in the opposite direction.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"80.7\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"16.3\" width=\"16\" height=\"55.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"93.6\" x2=\"150.0\" y2=\"110.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"102.2\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"37.8\" x2=\"182.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"46.4\" width=\"16\" height=\"77.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bullish Abandoned Baby: gap down to the Doji, then gap up to the strong green candle</p>"
+   },
+   {
+    "t": "Why is it rarer than the Morning/Evening Star?",
+    "b": "<p>Unlike the Morning/Evening Star, where a lack of overlap is enough, the Abandoned Baby needs <strong style=\"color:#CC66FF\">real, clean GAPS</strong> on both sides — which makes it rarer, but when it appears it is considered a stronger signal.</p>"
+   },
+   {
+    "t": "Why is it such a strong signal?",
+    "b": "<p>The double gap shows the market <strong style=\"color:#CC66FF\">switched mood suddenly and dramatically</strong> — first \"breaking away\" in one direction, then, after a Doji of indecision, \"breaking away\" back the other way.</p>"
+   },
+   {
+    "t": "Why does volume confirmation matter here too?",
+    "b": "<p>As with every rare, strong signal, the Abandoned Baby is <strong style=\"color:#CC66FF\">more reliable with high volume</strong> — confirming that real, significant market force was behind the sudden shift in sentiment.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does the Abandoned Baby pattern consist of?",
+    "o": [
+     "Two consecutive Dojis with no gap",
+     "Five equal-sized candles placed one after another",
+     "A strong candle, a Doji separated by gaps, then an opposite candle",
+     "A matching pair of same-coloured candles"
+    ],
+    "e": "The Abandoned Baby is a strong directional candle, a Doji gapped on both sides, then an opposite candle."
+   },
+   {
+    "q": "How is the Abandoned Baby rarer than the Morning/Evening Star?",
+    "o": [
+     "It needs real, clean gaps on both sides, not just a lack of overlap",
+     "Because the Abandoned Baby occurs only in forex, never in other markets",
+     "Because the Abandoned Baby appears only on weekly charts",
+     "It isn't rarer, both patterns are equally common in real markets"
+    ],
+    "e": "The Abandoned Baby needs real gaps on both sides, which makes the pattern rarer."
+   },
+   {
+    "q": "Why is the Abandoned Baby such a strong signal?",
+    "o": [
+     "The double gap shows a dramatic, sudden shift in market mood",
+     "It isn't strong, traders can often safely ignore it",
+     "Because it always signals an immediate, continuing trend",
+     "Because it occurs frequently and regularly"
+    ],
+    "e": "The double gap shows the market switched mood suddenly and dramatically."
+   },
+   {
+    "q": "Why does volume matter for the Abandoned Baby too?",
+    "o": [
+     "Low volume always gives a more reliable signal for this pattern",
+     "High volume can confirm real market force behind the mood shift",
+     "Volume doesn't matter at all for this particular pattern",
+     "Volume matters only on the Doji, not on the other candles"
+    ],
+    "e": "An Abandoned Baby with high volume is more reliable, because it confirms real market force."
+   },
+   {
+    "q": "What characterises the Doji in the Abandoned Baby pattern?",
+    "o": [
+     "A large-bodied, long-wicked candle that stands out from the pattern",
+     "A small-bodied candle separated by gaps on both sides",
+     "It appears only when the market is officially closed that day",
+     "It's always missing from the pattern, existing only in the description"
+    ],
+    "e": "In the Abandoned Baby the Doji has a small body and is separated by real gaps on both sides."
+   }
+  ]
+ },
+ "150": {
+  "t": "The Kicker Pattern",
+  "s": "One of the fastest, most decisive reversal signals",
+  "cards": [
+   {
+    "t": "What is the Kicker pattern?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Kicker</strong> is a two-candle pattern: a strong directional candle is followed by an IMMEDIATE, OPPOSITE candle that opens with a GAP the other way and is itself strong and long-bodied.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"18.1\" x2=\"134.0\" y2=\"91.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"30.3\" width=\"16\" height=\"48.8\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"24.2\" width=\"16\" height=\"97.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bullish Kicker: after a red candle, a strong green candle gapping up</p>"
+   },
+   {
+    "t": "Why is this signal so strong and immediate?",
+    "b": "<p>The Kicker is often linked to <strong style=\"color:#CC66FF\">unexpected, significant news</strong> that completely changes market sentiment overnight — no gradual transition, just an immediate, sharp switch.</p>"
+   },
+   {
+    "t": "How does it differ from the Engulfing pattern?",
+    "b": "<p>In the Kicker the second candle <strong style=\"color:#CC66FF\">opens with a GAP</strong> the other way (no overlap with the previous candle), whereas in the Engulfing the second candle continues from where the first ended, just \"engulfing\" it with a larger body.</p>"
+   },
+   {
+    "t": "Why do so many traders watch this pattern closely?",
+    "b": "<p>The Kicker gives a <strong style=\"color:#CC66FF\">clean, unambiguous signal</strong> — no ambiguity or gradual transition, which appeals to many, although, as with every pattern, confirmation (volume) matters here too.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Kicker pattern?",
+    "o": [
+     "Two overlapping candles of the same colour",
+     "Two gradually similar-direction candles that form slowly",
+     "A strong candle, then an immediate opposite candle opening with a gap",
+     "Three equal-sized candles placed one after another"
+    ],
+    "e": "The Kicker is a strong directional candle followed by an opposite candle that opens with a gap."
+   },
+   {
+    "q": "Why is the Kicker signal so immediate and strong?",
+    "o": [
+     "Because it always signals slow, gradual change",
+     "Because it always forms gradually and slowly over several days",
+     "It's weak — a Kicker rarely deserves attention",
+     "It's often tied to unexpected, significant news that instantly shifts sentiment"
+    ],
+    "e": "The Kicker is often tied to unexpected, significant news that instantly changes market sentiment."
+   },
+   {
+    "q": "How does the Kicker differ from the Engulfing pattern?",
+    "o": [
+     "The Kicker is always smaller than the Engulfing, for sure",
+     "No meaningful difference, the two are practically identical",
+     "In a Kicker there's a gap between the candles; in an Engulfing there isn't",
+     "The Engulfing never signals a reversal, it means something else"
+    ],
+    "e": "In a Kicker the second candle opens with a gap, whereas the Engulfing has no gap, just engulfing."
+   },
+   {
+    "q": "Why does the Kicker pattern appeal to many traders?",
+    "o": [
+     "Because it always gives a false signal, so it's easy to spot and avoid",
+     "Because it often gives misleading, ambiguous signals",
+     "It gives a clean, clear signal without ambiguity",
+     "Because it's always the weakest signal of all patterns"
+    ],
+    "e": "The Kicker gives a clean, unambiguous signal, which appeals to many traders."
+   },
+   {
+    "q": "What is the formation of a Kicker often linked to?",
+    "o": [
+     "Only the weekend close, no other event at all",
+     "Changes in the broker's commission, no other factor",
+     "Only average daily volume, no other factor at all",
+     "Unexpected, significant news or events"
+    ],
+    "e": "The Kicker pattern is often linked to unexpected, significant news or events."
+   }
+  ]
+ },
+ "151": {
+  "t": "The Money Flow Index (MFI)",
+  "s": "The volume-weighted cousin of the RSI",
+  "cards": [
+   {
+    "t": "What is the Money Flow Index?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Money Flow Index (MFI)</strong> is a 0–100 oscillator that works much like the RSI but also builds VOLUME into the calculation — which is why it's often called a \"volume-weighted RSI\".</p>"
+   },
+   {
+    "t": "How does it differ from the plain RSI?",
+    "b": "<p>While the RSI looks only at <strong style=\"color:#CC66FF\">price change</strong>, the MFI considers HOW MUCH volume accompanied that price change — adding an extra dimension to judging overbought/oversold conditions.</p>"
+   },
+   {
+    "t": "How do we interpret MFI levels?",
+    "b": "<p>Traditionally <strong style=\"color:#CC66FF\">above 80 signals overbought, below 20 oversold</strong>, like the RSI — but because it accounts for volume, some consider it more reliable in certain situations.</p>"
+   },
+   {
+    "t": "Why can it be useful to look for MFI divergence?",
+    "b": "<p>MFI divergence (when price and the MFI move in opposite directions) can give <strong style=\"color:#CC66FF\">extra confirmation</strong> compared with an RSI-based divergence, because the volume dimension reflects different information.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Money Flow Index?",
+    "o": [
+     "A momentum oscillator without volume",
+     "A purely price-based oscillator that ignores volume",
+     "A volume-weighted oscillator similar to the RSI",
+     "A simple, standalone measure of average daily volume"
+    ],
+    "e": "The MFI is a volume-weighted oscillator that works like the RSI but also takes volume into account."
+   },
+   {
+    "q": "How does it differ from the plain RSI?",
+    "o": [
+     "There's really no meaningful difference between them ever",
+     "The RSI always gives much more accurate results than the MFI",
+     "It considers how much volume accompanied the move",
+     "The MFI can only be calculated in forex, nowhere else"
+    ],
+    "e": "While the RSI looks only at price change, the MFI also considers the volume behind it."
+   },
+   {
+    "q": "Above what level is it considered overbought?",
+    "o": [
+     "Above 80",
+     "Above 50, which is the midpoint",
+     "Above 10, which counts as an extremely low threshold",
+     "There's no overbought level, the MFI moves in an unlimited range"
+    ],
+    "e": "Traditionally an MFI value above 80 is considered overbought."
+   },
+   {
+    "q": "Why is it useful to look for MFI divergence alongside the RSI?",
+    "o": [
+     "It can give extra confirmation thanks to the volume dimension",
+     "Because the MFI can never show divergence in any case",
+     "It isn't, it's needless duplication of two identical signals",
+     "Because the MFI always shows exactly the same as the RSI"
+    ],
+    "e": "MFI divergence can give extra confirmation because the volume dimension reflects different information."
+   },
+   {
+    "q": "Why is it sometimes called a 'volume-weighted RSI'?",
+    "o": [
+     "Because its formula is exactly the same as the classic RSI's",
+     "Because it works with similar logic but also builds in volume",
+     "Because it measures only volume and ignores price entirely",
+     "Because the RSI's inventor discovered it by accident, through a calculation error"
+    ],
+    "e": "The MFI is called that because it uses similar logic to the RSI but also builds in volume."
+   }
+  ]
+ },
+ "152": {
+  "t": "The Philosophy of Price Action Trading",
+  "s": "When you rely on the chart itself instead of indicators",
+  "cards": [
+   {
+    "t": "What is price action trading?",
+    "b": "<p><strong style=\"color:#CC66FF\">Price action trading</strong> is a philosophy holding that raw price movement (candles, patterns, support/resistance) gives enough information to make decisions, without indicators.</p>"
+   },
+   {
+    "t": "Why do some choose this \"indicator-free\" approach?",
+    "b": "<p>Price action advocates argue that <strong style=\"color:#CC66FF\">indicators only give LAGGING, derived</strong> information from price — why not look at price itself, if it's the primary, real data?</p>"
+   },
+   {
+    "t": "What's the argument for indicators instead?",
+    "b": "<p>Indicator advocates argue that extra tools give <strong style=\"color:#CC66FF\">more objective, less subjective</strong> confirmation — reading raw price action depends heavily on the trader's experience and interpretation.</p>"
+   },
+   {
+    "t": "Why aren't the two mutually exclusive?",
+    "b": "<p>Most experienced traders sit somewhere <strong style=\"color:#CC66FF\">in between</strong> — combining price action basics (candles, patterns, levels) with a few well-understood indicators, rather than choosing one extreme exclusively.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic philosophy of price action trading?",
+    "o": [
+     "Raw price movement gives enough information, even without indicators",
+     "Relying only on the broker's recommendations, ignoring other sources",
+     "Never looking at the chart, deciding only from the news",
+     "Relying solely on indicators, ignoring the chart"
+    ],
+    "e": "Price action trading holds that raw price movement gives enough information for decision-making."
+   },
+   {
+    "q": "Why do some choose the indicator-free approach?",
+    "o": [
+     "Because indicators are banned on some platforms in every jurisdiction",
+     "Because indicators always cost more than the price action approach",
+     "Because indicators always give false signals in every case",
+     "Indicators only give lagging information derived from price"
+    ],
+    "e": "Price action advocates argue indicators only give lagging information derived from price."
+   },
+   {
+    "q": "What is the argument for indicators versus pure price action?",
+    "o": [
+     "Indicators are always needless and can always be safely skipped",
+     "Indicators never give useful information in any case",
+     "There's no argument for indicators, they're always completely useless",
+     "They can give more objective, less subjective confirmation"
+    ],
+    "e": "Indicator advocates argue extra tools give more objective, less subjective confirmation."
+   },
+   {
+    "q": "How do most experienced traders approach this question?",
+    "o": [
+     "Combining price action basics with a few well-understood indicators",
+     "Always choosing one extreme or the other exclusively",
+     "Relying only on the news instead of both approaches",
+     "Never using either a chart or an indicator for any decision"
+    ],
+    "e": "Most experienced traders combine price action basics with a few well-understood indicators."
+   },
+   {
+    "q": "What do price action advocates point to against indicators?",
+    "o": [
+     "That indicators give lagging information derived from price",
+     "That indicators never existed in trading practice",
+     "That indicators only work reliably in forex",
+     "That indicators are always more accurate than raw price"
+    ],
+    "e": "Price action advocates point out that indicators give lagging information derived from price."
+   }
+  ]
+ },
+ "153": {
+  "t": "Multi-Timeframe Support/Resistance",
+  "s": "Why a level is stronger if it shows on several timeframes",
+  "cards": [
+   {
+    "t": "What happens if a level appears on several timeframes?",
+    "b": "<p>If a support/resistance level is clearly visible <strong style=\"color:#CC66FF\">not just on the 5-minute chart but on the hourly or daily too</strong>, that significantly confirms the level's relevance — traders on different horizons may all be watching it.</p>"
+   },
+   {
+    "t": "How do we apply this in practice?",
+    "b": "<p>Before trading it's worth <strong style=\"color:#CC66FF\">checking the higher-timeframe chart</strong> too and marking the levels that look important there — these deserve more weight in shorter-timeframe decisions as well.</p>"
+   },
+   {
+    "t": "Why isn't looking only at your trading timeframe enough?",
+    "b": "<p>If you focus solely <strong style=\"color:#CC66FF\">on your 1-minute chart</strong>, you can easily overlook an important daily-level support/resistance that can significantly affect short-term moves too.</p>"
+   },
+   {
+    "t": "This is a special case of confluence",
+    "b": "<p>Multi-timeframe level agreement is really a special form of the <strong style=\"color:#CC66FF\">confluence principle</strong> learned earlier — only here it's not different INDICATORS but different TIMEFRAMES that confirm the same level.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does it mean if a level appears on several timeframes?",
+    "o": [
+     "It always means a false signal, regardless of the number of timeframes",
+     "It significantly confirms the level's relevance, since more traders may watch it",
+     "Nothing, it's just a coincidence across timeframes",
+     "It only matters if the level appears at the weekend"
+    ],
+    "e": "A level appearing on several timeframes significantly confirms its relevance, as more traders may watch it."
+   },
+   {
+    "q": "How do we apply multi-timeframe analysis in practice?",
+    "o": [
+     "Never looking at any timeframe other than the one we trade",
+     "Hopping between charts arbitrarily with no plan",
+     "Looking only at the shortest timeframe, considering nothing else",
+     "Checking the higher-timeframe chart too and marking the important levels there"
+    ],
+    "e": "Before trading, check the higher-timeframe chart too and mark the levels that matter there."
+   },
+   {
+    "q": "Why isn't it enough to focus only on your own trading timeframe?",
+    "o": [
+     "Because only the lowest timeframe ever really counts",
+     "You can easily overlook an important higher-timeframe level",
+     "It is enough, nothing else is ever needed",
+     "Because higher timeframes are never relevant to short-term trading"
+    ],
+    "e": "Focusing only on your own timeframe, you can overlook an important higher-timeframe level."
+   },
+   {
+    "q": "Which principle learned earlier is multi-timeframe level agreement a special case of?",
+    "o": [
+     "Fibonacci retracement, which is a separate, standalone concept",
+     "The Kelly Criterion, which is solely about position sizing",
+     "Trading tilt, which is a psychological concept",
+     "The confluence principle"
+    ],
+    "e": "Multi-timeframe level agreement is a special form of the confluence principle."
+   },
+   {
+    "q": "Why is a support also visible on the daily chart stronger?",
+    "o": [
+     "It isn't, it's equally significant on every timeframe",
+     "Because the daily chart is always less accurate than shorter timeframes",
+     "Because the 1-minute chart never shows real levels in practice",
+     "More traders on different horizons may watch and react to it"
+    ],
+    "e": "A support visible on the daily chart is stronger because a wider range of traders on different horizons may watch it."
+   }
+  ]
+ },
+ "160": {
+  "t": "Wyckoff Method Basics",
+  "s": "The classic theory of accumulation and distribution phases",
+  "cards": [
+   {
+    "t": "What is the core idea of the Wyckoff Method?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Wyckoff Method</strong> assumes that large, \"informed\" market players (the \"composite man\") deliberately build and close their positions through defined phases that can be recognised from chart patterns.</p>"
+   },
+   {
+    "t": "What is the accumulation phase?",
+    "b": "<p><strong style=\"color:#CC66FF\">Accumulation</strong> is a sideways period where large players are presumed to build positions quietly and gradually before a significant rise begins — typically appearing after a long decline.</p>"
+   },
+   {
+    "t": "What is the distribution phase?",
+    "b": "<p><strong style=\"color:#CC66FF\">Distribution</strong> is its mirror image: a sideways period after a long rise, where large players are presumed to gradually sell their positions before a significant decline begins.</p>"
+   },
+   {
+    "t": "Why is this method difficult and disputed?",
+    "b": "<p>As with Elliott Waves, identifying Wyckoff phases is <strong style=\"color:#CC66FF\">highly subjective</strong> — it's hard to tell objectively, in real time, whether we're in accumulation or just a plain sideways market.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the core idea of the Wyckoff Method?",
+    "o": [
+     "Only volume determines everything, no other factor is relevant",
+     "Large, informed players deliberately build and close their positions",
+     "It's only theoretical and never actually used in practice",
+     "Prices react exclusively to news"
+    ],
+    "e": "The Wyckoff Method assumes large, informed players deliberately build their positions through defined phases."
+   },
+   {
+    "q": "What characterises the accumulation phase?",
+    "o": [
+     "Always an immediate, sharp rise, for certain",
+     "A sideways phase after a long fall where large players build positions",
+     "A sideways phase after a long rise, signalling continuation",
+     "It occurs only in the first minute of the day, never at another time"
+    ],
+    "e": "Accumulation is a sideways period after a long fall where large players presumably build positions."
+   },
+   {
+    "q": "What characterises the distribution phase?",
+    "o": [
+     "A sideways phase after a long rise where large players sell",
+     "A sideways phase after a long fall, signalling a continued decline",
+     "It occurs only in forex, never in other asset classes",
+     "It always means an immediate, sharp fall, for certain"
+    ],
+    "e": "Distribution is a sideways period after a long rise where large players sell their positions."
+   },
+   {
+    "q": "Why is applying the Wyckoff Method in practice disputed?",
+    "o": [
+     "Because the Wyckoff Method can never be applied to any market in practice",
+     "It isn't disputed, it's always objective and clear for every trader",
+     "Because it only works for stocks, never other asset classes",
+     "Identifying the phases is highly subjective and hard to judge in real time"
+    ],
+    "e": "Identifying Wyckoff phases is highly subjective and hard to judge objectively in real time."
+   },
+   {
+    "q": "Who does the 'composite man' represent in the Wyckoff Method?",
+    "o": [
+     "The broker's CEO, who personally makes every decision",
+     "A technical indicator that measures daily momentum precisely",
+     "A theoretical construct symbolising the behaviour of large players",
+     "A specific, real, identifiable person actively trading in the market"
+    ],
+    "e": "The 'composite man' is a theoretical construct symbolising the combined behaviour of large, informed players."
+   }
+  ]
+ },
+ "161": {
+  "t": "Market Structure and Break of Structure (BOS)",
+  "s": "Modern trading jargon: when the trend officially breaks",
+  "cards": [
+   {
+    "t": "What is market structure?",
+    "b": "<p><strong style=\"color:#CC66FF\">Market structure</strong> is the sequence of successive highs and lows that defines the trend's character — rising highs/lows (higher highs/higher lows) in an uptrend, the reverse in a downtrend.</p>"
+   },
+   {
+    "t": "What is a Break of Structure (BOS)?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Break of Structure</strong> occurs when price convincingly breaks the previous trend pattern in the CONFIRMING direction — e.g. a new, higher high forming in an uptrend, continuing the pattern.</p>"
+   },
+   {
+    "t": "How does it differ from a classic trendline break?",
+    "b": "<p>The BOS concept focuses <strong style=\"color:#CC66FF\">on the structure of highs/lows</strong>, not a drawn trendline — a more modern approach stemming from \"smart money\" concepts that uses more objective reference points (specific price levels).</p>"
+   },
+   {
+    "t": "Why does it matter for confirming trend continuation?",
+    "b": "<p>A BOS <strong style=\"color:#CC66FF\">confirms the trend is still in force</strong> — if price can't make a new high/low in the trend's direction, that can be a warning sign the trend may be weakening.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is market structure?",
+    "o": [
+     "The exchange's official opening schedule on every trading day",
+     "The broker's published daily report on the state of the market",
+     "The trading platform's font and visual display",
+     "The sequence of successive highs and lows"
+    ],
+    "e": "Market structure is the sequence of successive highs and lows that defines the trend's character."
+   },
+   {
+    "q": "What is a Break of Structure (BOS)?",
+    "o": [
+     "When price confirms the trend with a new high in its direction",
+     "When the trend reverses completely and immediately, in every case",
+     "A type of position-sizing formula that calculates risk",
+     "The broker's monthly maintenance pause in platform operation"
+    ],
+    "e": "A BOS occurs when price convincingly breaks the previous pattern in the confirming direction."
+   },
+   {
+    "q": "How does a BOS differ from a classic trendline break?",
+    "o": [
+     "A trendline break always requires a BOS as a precondition",
+     "It focuses on the concrete structure of highs/lows, not a drawn line",
+     "No difference, they're two names for the same phenomenon",
+     "A BOS only makes sense for commodity futures"
+    ],
+    "e": "A BOS focuses on the structure of highs/lows, using more objective reference points."
+   },
+   {
+    "q": "What does a BOS confirm about the trend?",
+    "o": [
+     "The broker's opening price that day, nothing else",
+     "The daily trading limit level, it has no other function",
+     "An immediate, certain reversal of the trend in every case",
+     "That the trend is still in force"
+    ],
+    "e": "A Break of Structure confirms that the trend is still in force."
+   },
+   {
+    "q": "Why is it a warning sign if price can't make a new high in the trend's direction?",
+    "o": [
+     "It isn't, it's always a neutral, meaningless event on the chart",
+     "It always means a market pause is coming soon",
+     "It can point to the trend weakening or running out of steam",
+     "It only ever signals a technical problem at the broker"
+    ],
+    "e": "If price can't make a new extreme in the trend's direction, it can point to the trend weakening."
+   }
+  ]
+ }
+});
