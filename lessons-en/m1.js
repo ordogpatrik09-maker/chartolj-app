@@ -2514,3 +2514,895 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 5: lessons 108–131 ----
+Object.assign(window.LESSONS_EN, {
+ "108": {
+  "t": "Channel Trading",
+  "s": "When price bounces between two parallel lines",
+  "cards": [
+   {
+    "t": "What is a trading channel?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">channel</strong> consists of two parallel trendlines — an upper (resistance) and a lower (support) line — between which the price moves back and forth.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"54.0\" y1=\"64.2\" x2=\"54.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"46.0\" y=\"81.6\" width=\"16\" height=\"40.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"86.0\" y1=\"35.2\" x2=\"86.0\" y2=\"93.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"46.8\" width=\"16\" height=\"34.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"70.0\" x2=\"118.0\" y2=\"104.8\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"46.8\" width=\"16\" height=\"46.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"46.8\" x2=\"150.0\" y2=\"110.6\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"58.4\" width=\"16\" height=\"34.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"70.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"23.6\" width=\"16\" height=\"34.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"46.8\" x2=\"214.0\" y2=\"81.6\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"23.6\" width=\"16\" height=\"46.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"246.0\" y1=\"23.6\" x2=\"246.0\" y2=\"87.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"238.0\" y=\"35.2\" width=\"16\" height=\"34.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Rising channel: price bounces between parallel lines in an uptrend</p>"
+   },
+   {
+    "t": "Rising, falling and horizontal channels",
+    "b": "<p>A channel can be <strong style=\"color:#CC66FF\">rising</strong> (both lines slope up), <strong style=\"color:#CC66FF\">falling</strong> (both lines slope down) or <strong style=\"color:#CC66FF\">horizontal</strong> (a sideways market, range trading).</p>"
+   },
+   {
+    "t": "How do traders trade inside a channel?",
+    "b": "<p>Many traders <strong style=\"color:#CC66FF\">buy (long) at the lower line and sell/short at the upper line</strong> — exploiting the back-and-forth movement inside the channel for as long as it remains valid.</p>"
+   },
+   {
+    "t": "What happens when the channel breaks?",
+    "b": "<p>If price <strong style=\"color:#CC66FF\">convincingly breaks out</strong> of the channel (up or down), it can often signal the start of a new, stronger directional move — at that point the in-channel strategy no longer applies.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a trading channel?",
+    "o": [
+     "A standalone chart indicator that measures volume precisely",
+     "A single horizontal level the price has never reached",
+     "The intersection of a rising and a falling trendline",
+     "A recurring price range between two parallel trendlines"
+    ],
+    "e": "A trading channel marks a recurring price range between two parallel trendlines."
+   },
+   {
+    "q": "How do many traders trade inside a channel?",
+    "o": [
+     "Always waiting for the breakout, never trading inside the channel",
+     "They never trade inside a channel with any method",
+     "Buying at the lower line, selling/shorting at the upper",
+     "Entering only in the middle of the channel, never at its edges"
+    ],
+    "e": "Many traders buy at the channel's lower line and sell or go short at its upper line."
+   },
+   {
+    "q": "Why can a channel breakout signal an important event?",
+    "o": [
+     "Because a channel breakout is purely an aesthetic, decorative event",
+     "It can't, a breakout is always a random, meaningless event",
+     "It marks a broken balance and a potentially significant, continuing move",
+     "Because the breakout always returns to the original channel immediately"
+    ],
+    "e": "A channel breakout can mark a broken balance, potentially leading to a significant continuing move."
+   },
+   {
+    "q": "Why does parallelism matter when identifying a channel?",
+    "o": [
+     "Because all trendlines are automatically parallel to each other",
+     "Because parallelism never affects the type of pattern",
+     "Non-parallel lines point rather to a wedge or triangle pattern",
+     "It doesn't, any two lines can always be considered a channel"
+    ],
+    "e": "Parallelism matters, because non-parallel, converging lines point to a wedge or triangle rather than a channel."
+   },
+   {
+    "q": "Why shouldn't you blindly trust a channel to continue?",
+    "o": [
+     "Every channel ends at some point, with a breakout or trend change",
+     "Because channels never break out in any market conditions",
+     "Because channel trading always counts as a risk-free strategy",
+     "You can, a channel always continues forever, unchanged"
+    ],
+    "e": "Every channel eventually ends with a breakout or trend change, so don't blindly trust it to continue."
+   }
+  ]
+ },
+ "115": {
+  "t": "Backtesting Basics",
+  "s": "How to test your strategy on historical data before trying it live",
+  "cards": [
+   {
+    "t": "What is backtesting?",
+    "b": "<p><strong style=\"color:#CC66FF\">Backtesting</strong> means testing a trading strategy on PAST price data, simulating how it would have performed had you applied it then.</p>"
+   },
+   {
+    "t": "Why is it useful before trying a strategy live?",
+    "b": "<p>Backtesting helps you <strong style=\"color:#CC66FF\">gather objective data</strong> on the strategy's performance (win rate, expectancy, drawdown) before risking real money on it.</p>"
+   },
+   {
+    "t": "The danger of \"look-ahead bias\"",
+    "b": "<p>The most common backtesting mistake is <strong style=\"color:#CC66FF\">look-ahead bias</strong> — accidentally using information during the test that you couldn't have known at that moment in reality (e.g. the day's close for a decision made mid-day).</p>"
+   },
+   {
+    "t": "Why isn't good past performance a guarantee?",
+    "b": "<p>\"Past performance doesn't guarantee future results\" — a strategy that <strong style=\"color:#CC66FF\">performed well on historical data</strong> won't necessarily perform the same in future, because market conditions can change.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is backtesting?",
+    "o": [
+     "Calculating the broker's commission",
+     "Trading the live market immediately",
+     "A type of stop-loss",
+     "Testing a strategy on historical data"
+    ],
+    "e": "Backtesting means testing a strategy on historical price data."
+   },
+   {
+    "q": "Why is it useful before going live?",
+    "o": [
+     "It gives objective performance data without risk",
+     "It's just a waste of time",
+     "It guarantees future success",
+     "It isn't useful, it's a needless step"
+    ],
+    "e": "Backtesting gives objective data on a strategy's performance before you risk money live."
+   },
+   {
+    "q": "What is look-ahead bias?",
+    "o": [
+     "The broker's daily news",
+     "Choosing too short a test period",
+     "Accidentally using future information during the test",
+     "Deliberately looking into the future"
+    ],
+    "e": "Look-ahead bias occurs when we accidentally use information we couldn't actually have known yet."
+   },
+   {
+    "q": "Why isn't past performance a guarantee?",
+    "o": [
+     "Market conditions can change",
+     "It's always a guarantee if the test was good",
+     "Because backtesting is never accurate",
+     "Because past and future are always identical"
+    ],
+    "e": "Market conditions change over time, so good past performance doesn't guarantee future success."
+   },
+   {
+    "q": "Which figures from a backtest result are worth examining?",
+    "o": [
+     "Only the final profit",
+     "Only the broker's commission",
+     "Win rate, expectancy and drawdown too",
+     "Only the number of trades"
+    ],
+    "e": "Look at win rate, expectancy and maximum drawdown too, not just final profit."
+   }
+  ]
+ },
+ "116": {
+  "t": "The Opening Range Breakout (ORB) Strategy",
+  "s": "The classic strategy built on the range after the open",
+  "cards": [
+   {
+    "t": "What is the Opening Range?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Opening Range</strong> is the range between the highest and lowest price of the first defined period after the market opens (e.g. 5, 15 or 30 minutes).</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"46.8\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"81.6\" width=\"16\" height=\"23.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"104.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"35.2\" width=\"16\" height=\"46.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"58.4\" x2=\"182.0\" y2=\"116.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"35.2\" width=\"16\" height=\"58.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">The first few candles form the Opening Range</p>"
+   },
+   {
+    "t": "How does the ORB strategy work?",
+    "b": "<p>The essence of the <strong style=\"color:#CC66FF\">ORB strategy</strong>: if price breaks out above the top of the Opening Range, that's a long entry signal; below its bottom, a short signal — based on a breakout of the post-open range.</p>"
+   },
+   {
+    "t": "Why is this approach logical?",
+    "b": "<p>The Opening Range often reflects the <strong style=\"color:#CC66FF\">initial balance at the open</strong> between buyers and sellers — a convincing breakout from it can show which side won the \"battle\".</p>"
+   },
+   {
+    "t": "Why does filtering false breakouts matter here too?",
+    "b": "<p><strong style=\"color:#CC66FF\">False breakouts are common</strong> with ORB as well — many wait for a confirming candle or high volume before fully committing to the breakout direction.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Opening Range?",
+    "o": [
+     "A single aggregate value of the daily average price",
+     "The broker's total daily commission in forints",
+     "The whole daily trading range from open to close",
+     "The price range of the first defined period after the open"
+    ],
+    "e": "The Opening Range is the price range of the first defined period after the open (e.g. 15–30 minutes)."
+   },
+   {
+    "q": "How does the ORB strategy work?",
+    "o": [
+     "It never enters anywhere, it just watches the market passively",
+     "It always enters the market exactly at the moment of the open",
+     "It enters on a breakout above/below the Opening Range",
+     "It enters only right before the market's official close"
+    ],
+    "e": "The ORB strategy enters on a breakout above/below the Opening Range, in the breakout's direction."
+   },
+   {
+    "q": "What does the Opening Range often reflect?",
+    "o": [
+     "Always the day's exact high and low",
+     "The initial balance between buyers and sellers at the open",
+     "Only the broker's own internal preference for that day",
+     "Nothing, just random, meaningless market movement"
+    ],
+    "e": "The Opening Range often reflects the initial balance between buyers and sellers at the open."
+   },
+   {
+    "q": "Why does filtering false breakouts matter here too?",
+    "o": [
+     "Because it's only relevant at weekends, never on weekdays",
+     "False breakouts are common with ORB too, so confirmation is needed",
+     "Because the ORB strategy never works in any market situation",
+     "It doesn't, every breakout is always genuine and reliable"
+    ],
+    "e": "False breakouts are common with ORB too, so it's worth waiting for confirmation."
+   },
+   {
+    "q": "What durations are typically used for the Opening Range?",
+    "o": [
+     "Always the whole trading day, from open to close",
+     "5, 15 or 30 minutes",
+     "Just 1 second, a negligibly short duration",
+     "A full week, an extremely long duration"
+    ],
+    "e": "The Opening Range is typically defined using 5, 15 or 30-minute durations."
+   }
+  ]
+ },
+ "117": {
+  "t": "Support/Resistance Confluence",
+  "s": "When several signals point to the same level",
+  "cards": [
+   {
+    "t": "What is confluence?",
+    "b": "<p><strong style=\"color:#CC66FF\">Confluence</strong> occurs when SEVERAL independent technical signals (e.g. a Fibonacci level, a moving average and a previous support) point to the same or nearly the same price level.</p>"
+   },
+   {
+    "t": "Why is a confluence level stronger than a single signal?",
+    "b": "<p>If only one tool (e.g. just a trendline) marks a level, it is <strong style=\"color:#CC66FF\">less reliable</strong> than when 3–4 different analysis methods point to the same place — this confirms the level's real relevance.</p>"
+   },
+   {
+    "t": "An example of a strong confluence zone",
+    "b": "<p>If a <strong style=\"color:#CC66FF\">previous horizontal support, a 61.8% Fibonacci retracement and the 200-day moving average</strong> all sit within the same narrow price zone, that's a particularly strong, noteworthy level.</p>"
+   },
+   {
+    "t": "Why not wait for a perfect match?",
+    "b": "<p>Confluence levels rarely line up <strong style=\"color:#CC66FF\">exactly</strong> — proximity within a small tolerance band can be enough to consider the zone relevant, as you learned earlier with support/resistance zones.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is confluence?",
+    "o": [
+     "Several independent signals point to the same level",
+     "A single technical signal appearing on its own, in isolation",
+     "The broker's monthly aggregate commission statement",
+     "The simple average level of daily volume"
+    ],
+    "e": "Confluence occurs when several independent technical signals point to the same level."
+   },
+   {
+    "q": "Why is a confluence level stronger than a single signal?",
+    "o": [
+     "It isn't, both cases are equally reliable",
+     "Because confluence always gives a guaranteed, risk-free level",
+     "Several methods agreeing confirms the level's real relevance",
+     "Because it's always just a coincidence"
+    ],
+    "e": "Several independent methods agreeing confirms the level's real relevance."
+   },
+   {
+    "q": "What could be an example of a strong confluence zone?",
+    "o": [
+     "Just one trendline standing alone on the chart",
+     "Just a single, isolated volume peak",
+     "A previous support, a Fibonacci level and a moving average coinciding",
+     "Just the daily open on its own, with no other signal"
+    ],
+    "e": "A strong zone example is a previous support, a Fibonacci level and a moving average coinciding."
+   },
+   {
+    "q": "Why not wait for a perfect match?",
+    "o": [
+     "Levels rarely line up exactly; proximity can be enough",
+     "Because confluence never works in real market practice",
+     "Because every level always sits at exactly the same price",
+     "They must always line up exactly, without exception"
+    ],
+    "e": "Levels rarely line up exactly; proximity within a tolerance band can be enough."
+   },
+   {
+    "q": "Why is it worth looking for confluence zones?",
+    "o": [
+     "It isn't, it's always a needless, time-consuming complication",
+     "It can make decisions more reliable through confirmation by several methods",
+     "Because it completely replaces the need for risk management",
+     "Because it always guarantees profit in every case"
+    ],
+    "e": "Looking for confluence zones can increase decision reliability through confirmation by several methods."
+   }
+  ]
+ },
+ "118": {
+  "t": "Momentum Trading as a Style",
+  "s": "When you focus on assets that are already moving",
+  "cards": [
+   {
+    "t": "What is momentum trading?",
+    "b": "<p><strong style=\"color:#CC66FF\">Momentum trading</strong> is a style that specifically targets assets ALREADY in strong, clearly directional motion — the philosophy being that \"things in motion tend to stay in motion\".</p>"
+   },
+   {
+    "t": "How does it differ from trading at support/resistance?",
+    "b": "<p>While many strategies wait for a <strong style=\"color:#CC66FF\">bounce or reversal</strong> at a level, the momentum trader specifically looks for continuing, strong moves, often paired with high relative volume.</p>"
+   },
+   {
+    "t": "Which assets do momentum traders look for?",
+    "b": "<p>They typically filter for <strong style=\"color:#CC66FF\">high-volume assets showing the day's biggest % moves</strong> using a screener — the day's most \"active\" assets.</p>"
+   },
+   {
+    "t": "Why is this style riskier?",
+    "b": "<p>Because momentum trading targets <strong style=\"color:#CC66FF\">assets that have already moved, often overbought/oversold</strong>, the risk of a sudden reversal is higher — strict risk management and quick reactions are especially important in this style.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic philosophy of momentum trading?",
+    "o": [
+     "Things in motion tend to stay in motion",
+     "You can only trade a sideways market with this style",
+     "Things in motion always tend to reverse immediately",
+     "You should never trade an asset that's already moving"
+    ],
+    "e": "Momentum trading's philosophy is that an asset already in strong motion tends to keep moving."
+   },
+   {
+    "q": "How does momentum trading differ from trading at support/resistance?",
+    "o": [
+     "Momentum trading targets continuing moves, not bounces",
+     "Momentum trading can only ever be applied in forex",
+     "Momentum trading is always lower-risk than other styles",
+     "There's no difference, they're practically the same approach"
+    ],
+    "e": "While many strategies wait for a bounce at a level, the momentum trader looks for continuing, strong moves."
+   },
+   {
+    "q": "Which assets do momentum traders typically look for?",
+    "o": [
+     "Only the least-moving, most stable assets in the market",
+     "Only the lowest-priced assets, no others at all",
+     "Only the oldest, best-known assets, never others",
+     "High-volume assets showing the day's biggest % moves"
+    ],
+    "e": "Momentum traders typically screen for high-volume assets showing the day's biggest % moves."
+   },
+   {
+    "q": "Why is the momentum trading style riskier?",
+    "o": [
+     "Because it always requires long-term holding, which is inherently riskier",
+     "Because it's only a theoretical style, never actually used in practice",
+     "It targets already-moved, often overbought assets, with higher reversal risk",
+     "It isn't, it's always safer than other styles in every case"
+    ],
+    "e": "Momentum trading is riskier because it targets already-moved, often overbought assets with a higher chance of sudden reversal."
+   },
+   {
+    "q": "What is especially important in the momentum trading style?",
+    "o": [
+     "Strict risk management and quick reactions",
+     "Ignoring risk management entirely on every trade",
+     "Slow, deliberate decision-making at every single step",
+     "Long-term holding, sticking with it for weeks or months"
+    ],
+    "e": "Because of momentum trading's higher risk, strict risk management and quick reactions are especially important."
+   }
+  ]
+ },
+ "119": {
+  "t": "Time-Based Exit Strategy",
+  "s": "When the clock, not the price, decides the exit",
+  "cards": [
+   {
+    "t": "What is a time-based exit?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">time-based exit strategy</strong> means closing a position not (only) when a price level is hit, but after a predefined TIME period has passed, regardless of the current result.</p>"
+   },
+   {
+    "t": "When is this approach useful?",
+    "b": "<p>If a setup <strong style=\"color:#CC66FF\">doesn't \"play out\" as expected within a given time</strong> (e.g. doesn't move the expected way within 30 minutes), that alone can signal the setup has become invalid, even if the stop-loss hasn't triggered yet.</p>"
+   },
+   {
+    "t": "Combining with other exit methods",
+    "b": "<p>Many traders use the time-based exit <strong style=\"color:#CC66FF\">as a supplementary rule</strong> alongside stop-loss/take-profit — \"if nothing significant has happened by this time, I close the position\".</p>"
+   },
+   {
+    "t": "Why does it help maintain discipline?",
+    "b": "<p>A time-based rule protects you from <strong style=\"color:#CC66FF\">holding a \"dead\" position longer out of hope</strong> — if something doesn't happen in time, time itself can be an objective, emotion-free exit signal.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a time-based exit strategy?",
+    "o": [
+     "Closing a position after a predefined time period has passed",
+     "Closing positions only at weekends, never on other days",
+     "Never closing a position, holding it indefinitely at any cost",
+     "Closing only on a price level, with no other consideration ever"
+    ],
+    "e": "A time-based exit means closing a position after a predefined time period, regardless of the result."
+   },
+   {
+    "q": "When is a time-based exit useful?",
+    "o": [
+     "Never, it's a completely needless rule with no practical benefit",
+     "If the setup doesn't 'play out' as expected within a given time",
+     "It applies only to stocks, never to other asset classes",
+     "Only when the position is already in profit, never otherwise"
+    ],
+    "e": "If a setup doesn't move the expected way within a given time, that can signal it has become invalid."
+   },
+   {
+    "q": "How do many combine the time-based exit with other methods?",
+    "o": [
+     "They never combine it with anything, always using it on its own",
+     "As a supplementary rule alongside stop-loss/take-profit",
+     "Only on its own, without other rules, never combined with another tool",
+     "Only by replacing it with the daily limit, excluding other methods entirely"
+    ],
+    "e": "Many traders use the time-based exit as a supplementary rule alongside stop-loss/take-profit."
+   },
+   {
+    "q": "Why does a time-based rule help maintain discipline?",
+    "o": [
+     "It always guarantees immediate profit in every single case",
+     "It stops you holding a 'dead' position longer out of hope",
+     "It reduces the required analysis to zero, making it entirely needless",
+     "It doesn't, it just needlessly complicates decision-making"
+    ],
+    "e": "An objective, emotion-free timeframe stops you holding an underperforming position longer out of hope."
+   },
+   {
+    "q": "What is the main advantage of a time-based exit over a purely price-based one?",
+    "o": [
+     "It always brings faster profit in every case, guaranteed",
+     "It gives an objective timeframe when price doesn't move meaningfully either way",
+     "It has no advantage, it's always worse than every other method",
+     "It completely replaces the need for a stop-loss"
+    ],
+    "e": "A time-based exit gives an objective timeframe for situations where price doesn't move meaningfully either way."
+   }
+  ]
+ },
+ "120": {
+  "t": "Identifying News Candles on the Chart",
+  "s": "How to recognise afterwards when news hit the price",
+  "cards": [
+   {
+    "t": "What does a news candle look like?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">candle created by news</strong> is often unusually large-bodied and/or high-volume compared with the surrounding candles — showing a sudden, outsized move with no warning.</p>"
+   },
+   {
+    "t": "Why is it important to identify these afterwards?",
+    "b": "<p>If you're analysing a chart pattern or indicator and <strong style=\"color:#CC66FF\">a news candle \"spoils\" the pattern</strong>, it's useful to know this was the effect of an external event, not the result of normal market dynamics.</p>"
+   },
+   {
+    "t": "Why is it harder to build a strategy on these?",
+    "b": "<p>News candles are <strong style=\"color:#CC66FF\">unpredictable by definition</strong> — technical analysis can't forecast when and in which direction unexpected news will hit, so these moves belong in a separate category.</p>"
+   },
+   {
+    "t": "How can you use this knowledge retrospectively?",
+    "b": "<p>In your trading journal it's worth <strong style=\"color:#CC66FF\">marking when a trade was affected by news</strong> — this helps objectively separate the performance of \"normal\" market setups from those disrupted by external, unforeseeable events.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does a news candle look like visually?",
+    "o": [
+     "It's always Doji-shaped, no other form ever occurs",
+     "It never differs from normal candles in any way",
+     "Unusually large-bodied and/or high-volume versus surrounding candles",
+     "It always has a small body and low volume in every case"
+    ],
+    "e": "A news-driven candle is often unusually large-bodied and/or high-volume compared with surrounding candles."
+   },
+   {
+    "q": "Why is it important to identify news candles afterwards?",
+    "o": [
+     "Because they always appear at the same time for every asset",
+     "It doesn't matter, it's always a completely needless analysis",
+     "It helps you understand an external event may have 'spoiled' a pattern",
+     "Because news candles never affect the chart in any way"
+    ],
+    "e": "It helps you understand that a chart pattern may have been affected by an external event, not normal dynamics."
+   },
+   {
+    "q": "Why is it hard to build a strategy on news candles?",
+    "o": [
+     "Because news never affects the price in any case",
+     "News is unpredictable by definition and can't be forecast",
+     "Because they always move price in the same direction, without exception",
+     "It isn't hard, they're easy to predict every single time"
+    ],
+    "e": "News candles are unpredictable, since technical analysis can't forecast when and where unexpected news will hit."
+   },
+   {
+    "q": "What should you do in your trading journal with trades affected by news?",
+    "o": [
+     "Ignore them and don't record them under any circumstances",
+     "Base your future strategy solely on them instead of everything else",
+     "Always delete them from the journal immediately, every time",
+     "Mark them so the performance of 'normal' setups can be separated"
+    ],
+    "e": "Mark news-affected trades in the journal so they can be objectively separated from normal setups."
+   },
+   {
+    "q": "Why can news-driven moves be categorised separately?",
+    "o": [
+     "They're caused by external, unforeseeable events, not the market's internal dynamics",
+     "Because they always cause moves of exactly the same size, without exception",
+     "Because they occur only in forex, never in other asset classes",
+     "There's no point categorising them separately, they're always the same"
+    ],
+    "e": "News-driven moves are caused by external, unforeseeable events, unlike technical patterns that arise from internal market dynamics."
+   }
+  ]
+ },
+ "127": {
+  "t": "ADX — Measuring Trend Strength",
+  "s": "It measures strength, not direction",
+  "cards": [
+   {
+    "t": "What is ADX?",
+    "b": "<p><strong style=\"color:#CC66FF\">ADX (Average Directional Index)</strong> is a 0–100 indicator measuring HOW STRONG the current trend is — regardless of whether it's up or down.</p>"
+   },
+   {
+    "t": "Why doesn't ADX show direction?",
+    "b": "<p>ADX measures <strong style=\"color:#CC66FF\">strength</strong> only — a high ADX can just as well mean a strong rise as a strong fall. To determine direction you need separate tools (the DI+ and DI- lines, or simply the price trend).</p>"
+   },
+   {
+    "t": "How do we interpret ADX levels?",
+    "b": "<p>Traditionally ADX values <strong style=\"color:#CC66FF\">below 25 indicate a weak/no trend</strong> (sideways market), above 25 a strengthening trend, and above 50 a very strong trend.</p>"
+   },
+   {
+    "t": "Why is this useful for choosing a strategy?",
+    "b": "<p>With a low ADX (sideways market) <strong style=\"color:#CC66FF\">range-trading strategies</strong> may work better; with a high ADX (strong trend) <strong style=\"color:#CC66FF\">trend-following strategies</strong> can be more effective.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does ADX measure?",
+    "o": [
+     "Trend strength, regardless of direction",
+     "The broker's total daily commission",
+     "The exact level of total daily trading volume",
+     "It always determines the trend's precise direction"
+    ],
+    "e": "ADX measures trend strength, regardless of whether the trend is up or down."
+   },
+   {
+    "q": "Why doesn't it show direction on its own?",
+    "o": [
+     "It measures strength; a high value can mean a rise or a fall",
+     "Because it can only be applied in forex, nowhere else",
+     "It always shows only rises, never falls",
+     "Because ADX never changes, it's always a fixed value"
+    ],
+    "e": "ADX measures only strength; a high value can mean either a rise or a fall."
+   },
+   {
+    "q": "What does an ADX value below 25 signal?",
+    "o": [
+     "A very strong, clear trend in the market right now",
+     "A guaranteed, immediate reversal in the next minute",
+     "Nothing, it has no real, practical meaning",
+     "A weak trend or a sideways market"
+    ],
+    "e": "ADX below 25 traditionally signals a weak trend or a sideways market."
+   },
+   {
+    "q": "Which strategy suits a high ADX?",
+    "o": [
+     "Maximising full leverage at any cost",
+     "A trend-following strategy",
+     "There's never a relevant strategy in such a situation",
+     "A range-trading, sideways-market strategy"
+    ],
+    "e": "With a high ADX (strong trend), trend-following strategies can be more effective."
+   },
+   {
+    "q": "Which strategy suits a low ADX?",
+    "o": [
+     "Deploying maximum leverage immediately, always",
+     "No relevant strategy, it's never worth trading then",
+     "A range-trading strategy",
+     "A trend-following, long-term positional strategy"
+    ],
+    "e": "With a low ADX (sideways market), range-trading strategies may work better."
+   }
+  ]
+ },
+ "128": {
+  "t": "Heikin Ashi Candles",
+  "s": "A smooth, averaged alternative to regular candles",
+  "cards": [
+   {
+    "t": "What is Heikin Ashi?",
+    "b": "<p><strong style=\"color:#CC66FF\">Heikin Ashi</strong> (Japanese for \"average bar\") is an alternative candle calculation method that averages prices with neighbouring candles, showing a much smoother, easier-to-read trend.</p>"
+   },
+   {
+    "t": "How does its calculation differ from regular candles?",
+    "b": "<p>Heikin Ashi candles <strong style=\"color:#CC66FF\">don't show the real open/close prices</strong> but a mathematically smoothed version — so they can't be used for precise price-based orders, only for trend visualisation.</p>"
+   },
+   {
+    "t": "Why is it easier to identify trends on it?",
+    "b": "<p>On a Heikin Ashi chart <strong style=\"color:#CC66FF\">strong trends appear as long runs of same-coloured candles</strong>, with no or minimal wicks — showing trend direction far more clearly than \"noisy\" regular candles.</p>"
+   },
+   {
+    "t": "Why is relying only on Heikin Ashi risky?",
+    "b": "<p>Because Heikin Ashi <strong style=\"color:#CC66FF\">doesn't show real prices</strong>, to set precise entry/exit levels (e.g. a stop-loss) you need to switch back to regular candles or other real price data.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is Heikin Ashi?",
+    "o": [
+     "An exact copy of regular candles",
+     "One of the broker's paid subscription packages",
+     "An alternative, smoothed candle calculation method",
+     "The name for the weighted average of daily volume"
+    ],
+    "e": "Heikin Ashi is an alternative, smoothed candle calculation that makes trends easier to read."
+   },
+   {
+    "q": "How does its calculation differ?",
+    "o": [
+     "It's exactly the same",
+     "It shows only volume",
+     "It shows a smoothed version instead of the real open/close",
+     "It can only be calculated on weekly charts"
+    ],
+    "e": "Heikin Ashi shows a mathematically smoothed version rather than real prices."
+   },
+   {
+    "q": "Why is it easier to identify trends on it?",
+    "o": [
+     "Strong trends appear as long runs of same-coloured candles",
+     "Because it always shows the exact price",
+     "It isn't easier, it's just as hard",
+     "Because it consists of a single candle"
+    ],
+    "e": "On a Heikin Ashi chart strong trends appear more clearly, as long runs of same-coloured candles."
+   },
+   {
+    "q": "Why is relying on it alone risky?",
+    "o": [
+     "Because it only works for crypto",
+     "It doesn't show real prices, so you must switch back for exact levels",
+     "It isn't risky, it's always enough on its own",
+     "Because it always gives false signals"
+    ],
+    "e": "Because it doesn't show the real price, you must switch back to regular candles for precise stop levels."
+   },
+   {
+    "q": "What is it mainly suited for?",
+    "o": [
+     "Trend visualisation and identifying direction",
+     "Measuring daily volume precisely",
+     "Precise price-based orders",
+     "Working out what the broker charges per trade"
+    ],
+    "e": "Heikin Ashi is mainly suited to trend visualisation and identifying trend direction more clearly."
+   }
+  ]
+ },
+ "129": {
+  "t": "The Renko Chart",
+  "s": "The chart that ignores time completely",
+  "cards": [
+   {
+    "t": "What is a Renko chart?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Renko chart</strong> is an alternative chart type built from BRICKS — a new brick only appears when price moves by a predefined amount, REGARDLESS of how much time has passed.</p>"
+   },
+   {
+    "t": "How is it radically different from a regular candlestick chart?",
+    "b": "<p>A regular chart draws a candle for every <strong style=\"color:#CC66FF\">unit of time</strong> (e.g. every 5 minutes), whether or not the price moved — a Renko chart, by contrast, ignores time completely and focuses only on price movement.</p>"
+   },
+   {
+    "t": "Why does it help filter out 'noise'?",
+    "b": "<p>Because a Renko brick only appears on significant price movement, <strong style=\"color:#CC66FF\">tiny, insignificant fluctuations (noise) are filtered out automatically</strong> — this can give a cleaner, simpler trend visualisation.</p>"
+   },
+   {
+    "t": "What's the drawback of losing the time information?",
+    "b": "<p>Because a Renko chart <strong style=\"color:#CC66FF\">doesn't show how much time passed</strong> between two bricks, you lose the information of whether a move happened quickly or slowly — which can matter for certain strategies.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a Renko chart based on?",
+    "o": [
+     "Candles drawn at fixed time intervals",
+     "Measuring exactly how many minutes or hours have passed",
+     "Predefined amounts of price movement, in the form of bricks",
+     "How much the broker bills per day, in forints"
+    ],
+    "e": "A Renko chart is built from bricks; a new one appears only after a predefined price movement."
+   },
+   {
+    "q": "How does it differ from a regular candlestick chart?",
+    "o": [
+     "It ignores time completely and focuses only on price",
+     "A Renko chart can be applied only in forex",
+     "There's no meaningful difference between them",
+     "A Renko chart is always much more colourful than a regular one"
+    ],
+    "e": "A regular chart follows time; Renko ignores it completely."
+   },
+   {
+    "q": "Why does it help filter out noise?",
+    "o": [
+     "Because a Renko chart always shows false, distorted data",
+     "Because a Renko chart never reacts to any price movement",
+     "It doesn't, it shows as much noise as any other chart",
+     "A new brick appears only on significant moves, filtering small swings"
+    ],
+    "e": "Because a brick appears only on significant moves, small, insignificant fluctuations are filtered out."
+   },
+   {
+    "q": "What's the drawback of missing time information?",
+    "o": [
+     "No drawback, it's always an advantage for the trader",
+     "You lose information on how fast a move happened",
+     "Because a Renko chart never shows the current price at all",
+     "Because a Renko chart always gives the trader wrong data"
+    ],
+    "e": "A Renko chart doesn't show how much time passed, losing information on the move's speed."
+   },
+   {
+    "q": "When does a new brick appear?",
+    "o": [
+     "Automatically after every set unit of time, always",
+     "Only exactly once a day, solely at the open",
+     "Only when price reaches a predefined threshold",
+     "Never, the bricks stay fixed and unchanged forever"
+    ],
+    "e": "A new brick appears only when price reaches a predefined movement threshold."
+   }
+  ]
+ },
+ "130": {
+  "t": "Diamond Top and Diamond Bottom",
+  "s": "The rare but noteworthy diamond pattern",
+  "cards": [
+   {
+    "t": "What is a Diamond Top?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Diamond Top</strong> is a rare reversal pattern consisting of a widening, then narrowing shape — visually like a diamond, at the end of an uptrend.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"54.0\" y1=\"70.0\" x2=\"54.0\" y2=\"94.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"46.0\" y=\"78.3\" width=\"16\" height=\"12.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"86.0\" y1=\"36.9\" x2=\"86.0\" y2=\"94.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"53.4\" width=\"16\" height=\"24.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"70.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"36.9\" width=\"16\" height=\"16.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"28.6\" x2=\"150.0\" y2=\"94.9\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"36.9\" width=\"16\" height=\"41.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"45.1\" x2=\"182.0\" y2=\"103.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"70.0\" width=\"16\" height=\"8.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"61.7\" x2=\"214.0\" y2=\"111.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"70.0\" width=\"16\" height=\"24.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"246.0\" y1=\"86.6\" x2=\"246.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"238.0\" y=\"94.9\" width=\"16\" height=\"16.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Diamond Top: a formation that first widens, then narrows</p>"
+   },
+   {
+    "t": "The pattern has two phases",
+    "b": "<p>The first half of a Diamond resembles a <strong style=\"color:#CC66FF\">broadening triangle</strong> (ever larger swings), the second half a <strong style=\"color:#CC66FF\">narrowing triangle</strong> (ever smaller swings) — together giving the diamond shape.</p>"
+   },
+   {
+    "t": "Why is this pattern rare?",
+    "b": "<p>The Diamond <strong style=\"color:#CC66FF\">occurs relatively rarely</strong> in clean form in real markets — many traders never meet one live, but it's worth recognising if it appears.</p>"
+   },
+   {
+    "t": "What does a Diamond Bottom signal?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Diamond Bottom</strong> is its mirror image, at the end of a downtrend — similarly rare, but it can signal a bullish reversal if it forms and gets confirmed.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises a Diamond Top visually?",
+    "o": [
+     "Just one sharp peak with no other characteristic element",
+     "Price moving in a steady, narrow band with unchanged swings",
+     "A channel between two parallel lines",
+     "A formation that first widens, then narrows, resembling a diamond"
+    ],
+    "e": "A Diamond Top consists of a widening, then narrowing shape, visually resembling a diamond."
+   },
+   {
+    "q": "What are the two phases of the Diamond pattern?",
+    "o": [
+     "A widening, then a narrowing triangle-like part",
+     "Just one phase, with no separate segments at all",
+     "Two equal-sized parallel lines that never meet",
+     "Only random, patternless movement, entirely without logic"
+    ],
+    "e": "The first half of a Diamond resembles a widening triangle, the second half a narrowing one."
+   },
+   {
+    "q": "Why is the Diamond pattern rare?",
+    "o": [
+     "Because it's only theoretical and never really exists in practice",
+     "Because it occurs only with cryptocurrencies, never other asset classes",
+     "It occurs relatively rarely in clean form in real markets",
+     "It isn't rare, it appears every day on every asset without exception"
+    ],
+    "e": "The Diamond occurs relatively rarely in clean form in real markets."
+   },
+   {
+    "q": "What does a Diamond Top typically signal?",
+    "o": [
+     "Always an immediate, sharp plunge within the next minute, guaranteed",
+     "A possible reversal at the end of an uptrend",
+     "A continued rise, always, without exception in every case",
+     "Nothing, it's just chart decoration with no real meaning"
+    ],
+    "e": "A Diamond Top is a reversal pattern appearing at the end of an uptrend, signalling a possible turn down."
+   },
+   {
+    "q": "What is a Diamond Bottom?",
+    "o": [
+     "A measure of the daily average price that also affects the broker's commission",
+     "The Diamond Top's mirror image, at the end of a downtrend, with a bullish signal",
+     "A technical indicator that always tracks the daily average price precisely",
+     "Exactly the same as a Diamond Top in every respect"
+    ],
+    "e": "A Diamond Bottom mirrors the Diamond Top, appearing at the end of a downtrend and possibly signalling a bullish reversal."
+   }
+  ]
+ },
+ "131": {
+  "t": "The Concepts of Throwback and Pullback",
+  "s": "Two types of retest after a breakout",
+  "cards": [
+   {
+    "t": "What is a pullback?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">pullback</strong> happens when, after a SUPPORT is broken (downwards), price comes back and tests the former support (now resistance) from below before continuing to fall.</p>"
+   },
+   {
+    "t": "What is a throwback?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">throwback</strong> is its mirror image: after a RESISTANCE is broken (upwards), price comes back and tests the former resistance (now support) from above before continuing to rise.</p>"
+   },
+   {
+    "t": "Why does this matter as a practical application of role reversal?",
+    "b": "<p>Both phenomena demonstrate the <strong style=\"color:#CC66FF\">role reversal</strong> principle learned earlier in action — whether the retest succeeds (whether the level holds its new role) can confirm or call into question whether the breakout was genuine.</p>"
+   },
+   {
+    "t": "Why can this give a better entry than the breakout itself?",
+    "b": "<p>Many traders enter <strong style=\"color:#CC66FF\">at the moment of the pullback/throwback</strong> instead of on the breakout — this can allow a tighter stop-loss and a better risk/reward than entering in the middle of the breakout.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a pullback?",
+    "o": [
+     "When price returns from above after a resistance",
+     "When, after a support breaks, price returns to test it from below",
+     "The mandatory monthly review of backtest results",
+     "The broker's daily report"
+    ],
+    "e": "A pullback happens when, after a support breaks downwards, price returns to test the former support from below."
+   },
+   {
+    "q": "What is a throwback?",
+    "o": [
+     "When, after a resistance breaks, price returns to test it from above",
+     "The name for hitting the daily limit",
+     "A technical glitch on the chart",
+     "The same as a pullback"
+    ],
+    "e": "A throwback happens when, after a resistance breaks upwards, price returns to test the former resistance from above."
+   },
+   {
+    "q": "Which principle do pullbacks/throwbacks demonstrate?",
+    "o": [
+     "The daily economic calendar",
+     "The role reversal principle",
+     "The broker's execution model",
+     "The Kelly bet-sizing formula"
+    ],
+    "e": "Pullbacks and throwbacks demonstrate role reversal: old support becomes resistance and vice versa."
+   },
+   {
+    "q": "Why can a retest give a better entry than the breakout itself?",
+    "o": [
+     "Because it guarantees profit",
+     "It doesn't, it's always worse",
+     "Because you can never enter on the breakout",
+     "It can allow a tighter stop and better risk/reward"
+    ],
+    "e": "Entering on the retest can allow a tighter stop and a better risk/reward ratio."
+   },
+   {
+    "q": "What does a successful retest confirm?",
+    "o": [
+     "That the breakout was genuine",
+     "Nothing — retests are pure coincidence",
+     "That the breakout was false",
+     "How much volume trades on an average day"
+    ],
+    "e": "A successful retest can confirm the original breakout was genuine, if the level holds its new role."
+   }
+  ]
+ }
+});
