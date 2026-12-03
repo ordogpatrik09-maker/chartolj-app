@@ -48668,7 +48668,44 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             { id: 'choppy',            label: 'Oldalazó piac',      icon: 'fa-arrows-left-right',  note: 'Nincs egyértelmű irány' },
             { id: 'volatile_reversal', label: 'Fordulatos nap',     icon: 'fa-rotate',             note: 'Erős trend, majd megfordulás' },
             { id: 'news_shock',        label: 'Hírsokk',            icon: 'fa-bolt',               note: 'Váratlan, hirtelen nagy elmozdulás' },
+            { id: 'real',              label: 'Valós múltbeli adat', icon: 'fa-database',          note: 'Valódi BTC vagy ETH 1 órás gyertyák (Binance nyilvános adat), véletlen múltbeli időszakból, 100-ra normálva — a végén kiderül, melyik eszköz és mikor volt' },
         ];
+
+        // ---------- Valós múltbeli adat a Replayhez ----------
+        // Forrás: a Binance nyilvános, kulcs nélküli klines végpontja (ugyanaz,
+        // amit az élő chart is használ). Az árakat 100-ra normáljuk, hogy az
+        // árszintből ne lehessen kitalálni az időszakot; a nap végén megmutatjuk
+        // a valódi eszközt, időszakot és árszintet. A piactípust UTÓLAG,
+        // az adatból soroljuk be (nem kitalált címke).
+        function classifyRealReplay(c) {
+            const rets = []; for (let i = 1; i < c.length; i++) rets.push(Math.log(c[i].c / c[i - 1].c));
+            const mean = rets.reduce((a, b) => a + b, 0) / rets.length;
+            const sd = Math.sqrt(rets.reduce((a, b) => a + (b - mean) ** 2, 0) / rets.length) || 1e-9;
+            const total = Math.log(c[c.length - 1].c / c[0].o);
+            const z = total / (sd * Math.sqrt(rets.length));
+            if (rets.some(r => Math.abs(r) > 5 * sd)) return 'news_shock';
+            const hi = Math.max(...c.map(x => x.h)), lo = Math.min(...c.map(x => x.l));
+            const exc = Math.max(Math.log(hi / c[0].o), -Math.log(lo / c[0].o));
+            if (Math.abs(z) < 0.8 && exc > 3 * sd * Math.sqrt(rets.length) / 2) return 'volatile_reversal';
+            if (z > 1.2) return 'trend_up';
+            if (z < -1.2) return 'trend_down';
+            return 'choppy';
+        }
+        async function fetchRealReplayCandles(n) {
+            const sym = Math.random() < 0.6 ? 'BTCUSDT' : 'ETHUSDT';
+            const minStart = Date.UTC(2019, 0, 1), maxStart = Date.now() - (n + 2) * 3600e3;
+            const start = Math.floor((minStart + Math.random() * (maxStart - minStart)) / 3600e3) * 3600e3;
+            const res = await fetch(`https://api.binance.com/api/v3/klines?symbol=${sym}&interval=1h&startTime=${start}&limit=${n}`);
+            if (!res.ok) throw new Error('http ' + res.status);
+            const raw = await res.json();
+            if (!Array.isArray(raw) || raw.length < n) throw new Error('kevés adat');
+            const base = parseFloat(raw[0][1]);
+            if (!(base > 0)) throw new Error('hibás adat');
+            const k = 100 / base, r2 = v => +(parseFloat(v) * k).toFixed(2);
+            const candles = raw.map(x => ({ o: r2(x[1]), h: r2(x[2]), l: r2(x[3]), c: r2(x[4]) }));
+            if (candles.some(x => ![x.o, x.h, x.l, x.c].every(Number.isFinite))) throw new Error('hibás adat');
+            return { type: classifyRealReplay(candles), candles, meta: { symbol: sym.replace('USDT', '/USDT'), from: raw[0][0], to: raw[raw.length - 1][6], firstOpen: base, lastClose: parseFloat(raw[raw.length - 1][4]) } };
+        }
 
         let replaySelectedMarket = 'random';
         const DAILY_QUOTES = ["A kereskedés 20% stratégia, 80% pszichológia.","A legjobb belépési pont az, amit előre megterveztél.","Egy vesztes pozíció nem gyengeség — a ragaszkodás hozzá az.","A stop-loss nem cost, hanem biztosítás.","A piac nem jutalmaz sokat, aki sokat kereskedik.","Türelem: várj a magas valószínűségű setupokra.","Nem a nyerési arány számít, hanem a hozam/kockázat aránya."];
@@ -49429,7 +49466,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
         const PR = g => `switchMobileTab('profile'); setTimeout(function(){ var c=document.getElementById('profile-stack'); if(c&&c.classList.contains('mg-closed-${g}')) toggleMobileGroup('profile-stack','${g}'); }, 30)`;
         const TR = js => `switchMobileTab('trade'); setTimeout(function(){ ${js} }, 60)`;
         const FEATURES = [
-            ['🧠', 'Tudástérkép', 'tudástérkép gyenge pont témakör erősség pontosság knowledge map', `openKnowledgeMap()`], ['📝', 'Jegyzeteim', 'jegyzet jegyzetek notes saját', `openMyNotes()`],
+            ['🧠', 'Tudástérkép', 'tudástérkép gyenge pont témakör erősség pontosság knowledge map', `openKnowledgeMap()`], ['📝', 'Jegyzeteim', 'jegyzet jegyzetek notes saját', `openMyNotes()`], ['💬', 'Közösségi kérdések', 'közösség kérdés válasz fórum q&a segítség kérdezz', `openCommunityQA()`],
             ['🌐', 'Leckék nyelve (English)', 'angol english nyelv language fordítás', `openLessonLanguage()`],
             ['🎥', 'Élő órák', 'élő óra youtube live adás webinár stream', `openLiveSessions()`],
             ['👨‍👩‍👧', 'Családi csomag', 'család családi prémium csomag kód tag', `openFamilyPlan()`],
@@ -54016,6 +54053,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                         Egy ismeretlen, procedurálisan generált "kereskedési nap" bontakozik ki előtted, gyertyáról gyertyára —
                         pontosan úgy, mint élőben: nem tudod előre, trendes, choppy vagy hír által felrázott nap vár rád.
                         Bármikor nyithatsz Long/Short pozíciót, állíthatsz stop-losst és célárat, részlegesen is zárhatsz.
+                        A „Valós múltbeli adat” típus valódi BTC/ETH gyertyákat játszik vissza — a nap végén kiderül, mikor volt.
                     </p>
                     <div class="grid grid-cols-3 gap-2 mb-5">
                         <div class="glass-card rounded-xl border border-dark-750 p-3">
@@ -54163,14 +54201,22 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
-        function startReplaySession(difficultyKey, marketOverride) {
+        async function startReplaySession(difficultyKey, marketOverride) {
             const diff = REPLAY_DIFFICULTIES[difficultyKey] || REPLAY_DIFFICULTIES.medium;
-            let type, candles;
+            let type, candles, realMeta = null;
             const chosenMarket = marketOverride || replaySelectedMarket;
-            const gen = generateReplayCandles(diff.sessionLength, diff.volMultiplier, chosenMarket === 'random' ? null : chosenMarket);
+            let gen = null;
+            if (chosenMarket === 'real') {
+                const el = document.getElementById('replay-viewer');
+                if (el) el.innerHTML = '<div class="text-xs text-slate-500 py-10 text-center"><i class="fa-solid fa-spinner fa-spin mr-1"></i>Valós múltbeli adat betöltése…</div>';
+                try { gen = await fetchRealReplayCandles(diff.sessionLength); realMeta = gen.meta; }
+                catch (e) { gen = null; showNotification('A valós adat most nem érhető el — szimulált nap indul helyette.'); }
+            }
+            if (!gen) gen = generateReplayCandles(diff.sessionLength, diff.volMultiplier, (chosenMarket === 'random' || chosenMarket === 'real') ? null : chosenMarket);
             type = gen.type;
             candles = gen.candles;
             replaySession = {
+                realMeta,
                 type,
                 difficulty: difficultyKey || 'medium',
                 autoplayMs: diff.autoplayMs,
@@ -54432,6 +54478,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             replayJournal.unshift({
                 date: Date.now(),
                 type: s.type,
+                real: !!s.realMeta,
                 difficulty: s.difficulty,
                 totalReturn,
                 buyHoldReturn,
@@ -54464,6 +54511,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     </div>
                     <h2 class="text-lg font-extrabold text-white mb-1">A nap véget ért</h2>
                     <p class="text-xs text-slate-400 mb-5">${review.entries} pozíció · ${winRate}% találati arány</p>
+                    ${s.realMeta ? `<div class="glass-card rounded-xl border border-neon-cyan/30 p-3 mb-4 text-left text-[11px] text-slate-300"><i class="fa-solid fa-database text-neon-cyan mr-1"></i><b class="text-white">Valós adat volt:</b> ${escapeHtml(s.realMeta.symbol)}, 1 órás gyertyák, ${new Date(s.realMeta.from).toLocaleString('hu-HU', { dateStyle: 'medium', timeStyle: 'short' })} – ${new Date(s.realMeta.to).toLocaleString('hu-HU', { dateStyle: 'medium', timeStyle: 'short' })}. Valódi árszint: $${s.realMeta.firstOpen.toLocaleString('hu-HU')} → $${s.realMeta.lastClose.toLocaleString('hu-HU')}. Piactípus (utólag, az adatból besorolva): ${escapeHtml((REPLAY_TYPE_INFO[s.type] || {}).label || s.type)}. <span class="text-slate-500">Forrás: Binance nyilvános piaci adat.</span></div>` : ''}
 
                     <div class="grid grid-cols-2 gap-3 mb-4 text-left">
                         <div class="glass-card rounded-xl border border-dark-750 p-3">
@@ -55610,6 +55658,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                 const { data: errLog, error: errLogErr } = await sb.rpc('admin_get_error_log', { p_limit: 20 });
                 out.innerHTML += renderAdminErrorLogSection(errLogErr ? null : errLog, errLogErr ? errLogErr.message : null);
                 try { out.insertAdjacentHTML('beforeend', '<div id="admin-live-box">' + await renderAdminLiveSection() + '</div>'); } catch (e2) {}
+                try { out.insertAdjacentHTML('beforeend', '<div id="admin-qa-box">' + await renderAdminQaSection() + '</div>'); } catch (e3) {}
             } catch (e) {
                 out.innerHTML += renderAdminErrorLogSection(null, (e && e.message) ? e.message : 'A hibanapló-lekérés nem sikerült.');
             }
@@ -58413,6 +58462,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                         ${sttSupported ? `<button type="button" onclick="event.stopPropagation(); voiceNavToggle()" class="px-2.5 rounded-xl border ${voiceNavOn ? 'border-red-400/60 text-red-300 bg-red-400/10' : 'border-dark-750 text-slate-300'} text-[11px] font-bold hover:border-neon-cyan/40 transition" title="Hangvezérlés: következő / előző / olvasd fel / kvíz / állj" aria-label="Hangvezérlés be- vagy kikapcsolása" aria-pressed="${voiceNavOn}"><i class="fa-solid ${voiceNavOn ? 'fa-microphone-lines animate-pulse' : 'fa-microphone'}"></i></button>` : ''}
                         <button type="button" onclick="event.stopPropagation(); cycleLessonFontSize()" class="px-2.5 rounded-xl border border-dark-750 text-[11px] font-bold text-slate-300 hover:border-neon-cyan/40 transition" title="Betűméret" aria-label="Lecke betűméretének váltása">A<span class="text-[9px]">+</span></button>
                         <button type="button" onclick="event.stopPropagation(); openLessonNote(academyLessonIdx)" class="px-2.5 rounded-xl border border-dark-750 text-[11px] font-bold text-slate-300 hover:border-neon-cyan/40 transition" title="Jegyzet" aria-label="Saját jegyzet ehhez a leckéhez">📝</button>
+                        <button type="button" onclick="event.stopPropagation(); openCommunityQA(academyLessonIdx)" class="px-2.5 rounded-xl border border-dark-750 text-[11px] font-bold text-slate-300 hover:border-neon-cyan/40 transition" title="Kérdések ehhez a leckéhez" aria-label="Közösségi kérdések ehhez a leckéhez">💬</button>
                         </div>` : ''}
                         <div class="glass-card rounded-2xl p-6 border border-dark-750 min-h-[220px]">
                             <div class="flex items-center justify-between mb-3 gap-2">
@@ -61289,6 +61339,82 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                 <button type="button" onclick="openLiveSessions()" class="shrink-0 px-2 py-0.5 rounded-md ${isLive ? 'bg-neon-red text-white' : 'bg-dark-800 text-slate-200'} font-bold">${isLive ? 'Nézem' : 'Részletek'}</button></div>`;
         }
         setTimeout(async () => { await fetchLiveSessions(); if (typeof renderAcademyDailyCard === 'function') renderAcademyDailyCard(); }, 3000);
+
+        // ---------- Közösségi kérdés-válasz (034) ----------
+        // Minden olvasás/írás szerveroldali RPC-n megy (RLS, napi korlát,
+        // jelentés → 3 jelentésnél automatikus elrejtés, admin döntés). A
+        // kliens semmilyen jogosultságot nem dönt el maga.
+        let qaFilterLesson = null, qaCache = [];
+        function qaErr(e) { const m = (e && e.message) || ''; return /function .* does not exist|PGRST202|404/i.test(m) ? 'A közösségi funkció még nincs bekapcsolva a szerveren.' : (m || 'Hiba történt.'); }
+        function qaWhen(t) { return escapeHtml(fmtLocalDateTime(new Date(t).getTime())); }
+        async function openCommunityQA(lessonIdx) {
+            qaFilterLesson = (typeof lessonIdx === 'number' && LESSONS_DATA[lessonIdx]) ? lessonIdx : null;
+            const body = classModalShell('💬 Közösségi kérdések');
+            body.innerHTML = '<p class="text-[11px] text-slate-500"><i class="fa-solid fa-spinner fa-spin mr-1"></i>Betöltés…</p>';
+            if (!sb || typeof sb.rpc !== 'function') { body.innerHTML = '<p class="text-[11px] text-slate-500">A közösségi funkció internetkapcsolatot igényel.</p>'; return; }
+            try { const r = await sb.rpc('get_qa_questions', { p_lesson: qaFilterLesson, p_limit: 50 }); if (r.error) throw r.error; qaCache = Array.isArray(r.data) ? r.data : []; }
+            catch (e) { body.innerHTML = `<p class="text-[11px] text-slate-500">${escapeHtml(qaErr(e))}</p>`; return; }
+            const lessonName = qaFilterLesson !== null ? LESSONS_DATA[qaFilterLesson].t : null;
+            const rows = qaCache.map(q => `<button type="button" onclick="openQaThread(${Number(q.id)})" class="w-full text-left px-3 py-2.5 rounded-xl bg-dark-850/60 border border-dark-750 hover:border-neon-cyan/40 transition">
+                    <div class="text-xs font-bold text-white">${escapeHtml(q.title)}</div>
+                    <div class="text-[10px] text-slate-500 mt-0.5">${escapeHtml(q.author)} · ${qaWhen(q.created_at)} · ${Number(q.answers)} válasz${q.lesson_idx !== null && LESSONS_DATA[q.lesson_idx] && qaFilterLesson === null ? ' · 📘 ' + escapeHtml(LESSONS_DATA[q.lesson_idx].t) : ''}</div></button>`).join('');
+            body.innerHTML = `${lessonName ? `<div class="flex items-center justify-between gap-2 mb-2 text-[11px]"><span class="text-slate-400 truncate">📘 ${escapeHtml(lessonName)}</span><button type="button" onclick="openCommunityQA()" class="text-neon-cyan hover:underline shrink-0">Összes kérdés</button></div>` : ''}
+                <p class="text-[11px] text-slate-400 mb-3">Kérdezz a többi tanulótól, vagy segíts nekik! Légy kedves és tárgyszerű; befektetési tanácsot ne adj és ne kérj. A nem odaillő tartalmat a 🚩 gombbal jelezheted.</p>
+                ${isLoggedInRealUser() ? `<div class="space-y-1.5 mb-3"><input id="qa-new-title" maxlength="140" placeholder="Kérdésed röviden (min. 5 karakter)" aria-label="Kérdés címe" class="w-full bg-dark-950 border border-dark-750 rounded-lg px-2.5 py-2 text-[12px] text-white">
+                    <textarea id="qa-new-body" maxlength="2000" rows="3" placeholder="Részletek…" aria-label="Kérdés részletei" class="w-full bg-dark-950 border border-dark-750 rounded-lg px-2.5 py-2 text-[12px] text-white"></textarea>
+                    <button type="button" onclick="qaPostQuestion()" class="w-full py-2 rounded-lg bg-neon-cyan text-dark-950 text-[12px] font-bold">Kérdés feltétele</button></div>`
+                : `<div class="mb-3 text-[11px] text-slate-400">Kérdezni és válaszolni bejelentkezve tudsz. <button type="button" onclick="miniQuizClose(); openAuthModal()" class="text-neon-cyan hover:underline">Bejelentkezés</button></div>`}
+                <div class="space-y-2">${rows || '<div class="text-[11px] text-slate-500 text-center py-4">Még nincs kérdés' + (lessonName ? ' ehhez a leckéhez' : '') + ' — tedd fel az elsőt!</div>'}</div>`;
+        }
+        async function qaPostQuestion() {
+            const t = (document.getElementById('qa-new-title').value || '').trim(), b = (document.getElementById('qa-new-body').value || '').trim();
+            if (t.length < 5) { showNotification('A kérdés címe legalább 5 karakter legyen.'); return; }
+            try { const r = await sb.rpc('post_qa_question', { p_title: t, p_body: b || t, p_lesson: qaFilterLesson }); if (r.error) throw r.error; showNotification('Kérdés feltéve.'); openQaThread(r.data); }
+            catch (e) { showNotification(qaErr(e)); }
+        }
+        async function openQaThread(id) {
+            const body = classModalShell('💬 Kérdés');
+            body.innerHTML = '<p class="text-[11px] text-slate-500"><i class="fa-solid fa-spinner fa-spin mr-1"></i>Betöltés…</p>';
+            let q = null; try { const r = await sb.rpc('get_qa_thread', { p_question: id }); if (r.error) throw r.error; q = r.data; } catch (e) { body.innerHTML = `<p class="text-[11px] text-slate-500">${escapeHtml(qaErr(e))}</p>`; return; }
+            if (!q) { body.innerHTML = '<p class="text-[11px] text-slate-500">Ez a kérdés már nem elérhető.</p><button type="button" onclick="openCommunityQA()" class="mt-2 text-[11px] text-neon-cyan hover:underline">← Vissza</button>'; return; }
+            const me = isLoggedInRealUser();
+            const tools = (kind, x) => me ? `<span class="flex gap-3 text-[10px]">${x.mine ? `<button type="button" onclick="qaDelete('${kind}', ${Number(x.id)}, ${Number(q.id)})" class="text-slate-500 hover:text-neon-red">Törlés</button>` : `<button type="button" onclick="qaReport('${kind}', ${Number(x.id)})" class="text-slate-500 hover:text-amber-300" aria-label="Jelentés">🚩 Jelentés</button>`}</span>` : '';
+            const ans = (q.answers || []).map(a => `<div class="px-3 py-2 rounded-xl bg-dark-850/60 border border-dark-750"><div class="text-[11.5px] text-slate-200 whitespace-pre-wrap break-words">${escapeHtml(a.body)}</div>
+                <div class="flex items-center justify-between mt-1"><span class="text-[10px] text-slate-500">${escapeHtml(a.author)} · ${qaWhen(a.created_at)}</span>${tools('a', a)}</div></div>`).join('');
+            body.innerHTML = `<button type="button" onclick="openCommunityQA(${q.lesson_idx !== null && qaFilterLesson !== null ? Number(q.lesson_idx) : ''})" class="text-[11px] text-neon-cyan hover:underline mb-2">← Vissza a kérdésekhez</button>
+                <div class="px-3 py-2.5 rounded-xl bg-dark-850 border border-neon-cyan/30 mb-3"><div class="text-xs font-bold text-white">${escapeHtml(q.title)}</div>
+                ${q.body && q.body !== q.title ? `<div class="text-[11.5px] text-slate-300 mt-1 whitespace-pre-wrap break-words">${escapeHtml(q.body)}</div>` : ''}
+                <div class="flex items-center justify-between mt-1.5"><span class="text-[10px] text-slate-500">${escapeHtml(q.author)} · ${qaWhen(q.created_at)}</span>${tools('q', q)}</div>
+                ${q.lesson_idx !== null && LESSONS_DATA[q.lesson_idx] ? `<button type="button" onclick="openLessonByIdx(${Number(q.lesson_idx)})" class="mt-1.5 text-[10.5px] text-neon-cyan hover:underline">📘 ${escapeHtml(LESSONS_DATA[q.lesson_idx].t)}</button>` : ''}</div>
+                <div class="text-[10px] font-bold text-slate-500 uppercase mb-1.5">${(q.answers || []).length} válasz</div>
+                <div class="space-y-2 mb-3">${ans || '<div class="text-[11px] text-slate-500">Még nincs válasz.</div>'}</div>
+                ${me ? `<textarea id="qa-answer-body" maxlength="2000" rows="3" placeholder="Válaszod…" aria-label="Válasz" class="w-full bg-dark-950 border border-dark-750 rounded-lg px-2.5 py-2 text-[12px] text-white"></textarea>
+                    <button type="button" onclick="qaPostAnswer(${Number(q.id)})" class="w-full mt-1.5 py-2 rounded-lg bg-neon-cyan text-dark-950 text-[12px] font-bold">Válasz küldése</button>`
+                : `<div class="text-[11px] text-slate-400">Válaszolni bejelentkezve tudsz. <button type="button" onclick="miniQuizClose(); openAuthModal()" class="text-neon-cyan hover:underline">Bejelentkezés</button></div>`}`;
+        }
+        async function qaPostAnswer(qid) {
+            const b = (document.getElementById('qa-answer-body').value || '').trim();
+            if (!b) { showNotification('Írj valamit a válaszba.'); return; }
+            try { const r = await sb.rpc('post_qa_answer', { p_question: qid, p_body: b }); if (r.error) throw r.error; openQaThread(qid); } catch (e) { showNotification(qaErr(e)); }
+        }
+        async function qaReport(kind, id) {
+            try { const r = await sb.rpc('report_qa_item', { p_kind: kind, p_id: id, p_reason: null }); if (r.error) throw r.error; showNotification('Köszönjük, a jelentést rögzítettük — a moderátor átnézi.'); } catch (e) { showNotification(qaErr(e)); }
+        }
+        async function qaDelete(kind, id, qid) {
+            try { const r = await sb.rpc('delete_qa_item', { p_kind: kind, p_id: id }); if (r.error) throw r.error; showNotification('Törölve.'); if (kind === 'q') openCommunityQA(); else openQaThread(qid); } catch (e) { showNotification(qaErr(e)); }
+        }
+        // Admin moderációs sor — a jogosultságot a szerver ellenőrzi (admin_qa_queue).
+        async function renderAdminQaSection() {
+            let list = null, err = null; try { const r = await sb.rpc('admin_qa_queue'); if (r.error) throw r.error; list = r.data || []; } catch (e) { err = qaErr(e); }
+            const rows = (list || []).map(x => `<div class="text-[10.5px] text-slate-300 py-1.5 border-t border-dark-750"><div class="break-words">${x.kind === 'q' ? '❓' : '💬'} ${escapeHtml(x.text)}</div>
+                <div class="flex items-center gap-3 mt-1"><span class="text-slate-500">${escapeHtml(x.author)} · ${Number(x.reports)} jelentés · ${x.status === 'hidden' ? 'rejtve' : x.status === 'removed' ? 'eltávolítva' : 'látható'}</span>
+                <button type="button" onclick="adminQaDecide('${x.kind === 'q' ? 'q' : 'a'}', ${Number(x.id)}, 'visible')" class="text-neon-green hover:underline">Rendben</button>
+                <button type="button" onclick="adminQaDecide('${x.kind === 'q' ? 'q' : 'a'}', ${Number(x.id)}, 'removed')" class="text-neon-red hover:underline">Eltávolít</button></div></div>`).join('');
+            return `<div class="glass-card rounded-lg p-2.5 mt-1"><div class="text-[10px] font-bold text-slate-400 uppercase mb-1"><i class="fa-solid fa-flag mr-1"></i>Közösség — moderáció</div>${err ? `<div class="text-[10px] text-slate-600">${escapeHtml(err)}</div>` : (rows || '<div class="text-[10px] text-slate-600">Nincs jelentett tartalom.</div>')}</div>`;
+        }
+        async function adminQaDecide(kind, id, status) {
+            try { const r = await sb.rpc('admin_qa_decide', { p_kind: kind, p_id: id, p_status: status }); if (r.error) throw r.error; const box = document.getElementById('admin-qa-box'); if (box) box.innerHTML = await renderAdminQaSection(); } catch (e) { showNotification(qaErr(e)); }
+        }
 
         // ---------- Admin: élő órák kezelése ----------
         async function renderAdminLiveSection() {
