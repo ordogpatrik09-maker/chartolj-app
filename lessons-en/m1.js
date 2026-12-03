@@ -9360,3 +9360,775 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 13: lessons 368–406 ----
+Object.assign(window.LESSONS_EN, {
+ "368": {
+  "t": "The Percentage Price Oscillator (PPO)",
+  "s": "A percentage-based, comparable version of the MACD",
+  "cards": [
+   {
+    "t": "What is the basic idea of the PPO?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Percentage Price Oscillator</strong> is similar to the MACD but expresses the difference between the two moving averages <strong style=\"color:#CC66FF\">as a percentage</strong>, not in raw price terms.</p>"
+   },
+   {
+    "t": "Why is expressing it as a percentage useful?",
+    "b": "<p>The PPO makes momentum strength <strong style=\"color:#CC66FF\">comparable</strong> across assets with different prices — the MACD's raw value isn't suited to this.</p>"
+   },
+   {
+    "t": "Why can't the MACD be compared directly between two different assets?",
+    "b": "<p>The MACD values of a $10 and a $1,000 asset are <strong style=\"color:#CC66FF\">not comparable</strong> in raw terms — the PPO solves this with its percentage expression.</p>"
+   },
+   {
+    "t": "What is the PPO used for in practice?",
+    "b": "<p>It's useful when you want to compare <strong style=\"color:#CC66FF\">the momentum of several assets</strong> to see which shows a relatively stronger trend.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the PPO?",
+    "o": [
+     "A MACD variant that considers only volume",
+     "A percentage version of the RSI",
+     "An absolute, point-based version of the MACD",
+     "Like the MACD, but expressing the gap between two moving averages as a percentage"
+    ],
+    "e": "The PPO is similar to the MACD but expresses the difference between the two moving averages as a percentage, not in raw price."
+   },
+   {
+    "q": "Why is the percentage expression useful in the PPO?",
+    "o": [
+     "Because it always makes signals faster than the MACD's",
+     "Because the raw value is always more accurate than a percentage",
+     "Because a percentage expression never relates to measuring momentum",
+     "It makes momentum strength comparable across assets with different prices"
+    ],
+    "e": "The percentage expression makes momentum strength comparable across differently priced assets, which the raw MACD can't."
+   },
+   {
+    "q": "Why can't the MACD be compared directly between two different assets?",
+    "o": [
+     "Because the MACD can never be calculated for differently priced assets",
+     "It can, the MACD always moves on the same scale for every asset",
+     "Because the MACD applies only to a single asset, never for comparison",
+     "The MACD values of a $10 and a $1,000 asset aren't comparable in raw terms"
+    ],
+    "e": "The MACD values of a $10 and a $1,000 asset aren't comparable in raw terms, because they depend on absolute price."
+   },
+   {
+    "q": "What can the PPO be used for in practice?",
+    "o": [
+     "Calculating the exact entry time",
+     "Choosing the order type",
+     "Comparing several assets' momentum to see which trend is relatively stronger",
+     "Calculating the optimal amount of leverage"
+    ],
+    "e": "The PPO is useful for comparing several assets' momentum to see which shows a relatively stronger trend."
+   }
+  ]
+ },
+ "371": {
+  "t": "The Relative Vigor Index (RVI)",
+  "s": "Measures the close's strength relative to the open, smoothed",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Relative Vigor Index?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">RVI</strong> measures how strongly price closes relative to the open within the daily range, in smoothed form.</p>"
+   },
+   {
+    "t": "Why is it similar to the Stochastic learned earlier?",
+    "b": "<p>Both measure the close's <strong style=\"color:#CC66FF\">position</strong> within a range — the RVI looks at the open-to-close difference, the Stochastic at the high-low range.</p>"
+   },
+   {
+    "t": "What does an RVI signal-line crossover indicate?",
+    "b": "<p>The RVI's <strong style=\"color:#CC66FF\">signal-line crossover</strong> plays a similar role to the MACD's signal line — it can give entry/exit signals.</p>"
+   },
+   {
+    "t": "Why is it called 'vigor'?",
+    "b": "<p>The name tries to capture the market's <strong style=\"color:#CC66FF\">\"momentum\", its vitality</strong> — how decisively it's moving in a given direction.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Relative Vigor Index?",
+    "o": [
+     "It measures the width of the daily price range",
+     "It measures daily volume relative to average",
+     "It measures how strongly price closes relative to the open, in smoothed form",
+     "The ratio of today's volume to yesterday's"
+    ],
+    "e": "The RVI measures how strongly price closes relative to the open within the daily range, in smoothed form."
+   },
+   {
+    "q": "How is the RVI similar to the Stochastic learned earlier?",
+    "o": [
+     "There's no meaningful similarity; both rest on completely independent logic",
+     "Both measure the close's position within a range, with different reference points",
+     "The Stochastic looks solely at the open-close difference, like the RVI",
+     "The RVI never measures the close's position, unlike the Stochastic"
+    ],
+    "e": "Both measure the close's position within a range; the RVI uses the open-close difference, the Stochastic the high-low range."
+   },
+   {
+    "q": "What does an RVI signal-line crossover indicate?",
+    "o": [
+     "Peak volatility",
+     "Peak daily volume",
+     "It plays a role like the MACD's signal line, giving entry/exit signals",
+     "A sudden surge in volume"
+    ],
+    "e": "An RVI signal-line crossover plays a role like the MACD's signal line and can give entry/exit signals."
+   },
+   {
+    "q": "Why is the RVI called 'vigor'?",
+    "o": [
+     "Because the RVI applies only to healthcare-related markets",
+     "Because a brokerage trademarked the word 'vigor'",
+     "Because the inventor picked the word at random, with no meaning",
+     "The name tries to capture the market's momentum, its vitality"
+    ],
+    "e": "The name tries to capture the market's momentum, its vitality — how decisively it moves in a direction."
+   }
+  ]
+ },
+ "374": {
+  "t": "The Kicking Pattern — The Marubozu Gap Version",
+  "s": "Two Marubozus separated by a gap — an extremely strong signal",
+  "cards": [
+   {
+    "t": "What characterises the Kicking pattern?",
+    "b": "<p>Two <strong style=\"color:#CC66FF\">Marubozu candles</strong> (wickless bodies showing clear dominance), separated from each other by a <strong style=\"color:#CC66FF\">gap</strong>.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"73.9\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"27.5\" width=\"16\" height=\"38.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"66.1\" x2=\"166.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"120.3\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Kicking: two opposite-coloured Marubozus separated by a gap</p>"
+   },
+   {
+    "t": "Why is it an extremely strong signal?",
+    "b": "<p>The Kicking pattern is similar to the <strong style=\"color:#CC66FF\">Kicker pattern</strong> learned earlier, but its Marubozu-shaped candles show an even <strong style=\"color:#CC66FF\">cleaner, clearer</strong> dominance.</p>"
+   },
+   {
+    "t": "How does it differ from the plain Kicker?",
+    "b": "<p>A plain Kicker's candles can have small wicks — in the Kicking pattern the <strong style=\"color:#CC66FF\">Marubozu shape</strong> (zero wicks) is a stricter condition.</p>"
+   },
+   {
+    "t": "Why is it rarer than the plain Kicker?",
+    "b": "<p>Because of the <strong style=\"color:#CC66FF\">stricter conditions</strong> (both candles Marubozu), the Kicking pattern appears in perfect form less often in real market data.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Kicking pattern?",
+    "o": [
+     "Two Doji candles at the same close",
+     "Two candles with completely different body sizes and no wicks at all",
+     "Two small-bodied candles with no gap",
+     "Two Marubozu candles separated by a gap"
+    ],
+    "e": "The Kicking pattern is two Marubozu candles (wickless, clearly dominant bodies) separated by a gap."
+   },
+   {
+    "q": "Why is the Kicking pattern an extremely strong signal?",
+    "o": [
+     "Because it always gives a weaker signal than the plain Kicker",
+     "Because the pattern rarely appears, but always gives a false signal",
+     "Its Marubozu candles show even cleaner, clearer dominance than the Kicker",
+     "Because the Kicking pattern is made of wicked candles"
+    ],
+    "e": "The Kicking pattern is like the Kicker learned earlier, but its Marubozu candles show even cleaner, clearer dominance."
+   },
+   {
+    "q": "How does Kicking differ from the plain Kicker pattern?",
+    "o": [
+     "The plain Kicker never actually occurs in real market practice",
+     "The Kicking pattern is always smaller than any Kicker pattern",
+     "A Kicker's candles can have small wicks; Kicking strictly requires the Marubozu shape",
+     "The Kicking pattern requires candles with wicks"
+    ],
+    "e": "A plain Kicker's candles can have small wicks, while Kicking strictly requires the Marubozu shape (zero wicks)."
+   },
+   {
+    "q": "Why is Kicking rarer than the plain Kicker?",
+    "o": [
+     "Because the Kicking pattern is only theoretical and never occurs in practice",
+     "Its stricter conditions (both candles Marubozu) mean it appears perfectly less often",
+     "It isn't rarer; it's as common as the plain Kicker in real markets",
+     "Because Kicking occurs only in forex, never in other asset classes"
+    ],
+    "e": "Because of its stricter conditions (both candles Marubozu), the Kicking pattern appears in perfect form less often in real data."
+   }
+  ]
+ },
+ "378": {
+  "t": "The Fisher Transform Indicator",
+  "s": "Brings price closer to a normal distribution, giving sharper signals",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Fisher Transform?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Fisher Transform</strong> mathematically transforms price to bring it closer to a <strong style=\"color:#CC66FF\">normal distribution</strong>, giving sharper, clearer highs and lows.</p>"
+   },
+   {
+    "t": "Why are sharper highs/lows useful?",
+    "b": "<p>Sharper signals give <strong style=\"color:#CC66FF\">more easily identifiable</strong> turning points than raw price or other smoothed indicators.</p>"
+   },
+   {
+    "t": "What signal does the Fisher Transform's signal line give?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">signal-line crossover</strong> plays a similar role to other momentum oscillators — it can give entry/exit signals.</p>"
+   },
+   {
+    "t": "Why do many warn about the Fisher Transform's extreme signals?",
+    "b": "<p>Because of its sharper signals, the Fisher Transform <strong style=\"color:#CC66FF\">reacts quickly</strong>, which can also produce more false signals in volatile markets.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Fisher Transform?",
+    "o": [
+     "It projects price onto a log scale without changing its distribution",
+     "It mathematically transforms price, bringing it closer to a normal distribution",
+     "A simple, unweighted smoothing of price",
+     "A simple moving average of price, rounded"
+    ],
+    "e": "The Fisher Transform mathematically transforms price to bring it closer to a normal distribution, giving sharper highs and lows."
+   },
+   {
+    "q": "Why are sharper highs/lows useful in the Fisher Transform?",
+    "o": [
+     "Because sharper signals never relate to identifying turning points",
+     "Because the Fisher Transform always reacts more slowly than any other indicator",
+     "They give more easily identifiable turning points than raw price",
+     "Because false signals then disappear completely"
+    ],
+    "e": "Sharper signals give more easily identifiable turning points than raw price or other smoothed indicators."
+   },
+   {
+    "q": "What does a Fisher Transform signal-line crossover indicate?",
+    "o": [
+     "Only trend strength, with no entry signal",
+     "Price's deviation from a normal distribution, with no entry signal",
+     "It plays a role like other momentum oscillators, giving entry/exit signals",
+     "The trend's definitive end"
+    ],
+    "e": "A signal-line crossover plays a role like other momentum oscillators and can give entry/exit signals."
+   },
+   {
+    "q": "Why do many warn about the Fisher Transform's extreme signals?",
+    "o": [
+     "Because extreme signals are always guaranteed accurate, without exception",
+     "Because extreme signals always show the best entry point, without exception",
+     "Because the Fisher Transform never gives extreme signals in any conditions",
+     "Its sharper signals react fast, so false signals can occur more in volatile markets"
+    ],
+    "e": "Because of its sharper signals the Fisher Transform reacts quickly, which can produce more false signals in volatile markets."
+   }
+  ]
+ },
+ "382": {
+  "t": "The Deliberation Pattern",
+  "s": "A rising run where the third candle signals momentum running out",
+  "cards": [
+   {
+    "t": "What characterises the Deliberation pattern?",
+    "b": "<p>Two <strong style=\"color:#CC66FF\">strong, rising green candles</strong>, then a third green candle with a much <strong style=\"color:#CC66FF\">smaller body</strong>, signalling fading momentum.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"64.2\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"70.0\" width=\"16\" height=\"52.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"17.8\" x2=\"150.0\" y2=\"75.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"23.6\" width=\"16\" height=\"46.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"41.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"23.6\" width=\"16\" height=\"11.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Deliberation: two strong candles, then a smaller, weakening third</p>"
+   },
+   {
+    "t": "Why is this pattern called 'deliberation'?",
+    "b": "<p>The third, smaller candle suggests the market is <strong style=\"color:#CC66FF\">\"deliberating\"</strong>, becoming unsure about further gains, even before any actual reversal happens.</p>"
+   },
+   {
+    "t": "How does it differ from the Evening Star?",
+    "b": "<p>The Evening Star ends with a <strong style=\"color:#CC66FF\">clear bearish candle</strong>; Deliberation only signals weakening, not necessarily a reversal — a subtler, earlier warning.</p>"
+   },
+   {
+    "t": "What should you do after a Deliberation pattern?",
+    "b": "<p>Since it's only a <strong style=\"color:#CC66FF\">warning sign</strong>, not a strong reversal signal, treat it with extra caution, but don't necessarily go short right away.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Deliberation pattern?",
+    "o": [
+     "A trio of green bars that keep growing",
+     "Three red candles, each with a larger body",
+     "Two strong rising green candles, then a third green candle with a much smaller body",
+     "Two strong falling red candles, then a third candle with a much larger body"
+    ],
+    "e": "Deliberation is two strong rising green candles, then a third green candle with a much smaller body, signalling fading momentum."
+   },
+   {
+    "q": "Why is this pattern called 'deliberation'?",
+    "o": [
+     "Because such a run never shows up on real charts",
+     "Because the pattern always means an immediate, unthinking reversal",
+     "The third, smaller candle suggests the market is becoming unsure about further gains",
+     "Because the broker chose the name at random, with no meaning"
+    ],
+    "e": "The third, smaller candle suggests the market is 'deliberating', becoming unsure about further gains."
+   },
+   {
+    "q": "How does Deliberation differ from the Evening Star?",
+    "o": [
+     "Deliberation always ends with a strong bearish candle",
+     "Deliberation is always a stronger signal than the Evening Star",
+     "The Evening Star never signals a reversal, unlike Deliberation",
+     "The Evening Star ends with a clear bearish candle; Deliberation only signals weakening"
+    ],
+    "e": "The Evening Star ends with a clear bearish candle, while Deliberation only signals weakening — a subtler, earlier warning."
+   },
+   {
+    "q": "What should you do after a Deliberation pattern?",
+    "o": [
+     "Go short immediately with a full stake, because a reversal is guaranteed",
+     "Treat it with extra caution, but don't necessarily short right away",
+     "Immediately double the long position, as the pattern signals bullish continuation",
+     "Ignore it completely, because the pattern never carries real meaning"
+    ],
+    "e": "Since it's only a warning sign, not a strong reversal signal, treat it with extra caution but don't necessarily short at once."
+   }
+  ]
+ },
+ "384": {
+  "t": "The Chandelier Exit",
+  "s": "An ATR-based trailing stop measured from the highest/lowest point",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Chandelier Exit?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Chandelier Exit</strong> is a trailing-stop technique that measures the ATR-based stop distance from the <strong style=\"color:#CC66FF\">highest (or lowest) point</strong> reached since the position was opened.</p>"
+   },
+   {
+    "t": "How does it differ from a simple ATR trailing stop?",
+    "b": "<p>A plain ATR trailing stop may measure from the <strong style=\"color:#CC66FF\">current price</strong>; the Chandelier Exit specifically from the <strong style=\"color:#CC66FF\">peak</strong> — protecting accumulated profit.</p>"
+   },
+   {
+    "t": "Why is it called 'Chandelier'?",
+    "b": "<p>The concept resembles a <strong style=\"color:#CC66FF\">chandelier hanging</strong> from the ceiling (the highest point) — the stop always \"hangs down\" a fixed distance from the peak.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>It's often applied in <strong style=\"color:#CC66FF\">trend-following strategies</strong> to protect profits while still giving the trend room to continue.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Chandelier Exit?",
+    "o": [
+     "An ATR-based trailing stop measured from the high/low reached since entry",
+     "A fixed-distance stop measured from the current price, with no other reference",
+     "A fixed percentage stop measured from the entry price",
+     "A fixed, point-based stop measured from the entry price"
+    ],
+    "e": "The Chandelier Exit is a trailing stop measuring the ATR-based distance from the highest (or lowest) point since entry."
+   },
+   {
+    "q": "How does the Chandelier Exit differ from a simple ATR trailing stop?",
+    "o": [
+     "No meaningful difference; they're practically the same technique",
+     "A plain ATR stop measures from current price, the Chandelier Exit from the peak",
+     "The Chandelier Exit never uses ATR, unlike a plain trailing stop",
+     "A plain ATR trailing stop always measures specifically from the peak"
+    ],
+    "e": "A plain ATR trailing stop may measure from current price; the Chandelier Exit specifically from the peak, protecting profit."
+   },
+   {
+    "q": "Why is this technique called 'Chandelier'?",
+    "o": [
+     "Because a lighting company sponsored the indicator",
+     "It resembles a chandelier hanging from the ceiling; the stop hangs down from the peak",
+     "Because the Chandelier Exit applies only to home-furnishing markets",
+     "Because its inventor happened to be called Chandelier"
+    ],
+    "e": "The concept resembles a chandelier hanging from the ceiling (the high) — the stop always hangs a fixed distance below the peak."
+   },
+   {
+    "q": "What is the Chandelier Exit used for in practice?",
+    "o": [
+     "Solely for entering in sideways markets",
+     "Pinpointing entries in sideways markets",
+     "In trend-following strategies, protecting profit while giving the trend room",
+     "Calculating position size"
+    ],
+    "e": "It's often used in trend-following strategies to protect profits while giving the trend room to continue."
+   }
+  ]
+ },
+ "388": {
+  "t": "The Balance of Power (BOP) Indicator",
+  "s": "A simple measure of buyers' and sellers' strength directly",
+  "cards": [
+   {
+    "t": "What is the basic idea of Balance of Power?",
+    "b": "<p><strong style=\"color:#CC66FF\">BOP</strong> divides the difference between close and open by the full daily range — a simple, direct measure of buyers'/sellers' strength.</p>"
+   },
+   {
+    "t": "What range does BOP move in?",
+    "b": "<p>Typically <strong style=\"color:#CC66FF\">between -1 and +1</strong> — a positive value signals buyer dominance, a negative one seller dominance.</p>"
+   },
+   {
+    "t": "How does it differ from the CMF learned earlier?",
+    "b": "<p>BOP <strong style=\"color:#CC66FF\">doesn't use volume</strong>, only price levels — simpler, but giving a less complete picture than volume-based measures.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>Many use it <strong style=\"color:#CC66FF\">in smoothed form</strong> (with a moving average), watching zero-line crossovers, like other momentum tools.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of Balance of Power?",
+    "o": [
+     "It divides the close-minus-open difference by the full daily range",
+     "The simple difference between buying and selling volume",
+     "The ratio of the number of buy and sell orders",
+     "It divides daily volume by the number of candles"
+    ],
+    "e": "BOP divides the close-minus-open difference by the full daily range, a simple, direct measure of buyers'/sellers' strength."
+   },
+   {
+    "q": "What range does BOP typically move in?",
+    "o": [
+     "Typically between -1 and +1",
+     "Between -100 and +100, like the CMO",
+     "Between 0 and 10",
+     "Between 0 and 1, with positive values only"
+    ],
+    "e": "BOP typically moves between -1 and +1; positive means buyer dominance, negative seller dominance."
+   },
+   {
+    "q": "How does BOP differ from the CMF learned earlier?",
+    "o": [
+     "BOP uses no volume, only price levels — simpler but less complete",
+     "BOP uses volume; the CMF doesn't",
+     "The CMF never uses volume, contrary to its name",
+     "BOP always gives the same result as the CMF in every case"
+    ],
+    "e": "BOP uses no volume, only price levels, which makes it simpler but less complete than the volume-based CMF."
+   },
+   {
+    "q": "What is BOP used for in practice?",
+    "o": [
+     "Measuring candle wicks",
+     "In smoothed form, watching zero-line crossovers",
+     "Forecasting the daily price range",
+     "Optimising leverage"
+    ],
+    "e": "Many use BOP in smoothed form (with a moving average), watching zero-line crossovers like other momentum tools."
+   }
+  ]
+ },
+ "391": {
+  "t": "The Ultimate Oscillator",
+  "s": "Combines the momentum of three different horizons into one measure",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Ultimate Oscillator?",
+    "b": "<p>Larry Williams combines <strong style=\"color:#CC66FF\">three momentum measures of different periods</strong>, weighted, reducing the false signals of indicators built on a single horizon.</p>"
+   },
+   {
+    "t": "Why does this reduce the chance of false signals?",
+    "b": "<p>If all three horizons <strong style=\"color:#CC66FF\">agree</strong>, the signal is more reliable than relying on a single, short period.</p>"
+   },
+   {
+    "t": "What range does it move in?",
+    "b": "<p>Between 0 and 100, like the <strong style=\"color:#CC66FF\">RSI</strong> — with overbought/oversold zones, though the thresholds may differ.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>Many use it for <strong style=\"color:#CC66FF\">spotting divergences</strong>, since combining three horizons can give a more stable signal than a plain RSI.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Ultimate Oscillator?",
+    "o": [
+     "It combines three momentum measures of different periods, weighted",
+     "A single, short-period momentum measure",
+     "One short-period momentum reading with no other horizon",
+     "It measures a single period's momentum, without smoothing"
+    ],
+    "e": "The Ultimate Oscillator combines three momentum measures of different periods, weighted, reducing false signals."
+   },
+   {
+    "q": "Why does combining several horizons reduce the chance of false signals?",
+    "o": [
+     "If all three horizons agree, the signal is more reliable than one short period",
+     "Because the Ultimate Oscillator never really uses several horizons",
+     "It doesn't; it stays just as noisy as a single horizon",
+     "Because combining several horizons always amplifies false signals"
+    ],
+    "e": "If all three horizons agree, the signal is more reliable than relying on a single, short period."
+   },
+   {
+    "q": "What scale does the Ultimate Oscillator move on?",
+    "o": [
+     "Between -1 and +1, like the Balance of Power indicator",
+     "Between 0 and 100, like the RSI",
+     "Unbounded in both negative and positive directions, with no upper limit",
+     "Always exactly 50, a fixed value that never changes"
+    ],
+    "e": "The Ultimate Oscillator moves on a 0–100 scale, like the RSI, with overbought/oversold zones."
+   },
+   {
+    "q": "What is the Ultimate Oscillator often used for?",
+    "o": [
+     "Long-term forecasting of trend direction",
+     "Forecasting daily volatility peaks",
+     "Forecasting the exact time of a peak",
+     "Spotting divergences, as combining three horizons gives a steadier signal"
+    ],
+    "e": "Many use the Ultimate Oscillator to spot divergences, since combining three horizons can give a more stable signal."
+   }
+  ]
+ },
+ "393": {
+  "t": "The Advance Block Pattern",
+  "s": "A rising run where each candle is weaker than the last",
+  "cards": [
+   {
+    "t": "What characterises the Advance Block pattern?",
+    "b": "<p>Three <strong style=\"color:#CC66FF\">rising green candles</strong>, each body <strong style=\"color:#CC66FF\">progressively smaller</strong> and/or with a longer upper wick than the previous one.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"84.0\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"88.0\" width=\"16\" height=\"36.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"44.0\" x2=\"150.0\" y2=\"96.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"48.0\" width=\"16\" height=\"44.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"56.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"16.0\" width=\"16\" height=\"36.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Advance Block: three rising candles with progressively weakening bodies</p>"
+   },
+   {
+    "t": "How does it differ from Three White Soldiers?",
+    "b": "<p>Three White Soldiers has <strong style=\"color:#CC66FF\">strong, similar-sized</strong> bodies — the Advance Block signals tiring momentum with weakening, deteriorating candles.</p>"
+   },
+   {
+    "t": "What does the Advance Block signal?",
+    "b": "<p>Although all three candles are green, the <strong style=\"color:#CC66FF\">progressive weakening</strong> can signal buying strength running out, much like the Deliberation pattern learned earlier.</p>"
+   },
+   {
+    "t": "Why is it important to tell it apart from Three White Soldiers?",
+    "b": "<p>If someone mistakes the Advance Block for <strong style=\"color:#CC66FF\">Three White Soldiers</strong>, they may read a falsely strong continuation signal, when reality is the opposite.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Advance Block pattern?",
+    "o": [
+     "Three falling red candles, contradicting the bullish context",
+     "Three red candles with ever-stronger bodies",
+     "Three falling red candles with ever-weaker bodies",
+     "Three rising green candles, each with a progressively weaker body"
+    ],
+    "e": "The Advance Block is three rising green candles, each body progressively smaller and/or with a longer upper wick."
+   },
+   {
+    "q": "How does the Advance Block differ from Three White Soldiers?",
+    "o": [
+     "The Advance Block is always a stronger signal than Three White Soldiers",
+     "Three White Soldiers never actually occurs in real market practice",
+     "Three White Soldiers has strong, similar bodies; the Advance Block weakening candles",
+     "The Advance Block has strengthening, ever-larger bodies"
+    ],
+    "e": "Three White Soldiers has strong, similar-sized bodies, while the Advance Block signals tiring momentum with weakening candles."
+   },
+   {
+    "q": "What can the Advance Block pattern signal?",
+    "o": [
+     "Strengthening buying power",
+     "Growing buying pressure and an accelerating trend",
+     "Buying strength running out, like the Deliberation pattern learned earlier",
+     "Ever-stronger buying right to the trend's end"
+    ],
+    "e": "Although all three candles are green, progressive weakening can signal buying strength running out, like Deliberation."
+   },
+   {
+    "q": "Why is it important to tell the Advance Block apart from Three White Soldiers?",
+    "o": [
+     "Mistaking it for Three White Soldiers can give a falsely strong continuation reading",
+     "It isn't, whichever we see the signal is always the same",
+     "Because the two patterns can never appear on the same chart, excluding each other",
+     "Because Three White Soldiers is always a weaker signal than the Advance Block"
+    ],
+    "e": "Mistaking the Advance Block for Three White Soldiers can give a falsely strong continuation reading, when reality is the opposite."
+   }
+  ]
+ },
+ "397": {
+  "t": "The Know Sure Thing (KST) Indicator",
+  "s": "A weighted combination of momentum measures over four horizons",
+  "cards": [
+   {
+    "t": "What is the basic idea of Know Sure Thing?",
+    "b": "<p>Martin Pring combines <strong style=\"color:#CC66FF\">four momentum measures over different horizons</strong>, weighted, giving a single, cleaner trend signal.</p>"
+   },
+   {
+    "t": "Why is it called 'Know Sure Thing'?",
+    "b": "<p>The name is somewhat <strong style=\"color:#CC66FF\">ironic/humorous</strong> — in reality no indicator is a 'sure thing'; it rather mocks optimistic marketing language.</p>"
+   },
+   {
+    "t": "How is it similar to the Ultimate Oscillator learned earlier?",
+    "b": "<p>Both <strong style=\"color:#CC66FF\">combine several horizons</strong>, reducing the weaknesses of indicators built on a single period.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>Traders watch signal-line <strong style=\"color:#CC66FF\">crossovers</strong> and zero-line crossings, like other momentum-based tools.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of Know Sure Thing?",
+    "o": [
+     "The slope of a single short-term moving average",
+     "A weighted combination of momentum measures over four different horizons",
+     "A single short-period momentum measure",
+     "The slope of a single long-term moving average"
+    ],
+    "e": "Know Sure Thing combines four momentum measures over different horizons, weighted, giving a cleaner trend signal."
+   },
+   {
+    "q": "Why is this indicator called 'Know Sure Thing'?",
+    "o": [
+     "The name is somewhat ironic — no indicator is really a 'sure thing'",
+     "Because its inventor was originally called Sure Thing",
+     "Because the indicator always gives 100% accurate signals, without exception",
+     "Because the broker guarantees the signal's accuracy to every client"
+    ],
+    "e": "The name is somewhat ironic — no indicator is a 'sure thing'; it mocks optimistic marketing language."
+   },
+   {
+    "q": "How is the KST similar to the Ultimate Oscillator learned earlier?",
+    "o": [
+     "The KST never combines several horizons, unlike the Ultimate Oscillator",
+     "Both combine several horizons, reducing the weaknesses of single-period indicators",
+     "The Ultimate Oscillator relies solely on one horizon, like the KST",
+     "Both use a single horizon"
+    ],
+    "e": "Both combine several horizons, reducing the weaknesses of indicators built on a single period."
+   },
+   {
+    "q": "What is the KST used for in practice?",
+    "o": [
+     "Measuring daily volume",
+     "Measuring volatility instead of trend",
+     "Forecasting gaps",
+     "Watching signal-line crossovers and zero-line crossings"
+    ],
+    "e": "Traders watch signal-line crossovers and zero-line crossings, like other momentum-based tools."
+   }
+  ]
+ },
+ "402": {
+  "t": "The Unique Three River Bottom Pattern",
+  "s": "A rare three-candle bullish pattern, a blend of Hammer and Harami",
+  "cards": [
+   {
+    "t": "What characterises the Unique Three River Bottom?",
+    "b": "<p>A long <strong style=\"color:#CC66FF\">red candle</strong>, then a <strong style=\"color:#CC66FF\">Hammer-like</strong> candle, then a small green candle that doesn't reach the previous high.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"72.5\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"22.1\" width=\"16\" height=\"40.3\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"62.4\" x2=\"150.0\" y2=\"123.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"72.5\" width=\"16\" height=\"40.3\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"67.5\" x2=\"182.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"77.6\" width=\"16\" height=\"40.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Unique Three River: a long fall, then Hammer-like stabilisation, then a small rise</p>"
+   },
+   {
+    "t": "Why is it called 'unique'?",
+    "b": "<p>The pattern <strong style=\"color:#CC66FF\">occurs relatively rarely</strong> in perfect form, which is how it got this name in classic Japanese candlestick terminology.</p>"
+   },
+   {
+    "t": "What does this pattern signal?",
+    "b": "<p>The long-wicked second candle shows <strong style=\"color:#CC66FF\">stabilisation</strong> at a low, and the third candle can signal the start of bullish sentiment.</p>"
+   },
+   {
+    "t": "Why is it a weaker signal than a clean Hammer?",
+    "b": "<p>The pattern is <strong style=\"color:#CC66FF\">more complex</strong>; its three-candle conditions make it less clear-cut and harder to identify than a standalone Hammer.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Unique Three River Bottom pattern?",
+    "o": [
+     "Three identical green candles in an uptrend",
+     "A long red candle, then a Hammer-like candle, then a small green candle",
+     "A long green candle, then two red candles, contradicting the bullish name",
+     "Three green candles, each closing lower"
+    ],
+    "e": "The Unique Three River Bottom is a long red candle, a Hammer-like candle, then a small green candle."
+   },
+   {
+    "q": "Why is this pattern called 'unique'?",
+    "o": [
+     "Because it's the only pattern in the whole of candlestick terminology",
+     "It occurs relatively rarely in perfect form in real market data",
+     "Because it occurs every day, the most common pattern of all",
+     "Because it occurs on every market day"
+    ],
+    "e": "The pattern occurs relatively rarely in perfect form, hence its name in classic Japanese candlestick terminology."
+   },
+   {
+    "q": "What does the Unique Three River Bottom pattern signal?",
+    "o": [
+     "The fall continuing with new lows",
+     "An accelerating downtrend",
+     "The decline speeding up with the third candle",
+     "Stabilisation at a low; the third candle may mark the start of bullish sentiment"
+    ],
+    "e": "The long-wicked second candle shows stabilisation at a low, and the third candle can signal the start of bullish sentiment."
+   },
+   {
+    "q": "Why is the Unique Three River Bottom a weaker signal than a clean Hammer?",
+    "o": [
+     "It isn't; it's always a stronger signal than any standalone Hammer",
+     "Because the pattern never relates to the Hammer in any way",
+     "Its more complex three-candle conditions make it less clear-cut and harder to spot",
+     "Because the Hammer alone never gives a real, practical signal"
+    ],
+    "e": "The pattern's more complex three-candle conditions make it less clear-cut and harder to identify than a standalone Hammer."
+   }
+  ]
+ },
+ "406": {
+  "t": "The Aroon Oscillator",
+  "s": "Aroon Up and Down compressed into a single line",
+  "cards": [
+   {
+    "t": "How does the Aroon Oscillator relate to the Aroon indicator learned earlier?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Aroon Oscillator</strong> combines the difference between Aroon Up and Aroon Down into a single line, making it easier to read.</p>"
+   },
+   {
+    "t": "What range does the Aroon Oscillator move in?",
+    "b": "<p>On a scale from -100 to +100 — a <strong style=\"color:#CC66FF\">positive value</strong> signals an uptrend tendency, a <strong style=\"color:#CC66FF\">negative value</strong> a downtrend tendency.</p>"
+   },
+   {
+    "t": "Why is it sometimes easier than the two separate lines?",
+    "b": "<p>A single line is <strong style=\"color:#CC66FF\">quicker to scan</strong> than watching two crossing lines — though it can also mean some loss of information.</p>"
+   },
+   {
+    "t": "What does a zero-line crossover signal?",
+    "b": "<p>Like a <strong style=\"color:#CC66FF\">crossover</strong> of the original Aroon lines, crossing the zero line can be seen as a sign of a possible trend change.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "How does the Aroon Oscillator relate to the Aroon indicator learned earlier?",
+    "o": [
+     "The Aroon Oscillator never uses the Aroon Up and Down values",
+     "It combines the difference between Aroon Up and Aroon Down into one line",
+     "The Aroon indicator always consists of two completely independent, unrelated lines",
+     "There's no connection; they remain completely independent indicators"
+    ],
+    "e": "The Aroon Oscillator combines the difference between Aroon Up and Aroon Down into one line, making it easier to read."
+   },
+   {
+    "q": "What scale does the Aroon Oscillator move on?",
+    "o": [
+     "From -100 to +100, with positive values meaning an uptrend",
+     "From 0 to 1",
+     "From -1 to +1, like a correlation coefficient",
+     "From 0 to 50"
+    ],
+    "e": "The Aroon Oscillator moves from -100 to +100; positive values signal an uptrend tendency, negative values a downtrend."
+   },
+   {
+    "q": "Why is the Aroon Oscillator sometimes easier than the two separate Aroon lines?",
+    "o": [
+     "It isn't, it's always harder to scan than the two separate lines",
+     "Because the Aroon Oscillator never gives a useful signal, unlike the original Aroon",
+     "A single line is quicker to scan than watching two crossing lines",
+     "Because the Aroon Oscillator always reacts more slowly than the original Aroon"
+    ],
+    "e": "A single line is quicker to scan than two crossing lines, though it can mean some loss of information."
+   },
+   {
+    "q": "What does an Aroon Oscillator zero-line crossover signal?",
+    "o": [
+     "A surge in volume",
+     "Only rising volatility, with no trend change",
+     "That the trend will certainly continue",
+     "A possible trend change, like a crossover of the original Aroon lines"
+    ],
+    "e": "Crossing the zero line can signal a possible trend change, like a crossover of the original Aroon lines."
+   }
+  ]
+ }
+});
