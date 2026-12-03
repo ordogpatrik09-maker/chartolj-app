@@ -6954,3 +6954,865 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 10: lessons 253–288 ----
+Object.assign(window.LESSONS_EN, {
+ "253": {
+  "t": "CCI — Commodity Channel Index",
+  "s": "Measures how far price deviates from its statistical average",
+  "cards": [
+   {
+    "t": "What is the basic idea of the CCI?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Commodity Channel Index (CCI)</strong> measures how far the current price deviates from the <strong style=\"color:#CC66FF\">statistical average price</strong> — it was originally developed to identify commodity market cycles.</p>"
+   },
+   {
+    "t": "Which level signals an extreme state?",
+    "b": "<p>A value <strong style=\"color:#CC66FF\">above +100</strong> can signal overbought, <strong style=\"color:#CC66FF\">below -100</strong> oversold, although the CCI can in theory move in an <strong style=\"color:#CC66FF\">unlimited range</strong>.</p>"
+   },
+   {
+    "t": "How is this different from the RSI's 0–100 scale?",
+    "b": "<p>The RSI is always <strong style=\"color:#CC66FF\">bounded</strong> between 0 and 100, while the CCI can <strong style=\"color:#CC66FF\">in theory swing without limit</strong> — which can help measure the strength of extreme trends.</p>"
+   },
+   {
+    "t": "What is it used for in practice today?",
+    "b": "<p>Although originally designed for commodities, today it's applied to <strong style=\"color:#CC66FF\">any asset</strong> — useful both for trend-following and for spotting divergences.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does the CCI measure?",
+    "o": [
+     "How far the current price deviates from the statistical average",
+     "The ratio of daily volume to average volume",
+     "The average length of candle wicks",
+     "Trend direction based on two moving averages"
+    ],
+    "e": "The CCI measures how far the current price deviates from the statistical average over a period."
+   },
+   {
+    "q": "Which market was the CCI originally developed for?",
+    "o": [
+     "Only the bond market, excluding other asset classes",
+     "Commodity markets",
+     "Only forex, never applied to any other asset class",
+     "Only cryptocurrencies, which didn't even exist then"
+    ],
+    "e": "The CCI was originally developed to identify commodity market cycles, hence its name."
+   },
+   {
+    "q": "How does the CCI's scale differ from the RSI's?",
+    "o": [
+     "The RSI is unbounded in theory, the CCI always stays within 0–100",
+     "No meaningful difference, both are bounded to exactly 0–100",
+     "The CCI can move in an unlimited range in theory; the RSI is bounded to 0–100",
+     "The CCI can never go above 100, unlike the unbounded RSI"
+    ],
+    "e": "The RSI is always bounded to 0–100, while the CCI can in theory move in an unlimited range."
+   },
+   {
+    "q": "Which value can signal an extreme overbought state on the CCI?",
+    "o": [
+     "50, which in theory can never occur in a real calculation",
+     "A value below -100, which would rather mean the oversold zone",
+     "A value above +100",
+     "Exactly 0, which would be the scale's neutral midpoint"
+    ],
+    "e": "A CCI value above +100 traditionally can signal an overbought state."
+   },
+   {
+    "q": "What can the CCI be used for today, beyond its original commodity purpose?",
+    "o": [
+     "Only determining daily opening hours, no other purpose",
+     "Still strictly commodities, nothing else",
+     "Merely totting up trading fees",
+     "Trend-following and divergence-spotting on any asset"
+    ],
+    "e": "Today the CCI can be applied to any asset for trend-following and spotting divergences."
+   }
+  ]
+ },
+ "254": {
+  "t": "The Aroon Indicator",
+  "s": "Measures a trend's strength and start as a function of time",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Aroon indicator?",
+    "b": "<p><strong style=\"color:#CC66FF\">Aroon</strong> measures how much time has passed since the last high or low — its name comes from Sanskrit, meaning <strong style=\"color:#CC66FF\">'dawn's early light'</strong>, referring to the start of a new trend.</p>"
+   },
+   {
+    "t": "What does the Aroon system consist of?",
+    "b": "<p>Two lines: <strong style=\"color:#CC66FF\">Aroon Up</strong> (based on time since the latest high) and <strong style=\"color:#CC66FF\">Aroon Down</strong> (based on time since the latest low), both on a 0–100 scale.</p>"
+   },
+   {
+    "t": "What does a high Aroon Up with a low Aroon Down signal?",
+    "b": "<p>It signals a <strong style=\"color:#CC66FF\">strong uptrend</strong> — a fresh high, an old low, a typical bullish configuration.</p>"
+   },
+   {
+    "t": "When do the Aroon lines cross?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">crossover</strong> of Aroon Up and Down is often seen as a sign of a trend change, much like a moving-average crossover.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does the Aroon indicator measure?",
+    "o": [
+     "The average width of the daily price range",
+     "The distance between volume peaks",
+     "How much time has passed since the last high or low",
+     "The divergence between volume and price"
+    ],
+    "e": "Aroon measures how much time has passed since the last high or low within a period."
+   },
+   {
+    "q": "What does the Aroon system consist of?",
+    "o": [
+     "Only numbers, with no visual line on the chart",
+     "A single line; the indicator has no other component",
+     "Aroon Up and Aroon Down lines",
+     "Three lines, which would make the indicator needlessly complex"
+    ],
+    "e": "The Aroon system consists of two lines, Aroon Up and Aroon Down, both on a 0–100 scale."
+   },
+   {
+    "q": "What does a high Aroon Up combined with a low Aroon Down signal?",
+    "o": [
+     "A strong downtrend, contradicting what a high Aroon Up means",
+     "A strong uptrend",
+     "Nothing, this combination never carries real meaning in the market",
+     "Complete uncertainty about market direction, with no pattern"
+    ],
+    "e": "A high Aroon Up with a low Aroon Down signals a strong uptrend."
+   },
+   {
+    "q": "What can a crossover of the Aroon Up and Down lines signal?",
+    "o": [
+     "Nothing, crossovers never matter in market analysis",
+     "Always immediate, extreme, guaranteed volatility in the market",
+     "A possible trend change",
+     "That the exchange must shut for the rest of the session"
+    ],
+    "e": "An Aroon crossover is often regarded as a sign of a possible trend change."
+   },
+   {
+    "q": "Where does the name Aroon come from?",
+    "o": [
+     "A Sanskrit word meaning 'dawn's early light'",
+     "The name of a developer company that set the indicator's market standard",
+     "A random combination of letters with no meaning",
+     "The broker's official product name, serving marketing purposes"
+    ],
+    "e": "The name Aroon comes from a Sanskrit word meaning 'dawn's early light', referring to a new trend's start."
+   }
+  ]
+ },
+ "260": {
+  "t": "Equal Highs and Equal Lows",
+  "s": "When price hits the same level twice, collecting liquidity",
+  "cards": [
+   {
+    "t": "What is the Equal Highs (EQH) phenomenon?",
+    "b": "<p><strong style=\"color:#CC66FF\">Equal Highs</strong> form when price reaches the same high level <strong style=\"color:#CC66FF\">two or more times</strong> without breaking it significantly.</p>"
+   },
+   {
+    "t": "Why does this matter in light of the liquidity grab learned earlier?",
+    "b": "<p>At the Equal Highs level many traders place <strong style=\"color:#CC66FF\">stop-losses</strong> on shorts — this pooled liquidity can be an attractive target for a liquidity grab.</p>"
+   },
+   {
+    "t": "What is the Equal Lows counterpart?",
+    "b": "<p><strong style=\"color:#CC66FF\">Equal Lows</strong> are the same phenomenon to the downside — a low touched twice, where long holders' stops can cluster.</p>"
+   },
+   {
+    "t": "Why do traders watch these levels?",
+    "b": "<p>After an Equal High/Low level is swept, a <strong style=\"color:#CC66FF\">strong reversal</strong> can often follow, since the pooled liquidity has been \"used up\".</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Equal Highs phenomenon?",
+    "o": [
+     "When price reaches ever-higher highs",
+     "When price rises continuously without stopping",
+     "When two consecutive highs close at different heights",
+     "When price reaches the same high level two or more times"
+    ],
+    "e": "Equal Highs form when price reaches the same high level two or more times."
+   },
+   {
+    "q": "Why are Equal Highs related to the liquidity grab theory learned earlier?",
+    "o": [
+     "Because a liquidity grab never relates to any specific price level",
+     "Stops clustering at the EQH level can be an attractive liquidity-grab target",
+     "They aren't, they remain completely independent concepts",
+     "Because Equal Highs always rule out a liquidity grab entirely"
+    ],
+    "e": "The pooled liquidity (stops) at the Equal Highs level can be an attractive target for a liquidity grab."
+   },
+   {
+    "q": "What is the Equal Lows phenomenon?",
+    "o": [
+     "A low touched twice, where long holders' stops can cluster",
+     "The official, pre-announced close of daily trading",
+     "A series of ever-deeper lows",
+     "The same as Equal Highs in every respect, with no difference"
+    ],
+    "e": "Equal Lows are a low touched twice, where long holders' stops can cluster."
+   },
+   {
+    "q": "What do many expect after these levels are swept (grabbed)?",
+    "o": [
+     "Nothing, no meaningful move ever follows a sweep",
+     "Continued movement in the same direction as the sweep",
+     "A strong reversal, since the pooled liquidity has been 'used up'",
+     "The market being officially halted for that trading day"
+    ],
+    "e": "After an Equal High/Low sweep a strong reversal can often follow, as the pooled liquidity is used up."
+   },
+   {
+    "q": "Why do Equal High/Low levels often fail to break much further?",
+    "o": [
+     "Because price never reaches these levels in real trading",
+     "On the second touch price often just grabs the liquidity before reversing",
+     "Because the law forbids breaking such levels in every market",
+     "Because traders always close their positions at the first touch"
+    ],
+    "e": "On the second touch price often just grabs the liquidity before reversing, without breaking much further."
+   }
+  ]
+ },
+ "261": {
+  "t": "Premium and Discount Zones",
+  "s": "A relative-price concept measured against the market's equilibrium",
+  "cards": [
+   {
+    "t": "What is the Premium zone?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Premium zone</strong> is the upper half of a given move, where price counts as \"expensive\" relative to that range — typically above the 50% level.</p>"
+   },
+   {
+    "t": "What is the Discount zone?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Discount zone</strong> is the lower half of the move, where price counts as \"cheap\" relative to the range — typically below the 50% level.</p>"
+   },
+   {
+    "t": "How is this concept used in practice?",
+    "b": "<p>Many look for buying opportunities in the <strong style=\"color:#CC66FF\">Discount zone</strong> and selling/short opportunities in the <strong style=\"color:#CC66FF\">Premium zone</strong>, much like with Fibonacci retracement.</p>"
+   },
+   {
+    "t": "How is it similar to Fibonacci retracement?",
+    "b": "<p>Both concepts examine <strong style=\"color:#CC66FF\">relative position</strong> within a move — the 50% level is the basis of the Premium/Discount split, much like Fibonacci's 50% retracement level.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Premium zone?",
+    "o": [
+     "Any price band where volume is above average",
+     "The upper half of a move, where price counts as expensive relative to the range",
+     "The lower half of a move, where price counts as cheap",
+     "The lower half of the move, where price is favourable"
+    ],
+    "e": "The Premium zone is the upper half of a move, where price counts as expensive relative to the range."
+   },
+   {
+    "q": "What is the Discount zone?",
+    "o": [
+     "The range's upper edge, where price is most expensive",
+     "The upper half of the move, where price is expensive",
+     "The lower half of a move, where price counts as cheap relative to the range",
+     "The middle third of the whole price range"
+    ],
+    "e": "The Discount zone is the lower half of a move, where price counts as cheap relative to the range."
+   },
+   {
+    "q": "Where do many look for buying opportunities with this concept?",
+    "o": [
+     "In the Premium zone, which would rather mean selling opportunities",
+     "Always exactly in the middle of the range, regardless of zone",
+     "In the Discount zone",
+     "They never look for buying opportunities with this concept"
+    ],
+    "e": "Many look for buying opportunities in the Discount zone (the lower half of the move)."
+   },
+   {
+    "q": "How is the Premium/Discount concept similar to Fibonacci retracement?",
+    "o": [
+     "Fibonacci retracement never relates to position within a move",
+     "There's no meaningful similarity; they're completely independent",
+     "The Premium/Discount concept applies only to forex",
+     "Both examine relative position within a move, around the 50% level"
+    ],
+    "e": "Both examine relative position within a move; the 50% level is the basis of the split in each."
+   },
+   {
+    "q": "Which level typically separates the Premium and Discount zones?",
+    "o": [
+     "The 100% level, which would mark the end of the whole move",
+     "The 50% level",
+     "There's no specific dividing level; the split is entirely subjective",
+     "The 0% level, which would mark the move's starting point"
+    ],
+    "e": "The 50% level typically separates the Premium zone (above) from the Discount zone (below)."
+   }
+  ]
+ },
+ "262": {
+  "t": "Matching Low and Matching High",
+  "s": "Two candles with nearly the same close — the body-focused relative of the Tweezer",
+  "cards": [
+   {
+    "t": "What is a Matching Low?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Matching Low</strong> consists of two candles whose <strong style=\"color:#CC66FF\">closes are nearly identical</strong> — a bullish signal at the end of a downtrend.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"20.3\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"36.9\" width=\"16\" height=\"82.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"28.6\" width=\"16\" height=\"8.3\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Matching Low: two candles with the same close</p>"
+   },
+   {
+    "t": "How does it differ from a Tweezer Bottom?",
+    "b": "<p>The Tweezer focuses on the <strong style=\"color:#CC66FF\">lows</strong> (wicks), the Matching Low on the <strong style=\"color:#CC66FF\">close</strong> — closely related patterns, but not identical.</p>"
+   },
+   {
+    "t": "What is a Matching High?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Matching High</strong> is the reverse: two candles with nearly identical closes at the end of an uptrend, as a bearish signal.</p>"
+   },
+   {
+    "t": "Why does context matter here too?",
+    "b": "<p>As with every similar pattern, the Matching Low/High is most significant <strong style=\"color:#CC66FF\">at an important level, at the end of a trend</strong>, and needs confirmation.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Matching Low pattern?",
+    "o": [
+     "Two candles with nearly identical closes, at the end of a downtrend",
+     "A pattern of just one candle, with no other element",
+     "Four equal-sized candles of the same colour in a row",
+     "Two candles with completely different, mismatched closes"
+    ],
+    "e": "A Matching Low is two candles with nearly identical closes, a bullish signal at the end of a downtrend."
+   },
+   {
+    "q": "How does the Matching Low differ from the Tweezer Bottom?",
+    "o": [
+     "The Tweezer never actually occurs in real market practice",
+     "The Matching Low always has a bigger body than any Tweezer",
+     "The Tweezer focuses on the lows (wicks), the Matching Low on the close",
+     "The Matching Low focuses on the wicks, the Tweezer on the close"
+    ],
+    "e": "The Tweezer focuses on the lows (wicks), the Matching Low on the close — related but not identical."
+   },
+   {
+    "q": "What is a Matching High?",
+    "o": [
+     "Two candles with the same open, with a bullish signal",
+     "The Matching Low's reverse, at the end of an uptrend, with a bearish signal",
+     "Exactly the same as the Matching Low in every respect",
+     "Two equal lows in a downtrend"
+    ],
+    "e": "A Matching High is two candles with nearly identical closes at the end of an uptrend, a bearish signal."
+   },
+   {
+    "q": "When is this pair of patterns most significant?",
+    "o": [
+     "In the middle of a strong trend, regardless of context",
+     "In a sideways market, regardless of level",
+     "At the end of a trend, at an important support or resistance level",
+     "In the middle of a strong, continuing trend"
+    ],
+    "e": "Like many other signals, the Matching Low/High is most significant at an important level, at the end of a trend."
+   },
+   {
+    "q": "What should you do after a Matching Low/High appears?",
+    "o": [
+     "Immediately trade the opposite direction, risk-free",
+     "Immediately open a full stake without confirmation",
+     "Wait for confirmation from the next candle",
+     "Ignore it entirely because it never carries real meaning"
+    ],
+    "e": "As with most candlestick patterns, wait for the next candle's confirmation after a Matching Low/High."
+   }
+  ]
+ },
+ "263": {
+  "t": "The Separating Lines Pattern",
+  "s": "Two candles starting from the same open, in opposite directions",
+  "cards": [
+   {
+    "t": "What characterises the Separating Lines pattern?",
+    "b": "<p><strong style=\"color:#CC66FF\">Separating Lines</strong> consist of two candles that start <strong style=\"color:#CC66FF\">from the same opening price</strong> but move in opposite directions.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"73.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"19.7\" width=\"16\" height=\"50.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"15.9\" x2=\"166.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"70.0\" width=\"16\" height=\"50.3\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Separating Lines: same open, second candle in the opposite direction</p>"
+   },
+   {
+    "t": "What does Bullish Separating Lines signal?",
+    "b": "<p>In an uptrend, after a <strong style=\"color:#CC66FF\">red candle</strong>, a <strong style=\"color:#CC66FF\">green candle</strong> opens from the same level and keeps rising — signalling the trend's continuation.</p>"
+   },
+   {
+    "t": "Why is it a continuation, not a reversal signal?",
+    "b": "<p>Despite the identical open, the second candle <strong style=\"color:#CC66FF\">reconfirms the main trend's direction</strong>, as if \"separating\" itself from the previous, opposite candle.</p>"
+   },
+   {
+    "t": "Why is it a rarer, lesser-known pattern?",
+    "b": "<p>Separating Lines are <strong style=\"color:#CC66FF\">less common and less studied</strong> than the main patterns — useful to know, but not worth basing a primary strategy on.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Separating Lines pattern?",
+    "o": [
+     "Two candles with completely different opens, contradicting the definition",
+     "Four equal-sized candles in a row moving the same way",
+     "A single standalone candle with nothing else",
+     "Two candles starting from the same open but moving in opposite directions"
+    ],
+    "e": "Separating Lines are two candles starting from the same open but moving in opposite directions."
+   },
+   {
+    "q": "What does Bullish Separating Lines signal?",
+    "o": [
+     "An immediate, complete trend reversal down, contradicting its name",
+     "A bearish reversal after a green candle",
+     "The trend continuing upwards after an opposite candle",
+     "A trend reversal to the downside"
+    ],
+    "e": "Bullish Separating Lines signal the trend continuing upwards, with a green candle after a red one."
+   },
+   {
+    "q": "Why is Separating Lines a continuation rather than a reversal signal?",
+    "o": [
+     "Because the pattern always appears only in a sideways, directionless market",
+     "Because Separating Lines never relate to the trend's direction in any way",
+     "Because it always signals a reversal, contradicting its own name",
+     "The second candle reconfirms the main trend, separating itself from the first"
+    ],
+    "e": "The second candle reconfirms the main trend's direction, separating itself from the opposite first candle."
+   },
+   {
+    "q": "Why is Separating Lines less known than other patterns?",
+    "o": [
+     "Because Separating Lines never actually occur in real market practice",
+     "It occurs less often and is less studied than the main patterns",
+     "Because it's only theoretical and traders don't use it in practice",
+     "It isn't less known; it's the most used pattern for every trader"
+    ],
+    "e": "Separating Lines are less common and less studied than the main, better-known candlestick patterns."
+   },
+   {
+    "q": "How should you treat the Separating Lines pattern in practice?",
+    "o": [
+     "Ignore it completely, because it's never useful in trading",
+     "Build a primary, standalone strategy solely on this pattern",
+     "It's useful to know, but not worth basing a primary strategy on",
+     "Discard every other pattern and focus only on this one"
+    ],
+    "e": "Separating Lines are useful to know, but being less known and tested, not worth basing a primary strategy on."
+   }
+  ]
+ },
+ "264": {
+  "t": "The Stick Sandwich Pattern",
+  "s": "A green candle 'sandwiched' between two red candles with the same close",
+  "cards": [
+   {
+    "t": "What characterises the Stick Sandwich pattern?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Stick Sandwich</strong> has three candles: a green candle \"sandwiched\" between <strong style=\"color:#CC66FF\">two red candles with the same close</strong>.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"85.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"20.6\" width=\"16\" height=\"55.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"72.1\" x2=\"150.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"80.7\" width=\"16\" height=\"38.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"20.6\" x2=\"182.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"24.9\" width=\"16\" height=\"98.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Stick Sandwich: a green candle squeezed between two red candles with the same close</p>"
+   },
+   {
+    "t": "What does this pattern signal?",
+    "b": "<p>The Stick Sandwich can signal a <strong style=\"color:#CC66FF\">bullish reversal</strong> — the two red candles' identical close shows the fall stalled twice at the same level.</p>"
+   },
+   {
+    "t": "How does it differ from a Tweezer Bottom?",
+    "b": "<p>The Stick Sandwich has <strong style=\"color:#CC66FF\">three candles</strong>, with an opposite-direction candle in between — a Tweezer has only two candles, right next to each other.</p>"
+   },
+   {
+    "t": "Why is a close touched twice considered a strong level?",
+    "b": "<p>If price <strong style=\"color:#CC66FF\">closes at the same level twice</strong>, that can point to strong, real support — much like the Equal Lows concept learned earlier.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Stick Sandwich pattern?",
+    "o": [
+     "Three red candles, each closing lower",
+     "Three consecutive green candles",
+     "A red candle squeezed between two green candles with different closes",
+     "A green candle squeezed between two red candles with the same close"
+    ],
+    "e": "The Stick Sandwich is three candles: a green candle squeezed between two red candles with the same close."
+   },
+   {
+    "q": "What does the Stick Sandwich pattern signal?",
+    "o": [
+     "A bullish reversal, since the fall stalled twice at the same level",
+     "Bearish continuation after the second red candle",
+     "A certain further slide over the coming sessions",
+     "Nothing — the sandwich is meaningless chart noise"
+    ],
+    "e": "The Stick Sandwich can signal a bullish reversal, as the two identical closes show the fall stalled twice."
+   },
+   {
+    "q": "How does the Stick Sandwich differ from a Tweezer Bottom?",
+    "o": [
+     "The Stick Sandwich consists of only two candles",
+     "The Stick Sandwich always has a smaller body than any Tweezer",
+     "It has three candles with an opposite one in between; the Tweezer has only two",
+     "No meaningful difference; they're practically the same pattern"
+    ],
+    "e": "The Stick Sandwich has three candles with an opposite one in between, while the Tweezer has just two adjacent candles."
+   },
+   {
+    "q": "Why is a close touched twice considered a strong level?",
+    "o": [
+     "It doesn't matter; the close never has any real link to a level's strength",
+     "Because touching twice always weakens the level's real relevance",
+     "If price closes at the same level twice, that can point to strong, real support",
+     "Because the close never affects the strength of support/resistance levels"
+    ],
+    "e": "If price closes at the same level twice, that can point to strong, real support, like Equal Lows."
+   },
+   {
+    "q": "Which concept learned earlier does the Stick Sandwich's logic resemble?",
+    "o": [
+     "The Bull Flag pattern",
+     "The Head and Shoulders pattern",
+     "The Cup and Handle pattern",
+     "The Equal Lows concept"
+    ],
+    "e": "The Stick Sandwich's logic resembles the Equal Lows concept, where touching twice strengthens the level."
+   }
+  ]
+ },
+ "270": {
+  "t": "The Donchian Channel",
+  "s": "One of the oldest trend-following tools, built only on extremes",
+  "cards": [
+   {
+    "t": "What is the Donchian Channel based on?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Donchian Channel</strong> marks a period's <strong style=\"color:#CC66FF\">highest and lowest price</strong> as its upper and lower bands — one of the simplest, oldest trend-following tools.</p>"
+   },
+   {
+    "t": "Why is this indicator so simple?",
+    "b": "<p>There's no complex formula behind it — it just marks the <strong style=\"color:#CC66FF\">raw, most extreme prices</strong>, yet famous traders (e.g. the Turtle Traders) built entire strategies on it.</p>"
+   },
+   {
+    "t": "How do traders trade the Donchian breakout?",
+    "b": "<p>The classic strategy: buy when price <strong style=\"color:#CC66FF\">breaks the upper band</strong> (a new N-day high), go short when the lower band breaks.</p>"
+   },
+   {
+    "t": "Why does the period length strongly affect the signals?",
+    "b": "<p>A shorter period (e.g. 10 days) gives <strong style=\"color:#CC66FF\">more frequent, less significant</strong> signals, a longer one (e.g. 55 days) <strong style=\"color:#CC66FF\">rarer, weightier</strong> signals.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Donchian Channel based on?",
+    "o": [
+     "The exponential average of a period's closes",
+     "A complex formula calculating average daily volume",
+     "The simple average of the period's closes",
+     "A period's highest and lowest price"
+    ],
+    "e": "The Donchian Channel marks a period's highest and lowest price as upper and lower bands."
+   },
+   {
+    "q": "Why is the Donchian Channel simple yet famous?",
+    "o": [
+     "Because it rests on an extremely complex formula, which gives it credibility",
+     "Because it's only theoretical and traders never actually used it",
+     "Because it works only for cryptocurrencies, never other asset classes",
+     "There's no complex formula behind it, yet famous traders built strategies on it"
+    ],
+    "e": "The Donchian Channel rests on a simple, raw price range, yet famous traders (e.g. the Turtle Traders) built strategies on it."
+   },
+   {
+    "q": "What is the classic Donchian breakout strategy?",
+    "o": [
+     "Buying on a break of the lower band, shorting on a break of the upper band",
+     "Never trading band breaks, only inside the channel",
+     "Buying on a break of the upper band, shorting on a break of the lower band",
+     "Always entering in the middle of the channel, regardless of breaks"
+    ],
+    "e": "The classic strategy buys on a break of the upper band (new high) and shorts on a break of the lower band."
+   },
+   {
+    "q": "How does the period length affect Donchian signals?",
+    "o": [
+     "Only the longest period (365 days) can give a real, valid signal",
+     "Period length affects only daily volume, not the signals",
+     "A shorter period gives frequent, smaller signals; a longer one rarer, weightier ones",
+     "It doesn't; every period gives exactly the same signal, always"
+    ],
+    "e": "A shorter period gives more frequent, less significant signals; a longer one rarer, weightier signals."
+   },
+   {
+    "q": "Which famous group of traders built a strategy on Donchian principles?",
+    "o": [
+     "The Turtle Traders",
+     "Wall Street bankers, who traded mainly with institutional capital",
+     "The broker's own internal trading desk, which developed the tool",
+     "Modern crypto traders working with the newest tools"
+    ],
+    "e": "The famous Turtle Traders built their breakout strategy on Donchian Channel principles."
+   }
+  ]
+ },
+ "279": {
+  "t": "Volume-Weighted Moving Average (VWMA)",
+  "s": "The moving average that builds volume into the calculation",
+  "cards": [
+   {
+    "t": "What is the VWMA?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Volume-Weighted Moving Average (VWMA)</strong> is a moving average that gives <strong style=\"color:#CC66FF\">more weight to higher-volume periods</strong>, unlike the plain SMA, which treats every day equally.</p>"
+   },
+   {
+    "t": "How does it differ from VWAP?",
+    "b": "<p>VWAP <strong style=\"color:#CC66FF\">resets every day</strong>, while VWMA is a <strong style=\"color:#CC66FF\">continuous, rolling moving average</strong> spanning several periods, like the SMA/EMA.</p>"
+   },
+   {
+    "t": "Why does volume weighting matter?",
+    "b": "<p>If price moved a lot on a high-volume day, that reflects <strong style=\"color:#CC66FF\">a more significant market consensus</strong> than a similar move on a low-volume day — the VWMA takes this difference into account.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>The VWMA <strong style=\"color:#CC66FF\">can be used like</strong> any other moving average — for trend-following, as dynamic support/resistance, or for crossovers with another moving average.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the VWMA?",
+    "o": [
+     "A moving average that gives every period equal weight",
+     "A moving average that gives the oldest periods more weight",
+     "Simply a standalone measure of total daily trading volume",
+     "A moving average that gives higher-volume periods more weight"
+    ],
+    "e": "The VWMA is a moving average that gives higher-volume periods more weight, unlike the plain SMA."
+   },
+   {
+    "q": "How does the VWMA differ from VWAP?",
+    "o": [
+     "VWAP never relates to volume, contrary to its name",
+     "No meaningful difference; they're practically the same indicator",
+     "VWAP resets each day; VWMA is a continuous, rolling moving average",
+     "VWMA always resets each day, exactly like VWAP"
+    ],
+    "e": "VWAP resets every day, while VWMA is a continuous, rolling moving average spanning several periods."
+   },
+   {
+    "q": "Why does volume weighting matter for the VWMA?",
+    "o": [
+     "Because volume weighting always distorts, never improves, the average's accuracy",
+     "It doesn't; volume never relates to calculating a moving average",
+     "Because low-volume days always matter more than high-volume ones",
+     "A move on a high-volume day reflects a more significant market consensus"
+    ],
+    "e": "A move on a high-volume day reflects a more significant market consensus, so it gets more weight in the VWMA."
+   },
+   {
+    "q": "What can the VWMA be used for in practice?",
+    "o": [
+     "Trend-following, dynamic support/resistance, and crossovers with another average",
+     "Only determining the broker's commission, it's unsuitable for anything else",
+     "Only calculating the average daily number of trades, nothing else",
+     "Determining the market's official opening hours, nothing else"
+    ],
+    "e": "The VWMA can be used like any moving average: for trend-following, as a dynamic level, or for crossovers."
+   },
+   {
+    "q": "How is the VWMA similar to the plain moving averages (SMA/EMA) learned earlier?",
+    "o": [
+     "SMA/EMA always account for volume, whereas the VWMA never does",
+     "The VWMA can never be used for trend-following, unlike the SMA and EMA",
+     "Both try to determine a period's average price, with different weighting",
+     "Not at all; it rests on completely different, incomparable logic"
+    ],
+    "e": "Like the SMA/EMA, the VWMA tries to determine a period's average price, just with different weighting logic."
+   }
+  ]
+ },
+ "282": {
+  "t": "The Supertrend Indicator",
+  "s": "An ATR-based trend-following line that gives simple buy/sell signals",
+  "cards": [
+   {
+    "t": "What is the Supertrend based on?",
+    "b": "<p><strong style=\"color:#CC66FF\">Supertrend</strong> uses ATR to draw a dynamic line that sits below or above the price, giving a simple, visual trend signal.</p>"
+   },
+   {
+    "t": "What does the line's colour change signal?",
+    "b": "<p>If the Supertrend line <strong style=\"color:#CC66FF\">moves below the price and turns green</strong>, that's a bullish signal; if it moves above and turns red, bearish.</p>"
+   },
+   {
+    "t": "Why is it popular among beginners?",
+    "b": "<p>Supertrend is <strong style=\"color:#CC66FF\">extremely easy</strong> to read — no complex analysis needed; the line's colour gives the signal on its own.</p>"
+   },
+   {
+    "t": "What is its main drawback in a sideways market?",
+    "b": "<p>Like many trend-following tools, Supertrend can give <strong style=\"color:#CC66FF\">many false signals</strong> during sideways, directionless market phases.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does Supertrend use to draw its line?",
+    "o": [
+     "The width of the Bollinger Bands",
+     "The RSI",
+     "ATR (Average True Range)",
+     "The official mandatory cap on the number of daily trades"
+    ],
+    "e": "Supertrend uses ATR (Average True Range) to draw its dynamic line."
+   },
+   {
+    "q": "What does it signal when the Supertrend line turns green below the price?",
+    "o": [
+     "A bearish signal",
+     "A bearish signal, which in the system would rather come with red",
+     "A bullish, upward signal",
+     "Nothing, the colour change never has real meaning in the market"
+    ],
+    "e": "When the Supertrend line moves below price and turns green, that counts as a bullish signal."
+   },
+   {
+    "q": "Why is Supertrend popular among beginners?",
+    "o": [
+     "It gives an extremely simple, visually easy-to-read signal",
+     "Because it's only available on professional, paid platforms",
+     "Because it's extremely complex, so using it carries prestige",
+     "Because it guarantees profit on every single trade"
+    ],
+    "e": "Supertrend gives an extremely simple, visually easy-to-read signal, which appeals to beginners."
+   },
+   {
+    "q": "What is Supertrend's main drawback in a sideways market?",
+    "o": [
+     "It can give many false signals",
+     "It can't be displayed at all in sideways market conditions",
+     "The line automatically disappears from the chart during sideways phases",
+     "No drawback; it always gives accurate signals in sideways markets too"
+    ],
+    "e": "Like many trend-following tools, Supertrend can give many false signals in sideways, directionless markets."
+   }
+  ]
+ },
+ "284": {
+  "t": "The TRIX Indicator",
+  "s": "A triple-smoothed momentum oscillator that filters out noise",
+  "cards": [
+   {
+    "t": "What is the basic idea of TRIX?",
+    "b": "<p><strong style=\"color:#CC66FF\">TRIX</strong> measures the percentage change of a triple-smoothed exponential moving average — thanks to the repeated smoothing it <strong style=\"color:#CC66FF\">filters out short-term noise very cleanly</strong>.</p>"
+   },
+   {
+    "t": "Why is this noise filtering useful?",
+    "b": "<p>Many other indicators can give <strong style=\"color:#CC66FF\">false signals</strong> on small price moves — TRIX's triple smoothing helps filter these out, giving a cleaner trend signal.</p>"
+   },
+   {
+    "t": "How can TRIX be used in practice?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">crossover</strong> of the zero line often serves as a signal: above it bullish, below it bearish momentum.</p>"
+   },
+   {
+    "t": "What is the main drawback of repeated smoothing?",
+    "b": "<p>TRIX gives a <strong style=\"color:#CC66FF\">significantly lagging</strong> signal — by the time it signals, part of the move may already have happened.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is TRIX based on?",
+    "o": [
+     "The simple difference between two moving averages",
+     "The percentage change of a triple-smoothed exponential moving average",
+     "The daily value of a simple, unsmoothed moving average",
+     "A simple measure of total daily trading volume"
+    ],
+    "e": "TRIX measures the percentage change of a triple-smoothed exponential moving average."
+   },
+   {
+    "q": "Why is TRIX's triple smoothing useful?",
+    "o": [
+     "It isn't, it always weakens the indicator's accuracy",
+     "It helps filter out short-term noise, giving a cleaner trend signal",
+     "Because TRIX never signals any real information to the trader",
+     "Because triple smoothing always speeds the signal up significantly"
+    ],
+    "e": "Triple smoothing helps filter out short-term noise, giving a cleaner, more reliable trend signal."
+   },
+   {
+    "q": "How can the zero-line crossover be used with TRIX?",
+    "o": [
+     "It serves solely to determine the market's official opening hours",
+     "Above it signals bullish momentum, below it bearish",
+     "It can never be used as a signal; it's irrelevant to decisions",
+     "It's only suitable for calculating average daily volume"
+    ],
+    "e": "A zero-line crossover often serves as a signal: above it bullish, below it bearish momentum."
+   },
+   {
+    "q": "What is TRIX's main drawback?",
+    "o": [
+     "Its signal lags significantly because of the repeated smoothing",
+     "No drawback; it always gives immediate, real-time signals",
+     "Because TRIX can never be applied to any asset in practice",
+     "Because TRIX always gives wrong, unreliable calculation results"
+    ],
+    "e": "TRIX gives a significantly lagging signal, since triple smoothing makes it slower to react."
+   }
+  ]
+ },
+ "288": {
+  "t": "Ichimoku Chikou Span Crossovers",
+  "s": "Where the lagging line intersects price history",
+  "cards": [
+   {
+    "t": "What happens when the Chikou Span crosses past price?",
+    "b": "<p>When the <strong style=\"color:#CC66FF\">Chikou Span</strong> crosses from below to above the price 26 periods earlier, it can give extra <strong style=\"color:#CC66FF\">bullish confirmation</strong>.</p>"
+   },
+   {
+    "t": "Why is this stronger than the Chikou's position alone?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">moment of the crossover</strong> gives a concrete, timeable event, not just a static \"above/below\" state.</p>"
+   },
+   {
+    "t": "Which other Ichimoku signals is it worth combining with?",
+    "b": "<p>Many look at the Chikou crossover together with the <strong style=\"color:#CC66FF\">Tenkan/Kijun crossover</strong> and the cloud's position, seeking full confluence.</p>"
+   },
+   {
+    "t": "Why is it hard to track in real time?",
+    "b": "<p>The Chikou Span is a <strong style=\"color:#CC66FF\">back-projected</strong> line, which can make fast, real-time interpretation hard without practice.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What can it signal when the Chikou Span crosses from below to above past price?",
+    "o": [
+     "A strong bearish signal",
+     "A bearish signal, contradicting the direction of the crossover described",
+     "Nothing, crossovers never have real meaning in market analysis",
+     "Extra bullish confirmation"
+    ],
+    "e": "When the Chikou Span crosses from below to above past price, it can give extra bullish confirmation."
+   },
+   {
+    "q": "Why is a crossover a stronger signal than the Chikou's position alone?",
+    "o": [
+     "The crossover moment gives a concrete, timeable event, not a static state",
+     "Because a crossover is always a weaker signal than a static position",
+     "Because a crossover never relates to the Chikou Span's function",
+     "It isn't, it's exactly equivalent to the static position in every case"
+    ],
+    "e": "The crossover moment gives a concrete, timeable event, unlike a static 'above/below' state."
+   },
+   {
+    "q": "Which other Ichimoku signals is the Chikou crossover worth combining with?",
+    "o": [
+     "Only on its own, without involving other Ichimoku signals",
+     "The Tenkan/Kijun crossover and the cloud's position",
+     "Only daily volume, ignoring every other Ichimoku element",
+     "Nothing, because Ichimoku's other elements never relate to the Chikou"
+    ],
+    "e": "Many look at the Chikou crossover with the Tenkan/Kijun crossover and the cloud's position, seeking full confluence."
+   },
+   {
+    "q": "Why is the Chikou Span hard to track in real time?",
+    "o": [
+     "Its back-projected nature can make fast, real-time interpretation hard",
+     "Because the Chikou Span can never be shown on real-time charts",
+     "Because it's plotted only on the weekly chart",
+     "Because it can be applied only to the monthly timeframe"
+    ],
+    "e": "The Chikou Span's back-projected nature can make fast, real-time interpretation hard without practice."
+   }
+  ]
+ }
+});
