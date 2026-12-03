@@ -49405,6 +49405,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
         const PR = g => `switchMobileTab('profile'); setTimeout(function(){ var c=document.getElementById('profile-stack'); if(c&&c.classList.contains('mg-closed-${g}')) toggleMobileGroup('profile-stack','${g}'); }, 30)`;
         const TR = js => `switchMobileTab('trade'); setTimeout(function(){ ${js} }, 60)`;
         const FEATURES = [
+            ['🧠', 'Tudástérkép', 'tudástérkép gyenge pont témakör erősség pontosság knowledge map', `openKnowledgeMap()`], ['📝', 'Jegyzeteim', 'jegyzet jegyzetek notes saját', `openMyNotes()`],
             ['🌐', 'Leckék nyelve (English)', 'angol english nyelv language fordítás', `openLessonLanguage()`],
             ['🎥', 'Élő órák', 'élő óra youtube live adás webinár stream', `openLiveSessions()`],
             ['👨‍👩‍👧', 'Családi csomag', 'család családi prémium csomag kód tag', `openFamilyPlan()`],
@@ -58104,6 +58105,8 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     <button type="button" onclick="openMonthlyLeague('monthly')" class="text-neon-cyan hover:underline">🏆 Bajnokság</button>
                     <button type="button" onclick="openMentor()" class="text-neon-cyan hover:underline">🧑‍🏫 Mentor</button>
                     <button type="button" onclick="openClassMode()" class="text-neon-cyan hover:underline">🏫 Osztály</button>
+                    <button type="button" onclick="openKnowledgeMap()" class="text-neon-cyan hover:underline">🧠 Tudástérkép</button>
+                    <button type="button" onclick="openMyNotes()" class="text-neon-cyan hover:underline">📝 Jegyzeteim</button>
                     <button type="button" onclick="openLessonLanguage()" class="text-neon-cyan hover:underline">🌐 ${lessonLang === 'en' ? 'English' : 'Nyelv'}</button>
                 </div>${liveLineHtml()}${assignmentLineHtml()}${seasonalLineHtml()}</div>`;
         }
@@ -58384,6 +58387,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                         <button type="button" onclick="event.stopPropagation(); ttsCycleRate()" class="tts-rate-chip px-2 rounded-xl border border-dark-750 text-[11px] font-mono font-bold text-slate-300 hover:border-neon-cyan/40 transition" title="Felolvasási sebesség (a következő felolvasástól érvényes)" aria-label="Felolvasási sebesség váltása"><span data-tts-rate-label>${ttsRateLabel()}</span></button>
                         ${sttSupported ? `<button type="button" onclick="event.stopPropagation(); voiceNavToggle()" class="px-2.5 rounded-xl border ${voiceNavOn ? 'border-red-400/60 text-red-300 bg-red-400/10' : 'border-dark-750 text-slate-300'} text-[11px] font-bold hover:border-neon-cyan/40 transition" title="Hangvezérlés: következő / előző / olvasd fel / kvíz / állj" aria-label="Hangvezérlés be- vagy kikapcsolása" aria-pressed="${voiceNavOn}"><i class="fa-solid ${voiceNavOn ? 'fa-microphone-lines animate-pulse' : 'fa-microphone'}"></i></button>` : ''}
                         <button type="button" onclick="event.stopPropagation(); cycleLessonFontSize()" class="px-2.5 rounded-xl border border-dark-750 text-[11px] font-bold text-slate-300 hover:border-neon-cyan/40 transition" title="Betűméret" aria-label="Lecke betűméretének váltása">A<span class="text-[9px]">+</span></button>
+                        <button type="button" onclick="event.stopPropagation(); openLessonNote(academyLessonIdx)" class="px-2.5 rounded-xl border border-dark-750 text-[11px] font-bold text-slate-300 hover:border-neon-cyan/40 transition" title="Jegyzet" aria-label="Saját jegyzet ehhez a leckéhez">📝</button>
                         </div>` : ''}
                         <div class="glass-card rounded-2xl p-6 border border-dark-750 min-h-[220px]">
                             <div class="flex items-center justify-between mb-3 gap-2">
@@ -63704,6 +63708,149 @@ szükség esetén, hogy ez oktatási célú, nem befektetési tanács. Magyarul 
             if (callout) callout.classList.add('hidden');
             if (badge) badge.classList.add('hidden');
         }
+    </script>
+    <script>
+    /* ===== Master-prompt bővítések (2026-12): lecke-jegyzetek (4.2/4.5),
+       Tudástérkép (36.10, 5.2), globális kereső leckékre + szószedetre +
+       jegyzetekre, Ctrl/⌘+K gyorsbillentyű (17, 18). Minden adat valódi
+       felhasználói állapotból (academyCompleted, academyMistakes) számolódik;
+       a jegyzetek eszközönként a böngészőben tárolódnak. ===== */
+    const LESSON_NOTES_KEY = 'chartolj_lesson_notes';
+    function lessonNotesAll() { try { const v = JSON.parse(localStorage.getItem(LESSON_NOTES_KEY) || '{}'); return v && typeof v === 'object' ? v : {}; } catch (e) { return {}; } }
+    function lessonNotesWrite(o) { try { localStorage.setItem(LESSON_NOTES_KEY, JSON.stringify(o)); return true; } catch (e) { return false; } }
+    function lessonHuTitle(i) { const l = LESSONS_DATA[i]; return l ? (l._hu ? l._hu.t : l.t) : ''; }
+    function openMiniPanel(title, html) {
+        if (typeof miniQuiz !== 'undefined') miniQuiz = null;
+        if (typeof chartTask !== 'undefined') chartTask = null;
+        if (typeof microLesson !== 'undefined') microLesson = null;
+        document.getElementById('mini-quiz-title').textContent = title;
+        document.getElementById('mini-quiz-body').innerHTML = html;
+        document.getElementById('mini-quiz-modal').classList.remove('hidden');
+    }
+    function openLessonNote(i) {
+        const l = LESSONS_DATA[i]; if (!l) return;
+        const n = lessonNotesAll()[i];
+        openMiniPanel('📝 Jegyzet', `<p class="text-[11px] text-slate-400 mb-2">${escapeHtml(l.t)}</p>
+            <label for="lesson-note-text" class="sr-only">Jegyzet szövege</label>
+            <textarea id="lesson-note-text" maxlength="4000" rows="7" class="w-full bg-dark-900 border border-dark-750 rounded-xl p-3 text-sm text-white focus:border-neon-cyan outline-none" placeholder="Saját gondolataid, példák, kérdések ehhez a leckéhez…">${n ? escapeHtml(n.text) : ''}</textarea>
+            <p class="text-[10px] text-slate-500 mt-1">Ezen az eszközön, a böngésződben tárolódik. ${n ? 'Utoljára módosítva: ' + new Date(n.at).toLocaleString('hu-HU') : ''}</p>
+            <div class="flex gap-2 mt-3">
+                <button type="button" onclick="saveLessonNote(${i})" class="flex-1 py-2.5 rounded-xl text-xs font-extrabold bg-neon-cyan text-dark-950">Mentés</button>
+                ${n ? `<button type="button" onclick="deleteLessonNote(${i})" class="px-4 py-2.5 rounded-xl text-xs font-bold border border-red-400/40 text-red-300">Törlés</button>` : ''}
+                <button type="button" onclick="openMyNotes()" class="px-4 py-2.5 rounded-xl text-xs font-bold border border-dark-750 text-slate-300">Összes</button>
+            </div>`);
+        setTimeout(() => { const t = document.getElementById('lesson-note-text'); if (t) t.focus(); }, 30);
+    }
+    function saveLessonNote(i) {
+        const t = document.getElementById('lesson-note-text'); if (!t) return;
+        const text = t.value.trim().slice(0, 4000); const all = lessonNotesAll();
+        if (text) all[i] = { text, at: Date.now() }; else delete all[i];
+        if (!lessonNotesWrite(all)) { showNotification('A jegyzet nem menthető ezen az eszközön.'); return; }
+        showNotification(text ? 'Jegyzet mentve ✓' : 'Üres jegyzet — törölve.'); miniQuizClose();
+    }
+    function deleteLessonNote(i) {
+        if (!confirmInline('lesson-note-del', 'Biztosan törlöd ezt a jegyzetet?')) return;
+        const all = lessonNotesAll(); delete all[i]; lessonNotesWrite(all); showNotification('Jegyzet törölve.'); openMyNotes();
+    }
+    // Kétlépcsős megerősítés natív confirm() nélkül: első kattintás figyelmeztet, a második 4 mp-en belül végrehajt.
+    const _confirmTs = {};
+    function confirmInline(key, msg) { const now = Date.now(); if (_confirmTs[key] && now - _confirmTs[key] < 4000) { delete _confirmTs[key]; return true; } _confirmTs[key] = now; showNotification(msg + ' Kattints újra a megerősítéshez.'); return false; }
+    function openMyNotes() {
+        const all = lessonNotesAll();
+        const rows = Object.keys(all).map(k => ({ i: +k, ...all[k] })).filter(r => LESSONS_DATA[r.i]).sort((a, b) => b.at - a.at);
+        openMiniPanel('📝 Jegyzeteim', rows.length ? `<p class="text-[11px] text-slate-400 mb-3">${rows.length} lecke-jegyzet, legfrissebb elöl.</p>
+            <div class="space-y-2">${rows.map(r => `<div class="p-3 rounded-xl border border-dark-750 bg-dark-900/60">
+                <div class="text-[12px] font-bold text-white">${escapeHtml(LESSONS_DATA[r.i].t)}</div>
+                <div class="text-[11px] text-slate-400 mt-1 whitespace-pre-wrap">${escapeHtml(r.text.length > 220 ? r.text.slice(0, 220) + '…' : r.text)}</div>
+                <div class="flex gap-3 mt-2 text-[11px]"><button type="button" onclick="openLessonByIdx(${r.i})" class="text-neon-cyan hover:underline">Lecke megnyitása</button><button type="button" onclick="openLessonNote(${r.i})" class="text-neon-cyan hover:underline">Szerkesztés</button></div>
+            </div>`).join('')}</div>`
+            : `<div class="text-center py-6"><div class="text-3xl mb-2">📝</div><p class="text-[12px] text-slate-400">Még nincs jegyzeted. Egy lecke megnyitásakor a 📝 gombbal írhatsz hozzá saját jegyzetet.</p></div>`);
+    }
+
+    /* Tudástérkép: modulonként a teljesített leckék aránya és a hibás kvízválaszok
+       aránya a teljesített leckék kérdéseihez képest — mindkettő valós állapotból. */
+    function knowledgeMapData() {
+        return ACADEMY_MODULES.map((mod, m) => {
+            const idx = []; LESSONS_DATA.forEach((l, i) => { if (l.m === m) idx.push(i); });
+            const done = idx.filter(i => academyCompleted.has(i));
+            const qDone = done.reduce((s, i) => s + ((LESSONS_DATA[i].qs || []).length), 0);
+            let miss = 0; academyMistakes.forEach(k => { const li = parseInt(String(k).split(':')[0], 10); if (LESSONS_DATA[li] && LESSONS_DATA[li].m === m) miss++; });
+            const next = idx.find(i => !academyCompleted.has(i) && !isLessonLocked(LESSONS_DATA[i]));
+            const comp = idx.length ? done.length / idx.length : 0;
+            const acc = qDone ? Math.max(0, 1 - miss / qDone) : null;
+            return { m, name: mod.n, total: idx.length, done: done.length, comp, miss, acc, next };
+        });
+    }
+    function openKnowledgeMap() {
+        const d = knowledgeMapData();
+        const started = d.filter(x => x.done > 0);
+        const weak = started.filter(x => x.acc !== null).sort((a, b) => a.acc - b.acc)[0];
+        const pct = v => Math.round(v * 100);
+        const color = v => v === null ? '#64748b' : v >= 0.85 ? '#00FF9D' : v >= 0.65 ? '#fbbf24' : '#FF3D5A';
+        openMiniPanel('🧠 Tudástérkép', `<p class="text-[11px] text-slate-400 mb-3">Modulonként: mennyit végeztél el, és a kvízeken mennyire voltál pontos (a még nem javított hibás válaszaid alapján).</p>
+            ${weak && weak.acc < 0.85 ? `<div class="p-3 mb-3 rounded-xl border border-amber-400/40 bg-amber-400/10 text-[12px] text-amber-200">Fejlesztendő terület: <b>${escapeHtml(weak.name)}</b> — ${weak.miss} hibás válasz vár ismétlésre.
+                <button type="button" onclick="miniQuizClose(); switchMobileTab('academy'); setAcademyMode('mistakes')" class="ml-1 underline font-bold">Gyakorlom</button></div>` : ''}
+            <div class="space-y-2.5">${d.map(x => `<div class="p-3 rounded-xl border border-dark-750 bg-dark-900/60">
+                <div class="flex justify-between text-[12px]"><span class="font-bold text-white">${escapeHtml(x.name)}</span><span class="text-slate-400">${x.done}/${x.total} lecke</span></div>
+                <div class="h-1.5 rounded-full bg-dark-800 mt-2 overflow-hidden" role="progressbar" aria-label="${escapeHtml(x.name)} haladás" aria-valuenow="${pct(x.comp)}" aria-valuemin="0" aria-valuemax="100"><div class="h-full bg-neon-cyan" style="width:${pct(x.comp)}%"></div></div>
+                <div class="flex justify-between items-center mt-2 text-[11px]"><span style="color:${color(x.acc)}">${x.acc === null ? 'Még nincs kvízadat' : 'Pontosság: ' + pct(x.acc) + '%'}${x.miss ? ' · ' + x.miss + ' hiba' : ''}</span>
+                ${x.next !== undefined ? `<button type="button" onclick="openLessonByIdx(${x.next})" class="text-neon-cyan hover:underline">Következő lecke →</button>` : `<span class="text-neon-green">Kész ✓</span>`}</div>
+            </div>`).join('')}</div>`);
+    }
+
+    /* Globális kereső: a funkció-találatok mellé leckék, szószedet és saját jegyzetek. */
+    (function extendGlobalSearch() {
+        if (typeof renderFeatureSearch !== 'function') return;
+        const base = renderFeatureSearch;
+        const norm = x => foldDiacritics(String(x || '').toLowerCase());
+        renderFeatureSearch = function (q) {
+            base(q);
+            const box = document.getElementById('feature-search-results'); if (!box) return;
+            const words = norm(q).trim().split(/\s+/).filter(w => w.length > 1); if (!words.length) return;
+            const match = s => { const h = norm(s); return words.every(w => h.includes(w)); };
+            const lessons = []; for (let i = 0; i < LESSONS_DATA.length && lessons.length < 6; i++) { const l = LESSONS_DATA[i]; if (match(l.t + ' ' + lessonHuTitle(i) + ' ' + (l.s || ''))) lessons.push(i); }
+            const gl = (typeof GLOSSARY_TERMS !== 'undefined' ? GLOSSARY_TERMS : []).map((g, i) => ({ g, i })).filter(x => match(x.g.term)).slice(0, 4);
+            const notes = lessonNotesAll(); const nh = Object.keys(notes).filter(k => LESSONS_DATA[k] && match(notes[k].text + ' ' + LESSONS_DATA[k].t)).slice(0, 3);
+            if (!lessons.length && !gl.length && !nh.length) return;
+            const btn = (on, icon, title, sub) => `<button type="button" role="option" onclick="${on}" class="w-full text-left px-3 py-2.5 flex items-center gap-3 border-b border-dark-800 last:border-0 hover:bg-dark-800/70 focus:bg-dark-800/70 outline-none"><span class="text-base" aria-hidden="true">${icon}</span><span class="min-w-0"><span class="block text-[12.5px] font-bold text-white truncate">${escapeHtml(title)}</span><span class="block text-[10.5px] text-slate-500 truncate">${escapeHtml(sub)}</span></span></button>`;
+            const head = t => `<div class="px-3 pt-2 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-500">${t}</div>`;
+            if (box.querySelector('[data-fs]') === null) box.innerHTML = '';
+            box.insertAdjacentHTML('beforeend',
+                (lessons.length ? head('Leckék') + lessons.map(i => btn(`globalSearchGo('lesson',${i})`, '📘', LESSONS_DATA[i].t, ACADEMY_MODULES[LESSONS_DATA[i].m] ? ACADEMY_MODULES[LESSONS_DATA[i].m].n : '')).join('') : '') +
+                (gl.length ? head('Szószedet') + gl.map(x => btn(`globalSearchGo('glossary',${x.i})`, '📖', x.g.term, x.g.def.slice(0, 80))).join('') : '') +
+                (nh.length ? head('Jegyzeteim') + nh.map(k => btn(`globalSearchGo('note',${k})`, '📝', LESSONS_DATA[k].t, notes[k].text.slice(0, 80))).join('') : ''));
+            box.classList.remove('hidden');
+        };
+    })();
+    // Desktopon a kezdőlap-kereső nem látható (az asztali elrendezés változatlan marad),
+    // ezért a Ctrl/⌘+K ott egy kereső-panelt nyit ugyanazzal a találati logikával.
+    function openSearchPanel() {
+        openMiniPanel('🔍 Keresés', `<label for="gs-modal-in" class="sr-only">Keresés leckék, funkciók, szószedet és jegyzetek közt</label>
+            <input id="gs-modal-in" type="search" autocomplete="off" placeholder="Lecke, funkció, fogalom, jegyzet…" class="w-full bg-dark-900 border border-dark-750 rounded-xl px-3 py-2.5 text-sm text-white focus:border-neon-cyan outline-none">
+            <div id="gs-modal-res" role="listbox" aria-label="Találatok" class="mt-2 rounded-xl border border-dark-800 overflow-hidden"></div>
+            <p class="text-[10px] text-slate-500 mt-2">Tipp: Ctrl/⌘+K bárhonnan megnyitja.</p>`);
+        const inp = document.getElementById('gs-modal-in'), res = document.getElementById('gs-modal-res');
+        res.addEventListener('click', e => { if (e.target.closest('button')) miniQuizClose(); }, true);
+        inp.addEventListener('input', () => { renderFeatureSearch(inp.value); const src = document.getElementById('feature-search-results'); res.innerHTML = inp.value.trim() && src ? src.innerHTML : ''; });
+        inp.addEventListener('keydown', e => { if (e.key === 'Enter') { const f = res.querySelector('button'); if (f) f.click(); } });
+        setTimeout(() => inp.focus(), 30);
+    }
+    function globalSearchGo(kind, i) {
+        const inp = document.getElementById('feature-search-input'); if (inp) { inp.value = ''; inp.blur(); }
+        renderFeatureSearch('');
+        if (kind === 'lesson') openLessonByIdx(i);
+        else if (kind === 'note') openLessonNote(i);
+        else if (kind === 'glossary') { const g = GLOSSARY_TERMS[i]; if (g) openMiniPanel('📖 ' + g.term, `<p class="text-sm text-slate-300 leading-relaxed">${escapeHtml(g.def)}</p><button type="button" onclick="miniQuizClose(); switchMobileTab('academy'); setAcademyMode('glossary')" class="mt-4 text-[12px] text-neon-cyan hover:underline">Teljes szószedet →</button>`); }
+    }
+    document.addEventListener('keydown', function (e) {
+        if ((e.ctrlKey || e.metaKey) && !e.altKey && (e.key === 'k' || e.key === 'K')) {
+            const inp = document.getElementById('feature-search-input'); if (!inp) return;
+            e.preventDefault();
+            if (window.innerWidth >= 1024) { openSearchPanel(); return; }
+            if (!inp.offsetParent && typeof switchMobileTab === 'function') switchMobileTab('home');
+            setTimeout(() => { inp.focus(); inp.select(); }, 30);
+        }
+    });
     </script>
 </body>
 </html>
