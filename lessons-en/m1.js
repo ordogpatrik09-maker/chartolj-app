@@ -4298,3 +4298,895 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 7: lessons 162–184 ----
+Object.assign(window.LESSONS_EN, {
+ "162": {
+  "t": "Change of Character (CHoCH)",
+  "s": "The first sign that something has changed in the trend",
+  "cards": [
+   {
+    "t": "What is a Change of Character (CHoCH)?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Change of Character</strong> is the FIRST sign that a trend may be reversing — when price breaks a significant structural level in the direction OPPOSITE to the trend so far.</p>"
+   },
+   {
+    "t": "How does it differ from a Break of Structure?",
+    "b": "<p>While a <strong style=\"color:#CC66FF\">BOS confirms trend continuation</strong>, a CHoCH signals exactly the OPPOSITE — the first significant break of the existing trend structure.</p>"
+   },
+   {
+    "t": "Why is a CHoCH only a \"warning\", not a sure signal?",
+    "b": "<p>A CHoCH <strong style=\"color:#CC66FF\">doesn't guarantee</strong> a full trend reversal — it only shows the previous structure has broken and you should be more alert, perhaps watching for a new structure in the opposite direction to form.</p>"
+   },
+   {
+    "t": "How do traders use CHoCH in practice?",
+    "b": "<p>When a CHoCH appears, many <strong style=\"color:#CC66FF\">become more cautious with with-trend positions</strong> and wait for a confirming signal (e.g. another BOS pointing the new way) before fully switching to the new direction.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a Change of Character?",
+    "o": [
+     "The first sign that the trend is accelerating",
+     "The first sign that a trend may be reversing",
+     "Confirmation that the trend is continuing",
+     "Automatic Kelly Criterion calculation of position size"
+    ],
+    "e": "A Change of Character is the first sign that a trend may be reversing."
+   },
+   {
+    "q": "How does it differ from a BOS?",
+    "o": [
+     "Not at all, they're completely identical",
+     "A CHoCH is always stronger than a BOS",
+     "A BOS signals continuation, a CHoCH reversal",
+     "A BOS never occurs"
+    ],
+    "e": "A BOS confirms trend continuation; a CHoCH signals the first break of the structure."
+   },
+   {
+    "q": "Why is a CHoCH only a warning?",
+    "o": [
+     "Because it always guarantees a reversal",
+     "Because it's always a false signal",
+     "Because it never really occurs",
+     "It doesn't guarantee a full reversal, only that the structure has broken"
+    ],
+    "e": "A CHoCH doesn't guarantee a full reversal; it only shows the previous structure has broken."
+   },
+   {
+    "q": "How do many react to a CHoCH?",
+    "o": [
+     "By ignoring it completely",
+     "By immediately reversing the position entirely",
+     "By maximising exposure in the trend's direction",
+     "By becoming more cautious and waiting for confirmation"
+    ],
+    "e": "Many become more cautious with with-trend positions and wait for a confirming signal."
+   },
+   {
+    "q": "What could further strengthen the suspicion of a reversal after a CHoCH?",
+    "o": [
+     "A change in the broker's commission",
+     "Nothing, it can never be decided",
+     "Upcoming macro data releases",
+     "A further BOS pointing in the new direction"
+    ],
+    "e": "A BOS in the new direction after a CHoCH can further strengthen the case for a genuine reversal."
+   }
+  ]
+ },
+ "163": {
+  "t": "Fair Value Gap (FVG)",
+  "s": "The 'gap' the market tends to fill later",
+  "cards": [
+   {
+    "t": "What is a Fair Value Gap?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Fair Value Gap (FVG)</strong> is a \"gap\" formed in a three-candle pattern — when the middle candle moves so forcefully that an unfilled, \"missing\" price range remains between the first and third candles' ranges.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"99.0\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"110.6\" width=\"16\" height=\"5.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"17.8\" x2=\"150.0\" y2=\"116.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"29.4\" width=\"16\" height=\"81.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"41.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"23.6\" width=\"16\" height=\"5.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bullish FVG: the gap left between the 1st candle's top and the 3rd candle's bottom</p>"
+   },
+   {
+    "t": "Why is it called a 'fair value' gap?",
+    "b": "<p>The theory says the gap shows price <strong style=\"color:#CC66FF\">moved through a zone too quickly</strong>, leaving an \"inefficiency\" behind — the market tends to come back later and \"fill\" that zone.</p>"
+   },
+   {
+    "t": "How is it used for trading?",
+    "b": "<p>Many traders watch the FVG zone as <strong style=\"color:#CC66FF\">potential support/resistance</strong> — when price returns to the gap it often reacts there (bouncing or breaking through) before continuing.</p>"
+   },
+   {
+    "t": "Why is it similar to the gap-fill concept learned earlier?",
+    "b": "<p>The FVG is essentially a <strong style=\"color:#CC66FF\">finer, candle-level application of gap-fill theory</strong> — not a full daily price gap, but a small missing zone inside a three-candle pattern.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a Fair Value Gap?",
+    "o": [
+     "The gap between the daily open and close",
+     "A type of stop-loss level the broker sets automatically",
+     "The broker's daily margin, the basis for calculating commission",
+     "An unfilled price range formed in a three-candle pattern"
+    ],
+    "e": "A Fair Value Gap is a gap formed in a three-candle pattern, leaving an unfilled price range."
+   },
+   {
+    "q": "Why is it called a 'fair value' gap?",
+    "o": [
+     "Because it always guarantees a fair price for every trader",
+     "Because the broker pays compensation for it to every affected client",
+     "There's no real reason for the name, it got it completely at random",
+     "Price moved too fast, leaving an inefficiency behind"
+    ],
+    "e": "The gap shows price moved through a zone too quickly, which the market tends to fill later."
+   },
+   {
+    "q": "What is the FVG used for in trading?",
+    "o": [
+     "Forecasting the daily close, no other practical purpose at all",
+     "It's watched as potential support/resistance",
+     "Calculating the broker's commission, never anything else",
+     "Purely aesthetics, it has no other practical function"
+    ],
+    "e": "Many traders watch the FVG zone as potential support/resistance where price may react on its return."
+   },
+   {
+    "q": "Which earlier concept is the FVG similar to?",
+    "o": [
+     "The broker's execution model, which is solely about fees",
+     "Gap-fill theory, applied at a finer, candle level",
+     "The daily loss limit, which is entirely about risk management",
+     "Kelly sizing, a formula for how much to stake"
+    ],
+    "e": "The FVG is a finer application of gap-fill theory within a three-candle pattern."
+   },
+   {
+    "q": "What does the FVG pattern consist of?",
+    "o": [
+     "A single candle, with no other element in the pattern",
+     "Only the daily open and close, with no other candle element",
+     "Ten candles, which would be extremely many for this pattern",
+     "Three candles, with a gap left between the first and third"
+    ],
+    "e": "An FVG is a three-candle pattern where a strong middle candle leaves a gap between the first and third."
+   }
+  ]
+ },
+ "164": {
+  "t": "Liquidity Grab",
+  "s": "When price deliberately overshoots a level before reversing",
+  "cards": [
+   {
+    "t": "What is a liquidity grab?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">liquidity grab</strong> is the phenomenon/theory where price briefly OVERSHOOTS a clearly visible level (e.g. a previous high/low), triggering the stop-loss and breakout orders placed there, and then suddenly reverses.</p>"
+   },
+   {
+    "t": "Why is it related to the stop-loss hunting learned earlier?",
+    "b": "<p>The liquidity grab concept is <strong style=\"color:#CC66FF\">closely related to the theory of stop-loss hunting</strong> — both assume that large players deliberately target levels where orders are concentrated.</p>"
+   },
+   {
+    "t": "Why is it hard to tell apart from a real breakout?",
+    "b": "<p>At first a liquidity grab <strong style=\"color:#CC66FF\">looks exactly like a real breakout</strong> — only after the quick, sudden reversal does it become clear it was a trap, not a real continuation.</p>"
+   },
+   {
+    "t": "How do some try to trade it?",
+    "b": "<p>Some traders specifically <strong style=\"color:#CC66FF\">wait for the reversal</strong> after a suspicious, sudden level overshoot instead of entering in the breakout's direction — a more advanced, contrarian approach that requires serious experience.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a liquidity grab?",
+    "o": [
+     "The phenomenon that stops never trigger in any case",
+     "A sudden expansion of liquidity after news",
+     "The theory that large players deliberately push price into stop clusters",
+     "The way the broker's total daily commission is calculated"
+    ],
+    "e": "Liquidity-grab theory says large players may push price to where stops are concentrated."
+   },
+   {
+    "q": "Which theory learned earlier is it closely related to?",
+    "o": [
+     "Dow Theory's definition of a trend",
+     "Fibonacci retracement, which is a separate concept",
+     "The theory of Fibonacci extensions",
+     "The theory of stop-loss hunting"
+    ],
+    "e": "The liquidity grab concept is closely related to the theory of stop-loss hunting."
+   },
+   {
+    "q": "Why is a liquidity grab hard to tell apart from a real breakout?",
+    "o": [
+     "At first it looks exactly like a real breakout",
+     "Because a real breakout never resembles it and is always easy to spot",
+     "It isn't hard, the difference is always immediately clear",
+     "Because liquidity grabs never actually happen in practice"
+    ],
+    "e": "At first a liquidity grab looks exactly like a real breakout."
+   },
+   {
+    "q": "How do some try to trade on liquidity-grab theory?",
+    "o": [
+     "By never trading any level overshoot at all",
+     "By entering in the breakout's direction immediately, without hesitation",
+     "By always opening a maximum stake the moment the level is overshot",
+     "By waiting for the reversal after a suspicious, sudden overshoot"
+    ],
+    "e": "Some traders specifically wait for the reversal after a suspicious, sudden overshoot of a level."
+   },
+   {
+    "q": "Why does trading liquidity grabs require serious experience?",
+    "o": [
+     "Because it's only theoretical and never actually used in practice",
+     "It doesn't, it's a simple approach suitable for beginners too",
+     "Because success is always guaranteed, with no risk at all",
+     "It's a contrarian approach that's hard to distinguish from a real breakout"
+    ],
+    "e": "Liquidity-grab trading requires serious experience because it's a contrarian approach."
+   }
+  ]
+ },
+ "171": {
+  "t": "Bollinger Band Width",
+  "s": "Band width as a standalone volatility gauge",
+  "cards": [
+   {
+    "t": "What is Bollinger Band Width?",
+    "b": "<p><strong style=\"color:#CC66FF\">Bollinger Band Width</strong> measures the distance between the upper and lower Bollinger Bands, displayed as a standalone indicator — so you can track changes in volatility directly, without having to look at price itself.</p>"
+   },
+   {
+    "t": "Why is it useful for identifying a squeeze?",
+    "b": "<p>Instead of trying to judge visually how far the Bollinger Bands have narrowed, Band Width <strong style=\"color:#CC66FF\">gives an objective, numerical value</strong> — making it easier to spot when the bands are at a historic low (a squeeze).</p>"
+   },
+   {
+    "t": "How can it be used to anticipate breakouts rather than follow trends?",
+    "b": "<p>When Band Width <strong style=\"color:#CC66FF\">drops to a low level</strong> (narrow bands), it's often a precursor to an upcoming, higher-volatility breakout — this indicator specialises in exactly that signal.</p>"
+   },
+   {
+    "t": "Why is it more objective than judging the bands visually?",
+    "b": "<p>Because Band Width is a <strong style=\"color:#CC66FF\">concrete number</strong>, it's easier to set objective alert thresholds on it (e.g. \"alert me when Band Width is in the lowest 10% of the past 6 months\") than with the subjective \"this looks narrow enough\".</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does Bollinger Band Width measure?",
+    "o": [
+     "The broker's commission; this indicator is good for nothing else",
+     "The distance between the upper and lower Bollinger Bands",
+     "The daily opening price, it gives no other information",
+     "Daily volume, this indicator has no other function"
+    ],
+    "e": "Bollinger Band Width measures the distance between the upper and lower Bollinger Bands."
+   },
+   {
+    "q": "Why is Band Width useful for identifying a squeeze?",
+    "o": [
+     "It gives an objective number, making the bands' minimum easier to spot",
+     "Because Band Width never changes, staying a fixed value",
+     "Because a squeeze can only be judged visually, never with a number",
+     "It isn't, it's a needless indicator for spotting squeezes"
+    ],
+    "e": "Band Width gives an objective, numerical value that makes squeezes easier to identify."
+   },
+   {
+    "q": "What can it signal when Band Width drops to a low level?",
+    "o": [
+     "Nothing, just random fluctuation with no meaning",
+     "A complete market shutdown on every asset at once",
+     "Always an immediate trend reversal in every case",
+     "A precursor to an upcoming, higher-volatility breakout"
+    ],
+    "e": "When Band Width drops low, it's often a precursor to an upcoming, higher-volatility breakout."
+   },
+   {
+    "q": "Why is Band Width more objective than judging the bands visually?",
+    "o": [
+     "It isn't, it's as subjective as a mere visual estimate",
+     "Because visual judgement is always more precise than numerical measurement",
+     "Because Band Width always shows the same value for every asset",
+     "As a concrete number, objective alert thresholds can be set on it"
+    ],
+    "e": "As a concrete number, Band Width lets you set objective alert thresholds."
+   },
+   {
+    "q": "Which earlier phenomenon is Bollinger Band Width closely related to?",
+    "o": [
+     "MACD histogram divergence",
+     "The Bollinger Band squeeze learned earlier",
+     "The neckline of a head and shoulders pattern",
+     "Fibonacci retracement, which remains a separate concept"
+    ],
+    "e": "Bollinger Band Width is closely related to the Bollinger Band squeeze learned earlier."
+   }
+  ]
+ },
+ "172": {
+  "t": "The RSI Failure Swing",
+  "s": "When the RSI 'contradicts' itself",
+  "cards": [
+   {
+    "t": "What is an RSI Failure Swing?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Failure Swing</strong> is an RSI pattern where the indicator enters the overbought/oversold zone, pulls back slightly, then — without returning to the extreme zone — breaks a previous local high/low, confirming the reversal signal.</p>"
+   },
+   {
+    "t": "Bullish Failure Swing",
+    "b": "<p>In a <strong style=\"color:#CC66FF\">bullish failure swing</strong> the RSI drops below the oversold zone (under 30), rises a little, then makes another but HIGHER low (not returning below 30) — confirming that downward momentum is fading.</p>"
+   },
+   {
+    "t": "Why is it a stronger signal than a plain overbought/oversold reading?",
+    "b": "<p>A Failure Swing gives <strong style=\"color:#CC66FF\">extra confirmation</strong> compared with a plain \"RSI is oversold\" signal — it shows momentum has actually weakened, not just theoretically \"gone too far\".</p>"
+   },
+   {
+    "t": "Why doesn't it require price divergence?",
+    "b": "<p>An important difference from classic divergence: the Failure Swing is <strong style=\"color:#CC66FF\">a pattern purely within the RSI itself</strong>, needing no comparison with price — it can be identified on the RSI chart alone.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is an RSI Failure Swing?",
+    "o": [
+     "When the RSI rises continuously, without stopping",
+     "The mathematical product of RSI and volume, giving a complex formula",
+     "A pattern where the RSI breaks a local extreme without returning to the extreme zone",
+     "A type of candlestick pattern on the chart closely resembling the Doji"
+    ],
+    "e": "A Failure Swing is an RSI pattern where the indicator breaks a local extreme without returning to the extreme zone."
+   },
+   {
+    "q": "What characterises a bullish failure swing?",
+    "o": [
+     "The RSI never reaches the 30 level in any market conditions",
+     "The RSI stays below the oversold zone for a long time continuously",
+     "The RSI drops below oversold, then makes a higher low without returning there",
+     "The RSI and price always move in opposite directions in every case"
+    ],
+    "e": "In a bullish failure swing the RSI drops below oversold, then makes a higher low."
+   },
+   {
+    "q": "Why is a Failure Swing a stronger signal than a plain overbought/oversold reading?",
+    "o": [
+     "It shows momentum has actually, measurably weakened",
+     "Because the RSI always rises above 100 in such cases",
+     "It isn't stronger, it's exactly equivalent in every case",
+     "Because the Failure Swing never relates to the trend in any way"
+    ],
+    "e": "A Failure Swing gives extra confirmation, showing momentum has actually weakened."
+   },
+   {
+    "q": "How does a Failure Swing differ from classic divergence?",
+    "o": [
+     "Not at all, the two are literally the same in every respect",
+     "The Failure Swing only makes sense on weekly charts, never on other timeframes",
+     "It's a pattern purely within the RSI, identifiable without comparing price",
+     "Divergence never uses the RSI and requires a different indicator"
+    ],
+    "e": "The Failure Swing is a pattern purely within the RSI that can be identified on its own."
+   },
+   {
+    "q": "What can it mean if the RSI doesn't return to the extreme zone after a pullback?",
+    "o": [
+     "Fading momentum in that direction",
+     "Always an unchanged continuation of the trend, for certain",
+     "That the next day will be an officially announced market holiday",
+     "That the data provider made an error, signalling a technical problem"
+    ],
+    "e": "If the RSI doesn't return to the extreme zone, it can signal fading momentum in that direction."
+   }
+  ]
+ },
+ "173": {
+  "t": "The Three Line Strike Pattern",
+  "s": "Four candles, where the last 'erases' the previous three in one move",
+  "cards": [
+   {
+    "t": "What is a Three Line Strike?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Three Line Strike</strong> is a four-candle pattern: three consecutive candles in the same direction (each moving further than the last) are followed by a FOURTH, opposite candle that completely \"wipes out\" all three previous moves.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"102.0\" y1=\"82.9\" x2=\"102.0\" y2=\"121.6\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"89.3\" width=\"16\" height=\"25.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"50.7\" x2=\"134.0\" y2=\"95.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"57.1\" width=\"16\" height=\"32.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"63.6\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"18.4\" width=\"16\" height=\"38.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"121.6\" x2=\"198.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"12.0\" width=\"16\" height=\"103.1\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bullish Three Line Strike: 3 green candles, then a big red one returning to the start</p>"
+   },
+   {
+    "t": "Why is this pattern surprising?",
+    "b": "<p>Although the fourth candle is <strong style=\"color:#CC66FF\">opposite and apparently bearish</strong> (in a Bullish Three Line Strike), classic theory says the pattern can often signal CONTINUATION of the EARLIER direction (the first three candles), not a reversal.</p>"
+   },
+   {
+    "t": "Why is this pattern disputed?",
+    "b": "<p>The Three Line Strike is <strong style=\"color:#CC66FF\">one of the most disputed</strong> candlestick patterns — some traders read it as a continuation signal, others as a reversal, which shows how important your own tested experience is when interpreting patterns.</p>"
+   },
+   {
+    "t": "Why does this lesson matter if the pattern is so disputed?",
+    "b": "<p>It's a good example that <strong style=\"color:#CC66FF\">not every named pattern is equally reliable</strong> — always test it yourself (backtesting) before blindly trusting a theory's claims.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does the Three Line Strike pattern consist of?",
+    "o": [
+     "Two candles of the same height, resembling the Tweezer pattern",
+     "Four equal-sized Dojis, each the same shape",
+     "Just one candle, with no other element in the pattern",
+     "Three candles in one direction, then a fourth candle in the opposite direction"
+    ],
+    "e": "The Three Line Strike has four candles: three in the same direction followed by a fourth, opposite candle."
+   },
+   {
+    "q": "Why is interpreting the Three Line Strike surprising?",
+    "o": [
+     "Despite the fourth candle, the pattern can often signal continuation of the earlier direction",
+     "Because it always clearly signals a reversal in every case",
+     "Because the pattern never actually occurs in real market practice",
+     "Because it's only theoretical and traders never use it in practice"
+    ],
+    "e": "Although the fourth candle suggests a reversal, the pattern can often signal continuation of the earlier direction."
+   },
+   {
+    "q": "Why is the Three Line Strike pattern disputed?",
+    "o": [
+     "Because the pattern never appears in real markets",
+     "It isn't, everyone fully agrees on its interpretation",
+     "Some traders read it as continuation, others as reversal",
+     "Because it has only one correct reading that everyone knows and accepts"
+    ],
+    "e": "The Three Line Strike is one of the most disputed patterns because traders interpret it differently."
+   },
+   {
+    "q": "What is the lesson of this disputed pattern?",
+    "o": [
+     "Every named pattern is equally reliable and can always be followed blindly",
+     "Candlestick patterns are never useful and can be safely ignored completely",
+     "Not every named pattern is equally reliable; it's worth testing yourself",
+     "Chart patterns should never be studied because they're all useless"
+    ],
+    "e": "The lesson: not every named pattern is equally reliable, so it's worth doing your own testing."
+   },
+   {
+    "q": "Why does your own testing matter for such a disputed pattern?",
+    "o": [
+     "Because backtesting never gives useful information for any pattern",
+     "It doesn't, it's enough to believe any theory uncritically",
+     "Because the Three Line Strike always behaves the same in every market",
+     "It helps decide objectively which reading prevails more often on your asset"
+    ],
+    "e": "Your own testing helps decide objectively which reading prevails more often on the asset you trade."
+   }
+  ]
+ },
+ "174": {
+  "t": "The Failed Cup and Handle",
+  "s": "When a promising pattern doesn't deliver after all",
+  "cards": [
+   {
+    "t": "What happens if a Cup and Handle doesn't 'break out'?",
+    "b": "<p>Not every <strong style=\"color:#CC66FF\">Cup and Handle pattern</strong> leads to a successful breakout — if, after the handle, price DOESN'T break the cup's rim but falls back into the cup, the pattern becomes invalid.</p>"
+   },
+   {
+    "t": "Why is it important to recognise this in time?",
+    "b": "<p>If you <strong style=\"color:#CC66FF\">entered early</strong> at the end of the handle expecting a breakout but it doesn't come, it's important to recognise the failure quickly and exit before the loss grows.</p>"
+   },
+   {
+    "t": "What can signal the likelihood of failure in advance?",
+    "b": "<p>If <strong style=\"color:#CC66FF\">volume is suspiciously low</strong> during the handle, or the handle drops unusually deep (not a mild, shallow pullback), that can raise the chance of failure — worth watching before you even enter.</p>"
+   },
+   {
+    "t": "What's the broader lesson for every chart pattern?",
+    "b": "<p>No chart pattern is <strong style=\"color:#CC66FF\">100% reliable</strong> — always have a predefined, clear invalidation point where you accept that the expected pattern didn't materialise, and exit.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What happens if no breakout follows the Cup and Handle's handle phase?",
+    "o": [
+     "That can never happen, every pattern always completes in the end",
+     "Failure is always impossible for this pattern, success is guaranteed",
+     "The pattern can become invalid if price falls back into the cup",
+     "The pattern automatically becomes successful anyway, without exception"
+    ],
+    "e": "If price falls back into the cup after the handle, the Cup and Handle can become invalid."
+   },
+   {
+    "q": "Why is it important to recognise a Cup and Handle failure in time?",
+    "o": [
+     "If you entered early, quick recognition lets you avoid a bigger loss",
+     "Because a failure always brings immediate profit for the trader",
+     "It doesn't matter, it always continues later in the original direction",
+     "Because a failure can never be recognised in time, it's unpredictable"
+    ],
+    "e": "If the expected breakout doesn't come, it's important to recognise the failure quickly and exit."
+   },
+   {
+    "q": "What can signal a higher chance of failure in advance?",
+    "o": [
+     "A perfectly rounded cup shape, which always means success",
+     "Nothing can signal it in advance, failure always comes unexpectedly",
+     "High volume in the handle phase, which always guarantees a successful breakout",
+     "Suspiciously low volume or an unusually deep pullback in the handle"
+    ],
+    "e": "Suspiciously low volume or a deep pullback in the handle raises the chance of failure."
+   },
+   {
+    "q": "What's the broader lesson about chart pattern failures?",
+    "o": [
+     "Chart patterns are never worth studying because they're all useless",
+     "Only the Cup and Handle can fail, no other pattern ever does",
+     "Every chart pattern is 100% reliable and never fails in any case",
+     "No pattern is 100% reliable, so an invalidation point is always needed"
+    ],
+    "e": "No chart pattern is 100% reliable, so you always need a predefined invalidation point."
+   },
+   {
+    "q": "What is the role of an invalidation point?",
+    "o": [
+     "It guarantees profit in every case, every single time",
+     "A predefined point where we accept the pattern didn't materialise",
+     "It's always identical to the take-profit level, the same concept",
+     "It's just chart decoration with no real meaning in practice"
+    ],
+    "e": "An invalidation point is a predefined point where we accept the expected pattern didn't materialise."
+   }
+  ]
+ },
+ "180": {
+  "t": "Andrews' Pitchfork",
+  "s": "A dynamic channel tool based on three points",
+  "cards": [
+   {
+    "t": "What is Andrews' Pitchfork?",
+    "b": "<p><strong style=\"color:#CC66FF\">Andrews' Pitchfork</strong> is a tool based on three points (typically one high and two lows, or vice versa) that draws a median line and two outer lines parallel to it, forming a channel-like structure.</p>"
+   },
+   {
+    "t": "How do you choose the three points?",
+    "b": "<p>Traders typically pick a <strong style=\"color:#CC66FF\">significant high or low</strong>, then the two alternating local extremes that follow it — these form the three prongs of the \"pitchfork\".</p>"
+   },
+   {
+    "t": "What is the median line used for?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">median line</strong> often behaves as a dynamic equilibrium level — price tends to \"gravitate back\" to it before continuing in either direction within the channel.</p>"
+   },
+   {
+    "t": "Why is this tool subjective too?",
+    "b": "<p>Like many other analysis tools, <strong style=\"color:#CC66FF\">choosing Andrews' Pitchfork's three points is subjective</strong> — different traders may pick different points, leading to different channel lines.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is Andrews' Pitchfork?",
+    "o": [
+     "The cap on maximum allowed daily position size",
+     "The broker's customer service daily opening hours",
+     "A technical indicator for volume",
+     "A three-point tool that draws channel lines"
+    ],
+    "e": "Andrews' Pitchfork is a three-point tool that draws a median line and two parallel outer lines."
+   },
+   {
+    "q": "How are the three points chosen?",
+    "o": [
+     "At random",
+     "A significant high/low, then two alternating extremes",
+     "Only the highest and lowest price",
+     "Only the day's first three candles"
+    ],
+    "e": "Pick a significant extreme, then the two alternating local extremes that follow it."
+   },
+   {
+    "q": "What can the median line be used for?",
+    "o": [
+     "Nothing, it's just decoration",
+     "As a fixed target where you must always close",
+     "As a dynamic equilibrium level that price may return to",
+     "Only for measuring volume"
+    ],
+    "e": "The median line can act as a dynamic equilibrium level that price tends to return to."
+   },
+   {
+    "q": "Why is this tool subjective?",
+    "o": [
+     "Because it can never be applied in a real market",
+     "Because there's only one correct method",
+     "It isn't, it's always unambiguous",
+     "The choice of the three points can differ between traders"
+    ],
+    "e": "Choosing the three points is subjective; different traders may choose different points."
+   },
+   {
+    "q": "What structure does it form?",
+    "o": [
+     "Only dots, with no lines",
+     "A single straight line",
+     "A circle",
+     "A channel-like structure with a median line"
+    ],
+    "e": "The tool forms a channel-like structure with a median line and two parallel outer lines."
+   }
+  ]
+ },
+ "181": {
+  "t": "Fibonacci Time Zones",
+  "s": "When you project TIME forward, not price",
+  "cards": [
+   {
+    "t": "What is the concept of Fibonacci Time Zones?",
+    "b": "<p><strong style=\"color:#CC66FF\">Fibonacci Time Zones</strong> apply the classic Fibonacci ratios NOT to price but to TIME — drawing vertical lines based on the Fibonacci sequence (1, 2, 3, 5, 8, 13...) counted from a starting point.</p>"
+   },
+   {
+    "t": "What does this theory assume?",
+    "b": "<p>The theory says significant market <strong style=\"color:#CC66FF\">turning points tend to fall</strong> on these Fibonacci-based times — it tries to predict TIMING, not price level.</p>"
+   },
+   {
+    "t": "Why is this tool especially speculative?",
+    "b": "<p>The Time Zones concept is <strong style=\"color:#CC66FF\">even more speculative than the other Fibonacci tools</strong> — less objective evidence supports it, and many experienced traders are sceptical of its effectiveness.</p>"
+   },
+   {
+    "t": "Why is it still worth knowing?",
+    "b": "<p>Even if you don't use it actively, it's useful <strong style=\"color:#CC66FF\">to know the concept exists</strong> — if others refer to it, you'll know what they mean and can decide for yourself, critically, how much to trust it.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does Fibonacci Time Zones theory apply the Fibonacci ratios to?",
+    "o": [
+     "Only to volume; the method can't be applied to any other factor",
+     "To price levels, as with classic Fibonacci in every other case",
+     "Only to the broker's commission, never to any other financial measure",
+     "To time, drawing vertical lines counted from a starting point"
+    ],
+    "e": "Fibonacci Time Zones apply the Fibonacci ratios to time, drawing vertical lines."
+   },
+   {
+    "q": "What does Fibonacci Time Zones theory assume?",
+    "o": [
+     "That price level never matters, only time counts in every analysis",
+     "That volume is always the same every day, regardless of conditions",
+     "That significant turning points tend to fall on Fibonacci-based times",
+     "That the market never turns at any time, without exception"
+    ],
+    "e": "The theory assumes significant turning points tend to fall on Fibonacci-based times."
+   },
+   {
+    "q": "Why is this tool considered especially speculative?",
+    "o": [
+     "Because the law requires everyone to use this method",
+     "It isn't, it's the most reliable of all tools compared with any other",
+     "Because it's always 100% accurate, every single time",
+     "Less objective evidence supports it, and many traders are sceptical"
+    ],
+    "e": "The Fibonacci Time Zones concept is especially speculative, with little objective evidence behind it."
+   },
+   {
+    "q": "Why is it worth knowing this concept even if you don't use it actively?",
+    "o": [
+     "It's useful to know it exists, so you can judge it when others refer to it",
+     "Because it's the only timing method that works, no alternative exists",
+     "There's no point knowing it at all, it would be completely needless knowledge",
+     "Because every trader is required to use this method actively"
+    ],
+    "e": "It's useful to know the concept so you can form your own judgement when others refer to it."
+   },
+   {
+    "q": "How do Fibonacci Time Zones fundamentally differ from classic Fibonacci retracement?",
+    "o": [
+     "Time zones only apply on weekly charts, never on other timeframes",
+     "Retracement only works for cryptocurrencies, never other asset classes",
+     "One focuses on price level, the other on time",
+     "They don't differ at all, they're exactly the same in every respect"
+    ],
+    "e": "The main difference: classic retracement focuses on price level, Time Zones on time."
+   }
+  ]
+ },
+ "182": {
+  "t": "The Ichimoku Kumo Twist",
+  "s": "When the cloud itself signals a reversal",
+  "cards": [
+   {
+    "t": "What is a Kumo Twist?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Kumo Twist</strong> occurs in the Ichimoku system when the two lines forming the cloud (Senkou Span A and B) SWAP places — the cloud's colour flips.</p>"
+   },
+   {
+    "t": "What does it signal looking ahead?",
+    "b": "<p>Because the Ichimoku cloud is <strong style=\"color:#CC66FF\">plotted forward</strong> on the chart (it \"looks\" into the future), an upcoming Kumo Twist can signal in advance that market sentiment may change by the time price gets there.</p>"
+   },
+   {
+    "t": "Why is this \"forward-looking\" character interesting?",
+    "b": "<p>Most indicators calculate only from PAST data and signal after the fact — the Ichimoku cloud <strong style=\"color:#CC66FF\">unusually projects</strong> its own future state too, which makes this tool unique.</p>"
+   },
+   {
+    "t": "Why isn't a Kumo Twist enough on its own for a decision?",
+    "b": "<p>As with every forward-looking tool, a Kumo Twist is only <strong style=\"color:#CC66FF\">one possible signal</strong>, worth combining with other real-time confirmation (e.g. actual price movement, volume) before basing a decision on it alone.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a Kumo Twist?",
+    "o": [
+     "A monthly summary of fees the broker charged",
+     "When price breaks above the cloud",
+     "When price breaks through the cloud from above or below",
+     "When the two lines forming the cloud swap places, flipping its colour"
+    ],
+    "e": "A Kumo Twist happens when the two cloud lines swap places, flipping the cloud's colour."
+   },
+   {
+    "q": "What can an upcoming Kumo Twist signal in advance?",
+    "o": [
+     "Always an immediate, present trend reversal on today's session",
+     "A drop in daily volume, guaranteed in every case",
+     "Nothing, it's just a meaningless coincidence on the chart",
+     "That market sentiment may change by the time price gets there"
+    ],
+    "e": "Because the cloud is plotted forward, a Kumo Twist can signal a future change in sentiment."
+   },
+   {
+    "q": "Why is the Ichimoku cloud unique in this respect?",
+    "o": [
+     "It isn't, every indicator always works exactly the same way",
+     "Most indicators calculate from the past; this one also shows its future state",
+     "Because it calculates only from future data and ignores the past entirely",
+     "Because Ichimoku never uses past data in any calculation"
+    ],
+    "e": "Most indicators calculate only from the past, while the Ichimoku cloud also shows its own future state."
+   },
+   {
+    "q": "Why isn't a Kumo Twist enough on its own for a decision?",
+    "o": [
+     "Because a Kumo Twist never gives the trader useful information",
+     "It is enough, nothing else is needed for the decision",
+     "It's just one possible signal; real-time confirmation is needed too",
+     "Because a Kumo Twist always means a guaranteed, immediate reversal"
+    ],
+    "e": "A Kumo Twist is just one possible signal, worth combining with other real-time confirmation."
+   },
+   {
+    "q": "Which two lines swapping causes a Kumo Twist?",
+    "o": [
+     "The upper and lower Bollinger Bands crossing each other",
+     "The Tenkan-sen and Kijun-sen lines crossing each other",
+     "The Senkou Span A and Senkou Span B lines",
+     "Only the Chikou Span's own standalone movement on the chart"
+    ],
+    "e": "A Kumo Twist is caused by the Senkou Span A and B lines, which form the cloud, swapping places."
+   }
+  ]
+ },
+ "183": {
+  "t": "Signs of Trend Exhaustion — A Summary",
+  "s": "When several signals learned earlier warn together",
+  "cards": [
+   {
+    "t": "Why is this synthesis lesson useful?",
+    "b": "<p>So far you've seen many signals learned SEPARATELY (falling volume, divergence, rejection wicks, climax) — this lesson <strong style=\"color:#CC66FF\">brings them together</strong> so you can see how they confirm each other when identifying trend exhaustion.</p>"
+   },
+   {
+    "t": "Signal 1: falling volume as the trend continues",
+    "b": "<p>If a trend continues but <strong style=\"color:#CC66FF\">volume gradually falls</strong>, that can point to weakening underlying conviction (the volume analysis learned earlier).</p>"
+   },
+   {
+    "t": "Signal 2: divergence on indicators",
+    "b": "<p>If price makes a new high/low but <strong style=\"color:#CC66FF\">the RSI, MACD or MFI doesn't follow</strong> (divergence), that too can signal fading momentum.</p>"
+   },
+   {
+    "t": "Signals 3–4: rejection wicks and climax",
+    "b": "<p>A <strong style=\"color:#CC66FF\">long rejection wick or a volume climax</strong> at the end of a trend can further strengthen the suspicion of exhaustion — the MORE such signals coincide, the more reliable the signal (confluence).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Why is this synthesis lesson useful after what you've learned?",
+    "o": [
+     "Because it's only theoretical, with no practical use in trading at all",
+     "It brings together signals learned earlier to show how they confirm each other",
+     "Because it overrides all previous lessons, invalidating their content",
+     "Because it introduces only completely new, previously unseen concepts"
+    ],
+    "e": "This lesson brings together signals learned earlier to show how they confirm each other."
+   },
+   {
+    "q": "What kind of trend-exhaustion signal is falling volume while price still moves in the original direction?",
+    "o": [
+     "None, volume is never a relevant factor in trend analysis",
+     "Always an immediate continuation of the trend, for certain",
+     "Fewer and fewer participants support the trend; conviction is weakening",
+     "Strengthening underlying conviction in the trend's direction"
+    ],
+    "e": "Falling volume in a continuing trend can point to weakening underlying conviction."
+   },
+   {
+    "q": "On which indicators can we look for divergence as a sign of trend exhaustion?",
+    "o": [
+     "Only the market's opening hours, no other data worth considering",
+     "Only the broker's commission, no other financial measure worth checking",
+     "Only the daily opening price, no other indicator worth examining",
+     "RSI, MACD or MFI"
+    ],
+    "e": "As a sign of trend exhaustion, look for divergence on the RSI, MACD or MFI."
+   },
+   {
+    "q": "Which two phenomena learned earlier can further strengthen the suspicion of exhaustion?",
+    "o": [
+     "Only the types of market participants, nothing else worth examining",
+     "Rejection wicks and volume climax",
+     "Only the daily economic calendar, no other factor is relevant here",
+     "Only the broker's fee structure, nothing else affects exhaustion"
+    ],
+    "e": "A long rejection wick or a volume climax can further strengthen the suspicion of exhaustion."
+   },
+   {
+    "q": "What principle links these signals for more reliable identification?",
+    "o": [
+     "The signals always contradict each other and never confirm one another",
+     "The more signals coincide, the more reliable the exhaustion signal",
+     "Only the latest signal counts, the rest are completely irrelevant",
+     "One signal is enough, the rest would be completely redundant"
+    ],
+    "e": "The principle is confluence: the more signals coincide, the more reliable the exhaustion signal."
+   }
+  ]
+ },
+ "184": {
+  "t": "Ranking Candlestick Patterns by Reliability",
+  "s": "Not every pattern is equal — which ones deserve more attention?",
+  "cards": [
+   {
+    "t": "Why isn't every candlestick pattern equally reliable?",
+    "b": "<p>The many candlestick patterns learned earlier (Doji, Engulfing, Hammer, Harami, Marubozu, etc.) give <strong style=\"color:#CC66FF\">signals of different strength</strong> — some are strong enough on their own, others only useful as supplementary confirmation.</p>"
+   },
+   {
+    "t": "Patterns that typically give stronger signals",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Engulfing, Three White Soldiers/Black Crows and Kicker</strong> patterns typically give stronger signals worth noting on their own, because they're made of clear, large-bodied candles.</p>"
+   },
+   {
+    "t": "Patterns that typically give weaker, supplementary signals",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Doji and Harami</strong> count as weaker signals on their own — they show indecision rather than direction, and need confirmation (the next candle, volume) before you take them seriously.</p>"
+   },
+   {
+    "t": "Why does context still matter more than the ranking?",
+    "b": "<p>Although there's a kind of \"strength order\", <strong style=\"color:#CC66FF\">context (where it appears in the trend, what volume is like) can always override</strong> it — a \"weaker\" pattern in a strong context can be more reliable than a \"stronger\" one in a poor context.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Why isn't every candlestick pattern equally reliable?",
+    "o": [
+     "Because candlestick patterns are never reliable in any trading situation",
+     "They give signals of different strength; some are strong on their own, some aren't",
+     "Every one gives exactly the same strength of signal in every case",
+     "Because only one pattern really exists, the others are theoretical constructs"
+    ],
+    "e": "Different candlestick patterns give signals of different strength; some are strong alone, some supplementary."
+   },
+   {
+    "q": "Which patterns typically give stronger signals worth noting on their own?",
+    "o": [
+     "No pattern gives a strong signal alone; everything always needs confirmation",
+     "Engulfing, Three White Soldiers/Black Crows, Kicker",
+     "Only the Marubozu on its own, no other pattern ever gives a strong signal alone",
+     "Doji and Harami, both of which give weak, indecisive signals on their own"
+    ],
+    "e": "Engulfing, Three White Soldiers/Black Crows and Kicker typically give stronger signals."
+   },
+   {
+    "q": "Which patterns typically count as weaker signals?",
+    "o": [
+     "Marubozu, always the strongest signal of all patterns",
+     "Three White Soldiers, which always gives a strong, clear signal on its own",
+     "Engulfing and Kicker, both strong signals sufficient on their own",
+     "Doji and Harami"
+    ],
+    "e": "The Doji and Harami count as weaker signals on their own because they show indecision."
+   },
+   {
+    "q": "Why does context matter more than the bare strength ranking?",
+    "o": [
+     "Context can override the ranking; a weaker pattern in good context can be more reliable",
+     "Because every pattern is always equally strong, regardless of trend position",
+     "Because a candle's surroundings are always irrelevant",
+     "It doesn't, only the ranking ever counts, without exception"
+    ],
+    "e": "Context can override the general strength ranking; a weaker pattern can be more reliable in good context."
+   },
+   {
+    "q": "What do weaker-signal patterns like the Doji typically need?",
+    "o": [
+     "Only the broker's approval, no other confirmation needed at all",
+     "Confirmation before we take them seriously in a trading decision",
+     "Always an immediate, full-stake entry without deliberation",
+     "No extra confirmation at all, they're sufficient on their own in every case"
+    ],
+    "e": "Weaker-signal patterns like the Doji need confirmation before we take their signal seriously."
+   }
+  ]
+ }
+});
