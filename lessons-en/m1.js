@@ -1622,3 +1622,895 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 4: lessons 79–107 ----
+Object.assign(window.LESSONS_EN, {
+ "79": {
+  "t": "Pivot Points",
+  "s": "Levels calculated in advance that many traders watch together",
+  "cards": [
+   {
+    "t": "What is a pivot point?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">pivot point</strong> is a price level calculated in advance with a mathematical formula (from the previous day's high, low and close) that is watched during the day as potential support/resistance.</p>"
+   },
+   {
+    "t": "Support and resistance levels around the pivot",
+    "b": "<p>Besides the main pivot point, <strong style=\"color:#CC66FF\">several support (S1, S2, S3) and resistance (R1, R2, R3) levels</strong> are typically calculated with the same formula — together they form the day's expected trading \"map\".</p>"
+   },
+   {
+    "t": "Why can these be self-fulfilling prophecies?",
+    "b": "<p>Because <strong style=\"color:#CC66FF\">many traders calculate pivot points with the same standard formula</strong>, many watch the same levels — which in itself can increase the levels' relevance, much like Fibonacci levels.</p>"
+   },
+   {
+    "t": "Why isn't this a miracle cure either?",
+    "b": "<p>Like every technical tool, pivot points are <strong style=\"color:#CC66FF\">only probabilistic guides</strong>, not guaranteed levels — use them combined with other analysis tools (volume, candlestick patterns).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a pivot point based on?",
+    "o": [
+     "The day's opening price, unmodified",
+     "The weighted average of daily volume",
+     "The previous day's high on its own",
+     "An average of the previous period's open, high, low and close"
+    ],
+    "e": "A pivot point is a formula-based average of the previous period's (usually day's) open, high, low and close."
+   },
+   {
+    "q": "What are pivot points used for in practice?",
+    "o": [
+     "Solely for determining the market's official opening hours",
+     "As potential support/resistance levels for day trading",
+     "Solely for calculating average daily volume, always",
+     "Precisely forecasting daily turnover"
+    ],
+    "e": "Pivot points are used as potential support/resistance levels for day trading."
+   },
+   {
+    "q": "Why are pivot points popular among institutional traders too?",
+    "o": [
+     "Many watch the same levels, creating real concentration",
+     "Because the law obliges institutions to use pivot points exclusively",
+     "They aren't, only retail traders use this tool",
+     "Because pivot points guarantee daily profit in every case"
+    ],
+    "e": "Because many watch the same pivot levels, this can create real, tradable concentration in the market."
+   },
+   {
+    "q": "Why are pivot points more objective than some other tools?",
+    "o": [
+     "Because the broker sets the pivot levels manually every day",
+     "They're calculated from a fixed formula, not drawn subjectively",
+     "Because pivot points always change randomly every day",
+     "They aren't, they're as subjective as any other method"
+    ],
+    "e": "Pivot points are calculated from a fixed mathematical formula, making them more objective than subjective trendlines."
+   },
+   {
+    "q": "What do R1 and S1 mean in the pivot system?",
+    "o": [
+     "Two different ways of calculating the broker's daily commission",
+     "Two different aggregate measures of average daily volume",
+     "The first support (Resistance) and resistance (Support) levels, swapped",
+     "The first resistance (R1) and first support (S1) levels"
+    ],
+    "e": "R1 marks the first resistance and S1 the first support level in the pivot point system."
+   }
+  ]
+ },
+ "80": {
+  "t": "Hidden Divergence",
+  "s": "Divergence's lesser-known but important sibling",
+  "cards": [
+   {
+    "t": "How does hidden divergence differ from regular divergence?",
+    "b": "<p>While \"regular\" divergence signals a <strong style=\"color:#CC66FF\">reversal</strong>, <strong style=\"color:#CC66FF\">hidden divergence can signal trend CONTINUATION</strong> — many ignore this lesser-known but useful signal.</p>"
+   },
+   {
+    "t": "Bullish hidden divergence",
+    "b": "<p>In an uptrend, if price makes a <strong style=\"color:#CC66FF\">higher low</strong> but the indicator (e.g. RSI) shows a LOWER low, that's bullish hidden divergence — signalling the trend should continue.</p>"
+   },
+   {
+    "t": "Bearish hidden divergence",
+    "b": "<p>In a downtrend, if price makes a <strong style=\"color:#CC66FF\">lower high</strong> but the indicator shows a HIGHER high, that's bearish hidden divergence — signalling the downtrend should continue.</p>"
+   },
+   {
+    "t": "Why is it useful to tell it apart from regular divergence?",
+    "b": "<p>If you mix the two up, you may make <strong style=\"color:#CC66FF\">exactly the opposite decision</strong> — hidden divergence supports a with-trend position, regular divergence a counter-trend one, so misidentifying them can cause a serious mistake.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is hidden divergence?",
+    "o": [
+     "A divergence signalling trend continuation, not reversal",
+     "The same as regular divergence in every respect",
+     "The full daily change in a company's market capitalisation",
+     "The mathematical relationship between daily volume and the broker's commission"
+    ],
+    "e": "Hidden divergence signals trend continuation, unlike regular divergence, which signals reversal."
+   },
+   {
+    "q": "What characterises bullish hidden divergence?",
+    "o": [
+     "It always signals an immediate, sharp drop within the next minute",
+     "Nothing, this phenomenon never occurs in real markets",
+     "Price makes a lower low while the indicator makes a higher one",
+     "Price makes a higher low while the indicator makes a lower one"
+    ],
+    "e": "In bullish hidden divergence price makes a higher low while the indicator makes a lower one."
+   },
+   {
+    "q": "Why is this useful for trend-following strategies?",
+    "o": [
+     "It can confirm the trend continues after a pullback",
+     "Because it always signals an immediate, complete trend reversal",
+     "Because it completely removes the need for a stop-loss",
+     "It isn't, it always gives the trader a misleading signal"
+    ],
+    "e": "Hidden divergence can confirm that the main trend continues after a pullback."
+   },
+   {
+    "q": "How does it differ from regular divergence?",
+    "o": [
+     "No meaningful difference, they're exactly the same phenomenon",
+     "Regular divergence never occurs in real markets",
+     "Hidden divergence is always a much stronger signal",
+     "Regular signals reversal, hidden signals continuation"
+    ],
+    "e": "Regular divergence signals a trend reversal, hidden divergence a trend continuation."
+   },
+   {
+    "q": "When should you look for bullish hidden divergence?",
+    "o": [
+     "On a pullback within an uptrend",
+     "Only before the market's official open, in pre-market only",
+     "At the end of a downtrend, waiting for a reversal",
+     "Never, it's theoretical and can't be applied in practice"
+    ],
+    "e": "Look for bullish hidden divergence on a pullback in an uptrend, to confirm continuation."
+   }
+  ]
+ },
+ "89": {
+  "t": "Rounding Top and Rounding Bottom",
+  "s": "The pattern of a slow, gradual reversal",
+  "cards": [
+   {
+    "t": "What is a Rounding Top?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Rounding Top</strong> is a slow, gradual reversal pattern at the end of an uptrend — the price doesn't turn suddenly but draws a long, curved top before starting to decline.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"38.0\" y1=\"76.1\" x2=\"38.0\" y2=\"124.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"30.0\" y=\"82.2\" width=\"16\" height=\"39.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"70.0\" y1=\"45.6\" x2=\"70.0\" y2=\"85.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"62.0\" y=\"51.7\" width=\"16\" height=\"30.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"21.2\" x2=\"102.0\" y2=\"54.7\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"27.3\" width=\"16\" height=\"24.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"30.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"18.1\" width=\"16\" height=\"9.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"15.1\" x2=\"166.0\" y2=\"36.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"18.1\" width=\"16\" height=\"12.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"36.4\" x2=\"198.0\" y2=\"60.8\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"30.3\" width=\"16\" height=\"24.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"230.0\" y1=\"60.8\" x2=\"230.0\" y2=\"91.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"222.0\" y=\"54.7\" width=\"16\" height=\"30.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"262.0\" y1=\"97.5\" x2=\"262.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"254.0\" y=\"85.3\" width=\"16\" height=\"36.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Rounding Top: a slow, curved top, then a gradual decline</p>"
+   },
+   {
+    "t": "What is a Rounding Bottom?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Rounding Bottom</strong> is its mirror image: a slow, curved low at the end of a downtrend before the rise begins — similar to the cup of a Cup and Handle, but without a \"handle\".</p>"
+   },
+   {
+    "t": "Why is this pattern harder to recognise in time?",
+    "b": "<p>A Rounding Top/Bottom <strong style=\"color:#CC66FF\">forms extremely slowly</strong>, often over weeks or months — so it's much harder to identify in real time than a sharper, faster pattern.</p>"
+   },
+   {
+    "t": "What does the slow, gradual character signal?",
+    "b": "<p>The gradual shape suggests <strong style=\"color:#CC66FF\">market sentiment is changing slowly and organically</strong>, not because of a sudden shock — this can sometimes signal a more reliable, lasting trend change than a sharp, sudden turn.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Rounding Bottom pattern?",
+    "o": [
+     "A sudden, sharp V-shaped turn",
+     "A sharp, sudden V-shaped reversal within a single candle",
+     "A sudden V-shaped turn upwards",
+     "A slow, gradual, U-shaped transition from decline to rise"
+    ],
+    "e": "A Rounding Bottom shows a slow, gradual, U-shaped transition from decline to rise."
+   },
+   {
+    "q": "What does a Rounding Top signal?",
+    "o": [
+     "A sudden rise",
+     "A slow, gradual transition from rising to falling",
+     "A fast rise after a peak",
+     "An abrupt reversal straight back up"
+    ],
+    "e": "A Rounding Top shows a slow, gradual transition from rising to falling."
+   },
+   {
+    "q": "Why is this pattern harder to recognise in time?",
+    "o": [
+     "The slow, gradual transition means the turn isn't a sharp, clear point",
+     "Because this pattern never occurs in real market conditions",
+     "It isn't harder, it's always instantly and clearly recognisable",
+     "Because volume always clearly signals the exact turning point in advance"
+    ],
+    "e": "The slow, gradual transition makes it hard to pin down exactly when the real reversal happens."
+   },
+   {
+    "q": "Over what timeframe does this pattern typically appear?",
+    "o": [
+     "Only within a single trading day, never longer",
+     "Only within minutes, always on an extremely short timeframe",
+     "Only at weekends, when markets are otherwise closed everywhere",
+     "On longer timeframes; it can form over weeks or months"
+    ],
+    "e": "Rounding Tops/Bottoms typically form on longer timeframes, even over weeks or months."
+   },
+   {
+    "q": "Why does patience matter with this pattern?",
+    "o": [
+     "It doesn't, you must always decide immediately and quickly",
+     "Because it forms slowly, a hasty entry can prove premature",
+     "Because patience never affects the quality of trading decisions",
+     "Because the pattern always forms completely within a single day"
+    ],
+    "e": "Because the pattern forms slowly, a hasty entry can easily prove premature before the reversal is confirmed."
+   }
+  ]
+ },
+ "90": {
+  "t": "The Keltner Channel",
+  "s": "The ATR-based sibling of Bollinger Bands",
+  "cards": [
+   {
+    "t": "What is the Keltner Channel?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Keltner Channel</strong> consists of a middle moving average and two bands calculated from ATR (volatility) — a similar concept to Bollinger Bands, but on a different mathematical basis.</p>"
+   },
+   {
+    "t": "How does it differ from Bollinger Bands?",
+    "b": "<p>While Bollinger Bands use <strong style=\"color:#CC66FF\">statistical standard deviation</strong> to calculate the bands, the Keltner Channel uses <strong style=\"color:#CC66FF\">ATR</strong> — usually giving smoother, less \"jumpy\" bands.</p>"
+   },
+   {
+    "t": "A squeeze strategy combining the two indicators",
+    "b": "<p>Many traders <strong style=\"color:#CC66FF\">use Bollinger Bands and the Keltner Channel together</strong> — when the Bollinger Bands narrow to INSIDE the Keltner Channel, that signals a \"squeeze\", often a precursor to a big move.</p>"
+   },
+   {
+    "t": "Why is this combination useful in day trading?",
+    "b": "<p>Identifying a squeeze helps you <strong style=\"color:#CC66FF\">prepare for rising volatility</strong> before it actually arrives — giving a timing advantage in breakout-based strategies.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does the Keltner Channel consist of?",
+    "o": [
+     "Two Fibonacci levels and a midline",
+     "A midline (EMA) and ATR-based upper/lower bands",
+     "Two deviation-based bands around a simple moving average",
+     "Two moving averages and the histogram between them"
+    ],
+    "e": "The Keltner Channel consists of an EMA midline and upper/lower bands calculated from ATR."
+   },
+   {
+    "q": "How does it differ from Bollinger Bands?",
+    "o": [
+     "The Keltner Channel can never be applied in real market conditions",
+     "Bollinger is always much more accurate than Keltner in every case",
+     "Keltner uses ATR, Bollinger uses standard deviation for band width",
+     "No meaningful difference, they're always exactly the same indicator"
+    ],
+    "e": "The Keltner Channel uses ATR (volatility), Bollinger Bands use standard deviation to set band width."
+   },
+   {
+    "q": "Why is the Keltner Channel typically smoother than Bollinger?",
+    "o": [
+     "The ATR-based calculation is less sensitive to sudden spikes",
+     "It isn't, it's always much choppier than Bollinger",
+     "Because the Keltner Channel never reacts to any price movement",
+     "Because Bollinger Bands always stay fixed and unchanged"
+    ],
+    "e": "The ATR-based calculation is less sensitive to sudden price spikes, so the Keltner Channel can be smoother."
+   },
+   {
+    "q": "What can it signal if price keeps riding along the upper band?",
+    "o": [
+     "Nothing, it's always a meaningless coincidence on the chart",
+     "An upcoming downward trend reversal",
+     "A strong, sustained uptrend and momentum",
+     "A sideways, directionless market"
+    ],
+    "e": "If price keeps riding the upper band, it can signal a strong, sustained uptrend and momentum."
+   },
+   {
+    "q": "When can the Keltner Channel help identify a squeeze?",
+    "o": [
+     "When price breaks above the Keltner Channel",
+     "When the Bollinger Bands narrow to inside the Keltner Channel",
+     "Never, that's solely a function of Bollinger Bands",
+     "When the Keltner Channel widens beyond the Bollinger Bands"
+    ],
+    "e": "When Bollinger Bands narrow inside the Keltner Channel, it's a well-known squeeze signal that can precede a breakout."
+   }
+  ]
+ },
+ "91": {
+  "t": "Trendline Trading in Practice",
+  "s": "How to use a trendline as an actual entry point",
+  "cards": [
+   {
+    "t": "The trendline as dynamic support/resistance",
+    "b": "<p>A well-drawn <strong style=\"color:#CC66FF\">trendline can itself act as dynamic support/resistance</strong> — price often bounces off it, much like a horizontal level.</p>"
+   },
+   {
+    "t": "Entering on a bounce from the trendline",
+    "b": "<p>Many traders enter at the moment of a <strong style=\"color:#CC66FF\">pullback to the trendline and the bounce from it</strong>, expecting the trend to continue — this can give a better risk/reward than entering mid-trend.</p>"
+   },
+   {
+    "t": "Why do multiple touch points matter?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">more times price has touched and bounced off</strong> the same trendline without breaking it, the more relevant and \"sharper\" that line can be considered.</p>"
+   },
+   {
+    "t": "A trendline break as an exit signal",
+    "b": "<p>If a trendline that <strong style=\"color:#CC66FF\">held consistently</strong> before is suddenly broken convincingly (with a close), it often signals it's time to close the position or at least review the risk.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "How can a trendline be used for a trade entry?",
+    "o": [
+     "A bounce off the trendline, entering in the trend's direction",
+     "It can't, a trendline is only suitable for after-the-fact analysis",
+     "Entering immediately when the trendline's colour changes",
+     "Entering only before the trendline breaks, in every case"
+    ],
+    "e": "Many traders use a bounce off the trendline as an entry signal, in the trend's direction."
+   },
+   {
+    "q": "Why does confirmation matter on a bounce off a trendline?",
+    "o": [
+     "Because a trendline never gives a useful, real trading signal",
+     "It doesn't, the bounce alone is always a sufficient signal",
+     "A mere touch doesn't yet guarantee a real bounce",
+     "Because the touch itself guarantees the bounce"
+    ],
+    "e": "A mere touch doesn't guarantee a real bounce, so it's worth waiting for confirmation."
+   },
+   {
+    "q": "Where should the stop-loss go in trendline trading?",
+    "o": [
+     "Slightly beyond the trendline, leaving room for normal fluctuation",
+     "At the daily open, regardless of the trendline's position",
+     "Exactly on the trendline, without a single pixel of leeway",
+     "No stop-loss is needed when trading off a trendline"
+    ],
+    "e": "Place the stop slightly beyond the trendline, leaving room for normal market fluctuation."
+   },
+   {
+    "q": "Why shouldn't you blindly trust a single trendline?",
+    "o": [
+     "You can, a single trendline is always sufficient proof",
+     "Because trendlines can never break in any market conditions",
+     "Because a trendline is always an objective, mathematically exact line",
+     "A trendline is subjective, and a break can mark the trend's end"
+    ],
+    "e": "A trendline is drawn subjectively, and breaking it can signal the trend weakening or ending."
+   },
+   {
+    "q": "Why look for a trendline supported by several touch points?",
+    "o": [
+     "Because only the latest touch counts, the rest are irrelevant",
+     "Because a trendline's accuracy depends only on the chart's colour",
+     "More touches strengthen the line's real relevance and reliability",
+     "No need, a single touch is always enough"
+    ],
+    "e": "A trendline touched and supported at several points counts as a stronger, more reliable level."
+   }
+  ]
+ },
+ "92": {
+  "t": "The Marubozu Candlestick Pattern",
+  "s": "The 'bald' candle that leaves no doubt about the session's mood",
+  "cards": [
+   {
+    "t": "What is a Marubozu candle?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Marubozu</strong> (Japanese for \"bald\") is a candle WITHOUT wicks or with minimal wicks — the open is the period's low and the close the period's high (in the bullish case), or vice versa.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"12.0\" width=\"16\" height=\"116.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bullish Marubozu: no wicks, the open is the low and the close the high</p>"
+   },
+   {
+    "t": "Why does it signal such a strong, clear mood?",
+    "b": "<p>The absence of wicks means <strong style=\"color:#CC66FF\">buyers (in the bullish case) controlled the price for the whole period</strong> — there was no serious resistance or pullback, showing the direction's strength.</p>"
+   },
+   {
+    "t": "Bullish vs Bearish Marubozu",
+    "b": "<p>A <strong style=\"color:#CC66FF\">bullish Marubozu</strong> (green, no wicks) signals strong buyer control; a <strong style=\"color:#CC66FF\">bearish Marubozu</strong> (red, no wicks) signals strong seller control.</p>"
+   },
+   {
+    "t": "When is this signal most reliable?",
+    "b": "<p>A Marubozu is the strongest signal <strong style=\"color:#CC66FF\">with high volume at an important level</strong> (a breakout, the start of a trend) — on its own, in the middle of a sideways phase, it is less significant.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises a Marubozu candle?",
+    "o": [
+     "Just one long straight line with no body and no wick at all",
+     "A small-bodied candle with long wicks on both sides",
+     "A large-bodied candle with practically no wicks",
+     "A small-bodied candle with two long wicks"
+    ],
+    "e": "A Marubozu is a large-bodied candle with practically no wicks, opening and closing at the extremes."
+   },
+   {
+    "q": "What does a Bullish Marubozu signal?",
+    "o": [
+     "Indecision and balanced forces",
+     "Strong seller dominance",
+     "Indecision and a balanced struggle between market participants",
+     "Strong, one-sided buyer control throughout the whole period"
+    ],
+    "e": "A Bullish Marubozu signals strong, one-sided buyer control, since buyers dominated the whole period with no wicks."
+   },
+   {
+    "q": "Why does a Marubozu have no wicks?",
+    "o": [
+     "Because the broker manually deletes wicks when displaying the chart",
+     "The open and close coincide with the period's extremes",
+     "Because the Marubozu is only theoretical and never really occurs",
+     "By chance, there's no logical reason behind it in the market"
+    ],
+    "e": "In a Marubozu the open and close coincide with the period's high and low, so it has no wicks."
+   },
+   {
+    "q": "Why is the appearance of a Marubozu a strong signal?",
+    "o": [
+     "Because long wicks signal indecision",
+     "Because a Marubozu always signals the end of the trend",
+     "Because wicks always signal a reversal",
+     "One-sided, wickless dominance shows clear market strength"
+    ],
+    "e": "A Marubozu's one-sided, wickless dominance shows clear, strong market conviction in that direction."
+   },
+   {
+    "q": "Why does context matter when interpreting a Marubozu too?",
+    "o": [
+     "At a trend's start or in a sideways market the pattern can mean different things",
+     "Because context never affects the meaning of any candlestick pattern",
+     "Because a Marubozu only ever appears on daily charts",
+     "It doesn't, a Marubozu always means the same, regardless of anything"
+    ],
+    "e": "At the start of a trend (continuation) or in a sideways market (breakout) a Marubozu can mean different things."
+   }
+  ]
+ },
+ "98": {
+  "t": "The Inside Bar Pattern",
+  "s": "A candle that fits entirely inside the previous one",
+  "cards": [
+   {
+    "t": "What is an Inside Bar?",
+    "b": "<p>An <strong style=\"color:#CC66FF\">Inside Bar</strong> is a candle whose high and low both lie INSIDE the PREVIOUS candle's range — visually it seems to \"nestle\" into the previous one.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"49.4\" width=\"16\" height=\"74.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"38.2\" x2=\"166.0\" y2=\"98.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"68.1\" width=\"16\" height=\"18.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Inside Bar: the second candle sits completely within the first one's range</p>"
+   },
+   {
+    "t": "What does an Inside Bar signal?",
+    "b": "<p>An Inside Bar signals <strong style=\"color:#CC66FF\">consolidation and indecision</strong> — the market is \"resting\" before deciding which way to go. It often appears after a strong move, as a short pause.</p>"
+   },
+   {
+    "t": "How is it used as a breakout strategy?",
+    "b": "<p>Many traders <strong style=\"color:#CC66FF\">enter on a break of the Inside Bar's range</strong> — if price breaks above the Inside Bar's high, that's bullish; below its low, bearish.</p>"
+   },
+   {
+    "t": "Why does context matter here too?",
+    "b": "<p>An Inside Bar is most reliably read <strong style=\"color:#CC66FF\">in the middle of a strong trend, as a continuation signal</strong> — in the middle of a sideways market, without context, it is far less informative.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Inside Bar pattern?",
+    "o": [
+     "A candle that completely engulfs the previous candle's range",
+     "A candle whose entire range lies within the previous candle",
+     "A candle lying completely outside the previous candle's range",
+     "A candle larger than the previous one in both directions"
+    ],
+    "e": "An Inside Bar is a candle whose whole price range (high and low) lies within the previous candle."
+   },
+   {
+    "q": "What does the appearance of an Inside Bar typically signal?",
+    "o": [
+     "A strong one-way trend and high volatility",
+     "Consolidation and indecision, often as a continuation signal",
+     "An immediate, sharp trend reversal",
+     "A strong, accelerating trend and breakout"
+    ],
+    "e": "An Inside Bar signals consolidation and temporary indecision, often as a continuation signal for the main trend."
+   },
+   {
+    "q": "How do many use the Inside Bar as an entry signal?",
+    "o": [
+     "They enter only after the market's official close, never earlier",
+     "They never enter on an Inside Bar because it's always a false signal",
+     "They enter on a break of the Inside Bar's extreme, in the breakout direction",
+     "They always enter exactly in the middle of the Inside Bar, without a breakout"
+    ],
+    "e": "Many enter on a break of the Inside Bar's high or low, following the breakout direction."
+   },
+   {
+    "q": "Why is an Inside Bar a stronger signal at an important level?",
+    "o": [
+     "Because an Inside Bar never relates to any technical level",
+     "It isn't, it's always equally significant regardless of context",
+     "Context (trend, level) can confirm the consolidation's real significance",
+     "Because context never affects any candlestick pattern's reliability"
+    ],
+    "e": "If an Inside Bar appears at an important level or within a trend, the context can confirm its significance."
+   },
+   {
+    "q": "Why is the previous, larger candle sometimes called the 'mother bar'?",
+    "o": [
+     "Because this candle always has long wicks on both sides",
+     "Because the next, smaller candle (the Inside Bar) sits completely within it",
+     "Because this candle is always the largest on the whole chart",
+     "Because this candle is always green, regardless of direction"
+    ],
+    "e": "It's called the 'mother bar' because the next, smaller Inside Bar sits completely within its range."
+   }
+  ]
+ },
+ "99": {
+  "t": "Trading Session Overlaps",
+  "s": "When two market sessions are active at once",
+  "cards": [
+   {
+    "t": "What happens during a session overlap?",
+    "b": "<p>When two main trading sessions <strong style=\"color:#CC66FF\">overlap in time</strong> (e.g. the European and US sessions), liquidity and volatility typically rise — more market participants are active at once.</p>"
+   },
+   {
+    "t": "Why is this the most active period for many assets?",
+    "b": "<p>During the overlap <strong style=\"color:#CC66FF\">institutional and retail participants from both regions</strong> trade at the same time, which strongly concentrates daily volume into this narrower window.</p>"
+   },
+   {
+    "t": "Why do forex traders pay special attention to this?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">London–New York overlap</strong> is one of the forex market's most important, most active periods — many forex day traders time their active trading specifically for this window.</p>"
+   },
+   {
+    "t": "Why isn't this period ideal for everyone?",
+    "b": "<p>The increased volatility <strong style=\"color:#CC66FF\">gives a bigger chance of quick profits, but also of quick losses</strong> — beginners may want to approach this more intense period more cautiously.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a session overlap?",
+    "o": [
+     "The part of the trading day when only one exchange is open",
+     "When two main exchange sessions are active at the same time",
+     "When a single exchange is open",
+     "The official, mandatory pause in daily trading for every asset"
+    ],
+    "e": "A session overlap is the period when two main exchange sessions (e.g. London and New York) are active at once."
+   },
+   {
+    "q": "Why does the London–New York overlap matter to forex traders?",
+    "o": [
+     "Because the market officially, compulsorily stops for every asset then",
+     "Because only then can any currency pair be traded at all",
+     "Daily liquidity and volume are typically highest then",
+     "It doesn't, this period always stays completely calm"
+    ],
+    "e": "During the London–New York overlap daily liquidity and trading volume in forex are typically at their highest."
+   },
+   {
+    "q": "Why is volatility higher during an overlap?",
+    "o": [
+     "It isn't, it's always exactly the same as any other period",
+     "Because the law obliges markets to increase volatility during overlaps",
+     "Because the spread always drops to zero during an overlap",
+     "Two big markets active at once can amplify price movement"
+    ],
+    "e": "Two big markets being active at once can amplify price movement and daily volatility."
+   },
+   {
+    "q": "Which session overlap is best known in the forex market?",
+    "o": [
+     "Only the Asian and Australian session overlap",
+     "The London and New York session overlap",
+     "Only the Tokyo and Hong Kong sessions overlapping each other",
+     "There's no overlap in forex, sessions always follow one another"
+    ],
+    "e": "The most cited and most important overlap is the period between the London and New York sessions."
+   },
+   {
+    "q": "Why is it worth knowing the sessions relevant to your asset?",
+    "o": [
+     "It doesn't matter, every asset behaves the same in every period",
+     "Because only that tells you when the exchange officially opens",
+     "Because sessions never affect any asset's behaviour",
+     "It helps plan when the most active, liquid trading is expected"
+    ],
+    "e": "Knowing the sessions helps you plan when the most active, most liquid trading is expected for your asset."
+   }
+  ]
+ },
+ "104": {
+  "t": "Golden Cross and Death Cross",
+  "s": "The famous moving-average crossover you even hear about in the news",
+  "cards": [
+   {
+    "t": "What is a Golden Cross?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Golden Cross</strong> occurs when a shorter-period moving average (e.g. 50-day) crosses ABOVE a longer-period moving average (e.g. 200-day) — a widely watched, longer-term bullish signal.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"86.0\" y1=\"96.8\" x2=\"86.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"110.2\" width=\"16\" height=\"8.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"83.4\" x2=\"118.0\" y2=\"119.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"92.3\" width=\"16\" height=\"17.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"65.5\" x2=\"150.0\" y2=\"101.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"74.5\" width=\"16\" height=\"17.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"38.8\" x2=\"182.0\" y2=\"83.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"47.7\" width=\"16\" height=\"26.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"12.0\" x2=\"214.0\" y2=\"56.6\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"20.9\" width=\"16\" height=\"26.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">An uptrend where a faster moving average crosses above a slower one</p>"
+   },
+   {
+    "t": "What is a Death Cross?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Death Cross</strong> is its mirror image: the shorter moving average crosses BELOW the longer one — a widely watched bearish signal, often mentioned in the media during bigger market declines.</p>"
+   },
+   {
+    "t": "Why is it a 'lagging' signal?",
+    "b": "<p>Because both moving averages <strong style=\"color:#CC66FF\">are calculated from past prices</strong>, the Golden/Death Cross always signals the trend change LATE — by the time the crossover happens, much of the move has already played out.</p>"
+   },
+   {
+    "t": "Why do so many still watch it if it lags so much?",
+    "b": "<p>The Golden/Death Cross is a <strong style=\"color:#CC66FF\">widely known and watched</strong> signal — that alone can give it market relevance, since many institutional and retail participants react to it, which can create a self-fulfilling effect.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a Golden Cross?",
+    "o": [
+     "A longer moving average crossing above a shorter one, with a bullish signal",
+     "A shorter moving average crossing below the longer one, with a bearish signal",
+     "When two moving averages run in parallel without crossing",
+     "A longer moving average crossing below a shorter one, with a bearish signal"
+    ],
+    "e": "A Golden Cross occurs when a shorter moving average crosses above a longer one, as a bullish signal."
+   },
+   {
+    "q": "What is a Death Cross?",
+    "o": [
+     "The Golden Cross's mirror image, a bearish signal at the moving-average crossover",
+     "A shorter moving average crossing above the longer one",
+     "Two moving averages running in parallel",
+     "Exactly the same as a Golden Cross in every respect"
+    ],
+    "e": "A Death Cross mirrors the Golden Cross: the shorter moving average crosses below the longer one, a bearish signal."
+   },
+   {
+    "q": "Which moving-average pair is most often used for this?",
+    "o": [
+     "Only the daily open and close, with no moving average at all",
+     "Only the 5-day and 10-day moving averages",
+     "The sum of daily volume and the broker's commission",
+     "The 50-day and 200-day moving averages"
+    ],
+    "e": "The crossover of the 50-day and 200-day moving averages is most often watched as a Golden/Death Cross."
+   },
+   {
+    "q": "Why can this be a lagging signal?",
+    "o": [
+     "It's built on long-period moving averages, which react slowly by design",
+     "Because moving averages never relate to the trend's real direction",
+     "Because the broker deliberately slows down this particular signal",
+     "It isn't, it always signals the reversal instantly, in real time"
+    ],
+    "e": "Because it's built on long-period (50/200-day) moving averages, the signal reacts slowly to trend changes."
+   },
+   {
+    "q": "Why is confirmation with other tools important for this signal?",
+    "o": [
+     "Because the Golden/Death Cross never gives useful, real information",
+     "Like any other indicator, it isn't 100% reliable on its own",
+     "It isn't, on its own it's always a fully sufficient, reliable signal",
+     "Because confirmation never improves any signal's reliability"
+    ],
+    "e": "As with any technical indicator, the Golden/Death Cross isn't 100% reliable on its own and needs confirmation."
+   }
+  ]
+ },
+ "105": {
+  "t": "Anchored VWAP",
+  "s": "The VWAP you start yourself from an important point",
+  "cards": [
+   {
+    "t": "What is Anchored VWAP?",
+    "b": "<p>While the classic VWAP resets automatically every day, <strong style=\"color:#CC66FF\">Anchored VWAP</strong> lets YOU choose the starting point — e.g. the time of an important news release or a significant high/low.</p>"
+   },
+   {
+    "t": "Why is it useful after an important event?",
+    "b": "<p>If after major news you want to know <strong style=\"color:#CC66FF\">how \"expensive\" or \"cheap\" the price has been since</strong>, an Anchored VWAP started at the moment of the news gives a more precise reference than the daily VWAP.</p>"
+   },
+   {
+    "t": "Anchored VWAP as a dynamic level from significant points",
+    "b": "<p>Many traders start an Anchored VWAP from a <strong style=\"color:#CC66FF\">significant local high or low</strong>, getting a unique support/resistance line tied to that event.</p>"
+   },
+   {
+    "t": "Why is it more flexible than the classic VWAP?",
+    "b": "<p>The classic VWAP <strong style=\"color:#CC66FF\">rigidly resets every day</strong> — Anchored VWAP, however, can be tracked from any starting point relevant to you, allowing much more tailored analysis.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "How does Anchored VWAP differ from the classic VWAP?",
+    "o": [
+     "The classic VWAP can never be applied in real market conditions",
+     "It calculates from any chosen point, not from the daily open",
+     "It calculates only from volume peaks",
+     "Anchored VWAP is always much more accurate in every other case"
+    ],
+    "e": "Anchored VWAP starts calculating from any chosen point (e.g. major news or a high), not from the daily open."
+   },
+   {
+    "q": "When is it useful to anchor from the point of a significant event?",
+    "o": [
+     "Because Anchored VWAP applies only to intraday events",
+     "Never, the daily open is always the best starting point",
+     "Because a significant event never affects the average price's relevance",
+     "It shows the average price since an important event, giving context"
+    ],
+    "e": "Anchoring from a significant event shows the average price since then, giving context to the current price."
+   },
+   {
+    "q": "Why is it more flexible than the classic daily VWAP?",
+    "o": [
+     "It can be applied from any starting point, not only the daily open",
+     "Because the classic VWAP never resets and calculates continuously",
+     "Because Anchored VWAP only makes sense on the weekly timeframe",
+     "It isn't, it's always less useful than the classic VWAP"
+    ],
+    "e": "Anchored VWAP is more flexible because it can start from any point, not only the daily open."
+   },
+   {
+    "q": "What can swing traders use Anchored VWAP for?",
+    "o": [
+     "Only intraday, minute-by-minute decisions, nothing else",
+     "Setting leverage each day",
+     "Forecasting the exact time of the day's high",
+     "Tracking the average price since a significant high or low"
+    ],
+    "e": "Swing traders can use it to track the average price since a significant high or low, over a longer horizon."
+   },
+   {
+    "q": "Why is applying Anchored VWAP subjective?",
+    "o": [
+     "Because Anchored VWAP always gives everyone the same result",
+     "The choice of starting point (anchor) can differ between traders",
+     "It isn't subjective, there's only ever one objective starting point",
+     "Because the software always picks the anchor point at random"
+    ],
+    "e": "Applying Anchored VWAP is subjective because the choice of anchor point can differ between traders."
+   }
+  ]
+ },
+ "106": {
+  "t": "Fibonacci Extensions",
+  "s": "Setting price targets beyond the retracement",
+  "cards": [
+   {
+    "t": "How does an extension differ from a retracement?",
+    "b": "<p>While a Fibonacci <strong style=\"color:#CC66FF\">retracement</strong> marks potential support/resistance WITHIN a move, a Fibonacci <strong style=\"color:#CC66FF\">extension</strong> estimates potential price targets BEYOND the move.</p>"
+   },
+   {
+    "t": "When are extensions used?",
+    "b": "<p>Extensions are typically used <strong style=\"color:#CC66FF\">to set take-profit levels</strong> when a trend continues — where price might go next after breaking a previous high/low.</p>"
+   },
+   {
+    "t": "The most commonly watched extension levels",
+    "b": "<p>The most commonly used levels are <strong style=\"color:#CC66FF\">127.2%, 161.8% and 261.8%</strong> — mathematically derived from Fibonacci sequence ratios, like the retracement levels.</p>"
+   },
+   {
+    "t": "Why only a guide, not a guaranteed target?",
+    "b": "<p>Like every Fibonacci-based tool, extensions are a <strong style=\"color:#CC66FF\">probabilistic guide</strong> — a useful reference for setting take-profits, but you should never decide on them alone, without other confirmation.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "How does a Fibonacci Extension differ from a retracement?",
+    "o": [
+     "Extensions apply only in sideways markets",
+     "Retracements are always much more accurate than extensions",
+     "No meaningful difference, they're practically always the same tool",
+     "An extension estimates possible targets beyond the original move"
+    ],
+    "e": "A Fibonacci Extension estimates possible targets BEYOND the original move, while a retracement measures the correction."
+   },
+   {
+    "q": "What are extension levels used for in practice?",
+    "o": [
+     "Estimating potential price targets as a trend continues",
+     "Calculating daily volume",
+     "Calculating the exact entry price",
+     "Calculating the exact stop-loss level"
+    ],
+    "e": "Extension levels are used to estimate potential price targets when a trend continues beyond the original move."
+   },
+   {
+    "q": "Which is one of the most commonly watched extension ratios?",
+    "o": [
+     "The 10% level, which counts as an extremely low ratio",
+     "The 161.8% level",
+     "The 0% level, which marks the starting point on its own",
+     "The 50% level, always the most commonly used ratio"
+    ],
+    "e": "Many consider the 161.8% level one of the most important Fibonacci extension levels for target estimation."
+   },
+   {
+    "q": "Why is applying extensions subjective too?",
+    "o": [
+     "Because extension ratios constantly change from asset to asset",
+     "Because the software always draws the levels at random automatically",
+     "Because extension levels are always fixed numbers",
+     "The choice of anchor points can differ between traders"
+    ],
+    "e": "Applying extensions is subjective because the choice of anchor points (the leg's start/end) can differ between traders."
+   },
+   {
+    "q": "Why is an extension level stronger if it coincides with other signals?",
+    "o": [
+     "Because extension levels never coincide with other signals",
+     "Coinciding independent signals (confluence) make the level more reliable",
+     "It isn't, an extension is always a sufficient signal on its own",
+     "Because a coincidence is always a random, meaningless event"
+    ],
+    "e": "By confluence, if an extension level coincides with other technical signals, the target becomes more reliable."
+   }
+  ]
+ },
+ "107": {
+  "t": "Rejection Wicks",
+  "s": "When a long shadow is a strong signal in itself",
+  "cards": [
+   {
+    "t": "What is a rejection wick?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">rejection wick</strong> is an unusually long wick on a candle, showing the price tried to move in one direction but was <strong style=\"color:#CC66FF\">forcefully pushed back</strong> — the body is small by comparison.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"17.5\" width=\"16\" height=\"5.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Long lower rejection wick: price dipped deep but bounced back strongly</p>"
+   },
+   {
+    "t": "Why does this sometimes matter more than the candle's colour?",
+    "b": "<p>A candle with a long lower wick <strong style=\"color:#CC66FF\">can even be red</strong> and still count as a bullish signal, if the wick itself shows strong buying rejection of lower prices.</p>"
+   },
+   {
+    "t": "Where is it most important to watch rejection wicks?",
+    "b": "<p>Rejection wicks are most significant <strong style=\"color:#CC66FF\">at important support/resistance levels</strong> — if price gets strongly rejected exactly at an expected level, it confirms the level's relevance.</p>"
+   },
+   {
+    "t": "Why does volume matter for a rejection wick too?",
+    "b": "<p>A rejection wick <strong style=\"color:#CC66FF\">accompanied by high volume</strong> is a far more reliable signal — it shows real market force behind the bounce, not just random fluctuation.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises a rejection wick?",
+    "o": [
+     "A short wick signalling strong continuation",
+     "A long wick showing the market rejected a move in that direction",
+     "A short wick with a big body",
+     "A small-bodied candle with minimal, barely visible wicks on both sides"
+    ],
+    "e": "A rejection wick is a long wick showing the market rejected a move in that direction."
+   },
+   {
+    "q": "Why does a long lower wick at support matter?",
+    "o": [
+     "Because wick length only affects daily volume",
+     "It doesn't, wick length never affects the signal",
+     "Because a long wick always signals a continued fall, guaranteed",
+     "It can show buyers bought back the dip at that level"
+    ],
+    "e": "A long lower wick at support can show buyers forcefully bought back the dip at that level."
+   },
+   {
+    "q": "Why is a rejection stronger with high volume?",
+    "o": [
+     "Because high volume always signals manipulation",
+     "Because volume is a relevant factor only for trendlines",
+     "It signals real, significant market force behind the rejection",
+     "It isn't, volume never affects a rejection's reliability"
+    ],
+    "e": "A rejection accompanied by high volume signals real, significant market force behind the level."
+   },
+   {
+    "q": "Which patterns learned earlier is this concept related to?",
+    "o": [
+     "Only the Doji, no other pattern",
+     "The Pin Bar, Hammer and Shooting Star patterns too",
+     "Only the Marubozu, no other pattern at all",
+     "Only the Engulfing pattern, nothing else"
+    ],
+    "e": "The rejection wick concept is closely related to the Pin Bar, Hammer and Shooting Star patterns learned earlier."
+   },
+   {
+    "q": "Why does context matter when evaluating a rejection wick?",
+    "o": [
+     "Because wick length always means the same thing",
+     "It doesn't, every rejection wick is always an equally strong signal",
+     "Because a rejection wick always means the same in every situation",
+     "At an important level it's far more significant than at a random point"
+    ],
+    "e": "A rejection wick at an important technical level is far more significant than at a random, insignificant point."
+   }
+  ]
+ }
+});
