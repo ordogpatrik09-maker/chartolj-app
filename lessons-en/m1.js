@@ -134,3 +134,1491 @@ window.LESSONS_EN = Object.assign(window.LESSONS_EN || {}, {
   {"q": "What ATR multiplier is often used as a starting point?", "o": ["There is no typical multiplier at all, it must always be chosen at random", "Always exactly 0.1x ATR, which is an extremely tight distance", "Always exactly 100x ATR, which is an extremely wide distance", "2-3x ATR"], "e": "2-3x ATR is a common starting point for determining the stop-loss distance."},
   {"q": "Why does the ATR's value rise during news or volatile events?", "o": ["Because the ATR depends solely on volume, not at all on news", "Larger daily price moves increase the average volatility", "Because the broker manually adjusts the ATR value at such times", "It doesn't rise, the ATR is always a fixed, unchanging value in every case"], "e": "During news or volatile events, larger daily price moves increase the average volatility measured by the ATR."}]}
 });
+
+// ---- Part 2: lessons 29–46 ----
+Object.assign(window.LESSONS_EN, {
+ "29": {
+  "t": "Doji and Pin Bar Candlestick Patterns",
+  "s": "When a single candle can give a strong signal",
+  "cards": [
+   {
+    "t": "What is a Doji candle?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Doji</strong> is a candle where the open and close are almost identical (the body is extremely small), while there may be longer wicks — it signals indecision, a balance between buyers and sellers.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"66.5\" width=\"16\" height=\"3.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"23.6\" x2=\"166.0\" y2=\"116.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"70.0\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Doji pattern: tiny body, open and close nearly equal</p>"
+   },
+   {
+    "t": "What is a Pin Bar (hammer/hanging man)?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Pin Bar</strong> is a small-bodied candle with a long wick on one side — the long wick shows the price tried to move in one direction but was strongly rejected there.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"20.3\" width=\"16\" height=\"8.3\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bullish Pin Bar (hammer): long lower wick, small body at the top</p>"
+   },
+   {
+    "t": "Why does context matter for these patterns?",
+    "b": "<p>A Doji or Pin Bar <strong style=\"color:#CC66FF\">says little</strong> on its own — its significance depends on WHERE it appears (e.g. at the end of a trend or at a support/resistance level it is a much stronger signal than in the middle of a sideways range).</p>"
+   },
+   {
+    "t": "Why wait for confirmation?",
+    "b": "<p>Experienced traders rarely enter the moment they see a Doji or Pin Bar — they prefer to <strong style=\"color:#CC66FF\">wait for the next candle to confirm</strong> the direction, reducing the risk of losses from false signals.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises a Doji?",
+    "o": [
+     "A large-bodied candle with minimal, barely visible wicks on both sides",
+     "Two equal-sized candles of the same colour side by side",
+     "Just one long straight line with no body or wick",
+     "Open and close almost equal, giving an extremely small or zero body"
+    ],
+    "e": "With a Doji the open and close are almost the same, giving an extremely small or near-zero body."
+   },
+   {
+    "q": "What does a Doji at the end of a trend signal?",
+    "o": [
+     "Nothing, this pattern never carries real, practical meaning",
+     "Indecision and the possibility of a reversal",
+     "Always an immediate, sharp trend reversal within the next minute",
+     "A strong, clear trend continuation, guaranteed in every case"
+    ],
+    "e": "A Doji at the end of a trend signals indecision, which can point to a possible reversal."
+   },
+   {
+    "q": "What characterises the Pin Bar pattern?",
+    "o": [
+     "A small body and a long wick on one side, signalling rejection",
+     "Two equal-sized parallel candles placed side by side",
+     "Just one straight line with no wick on the chart",
+     "A large-bodied candle with no wicks, showing steady strong movement"
+    ],
+    "e": "A Pin Bar has a small body and a long wick on one side, signalling rejection of that direction."
+   },
+   {
+    "q": "Why is confirmation important with these patterns?",
+    "o": [
+     "It isn't, on their own they always give a fully sufficient signal",
+     "On their own they count as weaker signals; context is needed too",
+     "Because these patterns always give a false signal in every case",
+     "Because confirmation never improves the quality of a decision"
+    ],
+    "e": "Doji and Pin Bar patterns are weaker signals on their own, so context and confirmation matter."
+   },
+   {
+    "q": "Why is the signal stronger with high volume?",
+    "o": [
+     "It shows real market force behind the bounce or rejection",
+     "Because volume is relevant only for trendlines",
+     "It isn't stronger, volume never affects these patterns' significance",
+     "Because with high volume the signal is always false"
+    ],
+    "e": "High volume shows real market force behind the pattern, confirming its reliability."
+   }
+  ]
+ },
+ "30": {
+  "t": "Bullish and Bearish Engulfing Patterns",
+  "s": "When one candle completely 'swallows' the previous one",
+  "cards": [
+   {
+    "t": "What is a Bullish Engulfing?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Bullish Engulfing</strong> is a two-candle pattern: a smaller red (bearish) candle is followed by a larger green (bullish) candle that completely \"engulfs\" (covers) the previous body — signalling strong buying pressure.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"50.7\" x2=\"134.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"63.6\" width=\"16\" height=\"51.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"24.9\" width=\"16\" height=\"96.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bullish Engulfing: the green candle fully covers the previous red body</p>"
+   },
+   {
+    "t": "What is a Bearish Engulfing?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Bearish Engulfing</strong> is its mirror image: a smaller green candle is followed by a larger red candle that engulfs it — signalling strong selling pressure.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"89.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"24.9\" width=\"16\" height=\"51.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"18.4\" width=\"16\" height=\"96.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bearish Engulfing: the red candle fully covers the previous green body</p>"
+   },
+   {
+    "t": "Why is it a stronger signal than a simple colour change?",
+    "b": "<p>The Engulfing pattern is stronger than a mere colour change because the second candle <strong style=\"color:#CC66FF\">completely overrides</strong> the previous period's trading range — signalling a significant shift in sentiment (momentum reversal) within a single period.</p>"
+   },
+   {
+    "t": "When is this pattern most reliable?",
+    "b": "<p>The Engulfing pattern is the strongest signal when it appears <strong style=\"color:#CC66FF\">at the end of a clearly visible trend, at an important support/resistance level</strong>, accompanied by high volume — on its own, in the middle of a sideways market, it is far less reliable.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Bullish Engulfing pattern?",
+    "o": [
+     "Just one long-wicked candle with no body on the chart",
+     "Two equal-sized candles of the same colour in a row",
+     "A small green candle closely following a big red one",
+     "A big green candle that completely engulfs the previous red body"
+    ],
+    "e": "A Bullish Engulfing is a big green candle that completely engulfs the previous red candle's body."
+   },
+   {
+    "q": "What does a Bearish Engulfing signal?",
+    "o": [
+     "A possible downward reversal at the end of an uptrend",
+     "A continued strong rise over the next days, guaranteed",
+     "Bullish continuation within an uptrend",
+     "Always an immediate, extreme price drop within the next minute"
+    ],
+    "e": "A Bearish Engulfing can signal a possible downward reversal, typically appearing at the end of an uptrend."
+   },
+   {
+    "q": "Why is it a stronger signal than a Harami?",
+    "o": [
+     "The force of the second, big candle shows clearer dominance",
+     "It isn't, the two are always exactly equally strong signals",
+     "Because a Harami always has a bigger body than an Engulfing",
+     "Because the Engulfing never occurs in real market conditions"
+    ],
+    "e": "With an Engulfing, the force of the big second candle shows clearer dominance than a Harami's weaker signal."
+   },
+   {
+    "q": "Why does volume matter in confirming an Engulfing pattern?",
+    "o": [
+     "It doesn't, volume never affects this pattern",
+     "High volume shows real market force behind the reversal",
+     "Because the reversal is stronger on low volume",
+     "Because the Engulfing is valid only on low volume"
+    ],
+    "e": "High volume shows real market force behind the Engulfing pattern, increasing its reliability."
+   },
+   {
+    "q": "Why does it matter that the Engulfing candle 'completely' covers the previous one?",
+    "o": [
+     "Because partial engulfing always counts as a stronger signal",
+     "It doesn't, partial engulfing is just as strong a signal",
+     "Full engulfing gives an objective, clear threshold for the pattern's validity",
+     "Because full engulfing can never occur in real market data"
+    ],
+    "e": "Full engulfing gives an objective, clear threshold that separates a valid pattern from a weaker signal."
+   }
+  ]
+ },
+ "31": {
+  "t": "Types of Intraday Gaps",
+  "s": "Not every price gap is the same",
+  "cards": [
+   {
+    "t": "What is a gap?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">gap</strong> forms when a period's opening price differs significantly from the previous period's close, leaving an empty range on the chart.</p>"
+   },
+   {
+    "t": "Breakaway gap",
+    "b": "<p>A <strong style=\"color:#CC66FF\">breakaway gap</strong> appears when an important level is broken (e.g. at the end of a long consolidation), often with high volume — it can signal the start of a new trend.</p>"
+   },
+   {
+    "t": "Exhaustion gap",
+    "b": "<p>An <strong style=\"color:#CC66FF\">exhaustion gap</strong> appears at the END of a long, tiring trend — many mistake it for continuation, yet it often signals the trend's exhaustion and an approaching reversal.</p>"
+   },
+   {
+    "t": "The concept of a gap fill",
+    "b": "<p>A \"<strong style=\"color:#CC66FF\">gap fill</strong>\" is when the price comes back and \"fills\" the earlier gap. Many traders watch whether a gap gets filled, because it can give important information about the real strength of the move.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a gap?",
+    "o": [
+     "The average daily volume",
+     "The length of the trading day",
+     "The mandatory upper limit on the number of daily trades",
+     "When the opening price differs significantly from the previous close"
+    ],
+    "e": "A gap forms when the opening price differs significantly from the previous period's close."
+   },
+   {
+    "q": "What can a breakaway gap signal?",
+    "o": [
+     "Always a false signal",
+     "Always the end of the trend",
+     "A break of an important level, the start of a new trend",
+     "Nothing, it's just chance"
+    ],
+    "e": "A breakaway gap appears when an important level is broken, signalling a new trend."
+   },
+   {
+    "q": "What can an exhaustion gap signal?",
+    "o": [
+     "Always an immediate rise",
+     "It has no meaning",
+     "The trend's exhaustion and an approaching reversal",
+     "Always a strengthening of the trend"
+    ],
+    "e": "An exhaustion gap appears at the end of a long trend, signalling exhaustion."
+   },
+   {
+    "q": "What does 'gap fill' mean?",
+    "o": [
+     "The gap disappears permanently",
+     "The name of the daily close",
+     "The price comes back and fills the earlier gap",
+     "The gap widening the next day"
+    ],
+    "e": "A gap fill means the price returns and fills the gap that formed earlier."
+   },
+   {
+    "q": "Why do traders watch whether a gap gets filled?",
+    "o": [
+     "It's only interesting for aesthetic reasons",
+     "Because every gap must be filled",
+     "It doesn't matter",
+     "It can reveal the real strength of the move"
+    ],
+    "e": "Watching whether a gap fills can reveal the strength and durability of the underlying move."
+   }
+  ]
+ },
+ "42": {
+  "t": "Recognising the Head and Shoulders Pattern",
+  "s": "A close look at the three-peak reversal pattern",
+  "cards": [
+   {
+    "t": "The three parts: left shoulder, head, right shoulder",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Head and Shoulders</strong> pattern consists of three peaks: a lower peak (left shoulder), a higher middle peak (head), then another lower peak (right shoulder).</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"38.0\" y1=\"96.9\" x2=\"38.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"30.0\" y=\"102.5\" width=\"16\" height=\"22.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"70.0\" y1=\"91.2\" x2=\"70.0\" y2=\"108.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"62.0\" y=\"96.9\" width=\"16\" height=\"5.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"40.3\" x2=\"102.0\" y2=\"99.7\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"46.0\" width=\"16\" height=\"50.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"34.6\" x2=\"134.0\" y2=\"68.6\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"46.0\" width=\"16\" height=\"17.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"17.7\" x2=\"166.0\" y2=\"65.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"23.3\" width=\"16\" height=\"39.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"12.0\" x2=\"198.0\" y2=\"54.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"23.3\" width=\"16\" height=\"25.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"230.0\" y1=\"40.3\" x2=\"230.0\" y2=\"82.7\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"222.0\" y=\"48.8\" width=\"16\" height=\"28.3\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"262.0\" y1=\"71.4\" x2=\"262.0\" y2=\"96.9\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"254.0\" y=\"77.1\" width=\"16\" height=\"14.1\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Classic head and shoulders: left shoulder – head (highest) – right shoulder</p>"
+   },
+   {
+    "t": "The role of the neckline",
+    "b": "<p>The <strong style=\"color:#CC66FF\">neckline</strong> is the line connecting the two lows (the troughs between the shoulders) — the pattern is confirmed when the price convincingly breaks this line downwards.</p>"
+   },
+   {
+    "t": "Why is it a reversal signal?",
+    "b": "<p>The pattern shows the uptrend reaching <strong style=\"color:#CC66FF\">ever weaker peaks</strong> (the right shoulder is lower than the head), signalling the gradual exhaustion of buying pressure.</p>"
+   },
+   {
+    "t": "Inverse Head and Shoulders",
+    "b": "<p>There is also an <strong style=\"color:#CC66FF\">inverted version</strong> (Inverse Head and Shoulders), which appears at the end of a downtrend and can signal a bullish reversal — the mirror image of the classic pattern.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does the Head and Shoulders pattern consist of?",
+    "o": [
+     "Four equal-sized peaks of the same height in a row",
+     "Two equal-sized peaks with a deeper trough between them",
+     "Three peaks, with the middle one (the 'head') the highest",
+     "Just one standalone peak in the whole chart pattern"
+    ],
+    "e": "Head and Shoulders consists of three peaks, with the middle one (the 'head') the highest of the three."
+   },
+   {
+    "q": "What is the role of the neckline?",
+    "o": [
+     "A line connecting the head's peak with the right shoulder's peak",
+     "None, it's only an aesthetic, decorative element on the chart",
+     "Merely a standalone measure of average daily volume",
+     "The line joining the shoulders' lows; breaking it strengthens the signal"
+    ],
+    "e": "The neckline joins the two shoulders' lows, and breaking it confirms the reversal signal."
+   },
+   {
+    "q": "What does this pattern typically signal?",
+    "o": [
+     "Nothing — head-and-shoulders shapes are pure chart noise",
+     "Always an immediate, extreme rise within the next minute",
+     "A downward reversal, typically at the top of an uptrend",
+     "A continued strong rise over the next period, guaranteed"
+    ],
+    "e": "Head and Shoulders typically signals a possible downward reversal, appearing at the end of an uptrend."
+   },
+   {
+    "q": "Why does volume matter when the neckline breaks?",
+    "o": [
+     "Because the break is more reliable on low volume",
+     "Because volume is relevant only for candlestick patterns",
+     "It doesn't — volume is irrelevant to neckline breaks",
+     "High volume can confirm the break is genuine and reliable"
+    ],
+    "e": "High volume on the neckline break can confirm the break is genuine and the signal reliable."
+   },
+   {
+    "q": "What is an Inverse Head and Shoulders?",
+    "o": [
+     "A technical indicator that tracks the daily average price precisely",
+     "The market's official, pre-announced close at the same time every day",
+     "Exactly the same as the classic pattern in every respect",
+     "The mirror image of the pattern, at the end of a downtrend, with a bullish signal"
+    ],
+    "e": "Inverse Head and Shoulders is the classic pattern's mirror image, at the end of a downtrend, with a bullish signal."
+   }
+  ]
+ },
+ "43": {
+  "t": "Recognising Double Tops and Double Bottoms",
+  "s": "When the market tries the same level twice",
+  "cards": [
+   {
+    "t": "What is a Double Top?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">double top</strong> forms when the price reaches a similar high level twice but bounces back both times — drawing a shape like the letter \"M\".</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"54.0\" y1=\"49.4\" x2=\"54.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"46.0\" y=\"56.9\" width=\"16\" height=\"67.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"86.0\" y1=\"41.9\" x2=\"86.0\" y2=\"86.8\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"56.9\" width=\"16\" height=\"22.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"83.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"19.5\" width=\"16\" height=\"59.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"49.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"19.5\" width=\"16\" height=\"22.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"30.7\" x2=\"182.0\" y2=\"79.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"41.9\" width=\"16\" height=\"29.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"19.5\" x2=\"214.0\" y2=\"75.6\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"27.0\" width=\"16\" height=\"44.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"246.0\" y1=\"19.5\" x2=\"246.0\" y2=\"68.1\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"238.0\" y=\"27.0\" width=\"16\" height=\"33.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Double top: two peaks of similar height with a deeper trough between them</p>"
+   },
+   {
+    "t": "What is a Double Bottom?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">double bottom</strong> is its mirror image: the price reaches a similar low level twice, bouncing back both times — drawing a shape like the letter \"W\", as a bullish signal.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"54.0\" y1=\"12.0\" x2=\"54.0\" y2=\"71.9\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"46.0\" y=\"15.7\" width=\"16\" height=\"48.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"86.0\" y1=\"56.9\" x2=\"86.0\" y2=\"109.3\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"64.4\" width=\"16\" height=\"37.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"90.6\" x2=\"118.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"101.8\" width=\"16\" height=\"18.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"71.9\" x2=\"150.0\" y2=\"124.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"79.4\" width=\"16\" height=\"41.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"75.6\" x2=\"182.0\" y2=\"120.5\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"79.4\" width=\"16\" height=\"33.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"83.1\" x2=\"214.0\" y2=\"116.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"90.6\" width=\"16\" height=\"22.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"246.0\" y1=\"34.5\" x2=\"246.0\" y2=\"94.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"238.0\" y=\"41.9\" width=\"16\" height=\"48.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Double bottom: two lows of similar depth with a higher peak between them</p>"
+   },
+   {
+    "t": "Why wait for confirmation?",
+    "b": "<p>The pattern can only be considered confirmed when the price <strong style=\"color:#CC66FF\">breaks the intermediate peak/low</strong> (the \"neckline\") — two similar levels on their own don't guarantee a reversal.</p>"
+   },
+   {
+    "t": "Why does weakening volume on the second peak/bottom matter?",
+    "b": "<p>If <strong style=\"color:#CC66FF\">volume is lower</strong> at the second peak/bottom than at the first, it can confirm that the underlying momentum is fading, increasing the probability of a reversal.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Double Top pattern?",
+    "o": [
+     "A line rising continuously and straight without stopping",
+     "Two peaks of similar height with a low between them",
+     "Three equal-sized peaks of the same height in a row",
+     "Just one standalone peak in the whole chart pattern throughout"
+    ],
+    "e": "A Double Top consists of two peaks of similar height with a low (trough) between them."
+   },
+   {
+    "q": "What does the Double Bottom pattern signal?",
+    "o": [
+     "Always an immediate, extreme drop within the next minute",
+     "A strong continuation of the downtrend",
+     "A continued strong fall over the next period, guaranteed",
+     "A possible upward reversal at the end of a downtrend"
+    ],
+    "e": "A Double Bottom can signal a possible upward reversal, typically at the end of a downtrend."
+   },
+   {
+    "q": "Why does it matter that the two peaks/bottoms are of similar height?",
+    "o": [
+     "Because a large difference always gives a stronger, more reliable signal",
+     "It doesn't, any different height is always acceptable",
+     "Because similar heights can never occur in real market data",
+     "It confirms the level resisted the move twice"
+    ],
+    "e": "Peaks/bottoms of similar height confirm that the level resisted the price move twice."
+   },
+   {
+    "q": "What is the role of the intermediate low/peak (neckline)?",
+    "o": [
+     "It marks the pattern's highest point",
+     "Breaking it confirms the validity of the reversal pattern",
+     "It's just decoration; the breakout direction is independent of it",
+     "It only shows the pattern's symmetry, without meaning"
+    ],
+    "e": "Breaking the intermediate level (neckline) confirms the validity of the Double Top/Bottom reversal signal."
+   },
+   {
+    "q": "Why is confirmation needed with this pattern too?",
+    "o": [
+     "It isn't, the pattern on its own is always a fully sufficient signal",
+     "Like every chart pattern, it isn't 100% reliable on its own",
+     "Because this pattern always gives a false, misleading signal",
+     "Because confirmation never improves decision quality in any case"
+    ],
+    "e": "As with every chart pattern, confirmation matters, since none is 100% reliable on its own."
+   }
+  ]
+ },
+ "44": {
+  "t": "Bull Flag and Bear Flag Patterns",
+  "s": "A short pause after a strong move before it continues",
+  "cards": [
+   {
+    "t": "What is a Bull Flag?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Bull Flag</strong> is a short, slightly downward or sideways consolidation (the \"flag\") after a strong rise (the \"pole\") — it typically continues upwards, in the earlier direction.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"38.0\" y1=\"113.5\" x2=\"38.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"30.0\" y=\"117.1\" width=\"16\" height=\"3.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"70.0\" y1=\"66.4\" x2=\"70.0\" y2=\"120.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"62.0\" y=\"73.6\" width=\"16\" height=\"43.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"12.0\" x2=\"102.0\" y2=\"77.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"19.2\" width=\"16\" height=\"54.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"15.6\" x2=\"134.0\" y2=\"37.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"19.2\" width=\"16\" height=\"10.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"26.5\" x2=\"166.0\" y2=\"48.2\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"30.1\" width=\"16\" height=\"10.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"33.8\" x2=\"198.0\" y2=\"55.5\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"41.0\" width=\"16\" height=\"7.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"230.0\" y1=\"37.4\" x2=\"230.0\" y2=\"59.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"222.0\" y=\"44.6\" width=\"16\" height=\"3.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"262.0\" y1=\"30.1\" x2=\"262.0\" y2=\"48.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"254.0\" y=\"37.4\" width=\"16\" height=\"7.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bull Flag: after a strong pole (rise), a gentle downward-sloping consolidation</p>"
+   },
+   {
+    "t": "What is a Bear Flag?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Bear Flag</strong> is its mirror image: a short, slightly upward or sideways consolidation after a strong fall (\"pole\"), which typically continues downwards.</p>"
+   },
+   {
+    "t": "Why does falling volume in the flag phase matter?",
+    "b": "<p>During the flag consolidation <strong style=\"color:#CC66FF\">volume typically falls</strong> — showing the market is just catching its breath after the big move, not a real trend change.</p>"
+   },
+   {
+    "t": "Where is the typical entry point?",
+    "b": "<p>Many traders enter <strong style=\"color:#CC66FF\">on the break of the flag's upper (Bull Flag) or lower (Bear Flag) trendline</strong>, expecting the move to continue in the pole's direction.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Bull Flag pattern?",
+    "o": [
+     "A slow, U-shaped rounding followed by a sharp fall",
+     "Four equal-sized candles of the same height in a row",
+     "A sharp rise (pole), then a gently sloping, tight consolidation",
+     "A sharp fall, then a long, slow, directionless consolidation throughout"
+    ],
+    "e": "A Bull Flag consists of a sharp rise (pole) followed by a gently sloping, tight consolidation flag."
+   },
+   {
+    "q": "What does a Bull Flag breakout typically signal?",
+    "o": [
+     "The end of the trend and a sideways phase",
+     "Continuation of the earlier upward move",
+     "A permanent, complete reversal downwards, always guaranteed",
+     "The end of the earlier rise and a turn down"
+    ],
+    "e": "A Bull Flag breakout typically signals continuation of the earlier strong upward move."
+   },
+   {
+    "q": "Why does volume typically fall during the flag phase?",
+    "o": [
+     "Because the market is officially closed during the flag phase",
+     "Fewer active participants trade during the pause",
+     "Because the broker deliberately restricts trading at such times",
+     "It doesn't fall, it always rises steadily during consolidation"
+    ],
+    "e": "During the flag (consolidation) phase volume typically falls because there are fewer active participants."
+   },
+   {
+    "q": "What is a Bear Flag?",
+    "o": [
+     "A symmetrical triangle with no trend",
+     "A rising flag that appears after a strong rise",
+     "The Bull Flag's mirror image: a sharp fall, then a slightly rising consolidation",
+     "Exactly the same as a Bull Flag in every respect"
+    ],
+    "e": "A Bear Flag mirrors the Bull Flag: after a sharp fall comes a slightly rising, tight consolidation."
+   },
+   {
+    "q": "Why does the length of the pole matter for estimating a target?",
+    "o": [
+     "Because the target always equals the flag's width exactly",
+     "Many project the pole's length from the breakout to estimate the target",
+     "It doesn't, the target is always a fixed, predetermined value",
+     "Because the pole's length affects only volume, not the target"
+    ],
+    "e": "Many project the initial pole's length from the breakout point to estimate a possible target."
+   }
+  ]
+ },
+ "45": {
+  "t": "The Stochastic Oscillator",
+  "s": "Another momentum gauge, with different logic from the RSI",
+  "cards": [
+   {
+    "t": "What is the Stochastic Oscillator?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Stochastic Oscillator</strong> is a 0–100 momentum indicator that measures where the closing price sits between the highest and lowest prices of a given period.</p>"
+   },
+   {
+    "t": "The %K and %D lines",
+    "b": "<p>The indicator has two lines: <strong style=\"color:#CC66FF\">%K (faster) and %D (a smoothed average of %K, slower)</strong> — their crossovers often serve as trading signals.</p>"
+   },
+   {
+    "t": "Overbought and oversold zones",
+    "b": "<p>Traditionally <strong style=\"color:#CC66FF\">above 80 signals overbought, below 20 oversold</strong> — similar to the RSI, but the Stochastic reacts faster and more sensitively to short-term price changes.</p>"
+   },
+   {
+    "t": "How does it really differ from the RSI?",
+    "b": "<p>While the RSI measures the <strong style=\"color:#CC66FF\">speed and size</strong> of price changes, the Stochastic looks at where the close sits within the range — so the Stochastic often signals earlier, but more noisily, than the RSI.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does the Stochastic Oscillator measure?",
+    "o": [
+     "The monthly total change in a company's market cap",
+     "The relationship between volume and price",
+     "The closing price's position within the recent price range",
+     "The broker's exact daily commission in forints"
+    ],
+    "e": "The Stochastic measures where the closing price sits within the recent price range."
+   },
+   {
+    "q": "What range does its value move in?",
+    "o": [
+     "Only positive integers, with no upper limit",
+     "Always exactly zero, a fixed value that never changes",
+     "Between -50 and +50",
+     "Between 0 and 100, on the Stochastic's own scale"
+    ],
+    "e": "The Stochastic's value moves between 0 and 100."
+   },
+   {
+    "q": "What traditionally signals an overbought state on the Stochastic Oscillator?",
+    "o": [
+     "A value of exactly 50, which is the midpoint",
+     "A value below 20, which means a low level",
+     "A negative value, which theoretically can never occur",
+     "A value above 80"
+    ],
+    "e": "Traditionally a Stochastic value above 80 is considered overbought."
+   },
+   {
+    "q": "What is the relationship between the %K and %D lines?",
+    "o": [
+     "There's never any connection between them at all",
+     "%D is a smoothed, moving-average version of %K",
+     "Only one line really exists, the other is fictional",
+     "%K is always double %D at every moment"
+    ],
+    "e": "The %D line is a smoothed, moving-average version of the %K line."
+   },
+   {
+    "q": "When can the Stochastic give more reliable signals?",
+    "o": [
+     "In the middle of a strong, one-directional trend, continuously",
+     "In a sideways, range-bound market where extremes often reverse",
+     "Only when the market is fully closed that day",
+     "It never gives reliable signals in any market conditions"
+    ],
+    "e": "The Stochastic can give more reliable signals in a sideways, range-bound market."
+   }
+  ]
+ },
+ "46": {
+  "t": "Multi-Timeframe Analysis",
+  "s": "Why you shouldn't look at just one chart",
+  "cards": [
+   {
+    "t": "What is multi-timeframe analysis?",
+    "b": "<p><strong style=\"color:#CC66FF\">Multi-timeframe analysis</strong> means examining the same asset on several different timeframes (e.g. daily, 1-hour, 5-minute) before making a decision.</p>"
+   },
+   {
+    "t": "Why does understanding the 'bigger picture' matter?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">signal seen on a short timeframe (e.g. 1-minute)</strong> is far more reliable if it agrees with the main trend on a longer timeframe (e.g. daily) — short-term signals against the trend are riskier.</p>"
+   },
+   {
+    "t": "Typical approach: top-down",
+    "b": "<p>Many experienced traders <strong style=\"color:#CC66FF\">start with the longer timeframe</strong> (identifying the general trend and key levels), then move to ever shorter timeframes to find precise entry timing.</p>"
+   },
+   {
+    "t": "Why can watching too many timeframes at once cause confusion?",
+    "b": "<p>If you try to weigh <strong style=\"color:#CC66FF\">too many conflicting signals</strong> across different timeframes at once, you can easily fall into \"analysis paralysis\" — it's worth limiting yourself to 2–3 timeframes.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the essence of multi-timeframe analysis?",
+    "o": [
+     "Examining several timeframes together to understand the bigger picture",
+     "Analysing a single timeframe in as much minute-by-minute detail as possible",
+     "Solely the aggregate total of daily trading volume",
+     "Examining only the single shortest timeframe in every case"
+    ],
+    "e": "Multi-timeframe analysis means examining several timeframes together to understand the bigger market picture."
+   },
+   {
+    "q": "Why is it important to look at the higher timeframe too?",
+    "o": [
+     "Because the law requires every trader to use the daily chart",
+     "It helps avoid overlooking an important, bigger level",
+     "It doesn't matter, only the trading timeframe really counts",
+     "Because the higher timeframe always automatically overrides the shorter one"
+    ],
+    "e": "Checking the higher timeframe helps avoid overlooking an important, larger-scale level."
+   },
+   {
+    "q": "Why is a level stronger if it shows on several timeframes?",
+    "o": [
+     "Several traders with different horizons may watch the same level",
+     "Because shorter timeframes always show more accurate levels",
+     "Because a multi-timeframe level is always a mere coincidence",
+     "It isn't stronger, it's equally significant on every timeframe regardless"
+    ],
+    "e": "A level visible on several timeframes is stronger because a wider range of traders with different horizons may watch it."
+   },
+   {
+    "q": "What practical approach do many recommend?",
+    "o": [
+     "Looking only at the shortest timeframe, ignoring everything else",
+     "Finding the trend on a higher timeframe and the precise entry on a lower one",
+     "Looking only at the highest timeframe and basing the entry on it too",
+     "Switching timeframes at random, without analysis or logic"
+    ],
+    "e": "Many identify the main trend on a higher timeframe, then look for a precise entry on a lower one."
+   },
+   {
+    "q": "Which principle learned earlier is this technique a special case of?",
+    "o": [
+     "The principle of confluence",
+     "The Kelly Criterion, which is solely about bet sizing",
+     "The daily loss limit, which is about risk management",
+     "The broker's execution model, which is about fees"
+    ],
+    "e": "Multi-timeframe analysis is a special case of confluence, where timeframes rather than indicators confirm each other."
+   }
+  ]
+ }
+});
+
+// ---- Part 3: lessons 47–78 ----
+Object.assign(window.LESSONS_EN, {
+ "47": {
+  "t": "Tape Reading and Order Flow Basics",
+  "s": "Reading raw order data, without a chart",
+  "cards": [
+   {
+    "t": "What is tape reading?",
+    "b": "<p><strong style=\"color:#CC66FF\">Tape reading</strong> means watching real-time trades (time & sales) — who sold/bought how much, when and at what price — reading raw market activity without a chart.</p>"
+   },
+   {
+    "t": "What is order flow?",
+    "b": "<p><strong style=\"color:#CC66FF\">Order flow</strong> analysis examines how orders arrive and get filled in real time — it helps judge whether buying or selling pressure dominates at a given moment.</p>"
+   },
+   {
+    "t": "Why is this skill hard to master?",
+    "b": "<p>Tape reading demands <strong style=\"color:#CC66FF\">extremely fast, intense pattern recognition</strong> — many experienced traders spend years learning the \"language\" of order flow before gaining truly usable knowledge from it.</p>"
+   },
+   {
+    "t": "Why does it matter as a complement to technical analysis?",
+    "b": "<p>While chart-based analysis shows the <strong style=\"color:#CC66FF\">past</strong> price, tape reading can reveal real buying/selling pressure <strong style=\"color:#CC66FF\">right now</strong>, before it even shows up on the chart.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is tape reading?",
+    "o": [
+     "Reading a company's annual report",
+     "Analysing chart patterns",
+     "The simple difference between the daily open and close",
+     "Watching real-time trades (time & sales)"
+    ],
+    "e": "Tape reading means watching real-time trades: who traded how much, and when."
+   },
+   {
+    "q": "What does order flow analysis examine?",
+    "o": [
+     "Only the daily closing price",
+     "The contents of the company's quarterly report",
+     "How orders arrive and get filled in real time",
+     "The company's market capitalisation"
+    ],
+    "e": "Order flow analysis examines how orders arrive and get filled in real time."
+   },
+   {
+    "q": "Why is tape reading hard to master?",
+    "o": [
+     "It needs fast, intense pattern recognition and can take years",
+     "Because it's banned on most platforms",
+     "Because it's merely a theoretical concept",
+     "It isn't hard, it comes instantly"
+    ],
+    "e": "Tape reading requires fast, intense pattern recognition that many spend years learning."
+   },
+   {
+    "q": "Why is it a useful complement to chart analysis?",
+    "o": [
+     "It only shows historical data",
+     "It's only useful for long-term investors",
+     "It can show real pressure right now, before it appears on the chart",
+     "It isn't useful, it's needless"
+    ],
+    "e": "Tape reading can show real buying/selling pressure in the present moment, ahead of the chart."
+   },
+   {
+    "q": "What does 'time & sales' data mean?",
+    "o": [
+     "The year the listed firm was established",
+     "The broker's opening hours",
+     "The day's opening and closing times",
+     "A real-time list of trades: time, price, quantity"
+    ],
+    "e": "'Time & sales' is a real-time list of trades: time, price and quantity."
+   }
+  ]
+ },
+ "58": {
+  "t": "The Cup and Handle Pattern",
+  "s": "The cup and the handle — a continuation pattern",
+  "cards": [
+   {
+    "t": "What is a Cup and Handle?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Cup and Handle</strong> is a continuation pattern: a rounded, U-shaped dip (the cup) followed by a smaller, slightly downward-sloping consolidation (the handle) before the trend continues upwards.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"6.0\" y1=\"16.3\" x2=\"6.0\" y2=\"42.1\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"-2.0\" y=\"20.6\" width=\"16\" height=\"12.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"38.0\" y1=\"29.2\" x2=\"38.0\" y2=\"85.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"30.0\" y=\"33.5\" width=\"16\" height=\"43.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"70.0\" y1=\"72.1\" x2=\"70.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"62.0\" y=\"76.4\" width=\"16\" height=\"43.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"85.0\" x2=\"102.0\" y2=\"123.7\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"93.6\" width=\"16\" height=\"25.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"55.0\" x2=\"134.0\" y2=\"97.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"63.6\" width=\"16\" height=\"30.1\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"29.2\" x2=\"166.0\" y2=\"67.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"37.8\" width=\"16\" height=\"25.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"20.6\" x2=\"198.0\" y2=\"46.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"29.2\" width=\"16\" height=\"8.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"230.0\" y1=\"24.9\" x2=\"230.0\" y2=\"55.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"222.0\" y=\"29.2\" width=\"16\" height=\"17.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"262.0\" y1=\"37.8\" x2=\"262.0\" y2=\"63.6\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"254.0\" y=\"46.4\" width=\"16\" height=\"8.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"294.0\" y1=\"12.0\" x2=\"294.0\" y2=\"59.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"286.0\" y=\"20.6\" width=\"16\" height=\"34.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Cup and Handle: rounded U-shape (cup), then a smaller pullback (handle)</p>"
+   },
+   {
+    "t": "Why does the rounded shape matter?",
+    "b": "<p>The cup's <strong style=\"color:#CC66FF\">rounded, not V-shaped</strong> form shows that selling pressure faded gradually and buying pressure then built gradually — not a sudden panic reversal.</p>"
+   },
+   {
+    "t": "The role of the \"handle\"",
+    "b": "<p>The <strong style=\"color:#CC66FF\">handle</strong> is a short, mild pullback after the cup's right rim — it \"shakes out\" impatient traders before the real breakout happens.</p>"
+   },
+   {
+    "t": "Where is the typical entry point?",
+    "b": "<p>Many traders enter <strong style=\"color:#CC66FF\">on the break of the handle's upper trendline</strong>, expecting a breakout above the cup's rim (the earlier resistance).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does the Cup and Handle pattern consist of?",
+    "o": [
+     "Just a single sharp, instant peak in the whole chart pattern",
+     "Two equal-sized parallel horizontal lines side by side",
+     "A V-shaped dip and a sharp peak",
+     "A rounded, U-shaped dip followed by a smaller pullback"
+    ],
+    "e": "Cup and Handle consists of a rounded, U-shaped dip (cup) followed by a smaller pullback (handle)."
+   },
+   {
+    "q": "What does the breakout after the handle typically signal?",
+    "o": [
+     "A strong bearish reversal",
+     "A permanent reversal of the trend downwards",
+     "The end of the rise and a drop below the cup",
+     "Continuation of the rise that preceded the cup"
+    ],
+    "e": "The breakout after the handle typically signals continuation of the upward move that preceded the cup."
+   },
+   {
+    "q": "Why does it matter that the handle's pullback is shallow, not deep?",
+    "o": [
+     "A deep pullback can weaken the pattern's validity and reliability",
+     "It doesn't, the handle's depth never affects the signal",
+     "Because the handle's depth is purely an aesthetic, decorative matter",
+     "Because a deeper handle always gives a stronger, more reliable signal"
+    ],
+    "e": "An overly deep handle pullback can weaken the pattern's validity, raising the chance of failure."
+   },
+   {
+    "q": "What should you do if the pattern doesn't complete as expected?",
+    "o": [
+     "Keep waiting for completion, for any number of weeks, indefinitely",
+     "Automatically increase position size to compensate for the delay",
+     "Accept the failure at a predefined invalidation point",
+     "Ignore the signs of failure and continue the plan unchanged"
+    ],
+    "e": "Accept the failure at a predefined invalidation point and exit the position with discipline."
+   },
+   {
+    "q": "Why does volume matter at the breakout for this pattern too?",
+    "o": [
+     "Because the cup's shape is cleaner on low volume",
+     "Because volume doesn't matter for this pattern",
+     "High volume can confirm the breakout is genuine and lasting",
+     "Because the breakout is more reliable on low volume"
+    ],
+    "e": "High volume at the breakout can confirm it is genuine and that the move will last."
+   }
+  ]
+ },
+ "59": {
+  "t": "Wedge Patterns",
+  "s": "Rising and falling wedges — when they signal continuation, when reversal",
+  "cards": [
+   {
+    "t": "What is a Rising Wedge?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Rising Wedge</strong> is a narrowing, upward-sloping formation where both highs and lows rise, but the lows rise faster — this is often a BEARISH signal, even in an uptrend.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"70.0\" y1=\"101.2\" x2=\"70.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"62.0\" y=\"105.7\" width=\"16\" height=\"17.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"70.0\" x2=\"102.0\" y2=\"110.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"78.9\" width=\"16\" height=\"26.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"52.2\" x2=\"134.0\" y2=\"87.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"61.1\" width=\"16\" height=\"17.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"34.3\" x2=\"166.0\" y2=\"65.5\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"43.2\" width=\"16\" height=\"17.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"20.9\" x2=\"198.0\" y2=\"47.7\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"29.8\" width=\"16\" height=\"13.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"230.0\" y1=\"12.0\" x2=\"230.0\" y2=\"38.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"222.0\" y=\"20.9\" width=\"16\" height=\"8.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Rising Wedge: narrowing, upward-sloping formation — can often signal a drop</p>"
+   },
+   {
+    "t": "What is a Falling Wedge?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Falling Wedge</strong> is its mirror image: a narrowing, downward-sloping formation that is often a BULLISH signal, even in a downtrend.</p>"
+   },
+   {
+    "t": "Why is the signal opposite to the apparent direction?",
+    "b": "<p>With wedges the <strong style=\"color:#CC66FF\">narrowing range signals fading momentum</strong> — in a Rising Wedge the rise happens with ever less force, which can foreshadow a reversal soon.</p>"
+   },
+   {
+    "t": "When is this signal most reliable?",
+    "b": "<p>A wedge is most reliable when <strong style=\"color:#CC66FF\">falling volume accompanies its formation</strong>, followed by increased volume confirming the breakout — this supports the momentum-exhaustion theory.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises a Wedge pattern?",
+    "o": [
+     "Just one standalone straight line in the whole chart pattern",
+     "Two converging trendlines that slope in the same direction",
+     "Two parallel horizontal trendlines",
+     "Two parallel horizontal lines that never meet"
+    ],
+    "e": "A Wedge is characterised by two converging trendlines sloping in the same direction."
+   },
+   {
+    "q": "What does a rising wedge typically signal?",
+    "o": [
+     "A certain continuation of the existing rise",
+     "An acceleration of the rise",
+     "The uptrend accelerating and strengthening",
+     "A possible downward reversal, despite its upward slope"
+    ],
+    "e": "Despite its upward slope, a rising wedge often signals a possible downward reversal, with weakening momentum."
+   },
+   {
+    "q": "Why does volume typically fall while a wedge forms?",
+    "o": [
+     "It can reflect declining market conviction during the converging move",
+     "Because the broker restricts trading during a wedge",
+     "It doesn't fall, it always rises steadily while a wedge forms",
+     "Because the market is officially closed while the wedge forms"
+    ],
+    "e": "Falling volume during a wedge can reflect declining conviction and fading momentum."
+   },
+   {
+    "q": "How does a Wedge differ from a Triangle?",
+    "o": [
+     "Both wedge lines slope the same way; in a Triangle this can differ",
+     "No meaningful difference, they are practically the same pattern",
+     "A Wedge is always much larger than any Triangle",
+     "Triangles never occur in real market conditions"
+    ],
+    "e": "In a Wedge both lines slope the same way, whereas in a Triangle this can differ."
+   },
+   {
+    "q": "Why is it important to wait for the breakout direction with this pattern?",
+    "o": [
+     "The wedge's slope alone can mislead about the actual breakout direction",
+     "It isn't, the breakout direction can always be predicted exactly in advance",
+     "Because the breakout always goes the same way as the wedge's slope",
+     "Because volume always clearly signals the breakout direction in advance"
+    ],
+    "e": "The wedge's slope alone can be misleading, so it's worth waiting for the actual breakout direction."
+   }
+  ]
+ },
+ "60": {
+  "t": "Three White Soldiers and Three Black Crows",
+  "s": "Three consecutive candles as a strong signal",
+  "cards": [
+   {
+    "t": "What is Three White Soldiers?",
+    "b": "<p><strong style=\"color:#CC66FF\">Three White Soldiers</strong> consists of three consecutive long-bodied green candles, each closing higher than the last, with small wicks — signalling strong, sustained buying pressure.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"87.2\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"90.4\" width=\"16\" height=\"34.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"49.6\" x2=\"150.0\" y2=\"93.5\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"52.8\" width=\"16\" height=\"37.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"55.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"15.1\" width=\"16\" height=\"37.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Three White Soldiers: three consecutive strong green candles</p>"
+   },
+   {
+    "t": "What is Three Black Crows?",
+    "b": "<p><strong style=\"color:#CC66FF\">Three Black Crows</strong> is its mirror image: three consecutive long-bodied red candles, each closing lower — signalling strong, sustained selling pressure.</p>"
+   },
+   {
+    "t": "Why is it a strong signal compared to single candles?",
+    "b": "<p>While one strong candle shows only momentary momentum, <strong style=\"color:#CC66FF\">three consecutive candles in the same direction</strong> signal sustained, convincing momentum, not just a temporary spike.</p>"
+   },
+   {
+    "t": "Why be careful with this pattern too?",
+    "b": "<p>After such a strong three-candle run, <strong style=\"color:#CC66FF\">short-term overbought/oversold conditions</strong> often develop — it's worth waiting for a small consolidation before betting on continuation, to avoid entering right at the top/bottom of the move.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Three White Soldiers pattern?",
+    "o": [
+     "Three consecutive large green candles, each closing higher",
+     "Three consecutive red candles, each closing lower",
+     "A pair of matching candles of one colour placed next to each other",
+     "Just one standalone candle in the whole chart pattern throughout"
+    ],
+    "e": "Three White Soldiers consists of three consecutive large-bodied green candles, each closing higher."
+   },
+   {
+    "q": "What does the Three Black Crows pattern signal?",
+    "o": [
+     "Bullish continuation and strengthening buying",
+     "Strong bullish momentum and upward continuation",
+     "A bullish reversal at the end of a downtrend",
+     "Strong, sustained bearish momentum and a possible downward reversal"
+    ],
+    "e": "Three Black Crows signals strong, sustained bearish momentum, with a possible downward reversal."
+   },
+   {
+    "q": "Why is this pair of patterns a strong signal?",
+    "o": [
+     "Three consecutive large candles in the same direction show strong dominance",
+     "It isn't strong, it's an insignificant pattern often safely ignored",
+     "Because it always signals an immediate, guaranteed trend reversal",
+     "Because it's just chart decoration with no real meaning at all"
+    ],
+    "e": "Three consecutive large-bodied candles in the same direction show strong, clear market dominance."
+   },
+   {
+    "q": "Why be careful if the pattern forms too quickly?",
+    "o": [
+     "Because fast formation always guarantees a longer-term trend",
+     "Because speed never affects the pattern's real reliability",
+     "No need for caution, the faster the more reliable the signal",
+     "After a too-fast, parabolic move a correction can come sooner"
+    ],
+    "e": "If the pattern forms too fast, with a parabolic move, a correction may come sooner."
+   },
+   {
+    "q": "Why does the presence of short wicks matter in this pattern?",
+    "o": [
+     "It doesn't, wick length never matters for this pattern",
+     "Short wicks show strong, sustained dominance through the whole period",
+     "Because wick length affects only volume, nothing else",
+     "Because long wicks always give a stronger signal than short ones"
+    ],
+    "e": "Short wicks show that one side (buyers or sellers) dominated throughout the whole period."
+   }
+  ]
+ },
+ "61": {
+  "t": "Ichimoku Cloud Basics",
+  "s": "A complex, all-in-one Japanese indicator",
+  "cards": [
+   {
+    "t": "What is the Ichimoku Cloud?",
+    "b": "<p><strong style=\"color:#CC66FF\">Ichimoku Kinko Hyo</strong> (Ichimoku Cloud for short) is a complex Japanese indicator system that shows trend, momentum and support/resistance levels at once on a single chart.</p>"
+   },
+   {
+    "t": "The role of the 'cloud' (Kumo)",
+    "b": "<p>The indicator's most striking element is the <strong style=\"color:#CC66FF\">cloud (Kumo)</strong> — a filled area between two lines that acts as a dynamic support/resistance zone. Price above the cloud suggests a bullish tendency, below it bearish.</p>"
+   },
+   {
+    "t": "The Tenkan-sen and Kijun-sen lines",
+    "b": "<p>Crossovers of the <strong style=\"color:#CC66FF\">Tenkan-sen (faster)</strong> and <strong style=\"color:#CC66FF\">Kijun-sen (slower)</strong> lines work with similar logic to a moving-average crossover, as a trading signal.</p>"
+   },
+   {
+    "t": "Why can it seem complicated at first?",
+    "b": "<p>Ichimoku shows <strong style=\"color:#CC66FF\">five different lines/areas</strong> at once, which can look cluttered to beginners — it's worth understanding each element separately before using the full system.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the main purpose of the Ichimoku Cloud?",
+    "o": [
+     "Solely a simple aggregate measure of daily volume",
+     "Showing trend, momentum and levels with a single indicator",
+     "Determining the market's official opening time precisely in advance",
+     "Calculating the broker's exact monthly commission in forints"
+    ],
+    "e": "Ichimoku shows trend, momentum and key levels with a single, comprehensive indicator system."
+   },
+   {
+    "q": "What does it mean if price is above the cloud?",
+    "o": [
+     "A clearly bearish, negative signal about market sentiment",
+     "A bearish, downward-pointing signal",
+     "A bullish signal",
+     "Nothing, the cloud's position never carries real meaning"
+    ],
+    "e": "Price above the cloud generally counts as a bullish signal."
+   },
+   {
+    "q": "What is the Tenkan-sen/Kijun-sen crossover used for?",
+    "o": [
+     "Calculating the broker's total daily commission",
+     "Solely for precise, numerical measurement of daily volume",
+     "Nothing, it's just an aesthetic, decorative element on the chart",
+     "As a short-term momentum signal, like a moving-average crossover"
+    ],
+    "e": "The Tenkan-sen/Kijun-sen crossover gives a short-term momentum signal, like a moving-average crossover."
+   },
+   {
+    "q": "Why can the cloud's thickness be informative too?",
+    "o": [
+     "It doesn't matter, thickness never carries information",
+     "A thicker cloud can mark a stronger, more lasting support/resistance zone",
+     "Because a thinner cloud always means a stronger, more reliable zone",
+     "Because the cloud's thickness is purely an aesthetic matter"
+    ],
+    "e": "A thicker cloud can indicate a stronger, more lasting support/resistance zone than a thin one."
+   },
+   {
+    "q": "Why is it more complex for beginners than other indicators?",
+    "o": [
+     "It has several components that must be interpreted together",
+     "It isn't more complex, it's instantly easy for everyone to understand",
+     "Because the law restricts private individuals' access to it",
+     "Because Ichimoku can be applied only to Japanese markets"
+    ],
+    "e": "Ichimoku has several components (cloud, Tenkan, Kijun, Chikou) that must be interpreted together."
+   }
+  ]
+ },
+ "62": {
+  "t": "Parabolic SAR",
+  "s": "Dots on the chart that help you follow the trend",
+  "cards": [
+   {
+    "t": "What is the Parabolic SAR?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Parabolic SAR (Stop and Reverse)</strong> is an indicator that places dots above or below the price, showing the trend direction and a potential trailing stop level.</p>"
+   },
+   {
+    "t": "How does it show trend direction?",
+    "b": "<p>When the dots are <strong style=\"color:#CC66FF\">BELOW the price</strong>, they indicate an uptrend; when they are <strong style=\"color:#CC66FF\">ABOVE it</strong>, a downtrend.</p>"
+   },
+   {
+    "t": "Why is it also used as a stop-loss level?",
+    "b": "<p>Many traders also use the Parabolic SAR dots as a <strong style=\"color:#CC66FF\">dynamic, moving stop-loss level</strong> — as the trend progresses, the dots move ever closer to the price, tightening the stop automatically.</p>"
+   },
+   {
+    "t": "When is this indicator weakest?",
+    "b": "<p>The Parabolic SAR often gives false signals <strong style=\"color:#CC66FF\">in a sideways, trendless market</strong>, because the dots keep switching sides — on a strong trend day, however, it can perform well.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Parabolic SAR?",
+    "o": [
+     "A type of candlestick pattern closely resembling the Doji",
+     "A trend-following indicator that marks the stop level with dots",
+     "A mathematical calculation of average daily volume",
+     "The official name of the broker's monthly maintenance fee"
+    ],
+    "e": "The Parabolic SAR is a trend-following indicator that marks a possible stop level with dots."
+   },
+   {
+    "q": "Where are the dots placed in an uptrend?",
+    "o": [
+     "Above the price, at a steadily shrinking distance",
+     "Below the price, gradually moving closer to it",
+     "Always exactly in the middle of the price, in a fixed place",
+     "Scattered randomly on the chart with no pattern"
+    ],
+    "e": "In an uptrend the dots sit below the price, gradually moving closer to it."
+   },
+   {
+    "q": "What does it signal if the dots jump to the other side of the price?",
+    "o": [
+     "Always a strengthening of the trend in the same direction",
+     "Official scheduled maintenance of the broker's system",
+     "A possible trend reversal",
+     "Nothing, it's a technical glitch in the indicator"
+    ],
+    "e": "The dots switching sides can signal a possible trend reversal."
+   },
+   {
+    "q": "Why is the Parabolic SAR problematic in a sideways market?",
+    "o": [
+     "It can give many false signals because it was designed for trend-following",
+     "Because it can only be displayed at all in a trending market",
+     "It isn't, it's the most precise tool in a sideways market",
+     "Because in a sideways market it shows no dots at all"
+    ],
+    "e": "In a sideways market it can give many false signals, since it was designed specifically for trend-following."
+   },
+   {
+    "q": "What is it mainly useful for in practice?",
+    "o": [
+     "Determining the market's official opening time",
+     "Calculating the broker's commission precisely in advance",
+     "Solely the precise, numerical measurement of daily volume",
+     "Setting a dynamic, moving trailing stop level"
+    ],
+    "e": "The Parabolic SAR is mainly used as a dynamic trailing stop level that moves with the trend."
+   }
+  ]
+ },
+ "63": {
+  "t": "Order Blocks and Zone Trading",
+  "s": "Where big players stepped in before — and might again",
+  "cards": [
+   {
+    "t": "What is an order block?",
+    "b": "<p>An <strong style=\"color:#CC66FF\">order block</strong> is a price zone on the chart where significant, concentrated institutional buying or selling may have taken place — typically identifiable at the immediate starting point of a strong move.</p>"
+   },
+   {
+    "t": "Why are these zones watched?",
+    "b": "<p>The assumption is that if big players were active in a zone before, <strong style=\"color:#CC66FF\">they may still have pending orders there</strong> that could be triggered again if price returns.</p>"
+   },
+   {
+    "t": "An order block is a zone, not an exact line",
+    "b": "<p>As with classic support/resistance, an order block should be treated <strong style=\"color:#CC66FF\">as a zone, not a single exact price</strong> — price often reacts inside the zone, not at a precise level.</p>"
+   },
+   {
+    "t": "Why is identifying it subjective?",
+    "b": "<p>Identifying an order block is <strong style=\"color:#CC66FF\">largely subjective</strong> — there's no exact mathematical formula, so traders may differ on exactly where to draw the zone's boundaries.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is an order block?",
+    "o": [
+     "A price zone where significant institutional activity may have occurred",
+     "An indicator that can always be calculated with an exact formula",
+     "A mandatory price band set by the exchange",
+     "The official name of the broker's annual commission statement"
+    ],
+    "e": "An order block is a price zone where significant institutional buying/selling presumably took place before."
+   },
+   {
+    "q": "Why do traders watch order block zones?",
+    "o": [
+     "Because the law obliges every trader to watch them",
+     "Because certain, guaranteed profit always awaits there",
+     "They have no reason ever to watch them at all",
+     "Pending orders may still sit there and be triggered again"
+    ],
+    "e": "The assumption is that if big players were active there before, they may still have pending orders there."
+   },
+   {
+    "q": "Why should an order block be treated as a zone?",
+    "o": [
+     "Because it's always accurate to the exact cent, nothing else",
+     "Because it's purely theoretical and impossible to apply in practice",
+     "Price often reacts inside the zone, not at one exact level",
+     "Because the order block concept never works in real markets"
+    ],
+    "e": "An order block should be treated as a zone, because price often reacts inside it."
+   },
+   {
+    "q": "Why is identifying an order block subjective?",
+    "o": [
+     "There's no exact formula, so traders may draw the boundaries differently",
+     "Because the broker always specifies it exactly, identically for every trader",
+     "Because there is only one correct method that everyone accepts",
+     "It isn't subjective, an exact mathematical formula exists everywhere"
+    ],
+    "e": "Identifying order blocks is subjective, since there's no exact mathematical formula for it."
+   },
+   {
+    "q": "Where is an order block most likely to form?",
+    "o": [
+     "At the immediate starting point of a strong price move",
+     "Always in the middle of the day, in a sideways phase, without exception",
+     "Only after the market's official close, never before",
+     "Only at weekends, when the market is otherwise closed"
+    ],
+    "e": "An order block is typically identifiable at the immediate starting point of a strong move."
+   }
+  ]
+ },
+ "74": {
+  "t": "Triangle Patterns",
+  "s": "Symmetrical, ascending and descending triangles",
+  "cards": [
+   {
+    "t": "Symmetrical triangle",
+    "b": "<p>A <strong style=\"color:#CC66FF\">symmetrical triangle</strong> consists of price moving in an ever-narrowing range where both highs and lows converge — on its own it doesn't signal direction, only that a breakout is coming.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"86.0\" y1=\"12.0\" x2=\"86.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"39.6\" width=\"16\" height=\"82.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"23.0\" x2=\"118.0\" y2=\"100.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"39.6\" width=\"16\" height=\"44.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"45.1\" x2=\"150.0\" y2=\"111.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"61.7\" width=\"16\" height=\"22.1\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"50.7\" x2=\"182.0\" y2=\"94.9\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"61.7\" width=\"16\" height=\"16.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"56.2\" x2=\"214.0\" y2=\"89.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"67.2\" width=\"16\" height=\"11.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Symmetrical triangle: a range narrowing from both sides</p>"
+   },
+   {
+    "t": "Ascending Triangle",
+    "b": "<p>In an <strong style=\"color:#CC66FF\">ascending triangle</strong> the upper boundary is horizontal (a resistance level) while the lows rise gradually — typically a bullish (upward-breaking) signal.</p>"
+   },
+   {
+    "t": "Descending Triangle",
+    "b": "<p>In a <strong style=\"color:#CC66FF\">descending triangle</strong> the lower boundary is horizontal (a support level) while the highs fall gradually — typically a bearish (downward-breaking) signal.</p>"
+   },
+   {
+    "t": "Why does volume matter at the breakout?",
+    "b": "<p>As with every consolidation pattern, a triangle breakout is <strong style=\"color:#CC66FF\">more reliable when accompanied by high volume</strong> — a low-volume breakout is more likely to prove false (a fakeout).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises a symmetrical triangle?",
+    "o": [
+     "A falling upper and a rising lower trendline that converge",
+     "Two parallel rising trendlines",
+     "A horizontal upper and a rising lower trendline",
+     "A horizontal upper and a falling lower line"
+    ],
+    "e": "In a symmetrical triangle a falling upper and a rising lower trendline gradually converge."
+   },
+   {
+    "q": "What characterises an ascending triangle?",
+    "o": [
+     "Two completely independent, unrelated trendlines",
+     "Falling upper resistance with horizontal lower support",
+     "Falling upper and lower lines, both sloping down",
+     "Horizontal upper resistance with a rising lower support line"
+    ],
+    "e": "An ascending triangle has horizontal upper resistance and a rising lower support line, with a bullish bias."
+   },
+   {
+    "q": "Why does volume typically fall while a triangle forms?",
+    "o": [
+     "It doesn't fall, it always rises steadily while a triangle forms",
+     "Because the market is officially closed while the triangle forms",
+     "Because the broker always deliberately restricts trading at such times",
+     "Consolidation and the search for balance often come with falling volume"
+    ],
+    "e": "While a triangle forms, consolidation and the search for balance often come with falling volume."
+   },
+   {
+    "q": "Why is it important to wait for the breakout direction in a symmetrical triangle?",
+    "o": [
+     "Because a symmetrical triangle always breaks upwards",
+     "Because volume always clearly signals the exact breakout direction in advance",
+     "Because every symmetrical triangle always breaks out upwards",
+     "Unlike the other two, a symmetrical triangle carries no built-in bias"
+    ],
+    "e": "Unlike the ascending/descending versions, a symmetrical triangle carries no built-in directional bias."
+   },
+   {
+    "q": "Why does volume typically rise at the moment of breakout?",
+    "o": [
+     "It doesn't rise, it always falls at the moment of breakout",
+     "The sudden release of built-up tension draws in more participants",
+     "Because the broker artificially boosts volume automatically at such times",
+     "Because volume never relates to the breakout's real strength"
+    ],
+    "e": "The sudden release of built-up consolidation tension at the breakout often draws in more participants."
+   }
+  ]
+ },
+ "75": {
+  "t": "The Harami Candlestick Pattern",
+  "s": "A small candle 'pregnant' within a larger one — signalling indecision",
+  "cards": [
+   {
+    "t": "What is the Harami pattern?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Harami</strong> (Japanese for \"pregnant\") is a two-candle pattern: a large-bodied candle is followed by a much smaller candle sitting INSIDE the previous body — signalling a sudden slowdown in momentum.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"23.0\" width=\"16\" height=\"99.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"39.6\" x2=\"166.0\" y2=\"67.2\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"50.7\" width=\"16\" height=\"5.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bearish Harami: a big green candle, then a small candle inside its body</p>"
+   },
+   {
+    "t": "Bullish and Bearish Harami",
+    "b": "<p>If a <strong style=\"color:#CC66FF\">big red candle</strong> is followed by a small candle inside its body, it's a Bullish Harami (possible upward reversal); if a <strong style=\"color:#CC66FF\">big green candle</strong>, a Bearish Harami (possible downward reversal).</p>"
+   },
+   {
+    "t": "Why is its logic the opposite of the Engulfing pattern?",
+    "b": "<p>While the Engulfing pattern emphasises the <strong style=\"color:#CC66FF\">strength of the second candle</strong> (it swallows the first), the Harami shows the second candle's WEAKNESS (it fits inside the first) — both can signal a momentum change, but for different reasons.</p>"
+   },
+   {
+    "t": "Why be careful with this pattern?",
+    "b": "<p>The Harami is a <strong style=\"color:#CC66FF\">weaker signal</strong> than many other reversal patterns — it's worth waiting for a third, confirming candle in that direction before opening a position based on it.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Harami pattern?",
+    "o": [
+     "Three equal-sized candles one after another",
+     "A big candle followed by an even bigger one, always",
+     "A pattern made of just one long-wicked candle",
+     "A large-bodied candle followed by a smaller one inside its body"
+    ],
+    "e": "In a Harami a large-bodied candle is followed by a much smaller candle sitting inside the previous body."
+   },
+   {
+    "q": "What does a Bullish Harami signal?",
+    "o": [
+     "Always an immediate, strong, guaranteed rise",
+     "A continued strong fall over the next days, for certain",
+     "Nothing, this pattern never carries real meaning",
+     "A possible upward reversal after a big red candle"
+    ],
+    "e": "A Bullish Harami is a smaller candle following a big red one, signalling a possible upward reversal."
+   },
+   {
+    "q": "How does the Harami's logic differ from the Engulfing?",
+    "o": [
+     "The Harami is always a much stronger signal in every case",
+     "There's never any meaningful difference between them",
+     "The Harami shows the second candle's weakness, the Engulfing its strength",
+     "Only the candles' colours differ between the two"
+    ],
+    "e": "While the Engulfing emphasises the second candle's strength, the Harami shows its weakness."
+   },
+   {
+    "q": "Why is it worth waiting for a confirming candle after a Harami?",
+    "o": [
+     "The Harami is a weaker signal than many other reversal patterns",
+     "Because the Harami pattern never works in any market",
+     "Because confirmation always automatically guarantees profit",
+     "It isn't necessary, you can always enter immediately without thinking"
+    ],
+    "e": "The Harami counts as a weaker signal, so it's worth waiting for a third, confirming candle."
+   },
+   {
+    "q": "What is a Bearish Harami?",
+    "o": [
+     "A small-bodied candle after a big green one, with a bearish signal",
+     "A technical indicator that measures volume numerically",
+     "A small-bodied candle after a big red one in a downtrend",
+     "The same as a Bullish Harami in every respect"
+    ],
+    "e": "A Bearish Harami is a smaller candle following a big green one, signalling a possible downward reversal."
+   }
+  ]
+ },
+ "76": {
+  "t": "Morning Star and Evening Star",
+  "s": "Three-candle reversal patterns with a 'star'",
+  "cards": [
+   {
+    "t": "What is a Morning Star?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Morning Star</strong> is a three-candle bullish reversal pattern: a big red candle, then a small-bodied (often Doji-like) candle, then a big green candle that wins back most of the earlier loss.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"22.1\" x2=\"118.0\" y2=\"112.9\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"27.1\" width=\"16\" height=\"75.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"102.8\" x2=\"150.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"112.9\" width=\"16\" height=\"5.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"123.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"22.1\" width=\"16\" height=\"95.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Morning Star: big red – small 'star' – big green candle</p>"
+   },
+   {
+    "t": "What is an Evening Star?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Evening Star</strong> is its mirror image: a big green candle, a small-bodied \"star\" candle, then a big red candle — signalling a bearish reversal.</p>"
+   },
+   {
+    "t": "Why does the small size of the middle 'star' candle matter?",
+    "b": "<p>The middle candle's small size signals <strong style=\"color:#CC66FF\">indecision, momentum stalling</strong> in the direction of the previous trend — this \"pause\" precedes the reversal confirmed by the third candle.</p>"
+   },
+   {
+    "t": "Why is it a stronger signal than a simple Doji?",
+    "b": "<p>The three-candle pattern <strong style=\"color:#CC66FF\">tells a complete story</strong>: a strong move, indecision, then a strong opposite move — far more convincing than a single sign of indecision on its own.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does the Morning Star pattern consist of?",
+    "o": [
+     "Three candles: big red, small-bodied, then big green",
+     "Just two equal-sized candles of the same colour",
+     "Four equal-sized candles one after another",
+     "Just one long-wicked candle on the chart"
+    ],
+    "e": "The Morning Star has three candles: a big red, a small-bodied transitional one, then a big green."
+   },
+   {
+    "q": "What is an Evening Star?",
+    "o": [
+     "A bullish reversal pattern at the end of a downtrend",
+     "The market's official, pre-announced evening close every day",
+     "The Morning Star's mirror image, bearish at the end of an uptrend",
+     "Exactly the same as a Morning Star in every respect"
+    ],
+    "e": "The Evening Star mirrors the Morning Star, giving a bearish signal at the end of an uptrend."
+   },
+   {
+    "q": "What is the middle candle's role in the pattern?",
+    "o": [
+     "It marks the moment of indecision and transition between the two strong candles",
+     "It's always the largest-bodied candle in the whole pattern",
+     "It has no role, decoration that can be completely ignored",
+     "It's always exactly the same colour as the pattern's first candle"
+    ],
+    "e": "The small-bodied middle candle marks the moment of indecision and transition between the two strong candles."
+   },
+   {
+    "q": "Why is the signal stronger if the third candle penetrates deep into the first?",
+    "o": [
+     "Because deeper penetration always means a false signal",
+     "Because the third candle's colour always changes then",
+     "A deeper recovery gives a stronger reversal signal",
+     "It isn't stronger, the depth of penetration never matters"
+    ],
+    "e": "The deeper the third candle penetrates the first one's body, the stronger the reversal signal."
+   },
+   {
+    "q": "Why does volume matter for these patterns too?",
+    "o": [
+     "High volume on the third candle confirms the signal",
+     "It doesn't, volume never affects the signal",
+     "Because a quiet third candle always confirms the star best",
+     "Because volume matters only on the first candle, not the others"
+    ],
+    "e": "High volume on the third, confirming candle increases the signal's reliability."
+   }
+  ]
+ },
+ "77": {
+  "t": "Volume Profile",
+  "s": "Where the most trading happened, not just when",
+  "cards": [
+   {
+    "t": "What is Volume Profile?",
+    "b": "<p><strong style=\"color:#CC66FF\">Volume Profile</strong> is a horizontal histogram showing at which PRICE LEVELS the most trading occurred over a period — unlike the classic volume indicator, which shows volume over TIME.</p>"
+   },
+   {
+    "t": "Point of Control (POC)",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Point of Control</strong> is the price level where the most volume concentrated — it often behaves like a strong magnet, and price tends to return to it.</p>"
+   },
+   {
+    "t": "High Volume Node vs Low Volume Node",
+    "b": "<p><strong style=\"color:#CC66FF\">High volume nodes (HVN)</strong> often act as strong support/resistance (many traders \"accepted\" that price), while <strong style=\"color:#CC66FF\">low volume nodes (LVN)</strong> are often crossed quickly, because few traded there.</p>"
+   },
+   {
+    "t": "Why is this useful for identifying support/resistance?",
+    "b": "<p>Volume Profile-based levels are often <strong style=\"color:#CC66FF\">more reliable</strong> than purely price-based support/resistance, because they reflect real trading activity (not just price).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does Volume Profile show?",
+    "o": [
+     "Automatic, market-based adjustment of the stop-loss",
+     "When the exchange is open for trading",
+     "The price at which the session opened",
+     "At which price levels the most trading occurred"
+    ],
+    "e": "Volume Profile is a histogram showing at which price levels the most trading volume concentrated."
+   },
+   {
+    "q": "What is the Point of Control (POC) on a Volume Profile?",
+    "o": [
+     "The broker's headquarters",
+     "The price level where the most volume concentrated",
+     "The daily closing price",
+     "The session's peak price"
+    ],
+    "e": "The POC is the price level where the most trading volume concentrated."
+   },
+   {
+    "q": "What characterises High Volume Node zones?",
+    "o": [
+     "Areas crossed quickly",
+     "They never matter",
+     "Strong support/resistance, because a lot of trading happened there",
+     "They always show low volume"
+    ],
+    "e": "High volume nodes (HVN) often act as strong support/resistance."
+   },
+   {
+    "q": "What characterises Low Volume Node zones?",
+    "o": [
+     "Always strong, lasting levels",
+     "Areas crossed quickly with little trading",
+     "No such concept exists",
+     "They always show the highest volume"
+    ],
+    "e": "Low volume nodes (LVN) are typically areas the price crosses quickly."
+   },
+   {
+    "q": "Why can these levels be more reliable than purely price-based ones?",
+    "o": [
+     "Because Volume Profile is never wrong",
+     "Because they're calculated from a mathematical formula",
+     "They aren't more reliable",
+     "They reflect real trading activity, not just price"
+    ],
+    "e": "Volume Profile levels reflect real trading activity, not just the price pattern."
+   }
+  ]
+ },
+ "78": {
+  "t": "On-Balance Volume (OBV)",
+  "s": "The cumulative volume indicator that tracks the flow of money",
+  "cards": [
+   {
+    "t": "What is OBV?",
+    "b": "<p><strong style=\"color:#CC66FF\">On-Balance Volume (OBV)</strong> is a cumulative indicator: on an up day it adds that day's volume to a running total, on a down day it subtracts it — trying to measure the \"flow of money\".</p>"
+   },
+   {
+    "t": "Why does the OBV's trend matter, not its absolute value?",
+    "b": "<p>The absolute OBV number is <strong style=\"color:#CC66FF\">not informative on its own</strong> — what matters is the OBV LINE'S TREND: is it rising or falling, and how does that compare with the price trend?</p>"
+   },
+   {
+    "t": "OBV divergence",
+    "b": "<p>If price <strong style=\"color:#CC66FF\">makes a new high but OBV doesn't</strong> (or vice versa), that signals divergence — suggesting the underlying volume-based \"conviction\" doesn't support the price move.</p>"
+   },
+   {
+    "t": "Why do many use it as a confirmation tool?",
+    "b": "<p>OBV is rarely a primary trading signal on its own — it serves rather <strong style=\"color:#CC66FF\">to confirm other analysis tools (trend, chart patterns)</strong>, increasing a decision's reliability.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic principle of OBV?",
+    "o": [
+     "The simple daily sum of volume, with no sign",
+     "The ratio of volume to price, recalculated daily",
+     "The simple difference between the day's high and low",
+     "Cumulative volume, added on up days and subtracted on down days"
+    ],
+    "e": "OBV is a cumulative volume measure that adds daily volume on up days and subtracts it on down days."
+   },
+   {
+    "q": "What can an OBV divergence signal?",
+    "o": [
+     "Reaching the official mandatory cap on daily trades",
+     "Always just a meaningless coincidence on the chart",
+     "The time of day when volume peaked",
+     "Weakening or strengthening underlying buying/selling pressure"
+    ],
+    "e": "An OBV divergence can signal weakening or strengthening underlying pressure relative to price."
+   },
+   {
+    "q": "Why is OBV useful for confirming a trend?",
+    "o": [
+     "It isn't, OBV never relates to a trend's real strength",
+     "Because OBV can only be calculated at all after the daily close",
+     "Because OBV always moves opposite to the price",
+     "If OBV follows the price trend, it confirms the move is genuine"
+    ],
+    "e": "If OBV follows the price trend, it can confirm real, broad participation behind the move."
+   },
+   {
+    "q": "Why is OBV a relative measure rather than an absolute value?",
+    "o": [
+     "It isn't relative, it's always an absolute, self-explanatory number",
+     "OBV's trend and direction matter, not its exact numerical value alone",
+     "Because OBV can only be expressed as a percentage, no other way",
+     "Because OBV always starts from zero on every trading day"
+    ],
+    "e": "With OBV, the trend's direction and development matter, not the absolute number on its own."
+   },
+   {
+    "q": "When can OBV be a particularly useful signal?",
+    "o": [
+     "When price is flat but OBV rises or falls significantly",
+     "When the market is officially closed on that trading day",
+     "When price and OBV always move at exactly the same pace",
+     "When the broker is doing technical maintenance on the platform"
+    ],
+    "e": "If price stays flat but OBV changes significantly, it may be an early sign of an upcoming move."
+   }
+  ]
+ }
+});
