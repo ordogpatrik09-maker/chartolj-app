@@ -5190,3 +5190,875 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 8: lessons 191–220 ----
+Object.assign(window.LESSONS_EN, {
+ "191": {
+  "t": "The Rectangle Pattern",
+  "s": "The classic consolidation between two horizontal lines",
+  "cards": [
+   {
+    "t": "What is the Rectangle pattern?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Rectangle</strong> is a consolidation pattern where price moves back and forth between two PARALLEL, HORIZONTAL lines (an upper resistance and a lower support).</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"70.0\" y1=\"12.0\" x2=\"70.0\" y2=\"110.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"62.0\" y=\"38.8\" width=\"16\" height=\"62.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"12.0\" x2=\"102.0\" y2=\"110.2\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"38.8\" width=\"16\" height=\"53.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"20.9\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"56.6\" width=\"16\" height=\"35.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"110.2\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"56.6\" width=\"16\" height=\"26.8\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"20.9\" x2=\"198.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"65.5\" width=\"16\" height=\"17.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"230.0\" y1=\"12.0\" x2=\"230.0\" y2=\"110.2\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"222.0\" y=\"65.5\" width=\"16\" height=\"8.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Rectangle: sideways movement between horizontal upper resistance and lower support</p>"
+   },
+   {
+    "t": "How does it differ from the channel learned earlier?",
+    "b": "<p>While a classic <strong style=\"color:#CC66FF\">channel</strong> can also slope (up/down), the Rectangle consists specifically of HORIZONTAL lines — meaning a purely sideways, directionless consolidation.</p>"
+   },
+   {
+    "t": "How do traders trade inside a Rectangle?",
+    "b": "<p>As with channel trading, many <strong style=\"color:#CC66FF\">buy at the lower line and sell/short at the upper</strong> — while the Rectangle stays valid, this gives a predictable, repeating pattern.</p>"
+   },
+   {
+    "t": "What can a Rectangle breakout signal?",
+    "b": "<p>A convincing <strong style=\"color:#CC66FF\">breakout (in either direction)</strong> from a Rectangle can often signal the start of a significant, continuing move — the longer the consolidation lasted, the bigger the post-breakout move may be.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Rectangle pattern?",
+    "o": [
+     "Two sloping, intersecting lines that never stay parallel",
+     "Just one horizontal line, with no other element in the pattern",
+     "A continuously rising trend that never pauses at any point",
+     "Sideways movement between two parallel, horizontal lines"
+    ],
+    "e": "The Rectangle is a consolidation pattern where price moves between two parallel, horizontal lines."
+   },
+   {
+    "q": "How does the Rectangle differ from a classic channel?",
+    "o": [
+     "No meaningful difference, the two are exactly the same",
+     "A Rectangle is always larger than a channel",
+     "A channel never contains horizontal lines in any case",
+     "A channel can slope; a Rectangle consists specifically of horizontal lines"
+    ],
+    "e": "A channel can also slope, while a Rectangle consists specifically of horizontal lines."
+   },
+   {
+    "q": "How do traders typically trade inside a Rectangle?",
+    "o": [
+     "Always waiting for the breakout, never trading inside it",
+     "Buying at the bottom of the box, selling or shorting at the top",
+     "They never trade inside a Rectangle, always waiting for the breakout",
+     "Always entering only in the middle of the Rectangle, never elsewhere"
+    ],
+    "e": "Many traders buy at the lower line and sell or go short at the upper line."
+   },
+   {
+    "q": "What can a breakout after a long-lasting Rectangle signal?",
+    "o": [
+     "A significant, continuing move — the longer the consolidation, the bigger it can be",
+     "Nothing, a breakout never says anything about future movement",
+     "Always a weak, insignificant move in every case",
+     "Always an immediate return into the Rectangle, without exception"
+    ],
+    "e": "A breakout after a long Rectangle can signal a significant, continuing move."
+   }
+  ]
+ },
+ "192": {
+  "t": "The ATR Trailing Stop Technique",
+  "s": "A practical, volatility-adjusted dynamic stop",
+  "cards": [
+   {
+    "t": "How does ATR combine with the trailing stop concept?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">ATR Trailing Stop</strong> is a practical technique where you set the stop-loss distance not as a fixed dollar amount or percentage but as a <strong style=\"color:#CC66FF\">multiple of ATR (Average True Range)</strong> (e.g. 2x ATR).</p>"
+   },
+   {
+    "t": "Why is it better than a fixed-distance trailing stop?",
+    "b": "<p>A fixed-distance trailing stop <strong style=\"color:#CC66FF\">doesn't adapt to market conditions</strong> — in a volatile market it may be too tight (early stop-out), in a calm market too wide (too much profit given back). The ATR-based stop adapts automatically.</p>"
+   },
+   {
+    "t": "How does the ATR Trailing Stop move in practice?",
+    "b": "<p>As price <strong style=\"color:#CC66FF\">moves in your favour</strong>, the stop follows, always staying an ATR multiple away from the current price — if volatility rises meanwhile, the stop automatically moves further away.</p>"
+   },
+   {
+    "t": "Which ATR multiplier should you choose?",
+    "b": "<p>There's no single \"correct\" multiplier — <strong style=\"color:#CC66FF\">2–3x ATR</strong> is a common starting point, but fine-tune it to your strategy, asset and risk tolerance through backtesting.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the essence of the ATR Trailing Stop?",
+    "o": [
+     "The stop never moves, however price develops in the market",
+     "The stop distance is set as a multiple of ATR",
+     "The stop always closes immediately, at the moment of opening",
+     "The stop distance is always set as a fixed dollar amount"
+    ],
+    "e": "The ATR Trailing Stop sets the stop-loss distance as a multiple of ATR (volatility)."
+   },
+   {
+    "q": "Why is an ATR-based trailing stop better than a fixed-distance one?",
+    "o": [
+     "It isn't, a fixed distance is always just as effective",
+     "It adapts automatically to market volatility",
+     "Because a fixed-distance stop never works in any market situation",
+     "Because an ATR-based stop is always cheaper than a fixed distance"
+    ],
+    "e": "The ATR-based stop adapts automatically to market volatility."
+   },
+   {
+    "q": "How does the ATR Trailing Stop move in practice?",
+    "o": [
+     "It always returns to the initial level each day, regardless of the market",
+     "It never moves; once set it stays fixed for the whole trade",
+     "It only changes randomly, with no pattern or logic",
+     "It moves with the price, always staying the current ATR multiple away"
+    ],
+    "e": "The ATR Trailing Stop moves with price, staying the current ATR multiple away."
+   },
+   {
+    "q": "Which ATR multiplier is a common starting point?",
+    "o": [
+     "0.1x ATR, giving an extremely tight stop distance",
+     "2–3x ATR",
+     "100x ATR, giving an extremely wide distance in practice",
+     "No multiplier, just the raw ATR value with no modification"
+    ],
+    "e": "2–3x ATR is a common starting point when setting an ATR Trailing Stop."
+   },
+   {
+    "q": "How should you find the ATR multiplier that suits your strategy?",
+    "o": [
+     "Picking a number at random, with no analysis at all",
+     "Through backtesting, tailored to your asset and risk tolerance",
+     "Always choosing the highest possible multiplier, without risk",
+     "The default multiplier must never be changed in any case"
+    ],
+    "e": "Find the multiplier that suits your strategy through backtesting, tailored to your asset."
+   }
+  ]
+ },
+ "193": {
+  "t": "Value Area and Point of Control in Depth",
+  "s": "The two most important reference points of the Volume Profile",
+  "cards": [
+   {
+    "t": "What is the Value Area?",
+    "b": "<p>Within the Volume Profile learned earlier, the <strong style=\"color:#CC66FF\">Value Area</strong> is the zone where about 70% of trading volume concentrated — the price's \"accepted\", most actively traded range.</p>"
+   },
+   {
+    "t": "Value Area High (VAH) and Value Area Low (VAL)",
+    "b": "<p>The Value Area's upper boundary is the <strong style=\"color:#CC66FF\">VAH (Value Area High)</strong>, its lower boundary the <strong style=\"color:#CC66FF\">VAL (Value Area Low)</strong> — these often act as important intraday support/resistance levels.</p>"
+   },
+   {
+    "t": "How are VAH/VAL levels used for trading?",
+    "b": "<p>If price opens ABOVE the Value Area, many watch whether it <strong style=\"color:#CC66FF\">comes back to the VAH</strong> (as support) — if it opens BELOW, they watch for a return to the VAL (as resistance).</p>"
+   },
+   {
+    "t": "Why does the POC (Point of Control) matter alongside them?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">POC</strong> learned earlier (the single highest-volume price level) sits in or near the \"middle\" of the Value Area — a return towards the POC is one of the strongest, most-watched magnetic effects intraday.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Value Area?",
+    "o": [
+     "The average of the day's high and low, with no other data",
+     "The official trading band set by the broker, which is always fixed",
+     "The zone where about 70% of volume concentrated",
+     "A fixed band width valid for every asset, unchanging in size"
+    ],
+    "e": "The Value Area is the zone within the Volume Profile where about 70% of volume concentrated."
+   },
+   {
+    "q": "What does VAH (Value Area High) mark?",
+    "o": [
+     "The Value Area's lower boundary, with no other function",
+     "The most common trade size, which relates to another measure",
+     "The Value Area's upper boundary",
+     "The daily opening price, it marks no other data"
+    ],
+    "e": "The VAH marks the Value Area's upper boundary, which often acts as an important intraday resistance."
+   },
+   {
+    "q": "What does VAL (Value Area Low) mark?",
+    "o": [
+     "The broker's minimum stake size, which belongs to another topic",
+     "The daily close, this measure marks no other data",
+     "The Value Area's lower boundary",
+     "The Value Area's upper boundary, which is actually the VAH's role"
+    ],
+    "e": "The VAL marks the Value Area's lower boundary, which often acts as an important intraday support."
+   },
+   {
+    "q": "What do many watch if price opens above the Value Area?",
+    "o": [
+     "The broker's commission change that day, which is an unrelated topic",
+     "Only the close; nothing else is worth watching in this situation",
+     "Whether it returns to the VAL, which relates less to the upper boundary",
+     "Whether it returns to the VAH, as support"
+    ],
+    "e": "If price opens above the Value Area, many watch whether it returns to the VAH, which can then act as support."
+   },
+   {
+    "q": "Where is the POC typically located within the Value Area?",
+    "o": [
+     "Always at the very edge of the Value Area, outside it, never elsewhere",
+     "Only at the day's lowest price, never in any other position",
+     "In the pre-market session, which relates to another period",
+     "In or near the middle of the Value Area"
+    ],
+    "e": "The POC is typically located in or near the middle of the Value Area."
+   }
+  ]
+ },
+ "194": {
+  "t": "The Bump and Run Pattern",
+  "s": "A lesser-known but noteworthy reversal pattern",
+  "cards": [
+   {
+    "t": "What is the Bump and Run Reversal?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Bump and Run Reversal</strong> is a three-phase pattern: a \"lead-in phase\" (normal trend), a \"bump phase\" (an excessively accelerating, speculative rise/fall), then a \"run phase\" (a sharp reversal and fast decline/rise).</p>"
+   },
+   {
+    "t": "Why is it dangerous not to recognise the \"bump\" phase?",
+    "b": "<p>During the bump phase price moves at an <strong style=\"color:#CC66FF\">unsustainable speed</strong> — if you mistake it for a \"strong trend\" and bet on the momentum continuing, you can easily get trapped near the top/bottom before the run phase begins.</p>"
+   },
+   {
+    "t": "How can the bump phase be recognised?",
+    "b": "<p>The bump phase is typically signalled by <strong style=\"color:#CC66FF\">ever-increasing distance from the normal trendline</strong> — the price's slope visibly, strikingly steepens compared with the earlier, \"normal\" trend.</p>"
+   },
+   {
+    "t": "Why does it resemble the parabolic moves learned earlier?",
+    "b": "<p>The bump phase concept is <strong style=\"color:#CC66FF\">closely related</strong> to the parabolic, FOMO-driven moves learned earlier — both describe the pattern of unsustainable acceleration followed by a sharp correction.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does the Bump and Run Reversal pattern consist of?",
+    "o": [
+     "Just one phase, with no separate segments in the pattern",
+     "A lead-in phase, a 'bump' phase, then a 'run' phase",
+     "Five equal-length segments, each of equal importance",
+     "Two identical phases, both of the same length"
+    ],
+    "e": "The Bump and Run Reversal has three phases: lead-in, bump, then run."
+   },
+   {
+    "q": "Why is it dangerous to mistake the 'bump' phase for a strong trend?",
+    "o": [
+     "It isn't, it's always safe to follow the trend in such a situation",
+     "Because the bump phase always continues forever, without stopping",
+     "You can easily get trapped near the top/bottom before the run phase starts",
+     "Because the bump phase never actually occurs in real market practice"
+    ],
+    "e": "If you mistake the bump phase for a strong trend, you can easily get trapped near the top."
+   },
+   {
+    "q": "How is the bump phase typically recognised?",
+    "o": [
+     "Only by falling volume; the pattern can't be identified by any other sign",
+     "By ever-greater distance from the normal trendline, with a striking slope",
+     "By always slowing, flattening movement that signals a weakening trend",
+     "It can never be recognised in advance; it always comes completely unexpectedly"
+    ],
+    "e": "The bump phase is typically signalled by ever-greater distance from the normal trendline."
+   },
+   {
+    "q": "Which phenomenon learned earlier is the bump phase closely related to?",
+    "o": [
+     "The slow accumulation phase",
+     "The broker's execution model, which concerns another topic entirely",
+     "Parabolic, FOMO-driven moves",
+     "The slow, gradual phase of quiet accumulation"
+    ],
+    "e": "The bump phase is closely related to the parabolic, FOMO-driven moves learned earlier."
+   },
+   {
+    "q": "What characterises the 'run' phase in the Bump and Run Reversal?",
+    "o": [
+     "A slow, gradual continuation in the original direction, without stopping",
+     "The trend ending completely with no movement, meaning stagnation",
+     "A sharp, fast reversal and decline/rise",
+     "A gradual, slow decline in volume, which relates to another phenomenon"
+    ],
+    "e": "The run phase means a sharp, fast reversal and decline after the unsustainable bump phase."
+   }
+  ]
+ },
+ "201": {
+  "t": "Doji Variants",
+  "s": "Long-legged, Dragonfly and Gravestone — not every Doji is the same",
+  "cards": [
+   {
+    "t": "What is a Long-Legged Doji?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Long-Legged Doji</strong> is a Doji with EXTREMELY LONG wicks in both directions — signalling extreme indecision and volatility, where buyers and sellers both pushed hard but neither could gain a lasting edge.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"66.8\" width=\"16\" height=\"3.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Long-Legged Doji: extremely long wicks in both directions</p>"
+   },
+   {
+    "t": "What is a Dragonfly Doji?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Dragonfly Doji</strong> is a Doji with a long LOWER wick but practically no upper wick — price fell deep, then bounced back strongly near the open/close, readable as a bullish signal at the end of a downtrend.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"17.5\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Dragonfly Doji: long lower wick, no upper wick</p>"
+   },
+   {
+    "t": "What is a Gravestone Doji?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Gravestone Doji</strong> is its mirror image: a long UPPER wick with no lower wick — price rose high, then fell back near the open/close, a bearish signal at the end of an uptrend.</p>"
+   },
+   {
+    "t": "Why tell these apart from a plain Doji?",
+    "b": "<p>While a \"plain\" Doji signals <strong style=\"color:#CC66FF\">symmetrical indecision</strong>, the Dragonfly and Gravestone variants give a more specific, DIRECTIONAL signal — it's worth learning to distinguish them by where the wick sits.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises a Long-Legged Doji?",
+    "o": [
+     "It has no wicks at all, only the body is visible",
+     "Only an upper wick, no lower one, giving an asymmetric shape",
+     "Extremely long wicks in both directions",
+     "Only a lower wick, no upper one, also giving an asymmetric shape"
+    ],
+    "e": "A Long-Legged Doji has extremely long wicks in both directions, signalling extreme indecision."
+   },
+   {
+    "q": "What does a Dragonfly Doji signal at the end of a downtrend?",
+    "o": [
+     "Always an immediate, extreme fall that guarantees the trend continues",
+     "The fall continuing with new lows after the doji",
+     "A bullish reversal, since price fell deep then bounced back strongly",
+     "Bearish continuation, meaning the downward move carries on"
+    ],
+    "e": "A Dragonfly Doji at the end of a downtrend can signal a bullish reversal, since price bounced back strongly."
+   },
+   {
+    "q": "What characterises a Gravestone Doji?",
+    "o": [
+     "A long lower wick with no upper one, resembling the Dragonfly",
+     "It has no body or wick at all, only a dot on the chart",
+     "A long upper wick with no lower wick",
+     "Equal-length wicks on both sides, giving a symmetrical shape"
+    ],
+    "e": "A Gravestone Doji has a long upper wick and no lower wick, as a bearish signal."
+   },
+   {
+    "q": "Why distinguish the Dragonfly/Gravestone Doji from a plain Doji?",
+    "o": [
+     "The Dragonfly/Gravestone gives a more specific, directional signal",
+     "Because only the Dragonfly and Gravestone actually exist in trading",
+     "Because the plain Doji never actually occurs in real market practice",
+     "It doesn't matter, they all mean the same in every case"
+    ],
+    "e": "The Dragonfly/Gravestone gives a more specific, directional signal than the symmetrical plain Doji."
+   },
+   {
+    "q": "Look at this candle: long lower wick, no upper wick — which pattern is it?",
+    "o": [
+     "Long-Legged Doji, which has long wicks on both sides",
+     "Dragonfly Doji",
+     "Not a Doji pattern, but a completely different candle formation",
+     "Gravestone Doji, which focuses mainly on the upper wick"
+    ],
+    "e": "A long lower wick with no upper wick is the hallmark of the Dragonfly Doji, a bullish signal."
+   }
+  ]
+ },
+ "202": {
+  "t": "The Fibonacci Fan",
+  "s": "Sloping lines based on Fibonacci ratios",
+  "cards": [
+   {
+    "t": "What is the Fibonacci Fan?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Fibonacci Fan</strong> is a lesser-known Fibonacci tool that draws SLOPING lines according to Fibonacci ratios, based on a significant high/low and a trendline, forming a fan shape.</p>"
+   },
+   {
+    "t": "How does it differ from the classic retracement?",
+    "b": "<p>While the classic Fibonacci retracement gives <strong style=\"color:#CC66FF\">horizontal levels</strong>, the Fibonacci Fan draws SLOPING lines following the trend's direction — which in theory may fit a slanted trend better.</p>"
+   },
+   {
+    "t": "Why is this tool less popular?",
+    "b": "<p>The Fibonacci Fan is <strong style=\"color:#CC66FF\">less widespread and less tested</strong> than the classic retracement or extension — many traders are sceptical of its effectiveness, partly because it's less well known.</p>"
+   },
+   {
+    "t": "Why is it still worth knowing about?",
+    "b": "<p>As with Fibonacci Time Zones, it's useful <strong style=\"color:#CC66FF\">to know it exists</strong> — if you meet it in an analysis you'll understand it, but in your own trading test it thoroughly before trusting it.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Fibonacci Fan?",
+    "o": [
+     "A technical indicator for measuring volume, with no other function",
+     "A Fibonacci tool drawing sloping lines from a high/low and a trendline",
+     "The name of the broker's commission, which belongs to another topic",
+     "A cooling device on the server that helps the platform run"
+    ],
+    "e": "The Fibonacci Fan draws sloping lines based on a high/low and a trendline."
+   },
+   {
+    "q": "How does the Fibonacci Fan differ from the classic retracement?",
+    "o": [
+     "The Fan is always more accurate than the retracement in every case",
+     "The retracement only works for cryptocurrencies, never other assets",
+     "There's no meaningful difference, they're practically identical",
+     "The retracement draws horizontal levels, the Fan sloping lines"
+    ],
+    "e": "The retracement draws horizontal levels, the Fan sloping, trend-following lines."
+   },
+   {
+    "q": "Why is the Fibonacci Fan less popular than other Fibonacci tools?",
+    "o": [
+     "It's more popular than any other Fibonacci tool for every trader",
+     "Because the law restricts its use equally in every jurisdiction",
+     "Because it's only available on paid platforms, nowhere else",
+     "It's less widespread and tested, and many traders are sceptical of it"
+    ],
+    "e": "The Fibonacci Fan is less widespread and tested, so many traders are sceptical of it."
+   },
+   {
+    "q": "Why is it worth knowing the Fibonacci Fan concept even if you don't use it actively?",
+    "o": [
+     "Because every trader without exception is required to use it actively",
+     "It's useful to know it exists if you meet it in others' analysis",
+     "Because it's the only Fibonacci tool that works; other methods are unreliable",
+     "There's no point knowing it, it would be completely needless for any trader"
+    ],
+    "e": "It's useful to know the concept so you understand it when you meet it in others' analysis."
+   },
+   {
+    "q": "What basic inputs is the Fibonacci Fan drawn from?",
+    "o": [
+     "A combination of a significant high/low and a trendline",
+     "Only the market's opening hours, no other factor worth considering",
+     "The crossing point of two arbitrary moving averages",
+     "Only daily volume; the method considers no other data at all"
+    ],
+    "e": "The Fibonacci Fan draws its sloping lines from a combination of a significant high/low and a trendline."
+   }
+  ]
+ },
+ "203": {
+  "t": "The Moving Average Ribbon",
+  "s": "Many moving averages together as a visual trend map",
+  "cards": [
+   {
+    "t": "What is a Moving Average Ribbon?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Moving Average Ribbon</strong> shows several (often 5–10) moving averages of different periods on the chart at once — forming a visual \"ribbon\".</p>"
+   },
+   {
+    "t": "How do we read the ribbon's \"width\"?",
+    "b": "<p>If the moving averages forming the ribbon <strong style=\"color:#CC66FF\">run closely together</strong> (narrow ribbon), that can signal consolidation/a weak trend; if they SPREAD APART (wide ribbon), that signals a strong, clear trend.</p>"
+   },
+   {
+    "t": "How do we read the ribbon's \"orderliness\"?",
+    "b": "<p>If the moving averages are <strong style=\"color:#CC66FF\">neatly in order</strong> (fastest to slowest, not crossing each other), that signals a clean, strong trend; if they get tangled, that signals indecision.</p>"
+   },
+   {
+    "t": "Why is it useful for a quick visual overview?",
+    "b": "<p>The Ribbon gives a comprehensive picture of trend strength and orderliness <strong style=\"color:#CC66FF\">at a single glance</strong>, without interpreting every moving-average crossover one by one — saving time in fast day-trading decisions.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a Moving Average Ribbon?",
+    "o": [
+     "A single aggregate measure of average daily volume",
+     "A single moving average highlighted and shown on its own",
+     "Several moving averages of different periods shown together",
+     "One moving average drawn as a thick line"
+    ],
+    "e": "The Ribbon shows several moving averages of different periods together as a visual band."
+   },
+   {
+    "q": "What does it signal when the moving averages run closely together?",
+    "o": [
+     "Consolidation or a weak trend",
+     "The market's official, pre-announced close for the day",
+     "Always an immediate, sharp breakout within the next minute",
+     "A strong, clear, long-term trend in the market"
+    ],
+    "e": "Moving averages running closely together can signal consolidation or a weak trend."
+   },
+   {
+    "q": "What does a widening ribbon signal?",
+    "o": [
+     "An immediate, mandatory halt to trading everywhere",
+     "A sudden, significant rise in the broker's commission",
+     "Consolidation and falling volatility in the market",
+     "A strong, clear trend"
+    ],
+    "e": "A widening ribbon (moving averages spreading apart) signals a strong, clear trend."
+   },
+   {
+    "q": "What does an orderly arrangement without crossovers signal?",
+    "o": [
+     "A clean, strong trend",
+     "That the daily close is imminent",
+     "It always clearly signals a sideways, directionless market",
+     "Always indecision and a confused, unpredictable trend"
+    ],
+    "e": "An orderly arrangement without crossovers signals a clean, strong trend."
+   },
+   {
+    "q": "Why is it useful for a quick visual overview?",
+    "o": [
+     "It shows trend strength and orderliness at a glance",
+     "It isn't, it complicates the analysis process",
+     "Because it can only be displayed on the monthly timeframe",
+     "Because it completely replaces the need for every other indicator"
+    ],
+    "e": "The Ribbon gives a comprehensive picture of trend strength and orderliness at a glance."
+   }
+  ]
+ },
+ "204": {
+  "t": "Chikou Span — Ichimoku's Lagging Line",
+  "s": "The close projected back into the past, which can give confirmation",
+  "cards": [
+   {
+    "t": "What is the Chikou Span?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Chikou Span (lagging line)</strong> is one component of the Ichimoku system — it projects the current close BACK into the past (typically 26 periods earlier) and compares it with past price.</p>"
+   },
+   {
+    "t": "How do we use it as a confirmation tool?",
+    "b": "<p>If the Chikou Span is <strong style=\"color:#CC66FF\">ABOVE past price</strong>, that counts as bullish confirmation; if BELOW, bearish confirmation — an extra \"vote\" alongside the other Ichimoku components.</p>"
+   },
+   {
+    "t": "Why is this \"projected back\" approach unique?",
+    "b": "<p>Unlike most indicators, which focus on the future or the present, the Chikou Span <strong style=\"color:#CC66FF\">deliberately compares the present with the past</strong> — an unusual viewpoint, but one that fits Ichimoku's philosophy.</p>"
+   },
+   {
+    "t": "Why is it only a supplementary tool, not a standalone signal?",
+    "b": "<p>On its own the Chikou Span is <strong style=\"color:#CC66FF\">rarely a primary basis for decisions</strong> — it's used rather together with the other Ichimoku components (cloud, Tenkan/Kijun) as a confirming \"final check\".</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Chikou Span?",
+    "o": [
+     "The close projected into the past, compared with earlier price",
+     "The weighted aggregate average of daily volume",
+     "A precise mathematical forecast of future price",
+     "One of the broker's premium paid services"
+    ],
+    "e": "The Chikou Span projects the current close back into the past, comparing it with earlier price."
+   },
+   {
+    "q": "What does it mean if it sits above past price?",
+    "o": [
+     "It gives bearish, negative confirmation in the system",
+     "It always signals an immediate, sharp trend reversal",
+     "Nothing, it never has any real, practical meaning",
+     "Bullish confirmation"
+    ],
+    "e": "If the Chikou Span sits above past price, that counts as bullish confirmation."
+   },
+   {
+    "q": "Why is this approach unique compared with other indicators?",
+    "o": [
+     "It deliberately compares the present with the past",
+     "Because it analyses only future prices",
+     "Because it only projects the future and never looks at the past",
+     "It isn't unique, every indicator works exactly this way"
+    ],
+    "e": "Unlike most indicators, the Chikou Span deliberately compares the present with the past."
+   },
+   {
+    "q": "Why is it only a supplementary tool?",
+    "o": [
+     "It always serves as a standalone, primary basis for decisions",
+     "Because it's only theoretical and hardly used anywhere in practice",
+     "Because it never gives the trader useful, relevant information",
+     "It's useful as confirmation together with other Ichimoku components"
+    ],
+    "e": "The Chikou Span is rarely a primary decision basis; it's useful together with the other components."
+   },
+   {
+    "q": "How many periods back does it typically project the close?",
+    "o": [
+     "100 periods, covering the whole timeframe",
+     "Just 1 period, the most recent candle's",
+     "It never projects anything back, always looking forward",
+     "26 periods"
+    ],
+    "e": "The Chikou Span typically projects the close 26 periods back."
+   }
+  ]
+ },
+ "211": {
+  "t": "The Spinning Top Candle",
+  "s": "Small body, two longer wicks — the classic sign of indecision",
+  "cards": [
+   {
+    "t": "What is a Spinning Top?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Spinning Top</strong> is a small-bodied candle with wicks of SIMILAR LENGTH on both sides — unlike a Doji, there is a small but visible body, not just a thin line.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"54.2\" width=\"16\" height=\"21.1\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Spinning Top: small body, wicks of similar length on both sides</p>"
+   },
+   {
+    "t": "What does a Spinning Top signal?",
+    "b": "<p>Like the Doji, the Spinning Top signals <strong style=\"color:#CC66FF\">indecision and a balanced struggle</strong> between buyers and sellers — neither side gained a significant edge during the period.</p>"
+   },
+   {
+    "t": "How does it differ from a Doji?",
+    "b": "<p>A Spinning Top <strong style=\"color:#CC66FF\">has a small but visible body</strong> (there's some difference between open and close), while with a Doji that difference is practically zero — the Spinning Top is a \"milder\" sign of indecision.</p>"
+   },
+   {
+    "t": "When is this pattern most significant?",
+    "b": "<p>Like other indecision signals, the Spinning Top is most significant <strong style=\"color:#CC66FF\">at the end of a trend, at an important level</strong> — in the middle of a strong trend, without context, it's less informative.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises a Spinning Top?",
+    "o": [
+     "A small-bodied candle with wicks of similar length on both sides",
+     "A large-bodied candle with minimal, barely visible wicks",
+     "Just one long straight line with no wick",
+     "A large-bodied candle with no wicks"
+    ],
+    "e": "A Spinning Top is a small-bodied candle with wicks of similar length on both sides."
+   },
+   {
+    "q": "What does a Spinning Top signal?",
+    "o": [
+     "Clear, one-way buyer dominance",
+     "A strong, clear, guaranteed trend continuation",
+     "Indecision and a balanced struggle between buyers and sellers",
+     "Always an immediate, sharp reversal within the next minute"
+    ],
+    "e": "A Spinning Top signals indecision, since neither buyers nor sellers gained an edge."
+   },
+   {
+    "q": "How does it differ from a Doji?",
+    "o": [
+     "A Spinning Top is always much bigger than any Doji",
+     "It has a small but visible body; with a Doji that difference is zero",
+     "There's never any meaningful, practical difference between them",
+     "The Doji never actually occurs in real markets"
+    ],
+    "e": "A Spinning Top has a small but visible body, while a Doji's is practically zero."
+   },
+   {
+    "q": "When is this pattern most significant?",
+    "o": [
+     "It's always completely insignificant and never worth watching",
+     "At the end of a trend, at an important level",
+     "In the middle of a strong trend, regardless of any level",
+     "Only at weekends, when the market is closed anyway"
+    ],
+    "e": "A Spinning Top is most significant at the end of a trend, at an important level; without context it's less informative."
+   },
+   {
+    "q": "Look: small body, similar wicks on both sides — what is it?",
+    "o": [
+     "A type of Engulfing pattern that swallows the previous one",
+     "A Marubozu, which is a strong candle without wicks",
+     "A Piercing Line, which penetrates deep into the previous body",
+     "Spinning Top"
+    ],
+    "e": "A small body with similar-length wicks on both sides points to a classic Spinning Top."
+   }
+  ]
+ },
+ "212": {
+  "t": "The Belt Hold Pattern",
+  "s": "A strong open that shows direction immediately",
+  "cards": [
+   {
+    "t": "What is a Bullish Belt Hold?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Bullish Belt Hold</strong> is a candle that opens at the period's LOWEST point (no lower wick), then closes strongly higher, leaving a long body — signalling immediate, strong buyer control from the open.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"21.3\" width=\"16\" height=\"106.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bullish Belt Hold: opens at the low, closes strongly up, no lower wick</p>"
+   },
+   {
+    "t": "What is a Bearish Belt Hold?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Bearish Belt Hold</strong> is its mirror image: it opens at the period's HIGHEST point (no upper wick), then closes strongly lower — signalling immediate, strong seller control.</p>"
+   },
+   {
+    "t": "Why does signalling immediate control from the open matter?",
+    "b": "<p>While many patterns show the balance formed at the END of the period, the Belt Hold shows that <strong style=\"color:#CC66FF\">from the very moment of the open</strong> it was clear which side (buyers/sellers) dominated — no initial indecision or \"battle\".</p>"
+   },
+   {
+    "t": "Why does confirmation matter here too?",
+    "b": "<p>As with every candlestick pattern, the Belt Hold is <strong style=\"color:#CC66FF\">more reliable with high volume</strong> and confirmation from the next candle — on its own, in isolation, it's a weaker signal than with context and confirmation.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Bullish Belt Hold pattern?",
+    "o": [
+     "It opens at the period's low and closes strongly higher",
+     "It consists of two equal-sized candles, contradicting the definition",
+     "Just a tiny, insignificant candle with no other feature",
+     "It opens at the period's high and closes lower, a bearish pattern"
+    ],
+    "e": "A Bullish Belt Hold opens at the period's lowest point, then closes strongly higher."
+   },
+   {
+    "q": "What characterises the Bearish Belt Hold pattern?",
+    "o": [
+     "It opens at the high and closes strongly lower",
+     "It always consists of two candles, also contradicting the single-candle definition",
+     "It consists only of long wicks with no body, contradicting the Belt Hold definition",
+     "It opens at the low and closes higher, which describes the Bullish variant"
+    ],
+    "e": "A Bearish Belt Hold opens at the period's highest point, then closes strongly lower."
+   },
+   {
+    "q": "Why is the Belt Hold special in signalling immediate control?",
+    "o": [
+     "From the very open it was clear which side dominated the period",
+     "Because it always forms mid-period, not at the moment of the open",
+     "It isn't special, it's like any other candlestick pattern in the market",
+     "Because it only occurs at weekends, never appearing on weekdays"
+    ],
+    "e": "The Belt Hold shows that from the very moment of the open it was clear which side dominated."
+   },
+   {
+    "q": "Why does confirmation matter for the Belt Hold too?",
+    "o": [
+     "It doesn't, on its own it's always a sufficient signal in every case",
+     "Because the Belt Hold never gives the trader a useful signal",
+     "It's more reliable with high volume and confirmation from the next candle",
+     "Because confirmation always overrides the original signal, invalidating it"
+    ],
+    "e": "As with every candlestick pattern, the Belt Hold is more reliable with high volume and confirmation."
+   }
+  ]
+ },
+ "213": {
+  "t": "Round Numbers as Psychological Levels",
+  "s": "Why price often 'sticks' near $100 or $50,000",
+  "cards": [
+   {
+    "t": "Why do round numbers act as support/resistance?",
+    "b": "<p>Round price numbers (e.g. $100, $50, $50,000 for Bitcoin) often act as <strong style=\"color:#CC66FF\">psychological levels</strong> — many traders (consciously or not) place orders at these \"round\" levels, creating real, tradable concentration.</p>"
+   },
+   {
+    "t": "Why is this level psychological rather than \"technical\"?",
+    "b": "<p>Unlike a previous high/low, a round number <strong style=\"color:#CC66FF\">doesn't stem from the market's past behaviour</strong> but simply from the human brain's tendency to think in round, easy-to-remember numbers.</p>"
+   },
+   {
+    "t": "How can you use this in practice?",
+    "b": "<p>If a trade's target or stop-loss falls <strong style=\"color:#CC66FF\">right near a round number</strong>, expect stronger resistance/support there than at a \"random\" price — it's worth placing your levels slightly away, not exactly on the round number.</p>"
+   },
+   {
+    "t": "Why are some round numbers stronger than others?",
+    "b": "<p><strong style=\"color:#CC66FF\">\"Rounder\" numbers</strong> (e.g. $100,000 compared with $99,850) typically have a stronger psychological effect — the rounder and more memorable a number, the more likely many traders are watching it.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Why can round numbers act as support/resistance?",
+    "o": [
+     "Many traders place orders at these levels, creating concentration",
+     "Because the law requires trading at round numbers in every case",
+     "Because the exchange officially designates them; that's official practice",
+     "Because round numbers always automatically mean higher volume"
+    ],
+    "e": "Many traders place orders at round, easy-to-remember numbers, creating real concentration."
+   },
+   {
+    "q": "Why is a round-number level psychological rather than technical?",
+    "o": [
+     "Because there's no real difference between the two; they're practically the same",
+     "It doesn't stem from past market behaviour but from the brain thinking in round numbers",
+     "Because it's technical, stemming from past price like a high or low",
+     "Because round numbers always form at random, with no logic at all"
+    ],
+    "e": "A round-number level doesn't stem from past market behaviour but from the brain thinking in round numbers."
+   },
+   {
+    "q": "What should you do if a trade's target falls right near a round number?",
+    "o": [
+     "Place the level slightly away, allowing for stronger resistance/support",
+     "Place it exactly on the round number, because that's always optimal",
+     "Always avoid all trading near round numbers, risk-free",
+     "Ignore the existence of round numbers completely in every case"
+    ],
+    "e": "Place the level slightly away, allowing for stronger resistance/support there."
+   },
+   {
+    "q": "Why are some round numbers stronger than others?",
+    "o": [
+     "Every round number is always exactly equally strong, without exception",
+     "'Rounder', more memorable numbers have a stronger psychological effect",
+     "Because round-number strength is random, with no pattern behind it",
+     "Because smaller numbers are always stronger than bigger round numbers"
+    ],
+    "e": "'Rounder' and more memorable numbers typically have a stronger psychological effect."
+   },
+   {
+    "q": "Which concepts learned earlier is the round-number phenomenon related to?",
+    "o": [
+     "The theory of candlestick patterns",
+     "The concepts of leverage and margin",
+     "Only the broker's execution model, it touches no other concept",
+     "Support/resistance and the confluence principle"
+    ],
+    "e": "The round-number phenomenon is closely related to support/resistance and the confluence principle."
+   }
+  ]
+ },
+ "220": {
+  "t": "The Concept of Volume Delta",
+  "s": "Measuring the difference between buying and selling pressure",
+  "cards": [
+   {
+    "t": "What is Volume Delta?",
+    "b": "<p><strong style=\"color:#CC66FF\">Volume Delta</strong> is the DIFFERENCE between the volume of market (aggressive) buy orders and market sell orders — a positive delta signals more buying aggression, a negative delta more selling aggression.</p>"
+   },
+   {
+    "t": "How does it differ from classic total volume?",
+    "b": "<p>Classic volume only shows <strong style=\"color:#CC66FF\">HOW MUCH trading</strong> happened — Delta also shows how much of it was aggressive buying and how much aggressive selling, giving finer insight.</p>"
+   },
+   {
+    "t": "Why is Delta divergence useful?",
+    "b": "<p>If price <strong style=\"color:#CC66FF\">rises but Volume Delta turns negative</strong> (more aggressive selling than buying), that can signal divergence — weakening underlying buying strength even though price is still rising.</p>"
+   },
+   {
+    "t": "Why is it a more advanced tool for most beginners?",
+    "b": "<p>Volume Delta requires <strong style=\"color:#CC66FF\">real-time, tick-level data</strong>, which isn't available on every platform, and interpreting it takes more experience than classic volume analysis.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is Volume Delta?",
+    "o": [
+     "The average daily commission calculated by the broker",
+     "The difference between market buy and sell order volume",
+     "The daily change in a company's market capitalisation",
+     "The difference between today's and yesterday's volume"
+    ],
+    "e": "Volume Delta is the difference between market buy and sell order volume."
+   },
+   {
+    "q": "How does it differ from classic volume?",
+    "o": [
+     "It shows how much was aggressive buying vs selling",
+     "Classic volume always gives more accurate data",
+     "Volume Delta never relates to trading",
+     "No difference, the two are exactly the same"
+    ],
+    "e": "Classic volume shows only quantity; Delta also shows the share of aggressive buying vs selling."
+   },
+   {
+    "q": "What can a negative Delta with rising price signal?",
+    "o": [
+     "Nothing, this situation can never actually occur",
+     "Divergence, weakening underlying buying strength",
+     "Always an immediate, further, guaranteed price rise",
+     "Strengthening, healthy buying pressure in the market"
+    ],
+    "e": "Negative Delta with rising price can signal divergence, weakening buying strength."
+   },
+   {
+    "q": "Why is it a more advanced tool for beginners?",
+    "o": [
+     "It isn't, it's instantly easy for everyone to understand",
+     "It needs real-time, tick-level data, which is rarely available",
+     "Because regulators bar retail traders from seeing delta data",
+     "Because it can only be calculated in forex at all"
+    ],
+    "e": "Volume Delta requires real-time, tick-level data, which isn't available on every platform."
+   },
+   {
+    "q": "What does a positive Volume Delta mean?",
+    "o": [
+     "More aggressive buying than selling took place",
+     "More aggressive selling than buying took place",
+     "The market's official, complete halt for the day",
+     "Daily volume of exactly zero"
+    ],
+    "e": "A positive Delta means more aggressive buying took place than selling."
+   }
+  ]
+ }
+});
