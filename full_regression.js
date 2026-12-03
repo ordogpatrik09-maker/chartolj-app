@@ -41,6 +41,38 @@ function extractBalanced(src, startMarker, openChar, closeChar) {
     throw new Error(`Unbalanced structure for marker: ${startMarker}`);
 }
 
+// HTML tag-egyensúly ellenőrző (lásd a 8. check-et lejjebb): egy lecke-kártya
+// vagy kvíz-szöveg mezőben (cards[].t/.b, qs[].q/.e, HU és EN egyaránt)
+// előforduló el nem záródó (pl. elfelejtett </strong>) vagy eltévedt záró
+// (pl. kettőzött </p></p>) inline HTML tag NEM dob JS-hibát és NEM bukik el
+// egyik meglévő ellenőrzésen sem (azok a cím/törzsszöveg MEGLÉTÉT nézik, a
+// bennük lévő jelölés ÉPSÉGÉT nem) — a böngészőben viszont csendben, de
+// LÁTHATÓAN elrontja a formázást: a nyitott stílus (szín/félkövér) átszivárog
+// a kártya/kérdés hátralévő részébe vagy akár a következő DOM-elemekbe is.
+function checkTagBalance(text, fieldPath, issues) {
+    const VOID_TAGS = new Set(['br', 'img', 'hr', 'input']);
+    const tagRe = /<\/?([a-zA-Z][a-zA-Z0-9]*)\b[^>]*>/g;
+    const stack = [];
+    let m;
+    while ((m = tagRe.exec(text))) {
+        const full = m[0];
+        const name = m[1].toLowerCase();
+        if (VOID_TAGS.has(name)) continue;
+        if (full.startsWith('</')) {
+            if (stack.length === 0 || stack[stack.length - 1] !== name) {
+                issues.push(`${fieldPath}: váratlan záró </${name}> (kontextus: "...${text.slice(Math.max(0, m.index - 25), m.index + 25)}...")`);
+                return;
+            }
+            stack.pop();
+        } else if (!full.endsWith('/>')) {
+            stack.push(name);
+        }
+    }
+    if (stack.length > 0) {
+        issues.push(`${fieldPath}: le nem zárt tag(ek): ${stack.join(', ')}`);
+    }
+}
+
 const results = [];
 function check(name, fn) {
     try {
@@ -192,7 +224,62 @@ check('lessons_cards_and_quiz_integrity', () => {
     return { lessonsChecked: data.length };
 });
 
-// 8) A LESSON_TOOL_MAP minden "tool" hivatkozása vagy egy valóban létező
+// 8) HTML tag-egyensúly minden lecke-szövegmezőben (HU: cards[].t/.b,
+//    qs[].q/.e) ÉS minden angol fordítás-fájl (lessons-en/mN.js) ugyanezen
+//    mezőiben — lásd a checkTagBalance() fenti indoklását. Ez a hibaosztály
+//    eddig néma volt: a 7-es check csak a mező MEGLÉTÉT nézi, a 10-es (EN
+//    fordítás-integritás) csak a kártya-/kvízszám egyezését, egyik sem a
+//    jelölés belső épségét.
+check('lesson_html_tag_balance', () => {
+    const src = extractBalanced(html, 'const LESSONS_DATA = ', '[', ']');
+    const lessons = new Function('return ' + src)();
+    const issues = [];
+    let fieldsChecked = 0;
+    lessons.forEach((l, li) => {
+        (l.cards || []).forEach((c, ci) => {
+            if (c.t) { checkTagBalance(c.t, `Lecke #${li} (${l.t}) kártya #${ci} cím`, issues); fieldsChecked++; }
+            if (c.b) { checkTagBalance(c.b, `Lecke #${li} (${l.t}) kártya #${ci} törzs`, issues); fieldsChecked++; }
+        });
+        (l.qs || []).forEach((q, qi) => {
+            if (q.q) { checkTagBalance(q.q, `Lecke #${li} (${l.t}) kérdés #${qi}`, issues); fieldsChecked++; }
+            if (q.e) { checkTagBalance(q.e, `Lecke #${li} (${l.t}) kérdés #${qi} magyarázat`, issues); fieldsChecked++; }
+        });
+    });
+
+    const filesMatch = html.match(/const LESSONS_EN_FILES = (\{[^}]*\});/);
+    let enFilesChecked = 0;
+    if (filesMatch) {
+        const filesMap = new Function('return ' + filesMatch[1])();
+        Object.keys(filesMap).forEach(moduleKey => {
+            const relPath = filesMap[moduleKey];
+            const filePath = path.join(__dirname, relPath);
+            if (!fs.existsSync(filePath)) return; // a 10-es check ezt már jelzi
+            let en;
+            try {
+                en = new Function('window', fs.readFileSync(filePath, 'utf-8') + '\nreturn window.LESSONS_EN;')({});
+            } catch (e) { return; } // a 10-es check ezt már jelzi
+            if (!en || typeof en !== 'object') return;
+            enFilesChecked++;
+            Object.keys(en).forEach(k => {
+                const t = en[k];
+                const tag = `${relPath} #${k}`;
+                (t.cards || []).forEach((c, ci) => {
+                    if (c.t) { checkTagBalance(c.t, `${tag} kártya #${ci} cím`, issues); fieldsChecked++; }
+                    if (c.b) { checkTagBalance(c.b, `${tag} kártya #${ci} törzs`, issues); fieldsChecked++; }
+                });
+                (t.qs || []).forEach((q, qi) => {
+                    if (q.q) { checkTagBalance(q.q, `${tag} kérdés #${qi}`, issues); fieldsChecked++; }
+                    if (q.e) { checkTagBalance(q.e, `${tag} kérdés #${qi} magyarázat`, issues); fieldsChecked++; }
+                });
+            });
+        });
+    }
+
+    if (issues.length > 0) throw new Error(issues.slice(0, 20).join(' | ') + (issues.length > 20 ? ` | (+${issues.length - 20} további)` : ''));
+    return { fieldsChecked, lessonsChecked: lessons.length, enFilesChecked };
+});
+
+// 9) A LESSON_TOOL_MAP minden "tool" hivatkozása vagy egy valóban létező
 //    "...-modal" id-re mutat, vagy egy ismert chart-overlay/rajzeszköz
 //    kulcsszóra (rsi/bollinger/ema/trendline/fibonacci), amit a
 //    tryToolFromLesson() külön ágon kezel. A DIRECT_MODAL_TOOLS tömb minden
@@ -231,7 +318,7 @@ check('lesson_tool_map_integrity', () => {
     return { mappedLessons: Object.keys(map).length, directModalToolCount: directModalTools.length };
 });
 
-// 9) Angol lecke-fordítások (lessons-en/mN.js, lásd "bbcf0f6" commit) —
+// 10) Angol lecke-fordítások (lessons-en/mN.js, lásd "bbcf0f6" commit) —
 //    ezt a full_regression.js korábban NEM ellenőrizte, pedig pontosan
 //    ugyanaz a "néma, futásidőben derülne ki" kockázati osztály, mint a
 //    LESSON_TOOL_MAP-nál (7-es/8-as ellenőrzés): egy jövőbeli modul
@@ -248,7 +335,7 @@ check('lesson_tool_map_integrity', () => {
 //    feltétel az applyLessonLang()-ban — eltérésnél az a lecke némán
 //    visszaesik magyarra, ami önmagában nem hiba, de jelzi az elmaradt/
 //    hibás fordítást).
-// 10) Kvíz-minőség: a helyes válasz pozíciója ne legyen kiszámítható (a
+// 11) Kvíz-minőség: a helyes válasz pozíciója ne legyen kiszámítható (a
 //     tárolt adatban is egyenletes — a kvíz ugyan keveri, de pl. a régi
 //     certifikációs vizsga nem keverte), ne legyen két azonos kérdésszöveg,
 //     egy kérdésen belül ne ismétlődjön opció, és a több kérdésben is
