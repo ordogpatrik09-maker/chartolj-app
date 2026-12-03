@@ -16669,6 +16669,7 @@ Mean-reversion,2.5</textarea>
                 <div class="text-xs font-bold text-slate-300 mb-2" data-i18n="profile_language"><i class="fa-solid fa-globe mr-2 text-slate-500"></i>Nyelv</div>
                 <div class="flex items-center bg-dark-900 p-1 rounded-xl border border-dark-750">
                     <button id="lang-btn-hu" onclick="setLanguage('hu')" class="flex-1 py-1.5 rounded-lg text-xs font-bold transition">Magyar</button>
+                    <button id="lang-btn-en" onclick="setLanguage('en')" class="flex-1 py-1.5 rounded-lg text-xs font-bold transition">English (beta)</button>
                 </div>
             </div>
             <div data-mg="settings" style="--mo:33" class="glass-card rounded-xl p-3">
@@ -18091,17 +18092,38 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                 greeting_day_guest: 'Jó napot!', greeting_day_user: 'Jó napot, {name}!',
                 greeting_evening_guest: 'Jó estét!', greeting_evening_user: 'Jó estét, {name}!'
             },
-            // JAVÍTÁS (audit, 2026-11-26): az 'en' nyelvi blokk törölve. Az UI
-            // feliratok le voltak fordítva angolra, DE a tényleges tananyag
-            // (mind az 552 LESSONS_DATA lecke + a GLOSSARY_TERMS szószedet)
-            // kizárólag magyarul létezik — nincs `lang` mező egyiken sem. Ez azt
-            // jelentette, hogy angolra váltva a navigáció angol volt, de a
-            // leckék/kvízek/szószedet magyarul maradtak: félrevezető a
-            // felhasználónak, és problémás lenne egy angol nyelvű Play Store
-            // store-listázásnál is. Amíg a tananyag ténylegesen nincs
-            // lefordítva, nem tartjuk meg a félkész opciót — ha a tananyag
-            // fordítása elkészül, ez a blokk (és a lang-btn-en gomb) egyben
-            // visszaállítható.
+            en: {
+                nav_home: 'Home', nav_trade: 'Trade', nav_academy: 'Academy',
+                nav_progress: 'Progress', nav_profile: 'Profile',
+                home_greeting_guest: 'Welcome!', home_greeting_user: 'Welcome, {name}!',
+                home_subtitle: 'Ready for your next practice?',
+                home_progress_label: 'Your progress', home_lessons_suffix: 'lessons',
+                home_quick_actions: 'Quick practice', home_action_trade: 'Demo trade',
+                home_action_academy: 'Learn', home_action_progress: 'Progress',
+                home_market_overview: 'Watchlist', home_market_simulated: '(simulated data)',
+                home_market_demo_label: 'DEMO data',
+                progress_title: 'Your progress', progress_xp: 'XP', progress_coins: 'Coins',
+                progress_lessons: 'Lessons completed', progress_ranks: 'Ranks claimed',
+                progress_ranks_missions: 'Ranks, Quests & Themes', progress_badges: 'Badges',
+                profile_title: 'Profile', profile_guest: 'Guest', profile_no_account: 'Not signed in',
+                profile_login: 'Sign in', profile_login_register: 'Sign in / Register',
+                profile_logout: 'Sign out', profile_premium: 'Chartolj Premium',
+                profile_diagnostics: 'Advanced / Diagnostics', profile_premium_active: 'Premium active',
+                profile_free_plan: 'Free plan', profile_language: 'Language',
+                premium_badge: 'PREMIUM', free_badge: 'FREE',
+                academy_tab_lessons: 'Lessons', academy_tab_gallery: 'Chart Patterns',
+                academy_tab_whatif: 'What If...', academy_tab_drill: 'Chart Drill',
+                academy_tab_replay: 'Replay Simulator', academy_tab_mistakes: 'Mistake Bank',
+                academy_tab_ai_analyzer: 'AI Chart Analyzer', academy_tab_hungarian: 'Hungarian Market',
+                academy_new_badge: 'New',
+                greeting_night_guest: 'Good night!', greeting_night_user: 'Good night, {name}!',
+                greeting_morning_guest: 'Good morning!', greeting_morning_user: 'Good morning, {name}!',
+                greeting_day_guest: 'Good afternoon!', greeting_day_user: 'Good afternoon, {name}!',
+                greeting_evening_guest: 'Good evening!', greeting_evening_user: 'Good evening, {name}!'
+            },
+            // 2026-12: az 'en' blokk visszaállítva — mind az 552 lecke angol
+            // fordítása elkészült (lessons-en/m0–m6.js). A felület többi része
+            // fokozatosan kerül át a T(key) mechanizmusra, ezért 'béta'.
         };
 
         // IDEIGLENESEN nem olvasunk/írunk localStorage-ba a nyelvi beállításhoz
@@ -18243,6 +18265,8 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             if (!TRANSLATIONS[lang]) return;
             currentLang = lang;
             applyTranslations();
+            // A leckék nyelve együtt vált a felülettel (552/552 lefordítva).
+            if (typeof setLessonLang === 'function' && typeof lessonLang !== 'undefined' && lessonLang !== lang) setLessonLang(lang);
             if (typeof renderHomeScreen === 'function') renderHomeScreen();
             if (typeof renderProgressScreen === 'function') renderProgressScreen();
             if (typeof renderProfileScreen === 'function') renderProfileScreen();
@@ -56368,11 +56392,12 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             const deleteAccountBtn = document.getElementById('profile-delete-account-btn');
             if (deleteAccountBtn) deleteAccountBtn.classList.toggle('hidden', !currentUser || currentUser.guest);
 
-            // Csak a magyar nyelvi gomb maradt (lásd a TRANSLATIONS fenti
-            // megjegyzését) — egyetlen opció esetén nincs mit aktív/inaktív
-            // állapot közt váltani, a gomb mindig az alap (aktív) stílust kapja.
-            const huBtn = document.getElementById('lang-btn-hu');
-            if (huBtn) huBtn.className = 'flex-1 py-1.5 rounded-lg text-xs font-bold bg-dark-800 text-white transition';
+            ['hu', 'en'].forEach(k => {
+                const b = document.getElementById('lang-btn-' + k);
+                if (!b) return;
+                b.setAttribute('aria-pressed', String(currentLang === k));
+                b.className = 'flex-1 py-1.5 rounded-lg text-xs font-bold transition ' + (currentLang === k ? 'bg-dark-800 text-white' : 'text-slate-400');
+            });
         }
 
         // ================= VALÓDI RENDSZERÁLLAPOT-DIAGNOSZTIKA =================
@@ -58050,6 +58075,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
         function lessonsEnCount() { return Object.keys(window.LESSONS_EN || {}).length; }
         async function setLessonLang(lang) {
             lessonLang = lang === 'en' ? 'en' : 'hu';
+            if (typeof currentLang !== 'undefined' && currentLang !== lessonLang) { currentLang = lessonLang; try { applyTranslations(); renderHomeScreen(); renderProgressScreen(); renderProfileScreen(); } catch (e) {} }
             try { localStorage.setItem('chartolj_lesson_lang', lessonLang); } catch (e) {}
             if (lessonLang === 'en') await loadLessonsEn();
             applyLessonLang();
@@ -58060,10 +58086,9 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             miniQuiz = null; chartTask = null; microLesson = null;
             document.getElementById('mini-quiz-title').textContent = '🌐 Leckék nyelve';
             const n = lessonsEnCount();
-            const mods = Object.keys(LESSONS_EN_FILES).map(m => ACADEMY_MODULES[m] ? ACADEMY_MODULES[m].n : m).join(', ');
             const btn = (k, l) => `<button type="button" onclick="setLessonLang('${k}').then(openLessonLanguage)" aria-pressed="${lessonLang === k}" class="flex-1 py-2.5 rounded-xl text-xs font-bold border ${lessonLang === k ? 'border-neon-cyan text-neon-cyan bg-neon-cyan/10' : 'border-dark-750 text-slate-300'}">${l}</button>`;
             document.getElementById('mini-quiz-body').innerHTML = `<div class="flex gap-2 mb-3">${btn('hu', '🇭🇺 Magyar')}${btn('en', '🇬🇧 English (béta)')}</div>
-                <p class="text-[11px] text-slate-400">Az angol fordítás szakaszosan készül. Jelenleg elérhető modul(ok): <b class="text-white">${escapeHtml(mods)}</b>${lessonLang === 'en' ? ` (${n} lecke)` : ''}. A többi lecke magyarul marad, a felület is magyar. Angol leckénél a felolvasás angol hangon szól.</p>`;
+                <p class="text-[11px] text-slate-400">Mind a 7 modul leckéi és kvízjei elérhetők angolul${lessonLang === 'en' ? ` (${n} lecke)` : ''}. A navigáció és a főképernyők is angolra váltanak; egyes további felületek (kalkulátorok, szószedet) egyelőre magyarok maradnak — ezért béta. Angol leckénél a felolvasás angol hangon szól.</p>`;
             document.getElementById('mini-quiz-modal').classList.remove('hidden');
         }
         if (lessonLang === 'en') setTimeout(() => setLessonLang('en'), 0);
