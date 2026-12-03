@@ -11612,3 +11612,647 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 16: lessons 477–517 ----
+Object.assign(window.LESSONS_EN, {
+ "477": {
+  "t": "Elder's Autoenvelope",
+  "s": "Self-scaling envelope bands that adapt to volatility",
+  "cards": [
+   {
+    "t": "What is the core idea of the Autoenvelope?",
+    "b": "<p>A more advanced version of the <strong style=\"color:#CC66FF\">Envelope channel</strong> you learned earlier — the band width automatically adjusts to the price's historical fluctuation.</p>"
+   },
+   {
+    "t": "How is it different from the plain Envelope channel?",
+    "b": "<p>The plain Envelope uses a <strong style=\"color:#CC66FF\">fixed percentage</strong>, while the Autoenvelope scales the band algorithmically so that price crosses it only a small fraction of the time.</p>"
+   },
+   {
+    "t": "Why is it better in volatile market conditions?",
+    "b": "<p>Because it <strong style=\"color:#CC66FF\">adapts</strong> to market volatility, the Autoenvelope becomes outdated less quickly after a sudden volatility shift than a fixed Envelope.</p>"
+   },
+   {
+    "t": "Why isn't it a perfect solution either?",
+    "b": "<p><strong style=\"color:#CC66FF\">Adaptation</strong> takes time too — after a sudden, extreme change in volatility even this reacts only gradually, not instantly.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the core idea of the Autoenvelope?",
+    "o": [
+     "Exactly the same as the plain Envelope channel, with no difference at all",
+     "The band width automatically adjusts to the price's historical fluctuation",
+     "The band width is a fixed, preset percentage",
+     "A fixed, preset percentage band width"
+    ],
+    "e": "The Autoenvelope is a more advanced version of the Envelope channel, where the band width automatically adjusts to the price's historical fluctuation."
+   },
+   {
+    "q": "How does the Autoenvelope differ from the plain Envelope channel?",
+    "o": [
+     "The plain Envelope never adapts to any market condition at all",
+     "The Autoenvelope uses a fixed percentage, the plain Envelope a dynamic band",
+     "The Autoenvelope always uses a fixed, unchanging band like the plain Envelope",
+     "The plain Envelope uses a fixed percentage, the Autoenvelope scales the band algorithmically"
+    ],
+    "e": "The plain Envelope uses a fixed percentage, while the Autoenvelope scales the band algorithmically so price crosses it only a small fraction of the time."
+   },
+   {
+    "q": "Why is the Autoenvelope better in volatile market conditions?",
+    "o": [
+     "It adapts to volatility, so it becomes outdated less quickly after a sudden volatility shift",
+     "Because the Autoenvelope never adapts to volatility, despite its name",
+     "Because the fixed Envelope always adapts faster than the Autoenvelope",
+     "It isn't better; it is always exactly as effective as the plain Envelope in every case"
+    ],
+    "e": "Because it adapts to market volatility, the Autoenvelope becomes outdated less quickly after a sudden volatility shift than a fixed Envelope."
+   },
+   {
+    "q": "Why isn't the Autoenvelope a perfect solution either?",
+    "o": [
+     "It is perfect; it always adapts instantly and flawlessly to the market",
+     "Because the Autoenvelope never adapts to market volatility in any way",
+     "Adaptation takes time too; after a sudden, extreme volatility shift it doesn't react instantly",
+     "Because the Autoenvelope always gives worse results than the plain Envelope"
+    ],
+    "e": "Adaptation takes time too; after a sudden, extreme volatility shift even this reacts only gradually."
+   }
+  ]
+ },
+ "478": {
+  "t": "Upside Tasuki Gap Pattern",
+  "s": "A third candle closing inside the gap without filling it",
+  "cards": [
+   {
+    "t": "What defines the Upside Tasuki Gap pattern?",
+    "b": "<p>After a rising <strong style=\"color:#CC66FF\">gap</strong>, two green candles, then a red candle that closes <strong style=\"color:#CC66FF\">inside the gap</strong> but doesn't fill it completely.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"60.8\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"66.9\" width=\"16\" height=\"54.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"79.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"18.1\" width=\"16\" height=\"54.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"24.2\" x2=\"182.0\" y2=\"60.8\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"30.3\" width=\"16\" height=\"24.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Upside Tasuki Gap: gap, then green candles, then a partial pullback</p>"
+   },
+   {
+    "t": "Why does it matter that the gap isn't fully filled?",
+    "b": "<p>If the red candle <strong style=\"color:#CC66FF\">doesn't reach</strong> the lower edge of the gap, it shows that the underlying bullish strength is still present.</p>"
+   },
+   {
+    "t": "What does the Tasuki Gap signal?",
+    "b": "<p>It is a gap continuation <strong style=\"color:#CC66FF\">pattern</strong> — it confirms the original trend will continue; the third candle is only a temporary pullback.</p>"
+   },
+   {
+    "t": "Why is the difference from a fully filled gap important?",
+    "b": "<p>If the gap were <strong style=\"color:#CC66FF\">completely filled</strong>, it would call the trend's validity into question — a partial pullback keeps the bullish signal intact.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What defines the Upside Tasuki Gap pattern?",
+    "o": [
+     "Three red candles after a falling gap, contradicting the bullish name",
+     "One red candle after a rising gap that fills the gap",
+     "After a rising gap, two green candles, then a red one closing inside the gap without filling it",
+     "Three red candles after a falling gap"
+    ],
+    "e": "The Upside Tasuki Gap consists of two green candles after a rising gap, followed by a red candle that closes inside the gap but doesn't fill it completely."
+   },
+   {
+    "q": "Why does it matter that the gap isn't fully filled in the Tasuki Gap pattern?",
+    "o": [
+     "It doesn't matter; filling the gap never affects the pattern's meaning",
+     "If the red candle doesn't reach the gap's lower edge, it shows bullish strength is still present",
+     "Because the Tasuki Gap pattern has nothing to do with the concept of a gap",
+     "Because fully filling the gap would always give a stronger bullish signal"
+    ],
+    "e": "If the red candle doesn't reach the gap's lower edge, it shows the underlying bullish strength is still present."
+   },
+   {
+    "q": "What does the Tasuki Gap pattern signal?",
+    "o": [
+     "The gap being filled and a trend reversal",
+     "A trend reversal, signalling the immediate start of a bearish move",
+     "A gap continuation pattern, confirming the original trend continues",
+     "The end of the uptrend and a reversal"
+    ],
+    "e": "The Tasuki Gap is a continuation pattern confirming the original trend; the third candle is only a temporary pullback."
+   },
+   {
+    "q": "Why is the difference compared with a fully filled gap important?",
+    "o": [
+     "Because full filling always gives a stronger, clearer bullish signal",
+     "Because the Tasuki Gap pattern has nothing to do with how much of the gap is filled",
+     "It isn't important; it makes no difference whether the gap is filled completely or not",
+     "A fully filled gap would question the trend's validity; the partial pullback keeps the bullish signal"
+    ],
+    "e": "If the gap were completely filled, it would question the trend's validity; the partial pullback keeps the bullish signal intact."
+   }
+  ]
+ },
+ "481": {
+  "t": "Center of Gravity Oscillator",
+  "s": "John Ehlers' low-lag oscillator",
+  "cards": [
+   {
+    "t": "What is the idea behind the Center of Gravity Oscillator?",
+    "b": "<p>John Ehlers designed a <strong style=\"color:#CC66FF\">low-lag</strong> oscillator that computes the \"center of gravity\" (weighted midpoint) of prices over a given period.</p>"
+   },
+   {
+    "t": "Why does low lag matter?",
+    "b": "<p>Most traditional indicators react with <strong style=\"color:#CC66FF\">significant lag</strong> — low lag can give faster, more timely signals.</p>"
+   },
+   {
+    "t": "How does it achieve low lag?",
+    "b": "<p>The way the <strong style=\"color:#CC66FF\">weighted midpoint</strong> is calculated mathematically introduces less lag than traditional moving averages.</p>"
+   },
+   {
+    "t": "Why is it worth knowing Ehlers' work in technical analysis?",
+    "b": "<p>John Ehlers brought many <strong style=\"color:#CC66FF\">signal-processing techniques</strong> from engineering into the analysis of financial markets.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the idea behind the Center of Gravity Oscillator?",
+    "o": [
+     "A simple, high-lag average of prices",
+     "A simple, slow moving average of prices",
+     "It computes the 'center of gravity' (weighted midpoint) of prices over a period, with low lag",
+     "A simple arithmetic mean of prices with heavy delay"
+    ],
+    "e": "John Ehlers designed a low-lag oscillator that computes the 'center of gravity' (weighted midpoint) of prices over a given period."
+   },
+   {
+    "q": "Why does low lag matter for an indicator?",
+    "o": [
+     "Because high lag is always more accurate than low lag",
+     "Because lag never affects an indicator's practical usefulness",
+     "Most traditional indicators react with significant lag; low lag can give faster signals",
+     "It doesn't matter; every indicator is equally useful regardless of lag"
+    ],
+    "e": "Most traditional indicators react with significant lag; low lag can give faster, more timely signals."
+   },
+   {
+    "q": "How does the Center of Gravity Oscillator achieve low lag?",
+    "o": [
+     "Its weighted-midpoint calculation mathematically adds less lag than traditional moving averages",
+     "Because traditional moving averages are always faster than any weighted calculation",
+     "Because the indicator never uses any mathematical calculation",
+     "It doesn't; it always reacts as slowly as any other indicator"
+    ],
+    "e": "The weighted-midpoint calculation mathematically introduces less lag than traditional moving averages."
+   },
+   {
+    "q": "Why is it worth knowing John Ehlers' work in technical analysis?",
+    "o": [
+     "It isn't; Ehlers never created any indicator relevant to financial analysis",
+     "Because Ehlers dealt only with calculating broker commissions",
+     "Because Ehlers' work stayed purely theoretical, with no practical application",
+     "He brought many signal-processing techniques from engineering into financial market analysis"
+    ],
+    "e": "John Ehlers brought many signal-processing techniques from engineering into the analysis of financial markets."
+   }
+  ]
+ },
+ "484": {
+  "t": "Downside Tasuki Gap Pattern",
+  "s": "The bearish mirror image of the Upside Tasuki Gap",
+  "cards": [
+   {
+    "t": "What is the Downside Tasuki Gap pattern?",
+    "b": "<p>The mirror image of the <strong style=\"color:#CC66FF\">Upside Tasuki Gap</strong> you learned earlier: after a falling gap, two red candles, then a green candle that closes inside the gap.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"70.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"26.5\" width=\"16\" height=\"36.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"70.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"77.2\" width=\"16\" height=\"43.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"91.8\" x2=\"182.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"99.0\" width=\"16\" height=\"21.8\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Downside Tasuki Gap: falling gap, then a partial pullback</p>"
+   },
+   {
+    "t": "What does the Downside Tasuki Gap signal?",
+    "b": "<p>Like the upside version, it is a <strong style=\"color:#CC66FF\">continuation pattern</strong> — it confirms that the original downtrend will continue.</p>"
+   },
+   {
+    "t": "Why does it matter here too that the gap isn't fully filled?",
+    "b": "<p>If the green candle <strong style=\"color:#CC66FF\">doesn't reach</strong> the upper edge of the gap, it shows the underlying bearish strength is still present.</p>"
+   },
+   {
+    "t": "Why learn these pattern pairs symmetrically?",
+    "b": "<p>Understanding the <strong style=\"color:#CC66FF\">bullish and bearish versions</strong> as mirror images helps you recognise patterns faster in both trend directions.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Downside Tasuki Gap pattern?",
+    "o": [
+     "After a falling gap, two red candles, then a green candle closing inside the gap",
+     "After a falling gap, one green candle that fills the gap completely",
+     "Two green candles after a rising gap, contradicting the bearish name",
+     "Two green candles after a rising gap"
+    ],
+    "e": "The Downside Tasuki Gap is the mirror of the Upside Tasuki Gap: after a falling gap, two red candles, then a green candle closing inside the gap."
+   },
+   {
+    "q": "What does the Downside Tasuki Gap pattern signal?",
+    "o": [
+     "The end of the decline and an immediate bullish turn",
+     "A trend reversal, signalling the immediate start of a bullish move",
+     "The end of the downtrend and a bullish reversal",
+     "A continuation pattern, confirming the original downtrend continues"
+    ],
+    "e": "Like the upside version, it is a continuation pattern confirming the original downtrend."
+   },
+   {
+    "q": "Why does it matter that the gap isn't fully filled in the Downside Tasuki Gap?",
+    "o": [
+     "If the green candle doesn't reach the gap's upper edge, it shows bearish strength is still present",
+     "Because the Downside Tasuki Gap has nothing to do with the concept of a gap",
+     "Because filling it completely strengthens the trend continuation",
+     "Because fully filling the gap would always give a stronger bearish signal"
+    ],
+    "e": "If the green candle doesn't reach the gap's upper edge, it shows the underlying bearish strength is still present."
+   },
+   {
+    "q": "Why learn bullish and bearish pattern pairs symmetrically?",
+    "o": [
+     "Understanding them as mirror images helps you recognise patterns faster in both trend directions",
+     "It isn't important; knowing one version is enough, the other is unnecessary",
+     "Because bullish and bearish patterns are never related in any way",
+     "Because symmetric learning always slows down pattern recognition"
+    ],
+    "e": "Understanding bullish and bearish versions as mirror images helps you recognise patterns faster in both trend directions."
+   }
+  ]
+ },
+ "486": {
+  "t": "Shortened Day-Trading Variant of the Coppock Curve",
+  "s": "How a long-term indicator can be applied on shorter timeframes",
+  "cards": [
+   {
+    "t": "What was the original limitation of the Coppock Curve you learned earlier?",
+    "b": "<p>The original Coppock Curve was designed for the <strong style=\"color:#CC66FF\">monthly timeframe</strong>, which is too slow for intraday trading.</p>"
+   },
+   {
+    "t": "How do some traders apply it to shorter timeframes?",
+    "b": "<p>Some traders <strong style=\"color:#CC66FF\">shorten the periods</strong> and apply it to hourly or intraday charts, hoping for faster signals.</p>"
+   },
+   {
+    "t": "Why is this approach risky?",
+    "b": "<p>The original Coppock was calibrated <strong style=\"color:#CC66FF\">specifically</strong> for long-term parameters — simply shortening them doesn't guarantee it works just as well.</p>"
+   },
+   {
+    "t": "What is the practical lesson?",
+    "b": "<p>Before applying an indicator <strong style=\"color:#CC66FF\">designed for the long term</strong> to a shorter timeframe, always test it on your own data; don't assume it transfers automatically.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What was the original limitation of the Coppock Curve you learned earlier?",
+    "o": [
+     "It was designed for the monthly timeframe, which is too slow for intraday trading",
+     "It never had any limitation and worked equally well on every timeframe",
+     "It could only be calculated on stock indices",
+     "It was too fast, so it only worked on minute charts"
+    ],
+    "e": "The original Coppock Curve was designed for the monthly timeframe, which is too slow for intraday trading."
+   },
+   {
+    "q": "How do some traders apply the Coppock Curve to shorter timeframes?",
+    "o": [
+     "Always using the same monthly parameters, with no changes at all",
+     "By shortening the periods for hourly or intraday charts, hoping for faster signals",
+     "Using it only to calculate broker commissions, for nothing else",
+     "They never apply it to other timeframes; it is used only on monthly charts"
+    ],
+    "e": "Some traders shorten the periods and apply it to hourly or intraday charts, hoping for faster signals."
+   },
+   {
+    "q": "Why is moving the Coppock Curve to a shorter timeframe risky?",
+    "o": [
+     "Because the Coppock Curve can never be applied to any timeframe except monthly",
+     "Because a shorter timeframe always automatically improves the indicator's accuracy",
+     "It isn't risky; it always works equally well on every timeframe without exception",
+     "The original was calibrated for long-term parameters; shortening them doesn't guarantee similar effectiveness"
+    ],
+    "e": "The original Coppock was calibrated specifically for long-term parameters; simply shortening them doesn't guarantee it works as well."
+   },
+   {
+    "q": "What is the practical lesson of moving the Coppock Curve to another timeframe?",
+    "o": [
+     "Never experiment with other timeframes; only the original parameters may be used",
+     "We can always assume a long-term indicator automatically works well on shorter timeframes",
+     "Testing is never needed; rules of thumb are enough",
+     "Always test on your own data; don't assume it transfers automatically"
+    ],
+    "e": "Before applying a long-term indicator to a shorter timeframe, always test it on your own data and don't assume it transfers automatically."
+   }
+  ]
+ },
+ "490": {
+  "t": "Schaff Trend Cycle",
+  "s": "A blend of MACD and Stochastic for faster signals",
+  "cards": [
+   {
+    "t": "What is the idea behind the Schaff Trend Cycle?",
+    "b": "<p>Doug Schaff developed a <strong style=\"color:#CC66FF\">Stochastic-style calculation applied to the MACD</strong> you learned earlier, promising faster, less lagging signals.</p>"
+   },
+   {
+    "t": "Why does it promise faster signals than a plain MACD?",
+    "b": "<p>The Stochastic-style <strong style=\"color:#CC66FF\">rescaling</strong> makes the indicator more sensitive to short-term changes in momentum.</p>"
+   },
+   {
+    "t": "What range does the Schaff Trend Cycle move in?",
+    "b": "<p>Like the <strong style=\"color:#CC66FF\">Stochastic</strong>, it moves on a 0–100 scale with overbought/oversold zones.</p>"
+   },
+   {
+    "t": "Why does the risk of false signals matter here too?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">price</strong> of reacting faster is often more false signals, especially in volatile or sideways markets — the trade-off principle you learned earlier applies here as well.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the idea behind the Schaff Trend Cycle?",
+    "o": [
+     "A Stochastic-style calculation applied to the MACD, for faster signals",
+     "The product of RSI and volume",
+     "A simple, smoothed version of the RSI",
+     "The simple product of the RSI and volume"
+    ],
+    "e": "Doug Schaff developed a Stochastic-style calculation applied to the MACD, promising faster, less lagging signals."
+   },
+   {
+    "q": "Why does the Schaff Trend Cycle promise faster signals than a plain MACD?",
+    "o": [
+     "Because the MACD is always faster than any Stochastic-based indicator",
+     "It isn't faster; it always reacts more slowly than the traditional MACD",
+     "The Stochastic-style rescaling makes it more sensitive to short-term momentum changes",
+     "Because the Schaff Trend Cycle has nothing to do with the MACD; it is entirely independent"
+    ],
+    "e": "The Stochastic-style rescaling makes the indicator more sensitive to short-term changes in momentum."
+   },
+   {
+    "q": "On what scale does the Schaff Trend Cycle move?",
+    "o": [
+     "Between -1 and +1, like correlation",
+     "Between -1 and 0, only negative values",
+     "Between 0 and 100, like the Stochastic",
+     "Between -1 and +1, like the BOP"
+    ],
+    "e": "Like the Stochastic, it moves on a 0–100 scale with overbought/oversold zones."
+   },
+   {
+    "q": "Why does the risk of false signals matter for the Schaff Trend Cycle too?",
+    "o": [
+     "It doesn't; this indicator never gives a false signal in any market condition",
+     "Because faster indicators are always more accurate than slower ones",
+     "Because the risk of false signals is never linked to signal speed",
+     "The price of reacting faster is often more false signals, especially in volatile or sideways markets"
+    ],
+    "e": "The price of reacting faster is often more false signals, especially in volatile or sideways markets; the trade-off principle applies here too."
+   }
+  ]
+ },
+ "492": {
+  "t": "Upside Side-by-Side White Lines",
+  "s": "Two similar-sized, parallel green candles after a gap",
+  "cards": [
+   {
+    "t": "What defines the Upside Side-by-Side White Lines pattern?",
+    "b": "<p>After a rising <strong style=\"color:#CC66FF\">gap</strong>, two similar-sized, roughly <strong style=\"color:#CC66FF\">parallel green candles</strong> — both confirm the bullish direction.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"96.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"33.1\" width=\"16\" height=\"52.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"117.5\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"33.1\" width=\"16\" height=\"73.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"22.5\" x2=\"182.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"43.6\" width=\"16\" height=\"73.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Side-by-Side: two similar-sized green candles standing side by side after a gap</p>"
+   },
+   {
+    "t": "Why does it matter that the two candles are similar in size?",
+    "b": "<p>Similar size and <strong style=\"color:#CC66FF\">opening price</strong> show that buying pressure stayed stable and consistent after the gap rather than weakening.</p>"
+   },
+   {
+    "t": "What does this pattern signal?",
+    "b": "<p>It is a <strong style=\"color:#CC66FF\">continuation pattern</strong> — it confirms the gap is genuine and the bullish trend may continue.</p>"
+   },
+   {
+    "t": "Why is it rare in real markets?",
+    "b": "<p>The condition of an exact, similar-sized <strong style=\"color:#CC66FF\">candle pair</strong> is met perfectly less often than simpler patterns with fewer conditions.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What defines the Upside Side-by-Side White Lines pattern?",
+    "o": [
+     "Two candles of different colours after a rising gap",
+     "Two red candles after a falling gap, contradicting the bullish name",
+     "Two similar-sized, parallel green candles after a rising gap",
+     "Two red candles of different sizes after a falling gap"
+    ],
+    "e": "The Upside Side-by-Side White Lines consists of two similar-sized, roughly parallel green candles after a rising gap."
+   },
+   {
+    "q": "Why does it matter that the two candles are similar in size in this pattern?",
+    "o": [
+     "Because similar size always signals weakening, not stable, buying pressure",
+     "It doesn't matter; candle size never affects the pattern's meaning",
+     "Because only one candle's size is relevant; the other is irrelevant",
+     "Similar size shows buying pressure stayed stable and consistent after the gap"
+    ],
+    "e": "Similar size and opening price show buying pressure stayed stable and consistent after the gap rather than weakening."
+   },
+   {
+    "q": "What does the Upside Side-by-Side White Lines pattern signal?",
+    "o": [
+     "A continuation pattern, confirming the gap is genuine and the trend may continue",
+     "An imminent downward reversal",
+     "A reversal into a falling trend, starting a bearish leg right away",
+     "That the gap is false and the trend is reversing"
+    ],
+    "e": "It is a continuation pattern confirming the gap is genuine and the bullish trend may continue."
+   },
+   {
+    "q": "Why is this pattern rare in real markets?",
+    "o": [
+     "Because candle sizes are never similar",
+     "Because the pattern can only form at weekends",
+     "Because gaps never occur",
+     "The condition of an exact, similar-sized candle pair is met perfectly less often"
+    ],
+    "e": "The condition of an exact, similar-sized candle pair is met perfectly less often than simpler patterns with fewer conditions."
+   }
+  ]
+ },
+ "495": {
+  "t": "Volatility Ratio Indicator",
+  "s": "A simple ratio of the current range to a reference range",
+  "cards": [
+   {
+    "t": "What is the idea behind the Volatility Ratio?",
+    "b": "<p>A simple measure that compares the <strong style=\"color:#CC66FF\">current period's range</strong> with an earlier reference range, as a ratio.</p>"
+   },
+   {
+    "t": "What does a Volatility Ratio above 1 mean?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">value above 1</strong> means current volatility is higher than in the reference period.</p>"
+   },
+   {
+    "t": "How is it simpler than the ATR?",
+    "b": "<p>The Volatility Ratio gives a <strong style=\"color:#CC66FF\">raw, easy-to-read</strong> ratio, while the ATR is a smoothed, absolute value that is less intuitive for comparison.</p>"
+   },
+   {
+    "t": "What is it useful for in practice?",
+    "b": "<p>It's handy for a quick, <strong style=\"color:#CC66FF\">visual check</strong> of how much the current market move differs from \"normal\".</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the idea behind the Volatility Ratio?",
+    "o": [
+     "The change in daily trading volume",
+     "It compares the current period's range with an earlier reference range, as a ratio",
+     "The simple difference between today's and yesterday's close",
+     "The simple difference between today's close and yesterday's close"
+    ],
+    "e": "The Volatility Ratio is a simple measure that compares the current period's range with an earlier reference range, as a ratio."
+   },
+   {
+    "q": "What does a Volatility Ratio above 1 mean?",
+    "o": [
+     "That current volatility is higher than in the reference period",
+     "That current volatility is lower than the reference",
+     "Nothing; a value above 1 never has real meaning for this measure",
+     "That current volatility is lower than in the reference period"
+    ],
+    "e": "A value above 1 means current volatility is higher than in the reference period."
+   },
+   {
+    "q": "How is the Volatility Ratio simpler than the ATR?",
+    "o": [
+     "It gives a raw, easy-to-read ratio, while the ATR is a smoothed, absolute value",
+     "The Volatility Ratio is always more complicated than the ATR",
+     "It is smoother than the ATR, so it lags more",
+     "The ATR is simpler because it gives a raw ratio"
+    ],
+    "e": "The Volatility Ratio gives a raw, easy-to-read ratio, while the ATR is a smoothed, absolute value that is less intuitive for comparison."
+   },
+   {
+    "q": "What is the Volatility Ratio useful for in practice?",
+    "o": [
+     "Forecasting trend direction over the long term",
+     "Calculating the price target",
+     "Predicting the end of a long-term trend",
+     "A quick, visual check of how much the current move differs from 'normal'"
+    ],
+    "e": "It's handy for a quick, visual check of how much the current market move differs from 'normal'."
+   }
+  ]
+ },
+ "498": {
+  "t": "Trend Exhaustion Index",
+  "s": "A simple measure combining trend length and speed",
+  "cards": [
+   {
+    "t": "What is the idea behind the Trend Exhaustion Index?",
+    "b": "<p>A simple concept combining the <strong style=\"color:#CC66FF\">duration and speed of a trend</strong>, signalling when a move may statistically \"run out of steam\".</p>"
+   },
+   {
+    "t": "Why consider the length of a trend?",
+    "b": "<p>An <strong style=\"color:#CC66FF\">unusually long</strong> trend is statistically more likely to be nearing its end than a fresh move that has just begun.</p>"
+   },
+   {
+    "t": "How does this relate to the Advance Block and Deliberation patterns you learned earlier?",
+    "b": "<p>Same principle, just <strong style=\"color:#CC66FF\">quantified</strong> — the candlestick patterns capture signs of exhaustion visually, this index tries to capture them numerically.</p>"
+   },
+   {
+    "t": "Why is it only a supporting tool, not a standalone signal?",
+    "b": "<p>Trend length alone <strong style=\"color:#CC66FF\">doesn't guarantee</strong> a reversal — a strong trend can continue for a long time, so it's best used together with other signals.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the idea behind the Trend Exhaustion Index?",
+    "o": [
+     "It shows trend direction, ignoring duration",
+     "It combines trend duration and speed, signalling when a move may statistically run out of steam",
+     "It shows only the trend's direction, not its duration",
+     "It marks daily volume peaks, regardless of the trend"
+    ],
+    "e": "The Trend Exhaustion Index combines trend duration and speed, signalling when a move may statistically 'run out of steam'."
+   },
+   {
+    "q": "Why is it important to consider a trend's length?",
+    "o": [
+     "It isn't; a trend's length never affects the likelihood of a reversal",
+     "Because long trends are always weaker than short, fresh moves",
+     "An unusually long trend is statistically more likely to be nearing its end",
+     "Because trend length is relevant only for calculating broker commissions"
+    ],
+    "e": "An unusually long trend is statistically more likely to be nearing its end than a fresh move that has just begun."
+   },
+   {
+    "q": "How does the Trend Exhaustion Index relate to the Advance Block and Deliberation patterns you learned earlier?",
+    "o": [
+     "The index measures the opposite of these patterns: trend acceleration",
+     "Same principle, quantified: the candle patterns show exhaustion visually, this index numerically",
+     "The Trend Exhaustion Index always contradicts the logic of these patterns",
+     "Advance Block and Deliberation are never related to trend exhaustion"
+    ],
+    "e": "Same principle, just quantified — the candlestick patterns capture exhaustion visually, this index tries to capture it numerically."
+   },
+   {
+    "q": "Why is the Trend Exhaustion Index only a supporting tool, not a standalone signal?",
+    "o": [
+     "Because it is only a theoretical concept, never applicable in practice",
+     "Trend length alone doesn't guarantee a reversal; a strong trend can continue for a long time",
+     "Because it always gives a sufficient, perfect signal on its own, with nothing else needed",
+     "Because the Trend Exhaustion Index never gives useful, practical information"
+    ],
+    "e": "Trend length alone doesn't guarantee a reversal; a strong trend can continue for a long time, so use it together with other signals."
+   }
+  ]
+ },
+ "517": {
+  "t": "Trend-Following vs. Mean-Reversion Strategies",
+  "s": "Two opposing philosophies — which works when?",
+  "cards": [
+   {
+    "t": "Two fundamentally opposing philosophies",
+    "b": "<p>A <strong style=\"color:#CC66FF\">trend-following</strong> strategy assumes that \"price in motion keeps moving that way\" — it picks the direction and goes with it (e.g. an EMA crossover). A <strong style=\"color:#CC66FF\">mean-reversion</strong> strategy assumes the opposite: after an extreme move, price pulls back toward its average (e.g. RSI oversold/overbought levels).</p>"
+   },
+   {
+    "t": "When does trend following work well?",
+    "b": "<p>In strongly trending markets (e.g. a clean bull-market phase) trend-following strategies perform well because they ride long, directional moves. In sideways (range-bound), directionless markets, though, they often get caught in \"whipsaw\": a series of false signals and small losses.</p>"
+   },
+   {
+    "t": "When does mean reversion work well?",
+    "b": "<p>In a sideways market moving within a range, mean reversion performs well: it bounces at the extremes. In a strong, persistent trend, however, it is dangerous — it \"catches a falling knife\" (buying the dip right before a real trend reversal), because it assumes a return while the market keeps moving in one direction.</p>"
+   },
+   {
+    "t": "The practical lesson",
+    "b": "<p>There is no single strategy that is \"always better\" — the STATE of the market (trending or sideways) decides which philosophy fits better. That's why it's worth trying both strategies in the Backtester on the same asset and period, and observing: which performed better, and was the market trending or ranging at the time?</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does a trend-following strategy assume?",
+    "o": [
+     "Price never moves in trends",
+     "Price always returns to its average",
+     "Price in motion will probably keep moving in the same direction",
+     "Volume always matters more than direction"
+    ],
+    "e": "A trend-following strategy bets on the direction continuing — that's why it moves with the market in one direction."
+   },
+   {
+    "q": "What does a mean-reversion strategy assume?",
+    "o": [
+     "After an extreme move, price pulls back toward its average",
+     "Volume is irrelevant",
+     "A trend always lasts forever",
+     "Price never stops trending"
+    ],
+    "e": "Mean reversion bets on a bounce: after an excessive move it expects a correction toward the average."
+   },
+   {
+    "q": "In what market environment does a trend-following strategy typically suffer?",
+    "o": [
+     "It suffers only with cryptocurrencies",
+     "It never suffers in any environment",
+     "In sideways, directionless (range-bound) markets — due to false signals (whipsaw)",
+     "In strongly, persistently trending markets"
+    ],
+    "e": "In sideways markets trend-following signals are often false (whipsaw), because there is no lasting direction to follow."
+   },
+   {
+    "q": "What is the danger of a mean-reversion strategy BEFORE a real, lasting trend reversal?",
+    "o": [
+     "It is dangerous only when leverage is 1x",
+     "It is dangerous only for stocks, not crypto",
+     "It can \"catch a falling knife\" — it expects a bounce while the market actually keeps moving one way",
+     "It has no danger at all; it is always safe"
+    ],
+    "e": "If the market is actually in a lasting trend reversal, a mean-reversion strategy waiting for the \"bounce\" can run into a string of losses because price keeps going in that direction."
+   }
+  ]
+ }
+});
