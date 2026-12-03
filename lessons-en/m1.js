@@ -6062,3 +6062,895 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 9: lessons 221–252 ----
+Object.assign(window.LESSONS_EN, {
+ "221": {
+  "t": "The Absorption Phenomenon",
+  "s": "When even heavy volume can't move price any further",
+  "cards": [
+   {
+    "t": "What is absorption?",
+    "b": "<p><strong style=\"color:#CC66FF\">Absorption</strong> occurs when HEAVY VOLUME trades at a price level, yet price doesn't move significantly further — as if someone were \"absorbing\" the pressure without letting price move.</p>"
+   },
+   {
+    "t": "What does this phenomenon assume?",
+    "b": "<p>The theory says a <strong style=\"color:#CC66FF\">large, opposite-direction order</strong> (e.g. an institutional buyer) stands behind the level, willing to \"absorb\" all selling without letting price fall — which can signal strong support/resistance.</p>"
+   },
+   {
+    "t": "Why is it hard to identify reliably in real time?",
+    "b": "<p>Absorption can only be recognised with certainty <strong style=\"color:#CC66FF\">after the fact, by observing high volume and small price movement together</strong> — in real time it's hard to tell from a simple, temporary pause.</p>"
+   },
+   {
+    "t": "How does it relate to the Volume Profile learned earlier?",
+    "b": "<p>Absorption often creates <strong style=\"color:#CC66FF\">high volume nodes (HVN)</strong> on the Volume Profile — these levels where \"absorption\" happened can later act as important support/resistance.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is absorption?",
+    "o": [
+     "Heavy volume, yet price doesn't move any further",
+     "The trading journal's monthly aggregate statistics",
+     "Fast movement on low volume",
+     "A fixed, mandatory rule for the stop-loss/take-profit ratio"
+    ],
+    "e": "Absorption occurs when, despite heavy volume, price doesn't move significantly further."
+   },
+   {
+    "q": "What does this phenomenon assume?",
+    "o": [
+     "Volume never affects price",
+     "The market moves at random",
+     "A large, opposite order absorbs the pressure",
+     "The broker manipulates price"
+    ],
+    "e": "A large, opposite-direction order can absorb the pressure without letting price move."
+   },
+   {
+    "q": "Why is it hard to identify in real time?",
+    "o": [
+     "Because it never happens",
+     "Only afterwards, by examining volume and price movement together",
+     "It isn't hard, it's immediately visible",
+     "It only happens in forex"
+    ],
+    "e": "Absorption can only be recognised afterwards, by observing high volume and small price movement together."
+   },
+   {
+    "q": "Which concept is it related to?",
+    "o": [
+     "Fibonacci time zones",
+     "The Volume Profile's high volume nodes",
+     "The daily calendar",
+     "The broker's model"
+    ],
+    "e": "Absorption often creates high volume nodes (HVN) on the Volume Profile."
+   },
+   {
+    "q": "What can absorption signal at a level?",
+    "o": [
+     "A weak, insignificant level",
+     "Strong support/resistance",
+     "An immediate, sharp move",
+     "A complete market halt"
+    ],
+    "e": "Absorption can signal strong support/resistance, because someone is willing to absorb large size there."
+   }
+  ]
+ },
+ "222": {
+  "t": "Layering the RSI Across Timeframes",
+  "s": "When you watch short- and long-term momentum at once",
+  "cards": [
+   {
+    "t": "What is the concept of multi-timeframe RSI layering?",
+    "b": "<p>Instead of looking at the RSI on just ONE timeframe (e.g. 5-minute), <strong style=\"color:#CC66FF\">multi-timeframe layering</strong> examines the RSI on shorter (e.g. 5-minute) AND longer (e.g. hourly, daily) timeframes at once.</p>"
+   },
+   {
+    "t": "Why is it a stronger signal when several timeframes' RSI agree?",
+    "b": "<p>If the <strong style=\"color:#CC66FF\">short- AND long-timeframe RSI</strong> point the same way (e.g. both oversold, or both showing rising momentum), that's a far more reliable signal than looking at a single timeframe.</p>"
+   },
+   {
+    "t": "What if different timeframes' RSI contradict each other?",
+    "b": "<p>If the short-term RSI is <strong style=\"color:#CC66FF\">overbought but the long-term one is far from it</strong>, that can suggest only a short-term correction within the longer trend is likely, not a full reversal.</p>"
+   },
+   {
+    "t": "Why is this related to the multi-timeframe analysis learned earlier?",
+    "b": "<p>This technique is a concrete, RSI-specific application of the <strong style=\"color:#CC66FF\">multi-timeframe analysis</strong> learned earlier — the same principle (considering the small and big picture together), applied to one specific indicator.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the concept of multi-timeframe RSI layering?",
+    "o": [
+     "Looking only at the daily RSI, never examining other timeframes",
+     "Dropping the RSI entirely and always using another indicator instead",
+     "Always looking at the RSI on a single timeframe, ignoring others",
+     "Examining the RSI on shorter and longer timeframes at the same time"
+    ],
+    "e": "Multi-timeframe RSI layering means examining the RSI on shorter and longer timeframes at once."
+   },
+   {
+    "q": "Why is it a stronger signal when several timeframes' RSI agree?",
+    "o": [
+     "It isn't, it's always as reliable as a single timeframe alone",
+     "If several timeframes' RSI point the same way, the signal is far more reliable",
+     "Because the RSI can never be used on several timeframes, only one",
+     "Because several timeframes always contradict each other in practice"
+    ],
+    "e": "If several timeframes' RSI point the same way, the signal is far more reliable than a single timeframe."
+   },
+   {
+    "q": "What can it signal if the short-term RSI is overbought but the long-term is far from it?",
+    "o": [
+     "That only a short-term correction within the longer trend is likely",
+     "That the RSI is broken, signalling a technical fault in the calculation",
+     "That every position must be closed immediately, regardless of conditions",
+     "Always a full trend reversal, meaning the long-term trend changes"
+    ],
+    "e": "If the short-term RSI is overbought but the long-term isn't, that may signal only a short-term correction."
+   },
+   {
+    "q": "Which concept learned earlier is this technique related to?",
+    "o": [
+     "Reading the order book",
+     "The theory of short squeezes",
+     "Timing position entries",
+     "Multi-timeframe analysis"
+    ],
+    "e": "This technique is a concrete, RSI-specific application of the multi-timeframe analysis learned earlier."
+   },
+   {
+    "q": "What principle do multi-timeframe analysis and RSI layering share?",
+    "o": [
+     "Only the shortest timeframe really counts; ignore the others",
+     "The long timeframe always automatically overrides the short one",
+     "They share no principle; they remain completely independent concepts",
+     "Considering the small and big picture together leads to stronger decisions"
+    ],
+    "e": "The shared principle: considering the small and big picture together leads to stronger, more reliable decisions."
+   }
+  ]
+ },
+ "228": {
+  "t": "Harmonic Patterns — The Gartley",
+  "s": "Geometric patterns built on precise Fibonacci ratios",
+  "cards": [
+   {
+    "t": "What is the concept of harmonic patterns?",
+    "b": "<p><strong style=\"color:#CC66FF\">Harmonic patterns</strong> (Gartley, Butterfly, Bat and others) are geometrically precisely defined patterns built on successive, exact Fibonacci ratios that signal potential turning points.</p>"
+   },
+   {
+    "t": "What is the Gartley's basic structure?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Gartley</strong> has five points (X, A, B, C, D), where each leg (XA, AB, BC, CD) relates to the previous one in a defined Fibonacci ratio — point \"D\" is the potential entry/reversal zone.</p>"
+   },
+   {
+    "t": "Why do these patterns demand serious precision?",
+    "b": "<p>Harmonic patterns demand <strong style=\"color:#CC66FF\">strict, mathematically exact ratios</strong> — if the ratios aren't close enough to the Fibonacci targets, the pattern is considered invalid, unlike many other, more loosely defined chart patterns.</p>"
+   },
+   {
+    "t": "Why treat this as an advanced tool requiring serious practice?",
+    "b": "<p>Identifying and measuring harmonic patterns precisely requires <strong style=\"color:#CC66FF\">significant practice and specialised software support</strong> — it's a tool for more advanced traders who specialise in it, not a beginner technique.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the concept of harmonic patterns?",
+    "o": [
+     "Random, patternless chart shapes without logic or system",
+     "Shapes defined only by volume, ignoring other factors",
+     "Geometrically precise patterns built on exact Fibonacci ratios",
+     "A measure of the daily average price, which belongs to another topic"
+    ],
+    "e": "Harmonic patterns are geometrically precisely defined patterns built on exact Fibonacci ratios."
+   },
+   {
+    "q": "How many points make up the Gartley's basic structure?",
+    "o": [
+     "5 points (X, A, B, C, D)",
+     "Only 2 points, not enough to describe a complex pattern",
+     "Only 1 point, which wouldn't form any real structure on the chart",
+     "10 points, too many for a classic harmonic pattern"
+    ],
+    "e": "The Gartley has five points (X, A, B, C, D) with defined Fibonacci ratios."
+   },
+   {
+    "q": "Which point is the Gartley's potential entry/reversal zone?",
+    "o": [
+     "Point D",
+     "Point X, which is the pattern's starting reference point",
+     "There's no specific entry point; the pattern gives no such signal",
+     "Point A, merely the pattern's first, intermediate element"
+    ],
+    "e": "Point 'D' is the Gartley's potential entry/reversal zone, where the pattern completes."
+   },
+   {
+    "q": "Why do harmonic patterns demand serious precision?",
+    "o": [
+     "Because they're only theoretical and don't exist in real trading",
+     "Because harmonic patterns can never be applied to real markets",
+     "They demand strict Fibonacci ratios, otherwise the pattern is invalid",
+     "They don't, any approximate ratio remains acceptable"
+    ],
+    "e": "Harmonic patterns demand strict, mathematically exact ratios."
+   },
+   {
+    "q": "Why is harmonic pattern analysis considered an advanced technique?",
+    "o": [
+     "Because harmonic patterns are always simpler than classic chart patterns",
+     "Because anyone can master it instantly, without practice or prior knowledge",
+     "Because it's only recommended for beginners, not useful for experienced traders",
+     "Precise identification needs significant practice and specialised software"
+    ],
+    "e": "Identifying harmonic patterns requires significant practice and specialised software support."
+   }
+  ]
+ },
+ "229": {
+  "t": "The AB=CD Pattern",
+  "s": "The simplest harmonic pattern, a good starting point",
+  "cards": [
+   {
+    "t": "What is the AB=CD pattern?",
+    "b": "<p><strong style=\"color:#CC66FF\">AB=CD</strong> is the simplest form of harmonic pattern — two successive price legs (AB and CD), where the CD leg's LENGTH and usually also its DURATION roughly match the AB leg.</p>"
+   },
+   {
+    "t": "Why is it a good starting point compared with the more complex Gartley?",
+    "b": "<p>AB=CD has <strong style=\"color:#CC66FF\">fewer points and simpler rules</strong> than a full Gartley or Butterfly — a good practice ground before trying the more complex, 5-point harmonic patterns.</p>"
+   },
+   {
+    "t": "Which Fibonacci ratio characterises the BC retracement?",
+    "b": "<p>The retracement between points B and C is typically a <strong style=\"color:#CC66FF\">61.8% or 78.6%</strong> Fibonacci ratio of the AB leg — helping confirm it's a genuine AB=CD pattern.</p>"
+   },
+   {
+    "t": "Why does confirmation matter here too?",
+    "b": "<p>As with every harmonic pattern, AB=CD is <strong style=\"color:#CC66FF\">only a probabilistic signal</strong> — when point \"D\" is reached, it's worth waiting for a confirming candle or volume signal before fully committing to the position.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the AB=CD pattern?",
+    "o": [
+     "The most complex harmonic pattern of all",
+     "One of the broker's paid subscription services",
+     "A type of indicator that measures volume precisely",
+     "The simplest form of harmonic pattern, with two similar legs"
+    ],
+    "e": "AB=CD is the simplest harmonic pattern, with two successive legs of similar length."
+   },
+   {
+    "q": "Why is it a good starting point for more complex patterns?",
+    "o": [
+     "It isn't, you should always start learning with the Gartley",
+     "Because the AB=CD pattern never occurs in real markets",
+     "It has fewer points and simpler rules",
+     "Because AB=CD is always much less reliable than the Gartley"
+    ],
+    "e": "It has fewer points and simpler rules, a good practice ground before more complex patterns."
+   },
+   {
+    "q": "Which ratio characterises the BC retracement?",
+    "o": [
+     "Always exactly 50%, without exception",
+     "61.8% or 78.6%",
+     "Always exactly 100%, never less",
+     "There's never a defined, fixed ratio for this leg"
+    ],
+    "e": "The BC retracement is typically a 61.8% or 78.6% Fibonacci ratio of the AB leg."
+   },
+   {
+    "q": "Why does confirmation matter at point 'D' too?",
+    "o": [
+     "Because the AB=CD pattern always gives a false signal",
+     "Because point 'D' is always exactly at the top",
+     "It doesn't, the pattern alone is always a sufficient guarantee",
+     "It's only probabilistic, so it's worth waiting for a candle or volume"
+    ],
+    "e": "AB=CD is only a probabilistic signal, so it's worth waiting for confirmation at point 'D'."
+   },
+   {
+    "q": "How is AB=CD similar to the Gartley?",
+    "o": [
+     "Both are geometric patterns built on Fibonacci ratios",
+     "They're not similar in the slightest",
+     "The Gartley never contains Fibonacci ratios at any point",
+     "AB=CD is always larger than the Gartley pattern"
+    ],
+    "e": "Both belong to the harmonic pattern family, built on Fibonacci ratios."
+   }
+  ]
+ },
+ "233": {
+  "t": "Case Study: When Every Signal Lines Up",
+  "s": "A strong confluence zone, step by step",
+  "cards": [
+   {
+    "t": "Setting up the situation",
+    "b": "<p>An asset is in an uptrend. Price starts to pull back, and <strong style=\"color:#CC66FF\">four different signals</strong> point to the same narrow price zone at once.</p>"
+   },
+   {
+    "t": "Signal 1: Fibonacci retracement",
+    "b": "<p>The pullback arrives exactly at the <strong style=\"color:#CC66FF\">61.8% Fibonacci level</strong> — one of the strongest, most-watched retracement ratios.</p>"
+   },
+   {
+    "t": "Signals 2–3: moving average and previous support",
+    "b": "<p>At the same level sit the <strong style=\"color:#CC66FF\">200-day moving average AND a previous, clearly visible horizontal support</strong> — two completely independent technical tools confirming the same point.</p>"
+   },
+   {
+    "t": "Signal 4: a Bullish Pin Bar + the decision",
+    "b": "<p>When price reaches this zone, a <strong style=\"color:#CC66FF\">Pin Bar with a long lower wick</strong> appears on high volume. This is the fourth, independent confirmation — the combined strength of four signals is far more reliable than any one of them alone.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "How many independent signals line up in this case study?",
+    "o": [
+     "Only 1, which wouldn't be enough to form a strong confluence zone",
+     "4 (Fibonacci, moving average, previous support, Pin Bar)",
+     "Only 2, fewer than described",
+     "More than 10, an exaggeration for the specific case shown"
+    ],
+    "e": "Four independent signals line up: a Fibonacci level, a moving average, a previous support and a Pin Bar."
+   },
+   {
+    "q": "Why is this fourfold agreement stronger than any signal alone?",
+    "o": [
+     "Because only the Fibonacci level counts; the other signals don't matter",
+     "Because four signals always guarantee four times the profit",
+     "It isn't, the number of agreeing signals doesn't affect the outcome",
+     "By confluence, several independent confirmations increase reliability"
+    ],
+    "e": "By the confluence principle, the more independent signals confirm a level, the more reliable the signal."
+   },
+   {
+    "q": "What role does volume play when the Pin Bar appears?",
+    "o": [
+     "High volume always weakens the signal, contradicting market logic",
+     "Volume doesn't matter in this particular case either",
+     "Volume is always irrelevant for candlestick patterns, in every case",
+     "High volume further strengthens the Pin Bar signal's reliability"
+    ],
+    "e": "A Pin Bar accompanied by high volume is more reliable because it signals real market force."
+   },
+   {
+    "q": "Why does it matter that the moving average and the previous support are independent?",
+    "o": [
+     "Because independence is only an aesthetic matter with no practical meaning",
+     "Independence means they come from different logic, giving stronger confirmation",
+     "Because dependent signals are always stronger than independent ones",
+     "It doesn't, any two signals would be equally good for the decision"
+    ],
+    "e": "Independence means they arise from different analytical logic, giving stronger confirmation."
+   },
+   {
+    "q": "What is the lesson when every signal lines up?",
+    "o": [
+     "Confluence has no practical significance in real trading",
+     "The strongest decisions often rest on several independent signals agreeing",
+     "The fewer signals you rely on, the better and more reliable the decision",
+     "Watching a single signal is enough for every decision; others are needless"
+    ],
+    "e": "The strongest, most reliable trading decisions often rest on several independent technical signals agreeing."
+   }
+  ]
+ },
+ "237": {
+  "t": "Case Study: Handling Sudden News With an Open Position",
+  "s": "When an unexpected announcement arrives mid-trade",
+  "cards": [
+   {
+    "t": "The situation: an open position, unexpected news",
+    "b": "<p>Zsófi has an open long position when <strong style=\"color:#CC66FF\">unexpected, negative news</strong> about the asset breaks. Price immediately starts to fall sharply.</p>"
+   },
+   {
+    "t": "The first reaction: the stop-loss is already there",
+    "b": "<p>Because Zsófi <strong style=\"color:#CC66FF\">set the stop-loss on the broker's server as soon as she opened the position</strong> (rather than just \"watching\" manually), the stop triggers before she even needs to react.</p>"
+   },
+   {
+    "t": "What would have happened without a stop-loss?",
+    "b": "<p>If Zsófi hadn't set a stop in advance and <strong style=\"color:#CC66FF\">tried to react to the news manually</strong>, the price could have fallen much further during the seconds spent deciding, before she managed to close the position.</p>"
+   },
+   {
+    "t": "The review afterwards: identifying the news candle",
+    "b": "<p>Zsófi <strong style=\"color:#CC66FF\">marks this trade</strong> in her journal as news-affected — helping her separate this external event, which distorts her statistics, from the performance of her \"normal\" setups.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Why did Zsófi's stop-loss trigger immediately when the news broke?",
+    "o": [
+     "Because the broker closed it manually, with human intervention",
+     "By chance; it had nothing to do with the stop, just a coincidence",
+     "Because news automatically deletes all positions in every case",
+     "Because she'd set the stop in advance on the broker's server, which reacted instantly"
+    ],
+    "e": "Zsófi had set the stop in advance on the broker's server, which reacted automatically to the move."
+   },
+   {
+    "q": "What might have happened if Zsófi hadn't set a stop-loss in advance?",
+    "o": [
+     "The broker would certainly have protected the position without any action",
+     "Price could have fallen much further while she reacted manually",
+     "The position would always have stayed profitable automatically, risk-free",
+     "No difference, the outcome would have been the same in every case"
+    ],
+    "e": "Without a stop-loss, price could have fallen much further during the time spent reacting manually."
+   },
+   {
+    "q": "What does Zsófi mark in her journal about this trade afterwards?",
+    "o": [
+     "She deletes it entirely, as if the trade never happened",
+     "She marks it as news-affected, separating it from 'normal' setups",
+     "She uses only this trade as the basis for building future strategy",
+     "Nothing, news-affected trades aren't worth journalling"
+    ],
+    "e": "Zsófi marks the trade as news-affected, separating it from her normal setups' performance."
+   },
+   {
+    "q": "Which concepts does this case study mainly relate to?",
+    "o": [
+     "Only the Kelly Criterion, which is solely about position sizing",
+     "Only the broker's execution model, which also belongs to another area",
+     "The importance of stop-losses and identifying news candles",
+     "Only daily seasonality, which fundamentally concerns another topic"
+    ],
+    "e": "The case relates to the importance of stop-losses and identifying news candles afterwards."
+   },
+   {
+    "q": "What is the lesson of sudden news hitting an open position?",
+    "o": [
+     "Stop-losses are never worth using because they limit profit",
+     "A stop-loss set in advance on the server gives critical protection",
+     "News never affects open positions in any case",
+     "Journalling is needless for news-driven trades, useful in other cases"
+    ],
+    "e": "A stop-loss set in advance on the server gives critical protection against unexpected, fast moves."
+   }
+  ]
+ },
+ "238": {
+  "t": "Case Study: Recognising a Trend Day",
+  "s": "When the market goes one way all day, and why not to fight it",
+  "cards": [
+   {
+    "t": "The situation: an unusually steady rise",
+    "b": "<p>Márk notices that an asset has been <strong style=\"color:#CC66FF\">rising steadily without pause</strong> since the open — no significant pullbacks, every small correction quickly absorbed.</p>"
+   },
+   {
+    "t": "The recognition: ADX and market structure",
+    "b": "<p>Márk checks the <strong style=\"color:#CC66FF\">ADX indicator</strong> — a high value above 40, signalling a strong trend. Market structure also keeps showing higher highs and higher lows.</p>"
+   },
+   {
+    "t": "The temptation: shorting because it's 'gone too far'",
+    "b": "<p>Many in Márk's trading community start shorting, saying the rise is <strong style=\"color:#CC66FF\">\"excessive\" and \"bound to drop soon\"</strong>. Márk recognises this classic mistake learned earlier: trading against the trend on a trend day.</p>"
+   },
+   {
+    "t": "The decision and the result",
+    "b": "<p>Márk <strong style=\"color:#CC66FF\">joins the trend with long positions on pullbacks</strong> rather than trading against it. At the end of the day the trend continues, and the early shorts suffer significant losses in the squeeze-like continued rise.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Which ADX value confirmed Márk's suspicion of a strong trend?",
+    "o": [
+     "A value above 40",
+     "Exactly 0, which would mean no trend at all",
+     "A value below 10, which would rather mean a weak trend or sideways market",
+     "ADX has no relevance in this particular trading situation"
+    ],
+    "e": "An ADX above 40 signals a strong trend, confirming Márk's observation of the steady rise."
+   },
+   {
+    "q": "What market structure characterised the trend day?",
+    "o": [
+     "Random, patternless jumps, which don't fit the trend-day description",
+     "Higher highs and higher lows",
+     "Lower highs and lower lows, which would point to a downtrend",
+     "Completely flat, sideways movement, contradicting the strong trend"
+    ],
+    "e": "Market structure kept showing higher highs and higher lows, pointing to a healthy uptrend."
+   },
+   {
+    "q": "Which classic mistake does Márk recognise in his community?",
+    "o": [
+     "Sticking too strictly to the daily limit, which doesn't fit this situation",
+     "Sizing positions too small, which would be a different problem",
+     "Taking profits too early, which would relate rather to another topic",
+     "Trading against the trend just because it has 'gone too far'"
+    ],
+    "e": "Márk recognises the classic mistake: on a strong trend day many start trading against the trend."
+   },
+   {
+    "q": "What does Márk do with his own positions?",
+    "o": [
+     "Immediately opens a maximum stake in a random direction, without analysis",
+     "Shorts too, joining the crowd's opinion and panic",
+     "Joins the trend with long positions on pullbacks",
+     "Stays out of the market completely all day, avoiding every decision"
+    ],
+    "e": "Márk joins the trend with long positions on pullbacks, rather than following the crowd against it."
+   },
+   {
+    "q": "What happens to the early shorts by the end of the day?",
+    "o": [
+     "The market turns and proves them right, confirming their decision",
+     "They make significant profits, vindicating their contrarian strategy",
+     "They end at exactly zero, completely neutralising their risk",
+     "They suffer significant losses as the rise continues"
+    ],
+    "e": "The early shorts suffer significant losses because the trend continues against them."
+   }
+  ]
+ },
+ "242": {
+  "t": "Harmonic Patterns — The Butterfly",
+  "s": "The Gartley's extended relative, with a deeper retracement",
+  "cards": [
+   {
+    "t": "What is the Butterfly pattern?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Butterfly</strong> is another five-point harmonic pattern (X, A, B, C, D) following a structure similar to the Gartley, but point \"D\" EXTENDS BEYOND point \"X\" rather than just retracing to it.</p>"
+   },
+   {
+    "t": "How does it differ from the Gartley?",
+    "b": "<p>While the Gartley's \"D\" point is typically at <strong style=\"color:#CC66FF\">a 78.6% retracement of the X-A leg</strong>, the Butterfly's \"D\" point extends BEYOND it, typically at a 127–161.8% extension, signalling a more extreme move.</p>"
+   },
+   {
+    "t": "Why does this difference matter in practice?",
+    "b": "<p>The Butterfly signals a potential reversal <strong style=\"color:#CC66FF\">after a larger, more extreme move</strong> than the Gartley — which may mean that with a Butterfly you'd also see a stronger overbought/oversold condition on other indicators at the same time.</p>"
+   },
+   {
+    "t": "Why does it also demand serious precision?",
+    "b": "<p>Like the Gartley, the Butterfly demands <strong style=\"color:#CC66FF\">strict Fibonacci ratios</strong> — if the ratios aren't exact enough, it can't be considered a true Butterfly, only random price movement.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Butterfly compared with the Gartley?",
+    "o": [
+     "It has fewer points, giving a simpler structure",
+     "Point 'D' extends beyond point 'X' rather than just retracing to it",
+     "It always signals a smaller move than the Gartley, limiting its effect",
+     "It never contains Fibonacci ratios, unlike the Gartley"
+    ],
+    "e": "In the Butterfly, point 'D' extends beyond point 'X', unlike the Gartley's retracement."
+   },
+   {
+    "q": "Which ratio typically characterises the Butterfly's point 'D'?",
+    "o": [
+     "A 127–161.8% extension",
+     "There's no defined ratio; the trader can choose freely",
+     "50%, which is rather the Gartley's retracement level",
+     "Always exactly 100%, meaning the whole original move"
+    ],
+    "e": "The Butterfly's point 'D' is typically at a 127–161.8% extension."
+   },
+   {
+    "q": "Why can the Butterfly signal a more extreme market state than the Gartley?",
+    "o": [
+     "Because the Butterfly always appears on smaller moves",
+     "Its larger extension likely comes with a stronger overbought state elsewhere too",
+     "It doesn't, it always shows the same moderate movement",
+     "Because the Butterfly never relates to other indicators in any way"
+    ],
+    "e": "The Butterfly signals a reversal after a larger, more extreme move, likely with a stronger overbought state."
+   },
+   {
+    "q": "Why does the Butterfly also demand serious precision?",
+    "o": [
+     "It demands strict Fibonacci ratios, otherwise it isn't a true Butterfly",
+     "Because it's only theoretical and doesn't exist in real market data",
+     "Because the Butterfly can never be applied in practical trading",
+     "It doesn't, any approximate ratio is acceptable for identification"
+    ],
+    "e": "The Butterfly also demands strict Fibonacci ratios, otherwise it can't be considered a true pattern."
+   },
+   {
+    "q": "What do the Gartley and Butterfly patterns have in common?",
+    "o": [
+     "Both are five-point structures built on Fibonacci ratios",
+     "The Gartley never contains a point D, unlike the Butterfly",
+     "Only the Butterfly really exists; the Gartley remains theoretical",
+     "Both are completely random, patternless chart formations"
+    ],
+    "e": "Both are five-point structures built on Fibonacci ratios, differing only in point D's position."
+   }
+  ]
+ },
+ "245": {
+  "t": "The Harami Cross Pattern",
+  "s": "A special Harami variant where the second candle is a Doji",
+  "cards": [
+   {
+    "t": "What is the Harami Cross?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Harami Cross</strong> is a special variant of the Harami learned earlier, where the small second candle isn't just small but is actually a <strong style=\"color:#CC66FF\">Doji</strong> — open and close nearly identical.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"23.0\" width=\"16\" height=\"99.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"67.2\" x2=\"166.0\" y2=\"89.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"72.8\" width=\"16\" height=\"5.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Harami Cross: the tiny second candle is Doji-shaped</p>"
+   },
+   {
+    "t": "Why is it a stronger signal than a plain Harami?",
+    "b": "<p>Because a Doji <strong style=\"color:#CC66FF\">signals indecision on its own</strong>, the Harami Cross combines the strength of both patterns — the Harami structure (a small candle inside a big one) AND the Doji's extreme indecision together give a stronger warning.</p>"
+   },
+   {
+    "t": "How does it fit into the pattern ranking learned earlier?",
+    "b": "<p>In the <strong style=\"color:#CC66FF\">candlestick pattern ranking</strong> learned earlier, the plain Harami counted as a weaker signal — the Harami Cross partly compensates for that weakness by adding the Doji, but still needs confirmation.</p>"
+   },
+   {
+    "t": "When is this pattern most significant?",
+    "b": "<p>As with every indecision signal, the Harami Cross is most significant <strong style=\"color:#CC66FF\">at an important level, at the end of a trend</strong> — wait for the next candle's confirmation before fully committing.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Harami Cross?",
+    "o": [
+     "A special variant of the Harami where the second candle is a Doji",
+     "A completely new pattern with no connection to the Harami",
+     "A type of Engulfing pattern that swallows the previous candle's body",
+     "Another name for the Marubozu, meaning a strong candle without wicks"
+    ],
+    "e": "The Harami Cross is a special variant of the Harami where the second candle is a Doji."
+   },
+   {
+    "q": "Why is the Harami Cross a stronger signal than a plain Harami?",
+    "o": [
+     "The Harami structure and the Doji's indecision together give a stronger signal",
+     "Because a Doji never signals indecision, contrary to its definition",
+     "Because the Harami Cross is always bigger than a plain Harami",
+     "It isn't stronger, it stays exactly as significant in every case"
+    ],
+    "e": "Combining the Harami structure with the Doji's indecision, the Harami Cross gives a stronger signal."
+   },
+   {
+    "q": "How does the Harami Cross fit into the pattern ranking learned earlier?",
+    "o": [
+     "It's always stronger than the Engulfing in every comparison",
+     "It has no place in the ranking, falling entirely outside the earlier categories",
+     "It partly compensates for the plain Harami's weakness but still needs confirmation",
+     "It always counts as the weakest signal of all patterns, without exception"
+    ],
+    "e": "The Harami Cross partly compensates for the Harami's weakness but still needs confirmation."
+   },
+   {
+    "q": "Why wait for a confirming candle after a Harami Cross?",
+    "o": [
+     "Because the Harami pattern never works in any market, ever",
+     "It isn't necessary; you can always enter immediately without thought or analysis",
+     "Even with a Doji, the Harami family stays a modest signal",
+     "Because waiting for a confirming candle makes the trade risk-free"
+    ],
+    "e": "The Harami counts as a weaker signal, so it's worth waiting for a confirming candle."
+   },
+   {
+    "q": "How is the Bearish Harami Cross similar to the plain Bearish Harami?",
+    "o": [
+     "It's an indicator measuring volume precisely, not a candlestick pattern",
+     "Both appear after a big green candle, as a bearish signal",
+     "It's the same as the Bullish Harami in every respect, with no difference",
+     "A small-bodied candle after a big red one, which would give a bullish signal"
+    ],
+    "e": "Both follow a big green candle with a smaller one, giving a bearish signal."
+   }
+  ]
+ },
+ "248": {
+  "t": "Piercing Line and Dark Cloud Cover",
+  "s": "Two-candle patterns that penetrate deep into the previous body",
+  "cards": [
+   {
+    "t": "What is a Piercing Line?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Piercing Line</strong> is a bullish pattern: a big red candle is followed by a green candle that closes ABOVE THE MIDDLE of the previous body (but doesn't reach its open) — showing a partial but significant recovery.</p>"
+   },
+   {
+    "t": "What is a Dark Cloud Cover?",
+    "b": "<p>A <strong style=\"color:#CC66FF\">Dark Cloud Cover</strong> is its mirror image: a big green candle is followed by a red candle that closes BELOW the middle of the previous body — a bearish signal.</p>"
+   },
+   {
+    "t": "How does it differ from the Engulfing pattern?",
+    "b": "<p>In the Engulfing pattern the second candle <strong style=\"color:#CC66FF\">COMPLETELY engulfs</strong> the first — with the Piercing Line/Dark Cloud Cover the second candle penetrates only PARTIALLY (to the middle of the body), giving a weaker but still significant signal.</p>"
+   },
+   {
+    "t": "Why does the \"at least past the middle\" rule matter?",
+    "b": "<p>If the second candle <strong style=\"color:#CC66FF\">doesn't reach the middle of the previous body</strong>, the pattern isn't a valid Piercing Line or Dark Cloud Cover — a concrete, measurable threshold that separates it from a weaker, insignificant pullback.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a Piercing Line?",
+    "o": [
+     "A bearish pattern that always closes deep and low",
+     "A bearish pattern where the second candle closes below the body",
+     "A bullish pattern where the second candle closes above the body's middle",
+     "The minimum stake size set by the broker"
+    ],
+    "e": "The Piercing Line is a bullish pattern where the second candle closes above the middle of the previous body."
+   },
+   {
+    "q": "What is a Dark Cloud Cover?",
+    "o": [
+     "The Piercing Line's mirror image, with a bearish signal",
+     "A bullish pattern, a variant of the Piercing Line",
+     "A technical indicator that tracks volume",
+     "Exactly the same as the Piercing Line in every respect"
+    ],
+    "e": "The Dark Cloud Cover mirrors the Piercing Line: a bearish signal with a candle closing below the body's middle."
+   },
+   {
+    "q": "How does it differ from the Engulfing?",
+    "o": [
+     "The Engulfing pattern never carries any real meaning",
+     "The Engulfing covers it completely; this only reaches the middle",
+     "The Piercing Line always has a bigger body than the Engulfing",
+     "There's never any meaningful difference between the two"
+    ],
+    "e": "In the Engulfing the second candle completely covers the first; here it only reaches the middle."
+   },
+   {
+    "q": "Why does the 'at least the middle' rule matter?",
+    "o": [
+     "Because this rule can never be applied in a real market",
+     "It doesn't, any small penetration is always enough",
+     "It gives a concrete threshold separating it from an insignificant pullback",
+     "Because the middle can never be measured precisely with any tool"
+    ],
+    "e": "The rule gives a concrete, measurable threshold, separating a valid pattern from an insignificant pullback."
+   },
+   {
+    "q": "What does a Dark Cloud Cover signal?",
+    "o": [
+     "A continued strong rise over the next days, for certain",
+     "Nothing, it's merely aesthetic decoration on the chart",
+     "A bearish signal, a possible reversal after an uptrend",
+     "Always an immediate, extreme, guaranteed price drop"
+    ],
+    "e": "The Dark Cloud Cover is a bearish signal, indicating a possible reversal at the end of an uptrend."
+   }
+  ]
+ },
+ "250": {
+  "t": "Harmonic Patterns — The Bat",
+  "s": "The third common harmonic shape, with a shallower retracement",
+  "cards": [
+   {
+    "t": "What is the Bat pattern?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Bat</strong> is the third common five-point harmonic pattern — like the Gartley, point \"D\" stays WITHIN point \"X\", but at a SHALLOWER retracement, typically 88.6%.</p>"
+   },
+   {
+    "t": "How does it differ from the Gartley and the Butterfly?",
+    "b": "<p>The three patterns differ in where point \"D\" sits: <strong style=\"color:#CC66FF\">Gartley ~78.6%, Bat ~88.6% (both within X), Butterfly ~127–161.8% (beyond X)</strong> — this spectrum helps tell them apart.</p>"
+   },
+   {
+    "t": "Why does telling them apart precisely matter?",
+    "b": "<p>If you mix up the patterns, you may set a <strong style=\"color:#CC66FF\">wrong target or stop level</strong> — each harmonic pattern has its own specific ratios that can't be swapped.</p>"
+   },
+   {
+    "t": "Why don't you need to memorise all three as a beginner?",
+    "b": "<p>Most trading software <strong style=\"color:#CC66FF\">automatically recognises and marks</strong> these patterns — the point is to UNDERSTAND the concept (precise Fibonacci ratios, the X-A-B-C-D structure), not to calculate every ratio from memory.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Bat pattern?",
+    "o": [
+     "Point D always extends beyond X, which is rather the Butterfly's trait",
+     "Point D stays within X, typically at an 88.6% retracement",
+     "It occurs only with cryptocurrencies, never in other asset classes",
+     "It never contains Fibonacci ratios, contrary to the essence of harmonic patterns"
+    ],
+    "e": "In the Bat, point D stays within X, typically at an 88.6% retracement."
+   },
+   {
+    "q": "How can the three patterns be ordered by point D's position?",
+    "o": [
+     "They all sit at exactly the same level, with no difference between them",
+     "Butterfly, Bat, Gartley, all within the same position",
+     "Gartley (~78.6%), Bat (~88.6%), Butterfly (~127–161.8%, beyond X)",
+     "There's no difference; the three are practically identical in structure"
+    ],
+    "e": "The three differ in point D's position: Gartley, Bat and Butterfly with ever larger extension."
+   },
+   {
+    "q": "Why does telling harmonic patterns apart precisely matter?",
+    "o": [
+     "Because telling them apart is never possible; they're too similar",
+     "Because only one harmonic pattern really exists in market practice",
+     "Mixing them up can lead to a wrong target or stop level",
+     "It doesn't matter which one you identify for the trading decision"
+    ],
+    "e": "Mixing them up can give a wrong target or stop level, because each has its own ratios."
+   },
+   {
+    "q": "Why don't beginners need to calculate every harmonic ratio from memory?",
+    "o": [
+     "Most trading software automatically recognises and marks these patterns",
+     "Because harmonic patterns can never be used without exact calculation",
+     "Because harmonic patterns are obsolete and nobody uses them in practice",
+     "Because no precision is needed for these patterns; any ratio is acceptable"
+    ],
+    "e": "Most trading software automatically recognises and marks harmonic patterns."
+   },
+   {
+    "q": "What do all three harmonic patterns have in common?",
+    "o": [
+     "Each remains a completely random, patternless chart formation",
+     "Each rests on exactly the same ratio, with no difference between them",
+     "Each follows the X-A-B-C-D structure with precise Fibonacci ratios",
+     "Only the Butterfly contains Fibonacci ratios; the other two don't"
+    ],
+    "e": "All three follow the same X-A-B-C-D structure, with precise but different ratios."
+   }
+  ]
+ },
+ "252": {
+  "t": "The Williams %R Indicator",
+  "s": "A momentum oscillator similar to the Stochastic, but on an inverted scale",
+  "cards": [
+   {
+    "t": "What is Williams %R?",
+    "b": "<p><strong style=\"color:#CC66FF\">Williams %R</strong> is a momentum oscillator that measures where the close sits within the recent price range — like the Stochastic, but on an <strong style=\"color:#CC66FF\">inverted scale from 0 to -100</strong>.</p>"
+   },
+   {
+    "t": "Which range is the overbought/oversold zone?",
+    "b": "<p>Traditionally a value above -20 counts as <strong style=\"color:#CC66FF\">overbought</strong>, below -80 as <strong style=\"color:#CC66FF\">oversold</strong>.</p>"
+   },
+   {
+    "t": "Why is the scale inverted compared with the Stochastic?",
+    "b": "<p>Larry Williams's original formula gives <strong style=\"color:#CC66FF\">negative values</strong>, from 0 to -100 — purely a calculation convention; the underlying logic is the same as the Stochastic's.</p>"
+   },
+   {
+    "t": "Why can it signal faster than the RSI?",
+    "b": "<p>Williams %R reacts <strong style=\"color:#CC66FF\">more sensitively and faster</strong> to price movement than the RSI — an advantage for quick signals, but also a drawback, since it can give more false signals.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does Williams %R measure?",
+    "o": [
+     "Total daily trading volume, ignoring other data",
+     "What the broker charges you per day",
+     "The precise determination of the market's official opening time",
+     "The close's position within the recent price range, on an inverted scale"
+    ],
+    "e": "Williams %R measures where the close sits within the recent price range, on a 0 to -100 scale."
+   },
+   {
+    "q": "Which value traditionally signals an overbought state?",
+    "o": [
+     "0, which in theory can never occur in practice",
+     "Exactly -50, which would be the scale's neutral midpoint",
+     "A value above -20",
+     "A value below -80, which would rather mean the oversold zone"
+    ],
+    "e": "Traditionally a value above -20 counts as overbought on the Williams %R scale."
+   },
+   {
+    "q": "How is Williams %R similar to the Stochastic Oscillator?",
+    "o": [
+     "Both measure the close's position within the recent price range",
+     "The Stochastic never uses a price range and relies on other data entirely",
+     "Williams %R measures only volume, not price at all",
+     "Not at all, they're indicators based on completely independent logic"
+    ],
+    "e": "Both indicators measure where the close sits within the recent price range, just on different scales."
+   },
+   {
+    "q": "Why can Williams %R be more sensitive than the RSI?",
+    "o": [
+     "Because the RSI never reacts to any price movement in practice",
+     "It isn't, both indicators react at exactly the same speed",
+     "Because Williams %R can only be calculated on weekly charts",
+     "It reacts faster to price movement, but can therefore give more false signals"
+    ],
+    "e": "Williams %R reacts more sensitively and faster than the RSI — an advantage, but also a drawback due to more false signals."
+   },
+   {
+    "q": "Who developed the Williams %R indicator?",
+    "o": [
+     "The broker's technical team, created as an internal development",
+     "An unknown, unidentified trader in the early twentieth century",
+     "Larry Williams",
+     "J. Welles Wilder, who is actually better known for other indicators"
+    ],
+    "e": "Williams %R was developed by Larry Williams, after whom the indicator is named."
+   }
+  ]
+ }
+});
