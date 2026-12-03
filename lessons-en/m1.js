@@ -7816,3 +7816,775 @@ Object.assign(window.LESSONS_EN, {
   ]
  }
 });
+
+// ---- Part 11: lessons 290–325 ----
+Object.assign(window.LESSONS_EN, {
+ "290": {
+  "t": "The Elder Ray Index",
+  "s": "Two separate measures isolating buyers' and sellers' strength",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Elder Ray Index?",
+    "b": "<p>Alexander Elder's indicator has two parts: <strong style=\"color:#CC66FF\">Bull Power</strong> (buyers' strength) and <strong style=\"color:#CC66FF\">Bear Power</strong> (sellers' strength), each measured against an EMA.</p>"
+   },
+   {
+    "t": "How is Bull Power calculated?",
+    "b": "<p>As the difference between the <strong style=\"color:#CC66FF\">day's high</strong> and the EMA — the larger it is, the stronger the buying pressure was that day.</p>"
+   },
+   {
+    "t": "How is Bear Power calculated?",
+    "b": "<p>As the difference between the <strong style=\"color:#CC66FF\">day's low</strong> and the EMA — the more negative it is, the stronger the selling pressure was.</p>"
+   },
+   {
+    "t": "Why is measuring the two forces separately useful?",
+    "b": "<p>Instead of compressing the information into a single measure, Elder Ray <strong style=\"color:#CC66FF\">shows separately</strong> how buying and selling pressure develop, giving a more nuanced picture.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does the Elder Ray Index consist of?",
+    "o": [
+     "A tally of daily trading fees",
+     "Two separate measures, Bull Power and Bear Power",
+     "A single measure, with no other component in the system",
+     "Just the sum of shares traded each day"
+    ],
+    "e": "The Elder Ray Index has two parts: Bull Power (buyers' strength) and Bear Power (sellers' strength)."
+   },
+   {
+    "q": "How is Bull Power calculated?",
+    "o": [
+     "As the difference between the day's high and the EMA",
+     "As the difference between the day's low and the EMA, which is how Bear Power works",
+     "As the broker's exact daily commission in forints",
+     "As the exact determination of the market's official opening time"
+    ],
+    "e": "Bull Power is calculated as the difference between the day's high and the EMA (exponential moving average)."
+   },
+   {
+    "q": "Who developed the Elder Ray Index?",
+    "o": [
+     "John Bollinger",
+     "Donald Lambert",
+     "Alexander Elder",
+     "Gerald Appel"
+    ],
+    "e": "The Elder Ray Index was developed by Alexander Elder, after whom the tool is named."
+   },
+   {
+    "q": "Why is measuring buying and selling pressure separately useful?",
+    "o": [
+     "It gives a more nuanced, detailed picture than one combined measure",
+     "Because the two forces can never differ and must be identical",
+     "It isn't, a single combined measure would always be more informative",
+     "Because measuring separately always gives misleading, distorted results"
+    ],
+    "e": "Measuring buying and selling pressure separately gives a more nuanced, detailed picture than one combined measure."
+   }
+  ]
+ },
+ "293": {
+  "t": "Being Aware of Chart Pattern Failure Rates",
+  "s": "Why no chart pattern is 100% reliable",
+  "cards": [
+   {
+    "t": "What is a chart pattern's failure rate?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">failure rate</strong> shows in what proportion a given chart pattern <strong style=\"color:#CC66FF\">fails to play out</strong> as expected, based on historical data.</p>"
+   },
+   {
+    "t": "Why keep this in mind for every pattern?",
+    "b": "<p>Even the best patterns have a <strong style=\"color:#CC66FF\">significant, non-zero</strong> failure rate — which is why proper risk management on every single trade is critical.</p>"
+   },
+   {
+    "t": "How can the failure rate vary by market?",
+    "b": "<p>The same pattern can play out <strong style=\"color:#CC66FF\">with different reliability</strong> on different asset classes or in different market conditions — it's worth doing your own testing.</p>"
+   },
+   {
+    "t": "What's the practical lesson?",
+    "b": "<p>Never rely on any pattern <strong style=\"color:#CC66FF\">blindly</strong> — always have a predefined stop and realistic expectations about the success rate.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is a chart pattern's failure rate?",
+    "o": [
+     "The pattern's average duration in days",
+     "The number of candles needed for the pattern to form",
+     "The proportion in which the pattern doesn't play out as expected",
+     "The proportion in which the pattern always plays out exactly as expected"
+    ],
+    "e": "The failure rate shows in what proportion a given chart pattern doesn't play out as expected."
+   },
+   {
+    "q": "Why is it important to keep the failure rate in mind for every pattern?",
+    "o": [
+     "Even the best patterns have a significant failure rate, so risk management is critical",
+     "It isn't, the best patterns are always 100% reliable in every case",
+     "Because the failure rate never affects the quality of trading decisions",
+     "Because chart patterns can never fail in real market practice"
+    ],
+    "e": "Even the best patterns have a significant, non-zero failure rate, so proper risk management is critical."
+   },
+   {
+    "q": "How can the failure rate vary by market?",
+    "o": [
+     "It can play out with different reliability across asset classes or conditions",
+     "It never varies, staying exactly the same on every market and asset class",
+     "The failure rate depends solely on the broker type, nothing else",
+     "It's always lower for crypto and always higher for other asset classes"
+    ],
+    "e": "The same pattern can play out with different reliability across asset classes or market conditions."
+   },
+   {
+    "q": "What is the practical lesson of knowing failure rates?",
+    "o": [
+     "Never rely on a pattern blindly; always have a predefined stop",
+     "Chart patterns are never worth using because they're all unreliable",
+     "Always seek out and follow the patterns with the highest failure rate",
+     "Knowing the failure rate never affects practical trading decisions"
+    ],
+    "e": "The lesson: never rely on any pattern blindly; always have a predefined stop and realistic expectations."
+   }
+  ]
+ },
+ "296": {
+  "t": "Three Inside Up and Three Inside Down",
+  "s": "The Harami pattern's confirmed, three-candle extension",
+  "cards": [
+   {
+    "t": "What is the Three Inside Up pattern?",
+    "b": "<p><strong style=\"color:#CC66FF\">Three Inside Up</strong> is a Bullish Harami followed by a <strong style=\"color:#CC66FF\">third, confirming green candle</strong> that closes above the first candle's close.</p>"
+   },
+   {
+    "t": "Why is it stronger than the Harami alone?",
+    "b": "<p>The third candle gives <strong style=\"color:#CC66FF\">concrete confirmation</strong> — exactly what earlier lessons recommended after the weak Harami signal.</p>"
+   },
+   {
+    "t": "What is Three Inside Down?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">mirror image</strong> of Three Inside Up: a Bearish Harami followed by a third, confirming red candle, closing lower.</p>"
+   },
+   {
+    "t": "Why is this pattern a good example of applying earlier knowledge?",
+    "b": "<p>This pattern concretely <strong style=\"color:#CC66FF\">puts into practice</strong> the principle learned earlier: \"wait for confirmation after a weak signal\" — here the confirmation is itself part of the pattern.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the Three Inside Up pattern?",
+    "o": [
+     "A Bullish Harami followed by a third, confirming green candle",
+     "Three green candles, each closing higher",
+     "A Bearish Harami that never requires confirmation in the pattern",
+     "A pattern of just one standalone candle, with no other element"
+    ],
+    "e": "Three Inside Up is a Bullish Harami followed by a third, confirming green candle that closes above the first candle's close."
+   },
+   {
+    "q": "Why is Three Inside Up a stronger signal than the Harami alone?",
+    "o": [
+     "Because the Harami always gives false signals, Three Inside Up never does",
+     "The third candle gives the pattern concrete confirmation",
+     "No — the third candle adds nothing to the Harami",
+     "Because the third candle always weakens the original signal rather than strengthening it"
+    ],
+    "e": "The third, confirming candle gives concrete confirmation — exactly what was recommended after a weak Harami signal."
+   },
+   {
+    "q": "What is Three Inside Down?",
+    "o": [
+     "Exactly the same as Three Inside Up in every respect",
+     "A Bullish Engulfing with a confirming green candle",
+     "The mirror image of Three Inside Up: a Bearish Harami with a confirming red candle",
+     "Three green candles each closing higher"
+    ],
+    "e": "Three Inside Down mirrors Three Inside Up: a Bearish Harami followed by a third, confirming red candle."
+   },
+   {
+    "q": "Why is this pattern a good example of applying earlier knowledge?",
+    "o": [
+     "Because this pattern never relates to any concept learned earlier",
+     "It concretely applies the principle 'wait for confirmation after a weak signal'",
+     "It isn't, because it contradicts every principle learned earlier",
+     "Because the concept of confirmation appears here for the first time, with no precedent"
+    ],
+    "e": "This pattern concretely applies the earlier principle: the confirmation is itself part of the pattern."
+   }
+  ]
+ },
+ "300": {
+  "t": "The Chande Momentum Oscillator (CMO)",
+  "s": "An RSI alternative that doesn't smooth out extremes as much",
+  "cards": [
+   {
+    "t": "What is the basic idea of the CMO?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Chande Momentum Oscillator</strong> serves a similar purpose to the RSI but <strong style=\"color:#CC66FF\">applies no smoothing</strong> in its calculation, showing sharper swings.</p>"
+   },
+   {
+    "t": "What scale does the CMO move on?",
+    "b": "<p>The CMO moves between <strong style=\"color:#CC66FF\">-100 and +100</strong>, unlike the RSI's 0–100 scale — here the zero line is the neutral midpoint.</p>"
+   },
+   {
+    "t": "Why can it signal more sharply than the RSI?",
+    "b": "<p>Without smoothing, the CMO reacts <strong style=\"color:#CC66FF\">faster and more sharply</strong> to momentum changes, but it can also be noisier as a result.</p>"
+   },
+   {
+    "t": "Who developed the CMO?",
+    "b": "<p>It was developed by Tushar Chande, who also created <strong style=\"color:#CC66FF\">several other indicators</strong> — as an alternative approach to measuring momentum.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the CMO's main difference from the RSI?",
+    "o": [
+     "The CMO always reacts more slowly than the RSI in every case",
+     "The CMO applies no smoothing, showing sharper swings",
+     "The RSI never applies smoothing, unlike the CMO",
+     "No meaningful difference; they calculate with practically the same formula"
+    ],
+    "e": "The CMO serves a similar purpose to the RSI but applies no smoothing, so it shows sharper swings."
+   },
+   {
+    "q": "What scale does the CMO move on?",
+    "o": [
+     "A constant reading that never moves off zero",
+     "Between 0 and 100, exactly like the RSI's classic scale",
+     "Between -100 and +100",
+     "Only positive integers, with no upper limit on the scale"
+    ],
+    "e": "The CMO moves on a -100 to +100 scale, unlike the RSI's 0–100 scale."
+   },
+   {
+    "q": "Why can the CMO signal more sharply than the RSI?",
+    "o": [
+     "Because the CMO never reacts to any momentum change in the market",
+     "Without smoothing it reacts faster and more sharply to momentum changes",
+     "Because the CMO can only be calculated on the weekly timeframe",
+     "It doesn't; it always shows softer, smoother movement"
+    ],
+    "e": "Without smoothing the CMO reacts faster and more sharply to momentum changes, though it can be noisier."
+   },
+   {
+    "q": "Who developed the CMO?",
+    "o": [
+     "Martin Pring",
+     "Tushar Chande",
+     "Alexander Elder, who is actually better known for the Elder Ray Index",
+     "Welles Wilder"
+    ],
+    "e": "The Chande Momentum Oscillator was developed by Tushar Chande, who also created several other indicators."
+   }
+  ]
+ },
+ "303": {
+  "t": "Volume Spread Analysis (VSA) Basics",
+  "s": "Reading candle body, wick and volume together",
+  "cards": [
+   {
+    "t": "What is Volume Spread Analysis (VSA)?",
+    "b": "<p><strong style=\"color:#CC66FF\">VSA</strong> analyses candle body size (spread), the close's position and <strong style=\"color:#CC66FF\">volume together</strong> to recognise the footprints of professional players.</p>"
+   },
+   {
+    "t": "What characterises a 'No Demand' signal in VSA?",
+    "b": "<p>A small-bodied, <strong style=\"color:#CC66FF\">low-volume</strong> up candle — in VSA this can signal a lack of real buying interest, suggesting a weak chance of continuation.</p>"
+   },
+   {
+    "t": "What characterises a 'No Supply' signal in VSA?",
+    "b": "<p>A small-bodied, <strong style=\"color:#CC66FF\">low-volume</strong> down candle — it can signal a lack of selling pressure, which can count as a bullish sign.</p>"
+   },
+   {
+    "t": "Why does VSA take practice?",
+    "b": "<p>VSA requires interpreting <strong style=\"color:#CC66FF\">three factors at once</strong> (body, close position, volume), which can be hard at first but improves with practice.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What does Volume Spread Analysis (VSA) analyse?",
+    "o": [
+     "Only volume, independent of price",
+     "Solely moving-average crossovers",
+     "Solely the daily average price, ignoring all other data",
+     "Candle body size, close position and volume together"
+    ],
+    "e": "VSA analyses candle body size (spread), the close's position and volume together."
+   },
+   {
+    "q": "What characterises a 'No Demand' signal in VSA?",
+    "o": [
+     "A small-bodied, low-volume up candle, signalling a lack of real buying interest",
+     "A small-bodied, high-volume down candle, which counts as a bearish signal",
+     "A large-bodied, high-volume up candle, signalling strong continuation",
+     "A large-bodied, low-volume down candle, signalling selling pressure"
+    ],
+    "e": "'No Demand' is a small-bodied, low-volume up candle that can signal a lack of real buying interest."
+   },
+   {
+    "q": "What characterises a 'No Supply' signal in VSA?",
+    "o": [
+     "A small-bodied, low-volume down candle, signalling a lack of selling pressure",
+     "A large-bodied, low-volume up candle, with weak buying interest",
+     "A small-bodied, high-volume up candle, which counts as a bearish signal",
+     "A large-bodied, high-volume down candle, with strong selling pressure"
+    ],
+    "e": "'No Supply' is a small-bodied, low-volume down candle that can signal a lack of selling pressure, as a bullish sign."
+   },
+   {
+    "q": "Why does mastering VSA take practice?",
+    "o": [
+     "It requires interpreting three factors (body, close position, volume) at once",
+     "It doesn't, it's instantly easy for everyone to understand",
+     "Because VSA is only theoretical and impossible to apply in practice",
+     "Because VSA rests solely on mathematical formulas that can't be grasped without practice"
+    ],
+    "e": "VSA requires interpreting three factors (body, close position, volume) at once, which can be hard at first."
+   }
+  ]
+ },
+ "306": {
+  "t": "Analysing the Marubozu and Doji Together",
+  "s": "Why learning the two extreme candle shapes complements each other",
+  "cards": [
+   {
+    "t": "What is the basic contrast between the Marubozu and the Doji?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Marubozu</strong> embodies complete, clear dominance (no wicks), while the <strong style=\"color:#CC66FF\">Doji</strong> embodies complete indecision (no meaningful body).</p>"
+   },
+   {
+    "t": "Why is it useful to study the two extremes together?",
+    "b": "<p>If you understand <strong style=\"color:#CC66FF\">both ends</strong> of the spectrum, it's easier to place the in-between shapes (Spinning Top, Hammer, Pin Bar) on the dominance–indecision scale.</p>"
+   },
+   {
+    "t": "What does it mean if a Marubozu is followed by a Doji?",
+    "b": "<p>A Doji appearing after a strong, one-sided candle can signal <strong style=\"color:#CC66FF\">sudden indecision</strong> — the earlier dominance may have wavered.</p>"
+   },
+   {
+    "t": "Why does this context-based thinking matter?",
+    "b": "<p>Looking at a single candle on its own isn't enough — <strong style=\"color:#CC66FF\">the relationship between neighbouring candles</strong> often gives more information than any one candle alone.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic contrast between the Marubozu and the Doji?",
+    "o": [
+     "Both show exactly the same degree of dominance in the market",
+     "The Marubozu always signals indecision, the Doji always dominance",
+     "No meaningful difference; they mean practically the same in every case",
+     "The Marubozu embodies complete dominance, the Doji complete indecision"
+    ],
+    "e": "The Marubozu embodies complete, clear dominance (no wicks), the Doji complete indecision (no meaningful body)."
+   },
+   {
+    "q": "Why is it useful to study the two extreme candle shapes together?",
+    "o": [
+     "In-between shapes (Spinning Top, Hammer) become easier to place on the scale",
+     "It isn't, they remain completely independent, unrelated patterns",
+     "Because only one is worth learning; the other would be needless",
+     "Because in-between shapes never relate to the two extremes in any way"
+    ],
+    "e": "Understanding both ends of the spectrum makes it easier to place in-between shapes on the dominance–indecision scale."
+   },
+   {
+    "q": "What can it mean if a Marubozu is followed by a Doji?",
+    "o": [
+     "Continued strong one-way dominance into the next period",
+     "Always an immediate, guaranteed reversal within the next minute",
+     "Nothing, the two appearing in sequence never has meaning",
+     "Sudden indecision; the earlier dominance may have wavered"
+    ],
+    "e": "A Doji after a strong, one-sided candle (Marubozu) can signal sudden indecision, as the earlier dominance may have wavered."
+   },
+   {
+    "q": "Why does context-based thinking matter in candlestick analysis?",
+    "o": [
+     "It doesn't, looking at a single candle alone is always enough",
+     "Because neighbouring candles never affect each other's meaning",
+     "Because every candle always means the same, regardless of context",
+     "The relationship between neighbouring candles often tells more than one candle alone"
+    ],
+    "e": "The relationship between neighbouring candles (not just one candle alone) often gives more nuanced information about sentiment."
+   }
+  ]
+ },
+ "309": {
+  "t": "The Force Index Indicator",
+  "s": "Combines price change and volume into a single measure",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Force Index?",
+    "b": "<p>Alexander Elder's <strong style=\"color:#CC66FF\">Force Index</strong> combines the direction and size of the price change with <strong style=\"color:#CC66FF\">volume</strong> in a simple formula, as a single number.</p>"
+   },
+   {
+    "t": "How is it calculated?",
+    "b": "<p>The formula: (today's close − yesterday's close) × <strong style=\"color:#CC66FF\">volume</strong> — a large positive value signals strong buying force, a large negative one strong selling force.</p>"
+   },
+   {
+    "t": "Why is this combined approach useful?",
+    "b": "<p>A big price change on <strong style=\"color:#CC66FF\">low volume</strong> is less convincing than the same change on high volume — the Force Index captures this difference in a single number.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>It's often used in <strong style=\"color:#CC66FF\">smoothed form</strong> (e.g. with a 13-day EMA), both for spotting divergences and for confirming trends.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Force Index?",
+    "o": [
+     "It combines the direction and size of the price change with volume",
+     "It measures only daily volume, ignoring the price change",
+     "It measures only the day-to-day change in volume",
+     "It measures only the direction of the price change, ignoring volume"
+    ],
+    "e": "The Force Index combines the direction and size of the price change with volume in a single measure."
+   },
+   {
+    "q": "What is the Force Index formula?",
+    "o": [
+     "The broker's aggregate monthly commission in forints",
+     "Just the daily average price, with no other factor",
+     "(today's close − yesterday's close) × volume",
+     "The market's official opening time calculated to the minute"
+    ],
+    "e": "The Force Index formula: (today's close minus yesterday's close) multiplied by volume."
+   },
+   {
+    "q": "Why is combining price change and volume useful?",
+    "o": [
+     "Because volume is always irrelevant to evaluating price change",
+     "A big price change on low volume is less convincing than on high volume",
+     "It isn't, volume distorts the meaning of the price change",
+     "Because price change never relates to the size of volume"
+    ],
+    "e": "A big price change on low volume is less convincing than on high volume — the Force Index captures that."
+   },
+   {
+    "q": "How is the Force Index often used?",
+    "o": [
+     "Solely for calculating the broker's commission, nothing else",
+     "In smoothed form (e.g. with a 13-day EMA), to spot divergences",
+     "In raw, unsmoothed form as a single daily value",
+     "Always strictly raw, with no modification whatsoever"
+    ],
+    "e": "It's often used in smoothed form (e.g. a 13-day EMA) for spotting divergences and confirming trends."
+   }
+  ]
+ },
+ "311": {
+  "t": "The Concealing Baby Swallow Pattern",
+  "s": "A rare, four-candle bearish continuation pattern",
+  "cards": [
+   {
+    "t": "What characterises the Concealing Baby Swallow?",
+    "b": "<p>A rare, <strong style=\"color:#CC66FF\">four-candle bearish</strong> continuation pattern in which the last candles \"conceal\" (engulf) part of the earlier move.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"70.0\" x2=\"134.0\" y2=\"93.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"73.9\" width=\"16\" height=\"15.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"73.9\" width=\"16\" height=\"46.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Simplified illustration: a small Marubozu, then a big engulfing candle</p>"
+   },
+   {
+    "t": "Why is this pattern rare?",
+    "b": "<p>The exact, four-consecutive-candle <strong style=\"color:#CC66FF\">set of conditions</strong> is rarely met perfectly in real market data.</p>"
+   },
+   {
+    "t": "Why know about rare patterns too?",
+    "b": "<p>Although it rarely occurs, the Concealing Baby Swallow is <strong style=\"color:#CC66FF\">good practice</strong> for understanding the identification logic of more complex, multi-candle patterns.</p>"
+   },
+   {
+    "t": "What's the practical lesson about rare patterns?",
+    "b": "<p>You don't need to <strong style=\"color:#CC66FF\">actively memorise</strong> every rare pattern for trading — it's enough to know they exist, and software recognises them automatically anyway.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Concealing Baby Swallow pattern?",
+    "o": [
+     "Five equal-sized candles in a row, moving the same way",
+     "A pattern of just one candle, with no other element at all",
+     "A four-candle bearish continuation pattern",
+     "A two-candle bullish continuation pattern, contradicting the description"
+    ],
+    "e": "The Concealing Baby Swallow is a rare, four-candle bearish continuation pattern."
+   },
+   {
+    "q": "Why is this pattern rare in real market data?",
+    "o": [
+     "It isn't rare; it occurs every day on every asset without exception",
+     "Because it can appear only on minute charts",
+     "The exact four-candle set of conditions is rarely met perfectly",
+     "Because the pattern is only theoretical and never used in practice"
+    ],
+    "e": "The exact, four-consecutive-candle set of conditions is rarely met perfectly in real market data."
+   },
+   {
+    "q": "Why is it worth knowing rare patterns like this one?",
+    "o": [
+     "It's good practice for the identification logic of complex, multi-candle patterns",
+     "Because rare patterns are always more reliable than common ones",
+     "It doesn't matter; it's needless knowledge for every trader",
+     "Because every rare pattern must be actively applied in trading"
+    ],
+    "e": "Although rare, it's good practice for understanding the identification logic of more complex, multi-candle patterns."
+   },
+   {
+    "q": "What is the practical lesson about rare patterns?",
+    "o": [
+     "Build strategies only on rare patterns, not common ones",
+     "Rare patterns are never worth bothering with because they're all useless",
+     "Every rare pattern must be actively memorised and searched for when trading",
+     "It's enough to know they exist; software recognises them automatically anyway"
+    ],
+    "e": "You needn't actively memorise every rare pattern — it's enough to know they exist; software recognises them anyway."
+   }
+  ]
+ },
+ "315": {
+  "t": "Chaikin Money Flow (CMF)",
+  "s": "Measures money flow from the close's position within the range",
+  "cards": [
+   {
+    "t": "What is Chaikin Money Flow based on?",
+    "b": "<p><strong style=\"color:#CC66FF\">CMF</strong> measures where the close sits within the daily price range, summing this <strong style=\"color:#CC66FF\">weighted by volume</strong> over several periods.</p>"
+   },
+   {
+    "t": "What range does the CMF move in?",
+    "b": "<p>The CMF can take values <strong style=\"color:#CC66FF\">between -1 and +1</strong> — a positive value signals buying pressure, a negative value selling pressure.</p>"
+   },
+   {
+    "t": "Why does the close's position within the range matter?",
+    "b": "<p>If the close is at the <strong style=\"color:#CC66FF\">top of the daily range</strong>, that signals strong buying pressure, even if price didn't move much from the open.</p>"
+   },
+   {
+    "t": "What is it used for in practice?",
+    "b": "<p>Many watch the CMF's <strong style=\"color:#CC66FF\">zero-line crossovers</strong>, or use it to look for divergence against price.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is Chaikin Money Flow (CMF) based on?",
+    "o": [
+     "The simple difference between open and close",
+     "The close's position within the daily range, weighted by volume",
+     "The product of daily volume and the daily open",
+     "It measures only the daily open, ignoring all other data"
+    ],
+    "e": "CMF measures where the close sits within the daily range, summed weighted by volume."
+   },
+   {
+    "q": "What range does the CMF move in?",
+    "o": [
+     "0 to 100, similar to the RSI's classic scale",
+     "A bounded percentage from 0% to 100%",
+     "-1 to +1, with a positive value meaning buying pressure",
+     "Always exactly zero, a fixed value that never changes in the calculation"
+    ],
+    "e": "The CMF can take values between -1 and +1; positive means buying pressure, negative selling pressure."
+   },
+   {
+    "q": "Why does it matter if the close is at the top of the daily range?",
+    "o": [
+     "It doesn't, the close's position never affects the CMF value",
+     "It can signal strong buying pressure even if price didn't move much from the open",
+     "It's only relevant when the market is officially closed that day",
+     "It always gives a bearish signal, contradicting the logic of buying pressure"
+    ],
+    "e": "A close at the top of the daily range can signal strong buying pressure, even if price didn't move much."
+   },
+   {
+    "q": "What can the CMF be used for in practice?",
+    "o": [
+     "Setting the official mandatory cap on the number of daily trades",
+     "Precisely forecasting the daily close",
+     "Precisely forecasting the daily target price",
+     "Watching zero-line crossovers or looking for divergence"
+    ],
+    "e": "Many watch the CMF's zero-line crossovers or use it to look for divergence against price."
+   }
+  ]
+ },
+ "319": {
+  "t": "The Klinger Volume Oscillator",
+  "s": "Compares long- and short-term money flow",
+  "cards": [
+   {
+    "t": "What is the basic idea of the Klinger Volume Oscillator?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">Klinger Oscillator</strong> compares two volume-based moving averages of different periods to identify the gap between <strong style=\"color:#CC66FF\">long- and short-term money flow</strong>.</p>"
+   },
+   {
+    "t": "What is the zero-line crossover good for with this indicator?",
+    "b": "<p>Moving above/below the <strong style=\"color:#CC66FF\">zero line</strong> can signal a change in the relationship between the short- and long-term trend.</p>"
+   },
+   {
+    "t": "How does it differ from OBV?",
+    "b": "<p>While OBV gives a single <strong style=\"color:#CC66FF\">cumulative</strong> line, the Klinger rests on comparing two lines of different horizons, giving a more nuanced signal.</p>"
+   },
+   {
+    "t": "Who developed this indicator?",
+    "b": "<p>It was developed by Stephen Klinger — <strong style=\"color:#CC66FF\">hence its name</strong>, like other indicators named after their inventors.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of the Klinger Volume Oscillator?",
+    "o": [
+     "It compares two moving averages of price, without volume",
+     "It gives a single cumulative volume line, like OBV",
+     "A single, unsmoothed ratio of price to volume",
+     "It compares two volume-based moving averages of different periods"
+    ],
+    "e": "The Klinger Oscillator compares two volume-based moving averages of different periods."
+   },
+   {
+    "q": "What is the zero-line crossover good for on the Klinger indicator?",
+    "o": [
+     "It serves solely to calculate the broker's commission",
+     "It can signal a change in the short- vs long-term trend relationship",
+     "Nothing, the zero line never has real meaning for this indicator",
+     "It's suitable solely for determining the market's official opening hours"
+    ],
+    "e": "Moving above/below the zero line can signal a change in the relationship between short- and long-term trends."
+   },
+   {
+    "q": "How does the Klinger Oscillator differ from OBV?",
+    "o": [
+     "OBV gives two lines, the Klinger a single cumulative line",
+     "OBV always uses two lines of different horizons, like the Klinger",
+     "The Klinger never relates to volume, unlike OBV",
+     "OBV gives a single cumulative line; the Klinger compares two lines"
+    ],
+    "e": "OBV gives a single cumulative line, while the Klinger compares two lines of different horizons, giving a more nuanced signal."
+   },
+   {
+    "q": "Who developed the Klinger Volume Oscillator?",
+    "o": [
+     "Tushar Chande, better known for the Chande Momentum Oscillator",
+     "Marc Chaikin",
+     "Joseph Granville",
+     "Stephen Klinger"
+    ],
+    "e": "The Klinger Volume Oscillator was developed by Stephen Klinger, after whom it is named."
+   }
+  ]
+ },
+ "321": {
+  "t": "The Ladder Bottom Pattern",
+  "s": "A four-candle bullish pattern that ends a gradual decline",
+  "cards": [
+   {
+    "t": "What characterises the Ladder Bottom pattern?",
+    "b": "<p>Four consecutive <strong style=\"color:#CC66FF\">red candles</strong>, each with a lower close (like a \"ladder\"), followed by a <strong style=\"color:#CC66FF\">strong, upward-turning</strong> green candle.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"102.0\" y1=\"12.0\" x2=\"102.0\" y2=\"58.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"23.6\" width=\"16\" height=\"29.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"52.6\" x2=\"134.0\" y2=\"93.2\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"58.4\" width=\"16\" height=\"29.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"87.4\" x2=\"166.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"93.2\" width=\"16\" height=\"29.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"70.0\" x2=\"198.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"81.6\" width=\"16\" height=\"40.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Ladder Bottom: a gradually deepening decline, then a strong reversal</p>"
+   },
+   {
+    "t": "What does this pattern signal?",
+    "b": "<p>The Ladder Bottom can signal a <strong style=\"color:#CC66FF\">bullish reversal</strong> after the gradual, stepwise decline — the market suddenly shifts gear.</p>"
+   },
+   {
+    "t": "How does it differ from a sharp, sudden reversal?",
+    "b": "<p>The pattern also shows the process of <strong style=\"color:#CC66FF\">gradual exhaustion</strong>, not just the final turn — the \"ladder\" rungs reflect weakening selling pressure.</p>"
+   },
+   {
+    "t": "Why does the size of the fourth candle matter?",
+    "b": "<p>The <strong style=\"color:#CC66FF\">bigger and stronger</strong> the closing, upward-turning candle, the more convincing the reversal signal.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What characterises the Ladder Bottom pattern?",
+    "o": [
+     "Four consecutive red candles, then a strong, upward-turning green candle",
+     "Four green candles, then a red reversal candle",
+     "A run of rising green candles capped by one red bar",
+     "Four equal-sized candles in the same direction, one after another"
+    ],
+    "e": "The Ladder Bottom is four consecutive red candles with ever-lower closes, followed by a strong, upward-turning green candle."
+   },
+   {
+    "q": "What does the Ladder Bottom pattern signal?",
+    "o": [
+     "The decline accelerating after the fourth candle",
+     "A bullish reversal after the gradual, stepwise decline",
+     "Bearish continuation after the stepwise decline",
+     "A quickening sell-off"
+    ],
+    "e": "The Ladder Bottom can signal a bullish reversal after the gradual, stepwise decline, as the market suddenly shifts gear."
+   },
+   {
+    "q": "How does the Ladder Bottom differ from a sharp, sudden reversal?",
+    "o": [
+     "It also shows the process of gradual exhaustion, not just the final turn",
+     "No meaningful difference; they're practically the same process",
+     "A sharp reversal always consists of four candles, like the Ladder Bottom",
+     "The Ladder Bottom is always much sharper than a sudden reversal"
+    ],
+    "e": "The pattern also shows gradual exhaustion, not just the final turn; the rungs reflect weakening selling pressure."
+   },
+   {
+    "q": "Why does the fourth candle's size matter in the Ladder Bottom?",
+    "o": [
+     "Because the fourth candle can never be bigger than any of the previous three",
+     "Because only the first three candles count; the fourth is irrelevant",
+     "The bigger and stronger it is, the more convincing the reversal signal",
+     "It doesn't, the fourth candle's size never affects the signal"
+    ],
+    "e": "The bigger and stronger the closing, upward-turning candle, the more convincing the reversal signal."
+   }
+  ]
+ },
+ "325": {
+  "t": "The Ease of Movement (EMV) Indicator",
+  "s": "Measures how 'easily' price changes relative to volume",
+  "cards": [
+   {
+    "t": "What is the basic idea of Ease of Movement?",
+    "b": "<p><strong style=\"color:#CC66FF\">Ease of Movement</strong> measures how much volume a given price move required — a big move achieved on little volume counts as an \"easy\" move.</p>"
+   },
+   {
+    "t": "What does a high EMV value signal?",
+    "b": "<p>A high, positive EMV shows that price rose <strong style=\"color:#CC66FF\">easily, with little resistance</strong> — suggesting a strong, healthy trend.</p>"
+   },
+   {
+    "t": "What does a low, near-zero EMV signal?",
+    "b": "<p>A low EMV shows that <strong style=\"color:#CC66FF\">heavy volume was needed</strong> for a small move — pointing to difficult, resistant market conditions.</p>"
+   },
+   {
+    "t": "Why is this zero-line-based analysis useful?",
+    "b": "<p>EMV's movement <strong style=\"color:#CC66FF\">around the zero line</strong> helps distinguish \"healthy\" trend movement from \"struggling\", high-resistance movement.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "What is the basic idea of Ease of Movement?",
+    "o": [
+     "It measures only the daily average price, ignoring other factors",
+     "It measures how much volume a given price move required",
+     "It measures how many days price takes to return to its average",
+     "It measures how many candles a given trend took"
+    ],
+    "e": "Ease of Movement measures how much volume a given price move required."
+   },
+   {
+    "q": "What does a high, positive EMV value signal?",
+    "o": [
+     "Price could move only with difficulty, on heavy volume",
+     "Nothing, the EMV value never carries real market meaning",
+     "Price rose easily with little resistance, suggesting a strong trend",
+     "Difficult, resistant market conditions requiring heavy volume"
+    ],
+    "e": "A high, positive EMV shows price rose easily, with little resistance, suggesting a strong, healthy trend."
+   },
+   {
+    "q": "What does a low, near-zero EMV value signal?",
+    "o": [
+     "Price moved easily on little volume",
+     "A strong, healthy trend needing little volume to move",
+     "Heavy volume was needed for a small move, pointing to difficult conditions",
+     "Nothing, a low value never affects trading decisions"
+    ],
+    "e": "A low EMV shows heavy volume was needed for a small move, pointing to difficult, resistant conditions."
+   },
+   {
+    "q": "Why is zero-line analysis of the EMV useful?",
+    "o": [
+     "It helps distinguish healthy trend movement from struggling movement",
+     "Because the zero line always marks average daily volume, with no other function",
+     "Because the EMV can never move around the zero line in real practice",
+     "It isn't, the zero line never has meaning for this indicator"
+    ],
+    "e": "EMV's movement around the zero line helps distinguish healthy trend movement from struggling, high-resistance movement."
+   }
+  ]
+ }
+});
