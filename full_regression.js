@@ -431,6 +431,45 @@ check('lessons_en_translation_integrity', () => {
     return { fileCount: Object.keys(filesMap).length, translatedLessons: totalTranslated };
 });
 
+// 12) Német lecke-fordítások (lessons-de/mN.js, window.LESSONS_DE) —
+//     ugyanazok a feltételek, mint az angolnál: modul-egyezés, kártya-/kvíz-/
+//     opciószám, HTML tag-egyensúly, SVG-szám, és minden kérdés/opció egyedi.
+check('lessons_de_translation_integrity', () => {
+    const filesMatch = html.match(/const LESSONS_DE_FILES = (\{[^}]*\});/);
+    if (!filesMatch) throw new Error('LESSONS_DE_FILES konstans nem található');
+    const filesMap = new Function('return ' + filesMatch[1])();
+    const lessons = new Function('return ' + extractBalanced(html, 'const LESSONS_DATA = ', '[', ']'))();
+    const issues = []; let total = 0; const seenQ = new Map(), seenO = new Map();
+    Object.keys(filesMap).forEach(mk => {
+        const rel = filesMap[mk], fp = path.join(__dirname, rel);
+        if (!fs.existsSync(fp)) { issues.push(`${rel}: fájl nem található`); return; }
+        let de; try { de = new Function('window', fs.readFileSync(fp, 'utf-8') + '\nreturn window.LESSONS_DE;')({}); } catch (e) { issues.push(`${rel}: szintaxishiba (${e.message})`); return; }
+        if (!de || typeof de !== 'object') { issues.push(`${rel}: nem ad vissza LESSONS_DE objektumot`); return; }
+        Object.keys(de).forEach(k => {
+            const l = lessons[+k], t = de[k], tag = `${rel} #${k}`;
+            if (!l) { issues.push(`${tag}: nincs ilyen lecke`); return; }
+            if (l.m !== +mk) { issues.push(`${tag}: modul eltér`); return; }
+            total++;
+            if (!t.t || !t.s) issues.push(`${tag}: hiányzó cím/alcím`);
+            if (!Array.isArray(t.cards) || t.cards.length !== l.cards.length) issues.push(`${tag}: kártyaszám eltér`);
+            else t.cards.forEach((c, ci) => {
+                if (!c.t || !c.b) issues.push(`${tag} kártya #${ci}: hiányzó szöveg`);
+                checkTagBalance(c.b || '', `${tag} kártya #${ci}`, issues);
+                const svg = x => (String(x).match(/<svg/g) || []).length;
+                if (svg(c.b) !== svg(l.cards[ci].b)) issues.push(`${tag} kártya #${ci}: SVG-szám eltér`);
+            });
+            if (!Array.isArray(t.qs) || t.qs.length !== (l.qs || []).length) { issues.push(`${tag}: kvízhossz eltér`); return; }
+            t.qs.forEach((q, qi) => {
+                if (!q.q || !q.e || !Array.isArray(q.o) || q.o.length !== l.qs[qi].o.length) { issues.push(`${tag} kérdés #${qi}: hiányos vagy opciószám eltér`); return; }
+                const qk = q.q.trim().toLowerCase(); if (seenQ.has(qk)) issues.push(`DE #${k}:${qi}: ismétlődő kérdés (${seenQ.get(qk)})`); else seenQ.set(qk, k + ':' + qi);
+                q.o.forEach((o, oi) => { const ok = String(o).trim().toLowerCase(); if (seenO.has(ok)) issues.push(`DE #${k}:${qi}:${oi}: ismétlődő opció (${seenO.get(ok)})`); else seenO.set(ok, k + ':' + qi + ':' + oi); });
+            });
+        });
+    });
+    if (issues.length) throw new Error(issues.slice(0, 20).join(' | ') + (issues.length > 20 ? ` | (+${issues.length - 20} további)` : ''));
+    return { translatedLessons: total };
+});
+
 const overallOk = results.every(r => r.ok);
 console.log(JSON.stringify({ ok: overallOk, results }, null, 2));
 process.exit(overallOk ? 0 : 1);

@@ -49608,8 +49608,9 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             const utter = new SpeechSynthesisUtterance(text);
             // Angol leckéknél (ha a szövegben nincs magyar ékezet) angol hang.
             const isEn = typeof lessonLang !== 'undefined' && lessonLang === 'en' && text.length > 20 && !/[áéíóöőúüűÁÉÍÓÖŐÚÜŰ]/.test(text);
-            utter.lang = isEn ? 'en-US' : 'hu-HU';
-            const voice = isEn ? ttsPickEnglishVoice() : ttsPickHungarianVoice();
+            const isDe = typeof lessonLang !== 'undefined' && lessonLang === 'de' && text.length > 20 && !/[áéíóőúűÁÉÍÓŐÚŰ]/.test(text);
+            utter.lang = isEn ? 'en-US' : isDe ? 'de-DE' : 'hu-HU';
+            const voice = isEn ? ttsPickEnglishVoice() : isDe ? ((window.speechSynthesis && speechSynthesis.getVoices() || []).find(v => /^de/i.test(v.lang)) || null) : ttsPickHungarianVoice();
             if (voice) utter.voice = voice;
             utter.rate = ttsPrefs.rate;
             // Csak a MÉG AKTUÁLIS felolvasás vége számít: egy cancel()-lel
@@ -58101,32 +58102,42 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
         // mutatja őket; a kvíz helyes válasza (a) és az indexek változatlanok.
         // A felület magyar marad. Eszközönkénti beállítás.
         const LESSONS_EN_FILES = { 0: 'lessons-en/m0.js', 1: 'lessons-en/m1.js', 2: 'lessons-en/m2.js', 3: 'lessons-en/m3.js', 4: 'lessons-en/m4.js', 5: 'lessons-en/m5.js', 6: 'lessons-en/m6.js' };
-        let lessonLang = (() => { try { return localStorage.getItem('chartolj_lesson_lang') === 'en' ? 'en' : 'hu'; } catch (e) { return 'hu'; } })();
-        let lessonsEnLoaded = null;
-        function loadLessonsEn() {
-            if (lessonsEnLoaded) return lessonsEnLoaded;
-            lessonsEnLoaded = Promise.all(Object.values(LESSONS_EN_FILES).map(src => new Promise(res => {
+        // Német leckék: modulonként készülnek; csak a kész modulok fájljai szerepelnek itt.
+        const LESSONS_DE_FILES = { 5: 'lessons-de/m5.js', 6: 'lessons-de/m6.js' };
+        const LESSON_LANGS = { en: { files: LESSONS_EN_FILES, global: 'LESSONS_EN' }, de: { files: LESSONS_DE_FILES, global: 'LESSONS_DE' } };
+        let lessonLang = (() => { try { const v = localStorage.getItem('chartolj_lesson_lang'); return (v === 'en' || (v === 'de' && Object.keys(LESSONS_DE_FILES).length)) ? v : 'hu'; } catch (e) { return 'hu'; } })();
+        const lessonLangLoaded = {};
+        function loadLessonsLang(lang) {
+            const cfg = LESSON_LANGS[lang]; if (!cfg) return Promise.resolve([]);
+            if (lessonLangLoaded[lang]) return lessonLangLoaded[lang];
+            lessonLangLoaded[lang] = Promise.all(Object.values(cfg.files).map(src => new Promise(res => {
                 const sc = document.createElement('script'); sc.src = src; sc.onload = () => res(true); sc.onerror = () => res(false); document.head.appendChild(sc);
             })));
-            return lessonsEnLoaded;
+            return lessonLangLoaded[lang];
         }
+        function loadLessonsEn() { return loadLessonsLang('en'); }
         function applyLessonLang() {
-            const EN = window.LESSONS_EN || {};
-            Object.keys(EN).forEach(k => {
-                const l = LESSONS_DATA[k], en = EN[k]; if (!l || !en) return;
+            const keys = new Set();
+            Object.keys(LESSON_LANGS).forEach(lg => Object.keys(window[LESSON_LANGS[lg].global] || {}).forEach(k => keys.add(k)));
+            const TR = lessonLang !== 'hu' && LESSON_LANGS[lessonLang] ? (window[LESSON_LANGS[lessonLang].global] || {}) : {};
+            keys.forEach(k => {
+                const l = LESSONS_DATA[k]; if (!l) return;
                 if (!l._hu) l._hu = { t: l.t, s: l.s, cards: l.cards, qs: l.qs };
-                if (lessonLang === 'en' && Array.isArray(en.cards) && Array.isArray(en.qs) && en.qs.length === l._hu.qs.length) {
-                    l.t = en.t; l.s = en.s; l.cards = en.cards;
-                    l.qs = l._hu.qs.map((q, qi) => Object.assign({}, q, { q: en.qs[qi].q, o: en.qs[qi].o.length === q.o.length ? en.qs[qi].o : q.o, e: en.qs[qi].e }));
+                const tr = TR[k];
+                if (tr && Array.isArray(tr.cards) && Array.isArray(tr.qs) && tr.qs.length === l._hu.qs.length) {
+                    l.t = tr.t; l.s = tr.s; l.cards = tr.cards;
+                    l.qs = l._hu.qs.map((q, qi) => Object.assign({}, q, { q: tr.qs[qi].q, o: tr.qs[qi].o.length === q.o.length ? tr.qs[qi].o : q.o, e: tr.qs[qi].e }));
                 } else { l.t = l._hu.t; l.s = l._hu.s; l.cards = l._hu.cards; l.qs = l._hu.qs; }
             });
         }
         function lessonsEnCount() { return Object.keys(window.LESSONS_EN || {}).length; }
+        function lessonsLangCount(lang) { const g = LESSON_LANGS[lang] && window[LESSON_LANGS[lang].global]; return Object.keys(g || {}).length; }
         async function setLessonLang(lang) {
-            lessonLang = lang === 'en' ? 'en' : 'hu';
-            if (typeof currentLang !== 'undefined' && currentLang !== lessonLang) { currentLang = lessonLang; try { applyTranslations(); renderHomeScreen(); renderProgressScreen(); renderProfileScreen(); } catch (e) {} }
+            lessonLang = (lang === 'en' || (lang === 'de' && Object.keys(LESSONS_DE_FILES).length)) ? lang : 'hu';
+            const uiLang = (typeof TRANSLATIONS !== 'undefined' && TRANSLATIONS[lessonLang]) ? lessonLang : 'hu';
+            if (typeof currentLang !== 'undefined' && currentLang !== uiLang) { currentLang = uiLang; try { applyTranslations(); renderHomeScreen(); renderProgressScreen(); renderProfileScreen(); } catch (e) {} }
             try { localStorage.setItem('chartolj_lesson_lang', lessonLang); } catch (e) {}
-            if (lessonLang === 'en') await loadLessonsEn();
+            if (lessonLang !== 'hu') await loadLessonsLang(lessonLang);
             applyLessonLang();
             try { renderAcademyDailyCard(); renderAcademyLessonList(); } catch (e) {}
             try { if (typeof academyLessonIdx === 'number' && academyLessonIdx !== null && document.getElementById('academy-viewer')) renderAcademyViewer(); } catch (e) {}
@@ -58134,13 +58145,15 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
         function openLessonLanguage() {
             miniQuiz = null; chartTask = null; microLesson = null;
             document.getElementById('mini-quiz-title').textContent = '🌐 Leckék nyelve';
-            const n = lessonsEnCount();
+            const deMods = Object.keys(LESSONS_DE_FILES).map(m => ACADEMY_MODULES[m] ? ACADEMY_MODULES[m].n : m);
+            const deFull = deMods.length === Object.keys(LESSONS_EN_FILES).length;
             const btn = (k, l) => `<button type="button" onclick="setLessonLang('${k}').then(openLessonLanguage)" aria-pressed="${lessonLang === k}" class="flex-1 py-2.5 rounded-xl text-xs font-bold border ${lessonLang === k ? 'border-neon-cyan text-neon-cyan bg-neon-cyan/10' : 'border-dark-750 text-slate-300'}">${l}</button>`;
-            document.getElementById('mini-quiz-body').innerHTML = `<div class="flex gap-2 mb-3">${btn('hu', '🇭🇺 Magyar')}${btn('en', '🇬🇧 English (béta)')}</div>
-                <p class="text-[11px] text-slate-400">Mind a 7 modul leckéi és kvízjei elérhetők angolul${lessonLang === 'en' ? ` (${n} lecke)` : ''}. A navigáció és a főképernyők is angolra váltanak; egyes további felületek (kalkulátorok, szószedet) egyelőre magyarok maradnak — ezért béta. Angol leckénél a felolvasás angol hangon szól.</p>`;
+            document.getElementById('mini-quiz-body').innerHTML = `<div class="flex gap-2 mb-3">${btn('hu', '🇭🇺 Magyar')}${btn('en', '🇬🇧 English (béta)')}${deMods.length ? btn('de', '🇩🇪 Deutsch (béta)') : ''}</div>
+                <p class="text-[11px] text-slate-400">Angol: mind a 7 modul leckéi és kvízjei elérhetők${lessonLang === 'en' ? ` (${lessonsLangCount('en')} lecke)` : ''}; a navigáció és a főképernyők is angolra váltanak. Egyes további felületek (kalkulátorok, szószedet) egyelőre magyarok maradnak — ezért béta. Idegen nyelvű leckénél a felolvasás az adott nyelv hangján szól.</p>
+                ${deMods.length ? `<p class="text-[11px] text-slate-400 mt-2">Német: ${deFull ? 'mind a 7 modul elkészült' : 'szakaszosan készül, elérhető modul(ok): <b class="text-white">' + escapeHtml(deMods.join(', ')) + '</b> — a többi lecke magyarul marad'}${lessonLang === 'de' ? ` (${lessonsLangCount('de')} lecke)` : ''}.</p>` : ''}`;
             document.getElementById('mini-quiz-modal').classList.remove('hidden');
         }
-        if (lessonLang === 'en') setTimeout(() => setLessonLang('en'), 0);
+        if (lessonLang !== 'hu') setTimeout(() => setLessonLang(lessonLang), 0);
 
         // ---------- Napi 5 perc ----------
         // 1 új lecke (a tanár felolvassa) + az esedékes ismétlések. A lecke
@@ -58181,7 +58194,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     <button type="button" onclick="openClassMode()" class="text-neon-cyan hover:underline">🏫 Osztály</button>
                     <button type="button" onclick="openKnowledgeMap()" class="text-neon-cyan hover:underline">🧠 Tudástérkép</button>
                     <button type="button" onclick="openMyNotes()" class="text-neon-cyan hover:underline">📝 Jegyzeteim</button>
-                    <button type="button" onclick="openLessonLanguage()" class="text-neon-cyan hover:underline">🌐 ${lessonLang === 'en' ? 'English' : 'Nyelv'}</button>
+                    <button type="button" onclick="openLessonLanguage()" class="text-neon-cyan hover:underline">🌐 ${lessonLang === 'en' ? 'English' : lessonLang === 'de' ? 'Deutsch' : 'Nyelv'}</button>
                 </div>${liveLineHtml()}${assignmentLineHtml()}${seasonalLineHtml()}</div>`;
         }
         function startDailySession() {
