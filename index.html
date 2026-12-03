@@ -63749,7 +63749,15 @@ szükség esetén, hogy ez oktatási célú, nem befektetési tanács. Magyarul 
         showNotification(text ? 'Jegyzet mentve ✓' : 'Üres jegyzet — törölve.'); miniQuizClose();
     }
     function deleteLessonNote(i) {
-        if (!confirmInline('lesson-note-del', 'Biztosan törlöd ezt a jegyzetet?')) return;
+        // JAVÍTÁS (audit — megerősítési kulcs ütközés): a korábbi kód egyetlen,
+        // nem lecke-specifikus 'lesson-note-del' kulcsot használt minden jegyzet
+        // törlésénél. Emiatt, ha egy felhasználó rákattintott egy lecke jegyzetének
+        // törlésére (ami csak figyelmeztetést ad, és NEM töröl), majd 4 másodpercen
+        // belül egy MÁSIK lecke jegyzeténél is a törlésre kattintott, a második
+        // jegyzet megerősítés nélkül, első kattintásra törlődött — mert a megosztott
+        // kulcs miatt a rendszer úgy értékelte, mintha ugyanazt a törlést erősítették
+        // volna meg másodszor. A kulcsot lecke-indexenként egyedivé tesszük.
+        if (!confirmInline('lesson-note-del-' + i, 'Biztosan törlöd ezt a jegyzetet?')) return;
         const all = lessonNotesAll(); delete all[i]; lessonNotesWrite(all); showNotification('Jegyzet törölve.'); openMyNotes();
     }
     // Kétlépcsős megerősítés natív confirm() nélkül: első kattintás figyelmeztet, a második 4 mp-en belül végrehajt.
