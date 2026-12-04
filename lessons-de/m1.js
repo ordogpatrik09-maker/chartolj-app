@@ -9335,3 +9335,1031 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 9: Lektionen 328–378 ----
+Object.assign(window.LESSONS_DE, {
+ "328": {
+  "t": "Die Coppock-Kurve",
+  "s": "Ein Momentum-Maß, ursprünglich für langfristige Kaufsignale entworfen",
+  "cards": [
+   {
+    "t": "Was war der ursprüngliche Zweck der Coppock-Kurve?",
+    "b": "<p>Edwin Coppock entwarf den Indikator ursprünglich für Kaufsignale auf <strong style=\"color:#CC66FF\">langfristigen Monatscharts</strong>, um Wenden nach Bärenmärkten zu erkennen.</p>"
+   },
+   {
+    "t": "Woraus wird die Coppock-Kurve berechnet?",
+    "b": "<p>Aus einem gewichteten Durchschnitt zweier <strong style=\"color:#CC66FF\">Momentum-Maße</strong> verschiedener Perioden, anschließend geglättet.</p>"
+   },
+   {
+    "t": "Warum ist sie für reines Daytrading weniger relevant?",
+    "b": "<p>Die ursprüngliche Coppock-Kurve wurde für den <strong style=\"color:#CC66FF\">Monatszeitrahmen</strong> entworfen — für den Intraday-Handel ist ihr Signal zu langsam, um praktisch zu sein.</p>"
+   },
+   {
+    "t": "Warum lohnt es sich trotzdem, diesen Indikator zu kennen?",
+    "b": "<p>Er ist ein gutes Beispiel dafür, dass manche Werkzeuge für einen <strong style=\"color:#CC66FF\">bestimmten Zeithorizont</strong> entworfen wurden — was auf einem Zeitrahmen nützt, kann auf einem anderen nutzlos sein.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was war der ursprüngliche Zweck der Coppock-Kurve?",
+    "o": [
+     "Kaufsignale auf langfristigen Monatscharts nach Bärenmärkten geben",
+     "Ausschließlich schnelle Intraday-Handelssignale erzeugen",
+     "Kurzfristige Scalping-Signale auf Minutenebene geben",
+     "Scalping-Hinweise für Seitwärtssitzungen liefern"
+    ],
+    "e": "Edwin Coppock entwarf sie für Kaufsignale auf langfristigen Monatscharts, um Wenden nach Bärenmärkten zu erkennen."
+   },
+   {
+    "q": "Woraus wird die Coppock-Kurve berechnet?",
+    "o": [
+     "Allein aus der Brokerprovision, ohne andere Daten",
+     "Allein aus dem Tagesvolumen, alle anderen Faktoren ignorierend",
+     "Aus der genauen Länge der offiziellen Marktöffnungszeiten in Minuten",
+     "Aus einem geglätteten gewichteten Durchschnitt zweier Momentum-Maße verschiedener Perioden"
+    ],
+    "e": "Die Coppock-Kurve wird aus einem gewichteten Durchschnitt zweier Momentum-Maße verschiedener Perioden berechnet und dann geglättet."
+   },
+   {
+    "q": "Warum ist die Coppock-Kurve für reines Daytrading weniger relevant?",
+    "o": [
+     "Weil sich die Coppock-Kurve praktisch auf keinen Wert anwenden lässt",
+     "Weil sie allein auf digitale Münzen beschränkt ist",
+     "Sie wurde für den Monatszeitrahmen entworfen; intraday ist ihr Signal zu langsam",
+     "Ist sie nicht, sie eignet sich auch perfekt für den Intraday-Handel"
+    ],
+    "e": "Die ursprüngliche Coppock-Kurve wurde für den Monatszeitrahmen entworfen, daher ist ihr Signal für den Intraday-Handel zu langsam."
+   },
+   {
+    "q": "Warum lohnt es sich trotzdem, die Coppock-Kurve zu kennen?",
+    "o": [
+     "Weil jeder Daytrader verpflichtet ist, diesen Indikator aktiv zu nutzen",
+     "Sie ist ein gutes Beispiel dafür, dass manche Werkzeuge für einen bestimmten Zeithorizont gebaut wurden",
+     "Sie ist nutzlos, völlig überflüssiges Wissen für jeden Daytrader",
+     "Weil die Coppock-Kurve das einzige wirklich verlässliche Momentum-Maß ist"
+    ],
+    "e": "Sie ist ein gutes Beispiel dafür, dass manche Werkzeuge für einen bestimmten Horizont entworfen wurden: auf einem Zeitrahmen nützlich, auf einem anderen nutzlos."
+   }
+  ]
+ },
+ "333": {
+  "t": "Der Trend Intensity Index (TII)",
+  "s": "Misst die statistische Stärke der Abweichung des Kurses von einem gleitenden Durchschnitt",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Trend Intensity Index?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">TII</strong> misst, welcher Prozentsatz der Kurse in einem Zeitraum über dem gleitenden Durchschnitt liegt — das gibt dem Trend einen statistischen Stärkewert.</p>"
+   },
+   {
+    "t": "In welchem Bereich bewegt sich der TII?",
+    "b": "<p>Auf einer Skala von 0–100 — <strong style=\"color:#CC66FF\">über 80</strong> kann einen starken Aufwärtstrend, <strong style=\"color:#CC66FF\">unter 20</strong> einen starken Abwärtstrend signalisieren.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom ADX?",
+    "b": "<p>Während sich der ADX auf <strong style=\"color:#CC66FF\">die Größe der Kursbewegung</strong> konzentriert, betrachtet der TII, wie viele Perioden auf einer Seite des gleitenden Durchschnitts liegen — er misst Stärke aus einem anderen Blickwinkel.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn praktisch?",
+    "b": "<p>Er kann helfen, einen <strong style=\"color:#CC66FF\">starken, beständigen Trend</strong> von unruhiger, unsicherer Bewegung zu unterscheiden, und ergänzt andere Trendstärkemaße.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des Trend Intensity Index?",
+    "o": [
+     "Die durchschnittliche Breite der täglichen Kursspanne in Punkten",
+     "Das Verhältnis des durchschnittlichen Tagesvolumens zum gleitenden Durchschnitt",
+     "Er misst, welcher Prozentsatz der Kurse in einem Zeitraum über dem gleitenden Durchschnitt liegt",
+     "Er misst nur das Tagesvolumen und ignoriert alle anderen Faktoren"
+    ],
+    "e": "Der TII misst, welcher Prozentsatz der Kurse in einem Zeitraum über dem gleitenden Durchschnitt liegt, und gibt dem Trend so eine statistische Stärke."
+   },
+   {
+    "q": "Welches Niveau kann beim TII einen starken Aufwärtstrend signalisieren?",
+    "o": [
+     "Ein TII-Wert über 80",
+     "Ein negativer Wert, der in einer echten Berechnung theoretisch nie vorkommen kann",
+     "Ein Wert unter 20, der eher einen Abwärtstrend signalisieren würde",
+     "Genau 50, der neutrale Mittelpunkt der Skala"
+    ],
+    "e": "Ein TII-Wert über 80 kann traditionell einen starken Aufwärtstrend signalisieren."
+   },
+   {
+    "q": "Worin unterscheidet sich der TII vom ADX?",
+    "o": [
+     "Der ADX misst nie Trendstärke, anders als der TII",
+     "Der ADX konzentriert sich auf die Bewegungsgröße, der TII auf die Lage zum gleitenden Durchschnitt",
+     "Der TII misst Volumen, der ADX den Kurs",
+     "Der TII liefert in jedem Fall stets dasselbe Ergebnis wie der ADX"
+    ],
+    "e": "Der ADX konzentriert sich auf die Größe der Kursbewegung, der TII darauf, wie viele Perioden auf einer Seite des Durchschnitts liegen."
+   },
+   {
+    "q": "Wofür lässt sich der TII praktisch nutzen?",
+    "o": [
+     "Zur genauen Prognose der täglichen Kursspanne",
+     "Zur genauen Prognose, wann tägliche Volumenspitzen auftreten",
+     "Um einen starken, beständigen Trend von unruhiger, unsicherer Bewegung zu unterscheiden",
+     "Zum Einstellen des Hebels"
+    ],
+    "e": "Der TII kann helfen, einen starken, beständigen Trend von unruhiger, unsicherer Bewegung zu unterscheiden."
+   }
+  ]
+ },
+ "338": {
+  "t": "Der Mass-Index-Indikator",
+  "s": "Misst Änderungen der Spannenbreite und signalisiert Trendwenden",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Mass Index?",
+    "b": "<p>Donald Dorseys <strong style=\"color:#CC66FF\">Mass Index</strong> misst die <strong style=\"color:#CC66FF\">Ausweitung der Spanne</strong> zwischen Tageshoch und -tief, nicht die Richtung.</p>"
+   },
+   {
+    "t": "Was signalisiert die „Reversal Bulge“?",
+    "b": "<p>Steigt der Mass Index <strong style=\"color:#CC66FF\">über eine festgelegte Schwelle</strong> und fällt dann wieder darunter, kann das eine mögliche Trendwende signalisieren.</p>"
+   },
+   {
+    "t": "Warum gibt er für sich keine Richtung an?",
+    "b": "<p>Der Mass Index signalisiert nur, <strong style=\"color:#CC66FF\">dass</strong> eine Wende kommen könnte, nicht in welche Richtung — zur Richtungsbestimmung braucht er ein anderes Werkzeug.</p>"
+   },
+   {
+    "t": "Warum ist dieses Werkzeug weniger verbreitet?",
+    "b": "<p>Der Mass Index ist <strong style=\"color:#CC66FF\">komplexer und weniger intuitiv</strong> als viele andere Indikatoren, was seine breitere Verbreitung begrenzt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des Mass Index?",
+    "o": [
+     "Er misst die Kursrichtung, wie die meisten Trendfolgewerkzeuge",
+     "Er misst die Ausweitung der Tagesspanne, nicht die Richtung",
+     "Er zeigt die Trendrichtung mit einem einzigen Pfeil",
+     "Er zeigt Trendrichtung und -stärke mit einer einzigen Zahl"
+    ],
+    "e": "Der Mass Index misst die Ausweitung der Spanne zwischen Tageshoch und -tief, nicht die Richtung."
+   },
+   {
+    "q": "Was signalisiert die „Reversal Bulge“ beim Mass Index?",
+    "o": [
+     "Eine Trendverstärkung ohne Richtungswechsel",
+     "Nichts, das Konzept der Reversal Bulge hat in der Analyse nie echte Bedeutung",
+     "Eine mögliche Wende, wenn der Index über eine Schwelle steigt und dann zurückfällt",
+     "Einen weiterlaufenden einseitigen Trend, der jede Wende ausschließt"
+    ],
+    "e": "Steigt der Mass Index über eine festgelegte Schwelle und fällt dann darunter zurück, kann das eine mögliche Wende signalisieren."
+   },
+   {
+    "q": "Warum gibt der Mass Index für sich keine Richtung an?",
+    "o": [
+     "Weil er stets auch klar die Richtung zeigt, ohne anderes Werkzeug",
+     "Weil der Mass Index nur das Tagesvolumen misst und keine andere Funktion hat",
+     "Er signalisiert nur, dass eine Wende kommen könnte, nicht in welche Richtung",
+     "Weil der Mass Index nie mit dem Begriff der Trendwende zusammenhängt"
+    ],
+    "e": "Der Mass Index signalisiert nur, dass eine Wende kommen könnte, nicht in welche Richtung, daher braucht er ein anderes Werkzeug."
+   },
+   {
+    "q": "Warum ist der Mass Index weniger verbreitet als andere Indikatoren?",
+    "o": [
+     "Weil sich der Mass Index praktisch auf keinen Wert anwenden lässt",
+     "Weil er nur auf kostenpflichtigen Premiumplattformen verfügbar ist, nirgends sonst",
+     "Er ist komplexer und weniger intuitiv als viele andere Indikatoren",
+     "Weil das Gesetz seine Nutzung auf den meisten Handelsplattformen beschränkt"
+    ],
+    "e": "Der Mass Index ist komplexer und weniger intuitiv als viele andere Indikatoren, was seine Verbreitung begrenzt."
+   }
+  ]
+ },
+ "341": {
+  "t": "Das Tri-Star-Muster",
+  "s": "Drei aufeinanderfolgende Dojis — ein seltenes und starkes Umkehrsignal",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Tri-Star-Muster?",
+    "b": "<p>Ein extrem seltenes Muster: <strong style=\"color:#CC66FF\">drei aufeinanderfolgende Dojis</strong>, wobei der mittlere Doji durch eine Lücke von den anderen beiden isoliert ist.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"94.9\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"111.4\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"45.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"28.6\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"94.9\" x2=\"182.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"111.4\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Tri-Star: drei aufeinanderfolgende Dojis, der mittlere hebt sich ab</p>"
+   },
+   {
+    "t": "Warum signalisiert dieses Muster eine starke Umkehr?",
+    "b": "<p>Drei aufeinanderfolgende Dojis signalisieren <strong style=\"color:#CC66FF\">extreme, anhaltende Unentschlossenheit</strong> — das Momentum des Trends könnte völlig erschöpft sein.</p>"
+   },
+   {
+    "t": "Warum ist es seltener als ein einfacher Doji?",
+    "b": "<p>Die genauen Bedingungen (drei aufeinanderfolgende Dojis, <strong style=\"color:#CC66FF\">durch Lücken getrennt</strong>) sind in echten Marktdaten selten alle zugleich erfüllt.</p>"
+   },
+   {
+    "t": "Warum seltene Muster kennen, um das Spektrum zu verstehen?",
+    "b": "<p>Der Tri-Star ist ein gutes Beispiel dafür, dass <strong style=\"color:#CC66FF\">mehrere schwächere Signale</strong> (einzeln unsichere Dojis) zusammen ein viel stärkeres Signal geben können.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Tri-Star-Muster?",
+    "o": [
+     "Ein einzelner, alleinstehender Doji",
+     "Vier gleich große Kerzen derselben Richtung in Folge",
+     "Drei grüne Kerzen mit immer größeren Körpern",
+     "Drei aufeinanderfolgende Dojis, der mittlere durch Lücken isoliert"
+    ],
+    "e": "Der Tri-Star ist ein extrem seltenes Muster: drei aufeinanderfolgende Dojis, der mittlere durch Lücken getrennt."
+   },
+   {
+    "q": "Warum signalisiert der Tri-Star eine starke Umkehr?",
+    "o": [
+     "Weil er nur Chartdekoration ohne praktische Bedeutung ist",
+     "Er gibt kein starkes Signal; Trader können ihn oft ignorieren",
+     "Weil er stets eine sofortige, garantierte Trendfortsetzung signalisiert",
+     "Drei aufeinanderfolgende Dojis signalisieren extreme, anhaltende Unentschlossenheit"
+    ],
+    "e": "Drei aufeinanderfolgende Dojis signalisieren extreme, anhaltende Unentschlossenheit, das Momentum des Trends könnte erschöpft sein."
+   },
+   {
+    "q": "Warum ist der Tri-Star seltener als ein einfacher Doji?",
+    "o": [
+     "Weil der Tri-Star nur theoretisch ist und praktisch nie vorkommt",
+     "Ist er nicht; er ist an echten Märkten so häufig wie ein einfacher Doji",
+     "Weil der Tri-Star nur im Forex vorkommt, nie in anderen Anlageklassen",
+     "Seine genauen Bedingungen (drei aufeinanderfolgende, durch Lücken getrennte Dojis) sind selten erfüllt"
+    ],
+    "e": "Die genauen Bedingungen (drei aufeinanderfolgende, durch Lücken getrennte Dojis) sind in echten Daten selten alle zugleich erfüllt."
+   },
+   {
+    "q": "Was lehrt der Tri-Star über das Kombinieren von Mustern?",
+    "o": [
+     "Das Kombinieren schwacher Signale verbessert die Verlässlichkeit eines Signals nie",
+     "Mehrere schwächere Signale (einzeln unsichere Dojis) können zusammen ein viel stärkeres Signal geben",
+     "Doji-Muster lassen sich in echter Analyse nie miteinander kombinieren",
+     "Ein schwaches Signal ist stets stärker als eine Kombination mehrerer"
+    ],
+    "e": "Der Tri-Star zeigt, dass mehrere schwächere Signale (einzeln unsichere Dojis) zusammen ein viel stärkeres Signal geben können."
+   }
+  ]
+ },
+ "344": {
+  "t": "Die Bedeutung des 78,6-%-Fibonacci-Niveaus",
+  "s": "Ein weniger bekanntes, aber oft starkes Retracement-Niveau",
+  "cards": [
+   {
+    "t": "Auf welche Niveaus konzentrieren sich Trader am meisten?",
+    "b": "<p>Die am häufigsten genannten Niveaus sind <strong style=\"color:#CC66FF\">38,2 %, 50 % und 61,8 %</strong> — 78,6 % ist weniger bekannt, aber dennoch ein wichtiges Niveau.</p>"
+   },
+   {
+    "t": "Warum ist 78,6 % dennoch ein starkes Niveau?",
+    "b": "<p>78,6 % ist die <strong style=\"color:#CC66FF\">Quadratwurzel von 61,8 %</strong> und mathematisch mit dem Goldenen Schnitt verbunden — es kann ein tiefes, aber noch trendinternes Retracement signalisieren.</p>"
+   },
+   {
+    "t": "Was signalisiert es, wenn der Kurs über 78,6 % hinaus zurücksetzt?",
+    "b": "<p><strong style=\"color:#CC66FF\">Übersteigt das Retracement 78,6 %</strong>, legt das oft nahe, dass die gesamte ursprüngliche Bewegung infrage stehen könnte, nicht nur eine Korrektur.</p>"
+   },
+   {
+    "t": "Warum lohnt es sich, auch dieses Niveau zu beachten?",
+    "b": "<p>78,6 % ist <strong style=\"color:#CC66FF\">oft der letzte vernünftige Punkt</strong>, an dem ein Trendfolger noch sinnvoll nach einem Einstieg suchen kann, bevor der Trend ungültig wird.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Auf welche Fibonacci-Niveaus konzentrieren sich Trader am meisten?",
+    "o": [
+     "38,2 %, 50 % und 61,8 %",
+     "Auf das, was der Broker pro Sitzung berechnet",
+     "Nur auf 100 %, jedes andere Retracement-Niveau ganz ignorierend",
+     "Nur auf 78,6 %, jedes andere Niveau völlig ignorierend"
+    ],
+    "e": "Die am häufigsten genannten Niveaus sind 38,2 %, 50 % und 61,8 % — 78,6 % ist weniger bekannt, aber wichtig."
+   },
+   {
+    "q": "Warum ist 78,6 % dennoch ein starkes Niveau?",
+    "o": [
+     "Weil der Broker dieses Niveau zufällig als wichtig markiert hat",
+     "Es ist die Quadratwurzel von 61,8 % und mathematisch mit dem Goldenen Schnitt verbunden",
+     "Weil es stets das höchstmögliche Fibonacci-Niveau ist",
+     "Es hat keine mathematische Grundlage; ein völlig willkürliches Niveau"
+    ],
+    "e": "78,6 % ist die Quadratwurzel von 61,8 %, mit dem Goldenen Schnitt verbunden, und signalisiert ein tiefes, aber trendinternes Retracement."
+   },
+   {
+    "q": "Was kann es signalisieren, wenn der Kurs über 78,6 % hinaus zurücksetzt?",
+    "o": [
+     "Dass die Korrektur sicher beendet ist",
+     "Die gesamte ursprüngliche Bewegung könnte infrage stehen, nicht nur eine Korrektur",
+     "Nichts, Bewegungen über 78,6 % hinaus haben nie echte Bedeutung",
+     "Es garantiert stets ausnahmslos die Trendfortsetzung"
+    ],
+    "e": "Übersteigt das Retracement 78,6 %, legt das oft nahe, dass die gesamte ursprüngliche Bewegung infrage stehen könnte."
+   },
+   {
+    "q": "Warum lohnt es sich, das 78,6-%-Niveau zu beachten?",
+    "o": [
+     "Es ist oft der letzte vernünftige Punkt, an dem ein Trendfolger noch einsteigen kann",
+     "Weil dieses Niveau in jedem Fall stets Gewinn garantiert",
+     "Weil es stets das Ende des Trends markiert",
+     "Lohnt sich nicht, ein völlig überflüssiges Niveau ohne praktischen Nutzen"
+    ],
+    "e": "78,6 % ist oft der letzte vernünftige Punkt, an dem ein Trendfolger noch sinnvoll nach einem Einstieg suchen kann."
+   }
+  ]
+ },
+ "346": {
+  "t": "Pivot-Punkte — die Camarilla-Methode",
+  "s": "Eine alternative Pivot-Berechnung mit engeren, gezielten Niveaus",
+  "cards": [
+   {
+    "t": "Was ist das Besondere an der Camarilla-Pivot-Methode?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">Camarilla</strong>-Methode nutzt eine andere Formel als klassische Pivot-Punkte, um <strong style=\"color:#CC66FF\">acht Niveaus</strong> zu berechnen, die dem Tageskurs oft enger folgen.</p>"
+   },
+   {
+    "t": "Wofür werden Camarilla-Niveaus vor allem genutzt?",
+    "b": "<p>Viele nutzen sie als <strong style=\"color:#CC66FF\">intraday, kurzfristige</strong> Abprall- oder Ausbruchsniveaus, gezielter als klassische Pivots.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sie sich von klassischen Pivot-Punkten?",
+    "b": "<p>Camarilla-Niveaus liegen <strong style=\"color:#CC66FF\">enger</strong> um den Schlusskurs des Vortags, während klassische Pivots eine größere Spanne abdecken.</p>"
+   },
+   {
+    "t": "Warum zählen auch hier eigene Tests?",
+    "b": "<p>Wie bei jedem mathematischen Indikator können Camarilla-Niveaus <strong style=\"color:#CC66FF\">je nach Wert unterschiedlich verlässlich</strong> funktionieren — es lohnt sich, sie an eigenen Daten zu prüfen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Besondere an der Camarilla-Pivot-Methode?",
+    "o": [
+     "Sie stützt sich allein auf das Tagesvolumen, ohne andere Kursdaten",
+     "Sie ermittelt, was der Broker am jeweiligen Tag an Gebühren verlangt",
+     "Sie nutzt eine andere Formel für acht Niveaus, die dem Tageskurs enger folgen",
+     "Sie nutzt dieselbe Formel wie klassische Pivots, ohne Unterschied"
+    ],
+    "e": "Die Camarilla-Methode nutzt eine andere Formel als klassische Pivots, um acht Niveaus zu berechnen, die dem Tageskurs oft enger folgen."
+   },
+   {
+    "q": "Wofür werden Camarilla-Niveaus vor allem genutzt?",
+    "o": [
+     "Allein für langfristige Monatsanalyse, nie für den Intraday-Handel",
+     "Als intraday, kurzfristige Abprall- oder Ausbruchsniveaus",
+     "Als langfristige, jährliche Anlageziele",
+     "Allein zur Bestimmung der Brokerprovision"
+    ],
+    "e": "Viele nutzen Camarilla-Niveaus als intraday, kurzfristige Abprall- oder Ausbruchsniveaus."
+   },
+   {
+    "q": "Worin unterscheidet sich Camarilla von klassischen Pivot-Punkten?",
+    "o": [
+     "Die Camarilla-Methode lässt sich unter echten Marktbedingungen nie anwenden",
+     "Camarilla-Niveaus liegen enger um den Schlusskurs des Vortags",
+     "Klassische Pivots sind in jedem Fall stets enger als Camarilla",
+     "Camarilla-Niveaus liegen weiter außen, an den Rändern der Tagesspanne"
+    ],
+    "e": "Camarilla-Niveaus liegen enger um den Schlusskurs des Vortags, während klassische Pivots eine größere Spanne abdecken."
+   },
+   {
+    "q": "Warum zählen auch bei Camarilla-Niveaus eigene Tests?",
+    "o": [
+     "Weil die Camarilla-Methode praktisch bei keinem Wert funktioniert",
+     "Die Niveaus können je nach Wert unterschiedlich verlässlich sein, also testen",
+     "Weil eigene Tests die Verlässlichkeit der Niveaus nie verbessern",
+     "Tun sie nicht, jeder mathematische Indikator ist stets gleich verlässlich"
+    ],
+    "e": "Wie bei jedem mathematischen Indikator kann die Verlässlichkeit von Camarilla-Niveaus je nach Wert variieren, daher lohnt sich Testen."
+   }
+  ]
+ },
+ "349": {
+  "t": "Mehrere Inside Bars",
+  "s": "Wenn mehrere aufeinanderfolgende Inside Bars eine noch stärkere Konsolidierung signalisieren",
+  "cards": [
+   {
+    "t": "Was kennzeichnet eine Inside-Bar-Serie?",
+    "b": "<p>Mehrere aufeinanderfolgende <strong style=\"color:#CC66FF\">Inside Bars</strong>, jede innerhalb der vorigen — sie zeigen eine sich immer weiter verengende Kursspanne.</p>"
+   },
+   {
+    "t": "Warum ist sie ein stärkeres Signal als eine einzelne Inside Bar?",
+    "b": "<p>Je <strong style=\"color:#CC66FF\">mehr aufeinanderfolgende</strong> Inside Bars erscheinen, desto mehr aufgestaute Energie steht bei einem Ausbruch zur Entladung bereit.</p>"
+   },
+   {
+    "t": "Wie hängt das mit den früher gelernten Dreiecksmustern zusammen?",
+    "b": "<p>Eine Inside-Bar-Serie ist im Grunde eine <strong style=\"color:#CC66FF\">mikroskopische, auf Kerzenebene</strong> stattfindende Konsolidierung, mit ähnlicher Logik wie größere Dreiecksmuster.</p>"
+   },
+   {
+    "t": "Worauf beim Ausbruch nach der Serie achten?",
+    "b": "<p>Wie bei jedem Ausbruch nach einer Konsolidierung zählt hier die <strong style=\"color:#CC66FF\">Volumenbestätigung</strong> — auch hier kann es Fehlausbrüche geben.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet eine Inside-Bar-Serie?",
+    "o": [
+     "Mehrere aufeinanderfolgende Inside Bars mit sich immer weiter verengender Kursspanne",
+     "Eine Serie von Kerzen mit sich immer weiter ausweitender Kursspanne",
+     "Eine einzelne Kerze mit sehr breiter Kursspanne",
+     "Eine einzelne, alleinstehende Inside Bar ohne andere Kerze im Muster"
+    ],
+    "e": "Eine Inside-Bar-Serie besteht aus mehreren aufeinanderfolgenden Inside Bars, jede innerhalb der vorigen, mit sich verengender Spanne."
+   },
+   {
+    "q": "Warum ist eine Inside-Bar-Serie ein stärkeres Signal als eine einzelne Inside Bar?",
+    "o": [
+     "Weil mehrere Inside Bars das sichere Ende des Trends markieren",
+     "Weil die Serie die Gültigkeit des Ausbruchs stets schwächt",
+     "Weil eine Inside-Bar-Serie nie eine künftige Bewegung signalisiert",
+     "Je mehr aufeinanderfolgende Inside Bars erscheinen, desto mehr aufgestaute Energie"
+    ],
+    "e": "Je mehr aufeinanderfolgende Inside Bars erscheinen, desto mehr aufgestaute Energie wird bei einem Ausbruch frei."
+   },
+   {
+    "q": "Wie hängt eine Inside-Bar-Serie mit den früher gelernten Dreiecksmustern zusammen?",
+    "o": [
+     "Die Inside Bar ist das ausschließliche Signal eines Dreiecksausbruchs",
+     "Dreiecksmuster hängen nie mit einem Kerzenmuster zusammen",
+     "Sie ist eine mikroskopische Konsolidierung auf Kerzenebene mit ähnlicher Logik wie Dreiecke",
+     "Eine Inside-Bar-Serie ist stets großräumiger als jedes Dreiecksmuster"
+    ],
+    "e": "Eine Inside-Bar-Serie ist im Grunde eine mikroskopische Konsolidierung auf Kerzenebene, mit ähnlicher Logik wie größere Dreiecksmuster."
+   },
+   {
+    "q": "Worauf ist beim Ausbruch nach der Serie zu achten?",
+    "o": [
+     "Nur auf den Tagesdurchschnittskurs; kein anderer Faktor ist beachtenswert",
+     "Auf Volumenbestätigung, weil es auch hier Fehlausbrüche geben kann",
+     "Nur auf die Ausbruchsrichtung, das Volumen ganz ignorierend",
+     "Auf nichts, jeder Ausbruch ist automatisch echt und verlässlich"
+    ],
+    "e": "Wie bei jedem Ausbruch nach einer Konsolidierung zählt die Volumenbestätigung, da es auch hier Fehlausbrüche geben kann."
+   }
+  ]
+ },
+ "352": {
+  "t": "Der Detrended Price Oscillator (DPO)",
+  "s": "Entfernt den langfristigen Trend, um sich auf zyklische Bewegung zu konzentrieren",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des DPO?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Detrended Price Oscillator</strong> <strong style=\"color:#CC66FF\">entfernt bewusst den langfristigen Trend</strong> aus dem Kurs, um sich auf kürzerfristige, zyklische Bewegung zu konzentrieren.</p>"
+   },
+   {
+    "t": "Warum ist dieser Ansatz nützlich?",
+    "b": "<p>Das Entfernen des Trends macht es leichter, <strong style=\"color:#CC66FF\">wiederkehrende Zyklen</strong> zu erkennen, die ein roher Kurstrend verdecken würde.</p>"
+   },
+   {
+    "t": "Warum eignet sich der DPO nicht für frische Echtzeitsignale?",
+    "b": "<p>Die DPO-Berechnung nutzt einen <strong style=\"color:#CC66FF\">zurückversetzten gleitenden Durchschnitt</strong>, daher fehlen am Chartende die neuesten Daten — eine inhärente Einschränkung.</p>"
+   },
+   {
+    "t": "Wofür ist er dennoch praktisch nützlich?",
+    "b": "<p>Er ist ein nützliches Werkzeug zur Analyse <strong style=\"color:#CC66FF\">vergangener Zykluslängen</strong>, was helfen kann abzuschätzen, wann eine künftige Wende kommen könnte.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des Detrended Price Oscillator (DPO)?",
+    "o": [
+     "Den langfristigen Trend hervorheben und kurze Zyklen weglassen",
+     "Er betont den langfristigen Trend und verwirft die Zyklen",
+     "Er verstärkt den langfristigen Trend und lässt die Zyklen weg",
+     "Er entfernt bewusst den langfristigen Trend, um sich auf zyklische Bewegung zu konzentrieren"
+    ],
+    "e": "Der DPO entfernt bewusst den langfristigen Trend aus dem Kurs, um sich auf kürzerfristige, zyklische Bewegung zu konzentrieren."
+   },
+   {
+    "q": "Warum ist das Entfernen des Trends beim DPO nützlich?",
+    "o": [
+     "Weil das Entfernen des Trends die Sichtbarkeit der Zyklen nie beeinflusst",
+     "Weil es den langfristigen Trend sichtbarer macht",
+     "Weil der DPO unabhängig vom Trend stets dasselbe zeigt",
+     "Wiederkehrende Zyklen, die der rohe Trend verbergen würde, werden leichter erkennbar"
+    ],
+    "e": "Das Entfernen des Trends macht es leichter, wiederkehrende Zyklen zu erkennen, die ein roher Kurstrend verdecken würde."
+   },
+   {
+    "q": "Warum eignet sich der DPO nicht für frische Echtzeitsignale?",
+    "o": [
+     "Weil sich der DPO nur auf den Wochenzeitrahmen anwenden lässt",
+     "Tut er, er gibt in jedem Fall stets sofortige Echtzeitsignale",
+     "Er nutzt einen zurückversetzten gleitenden Durchschnitt, daher fehlen am Chartende die neuesten Daten",
+     "Weil der DPO in seiner Berechnung nie einen gleitenden Durchschnitt nutzt"
+    ],
+    "e": "Die DPO-Berechnung nutzt einen zurückversetzten gleitenden Durchschnitt, daher fehlen am Chartende die neuesten Daten."
+   },
+   {
+    "q": "Wofür lässt sich der DPO praktisch nutzen?",
+    "o": [
+     "Zur Bestätigung der Richtung des langfristigen Trends",
+     "Zur Messung der Trendstärke",
+     "Zur Analyse vergangener Zykluslängen, was hilft, eine künftige Wende abzuschätzen",
+     "Zur Prognose des Tagesvolumens"
+    ],
+    "e": "Der DPO ist nützlich zur Analyse vergangener Zykluslängen, was helfen kann abzuschätzen, wann eine künftige Wende kommen könnte."
+   }
+  ]
+ },
+ "354": {
+  "t": "Upside/Downside Gap Two Crows",
+  "s": "Ein Zwei-Kerzen-Muster nach einer Lücke, das den Ausbruch infrage stellt",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Upside-Gap-Two-Crows-Muster?",
+    "b": "<p>Nach einer Lücke nach oben folgen <strong style=\"color:#CC66FF\">zwei rote Kerzen</strong>, wobei die zweite in die erste hineinreicht, die Lücke aber nicht vollständig füllt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"62.4\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"72.5\" width=\"16\" height=\"50.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"72.5\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"22.1\" width=\"16\" height=\"45.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Vereinfachte Darstellung: eine Lücke nach oben, dann zwei aufeinanderfolgende rote Kerzen</p>"
+   },
+   {
+    "t": "Was signalisiert dieses Muster?",
+    "b": "<p>Das Muster <strong style=\"color:#CC66FF\">stellt infrage</strong>, ob die ursprüngliche Lücke nach oben echt war — die zwei roten Kerzen deuten auf nachlassende Kaufkraft.</p>"
+   },
+   {
+    "t": "Warum zählt bei diesem Muster der Kontext der Lücke?",
+    "b": "<p>Ohne diese Lücke <strong style=\"color:#CC66FF\">wären die zwei roten Kerzen für sich weniger bedeutsam</strong> — der Kontext gibt dem Muster sein eigentliches Gewicht.</p>"
+   },
+   {
+    "t": "Mit welchem früher gelernten Prinzip hängt dieses Muster zusammen?",
+    "b": "<p>Dieses Muster ist eine konkrete Erscheinungsform der früher gelernten <strong style=\"color:#CC66FF\">Gap-Fill-Theorie</strong>, bei der Trader beobachten, ob sich die Lücke füllt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Upside-Gap-Two-Crows-Muster?",
+    "o": [
+     "Drei grüne Kerzen nach einer Lücke nach oben",
+     "Zwei grüne Kerzen nach einer Lücke nach unten, im Widerspruch zur Beschreibung",
+     "Ein Paar grüner Kerzen nach einer Abwärtslücke",
+     "Zwei rote Kerzen nach einer Lücke nach oben, die zweite reicht in die erste hinein"
+    ],
+    "e": "Upside Gap Two Crows sind zwei rote Kerzen nach einer Lücke nach oben, wobei die zweite in die erste hineinreicht, ohne die Lücke zu füllen."
+   },
+   {
+    "q": "Was signalisiert das Upside-Gap-Two-Crows-Muster?",
+    "o": [
+     "Es stellt die Gültigkeit der Lücke nach oben infrage, bei nachlassender Kaufkraft",
+     "Einen sicheren weiteren Anstieg in den kommenden Sitzungen",
+     "Bestätigung der Lücke nach oben und starken Kaufdruck",
+     "Eine sichere Fortsetzung des Aufwärtstrends"
+    ],
+    "e": "Das Muster stellt die Gültigkeit der ursprünglichen Lücke infrage, da die zwei roten Kerzen nachlassende Kaufkraft nahelegen."
+   },
+   {
+    "q": "Warum zählt bei diesem Muster der Kontext der Lücke?",
+    "o": [
+     "Tut er nicht, das Signal wäre ohne Lücke genauso stark",
+     "Weil die Lücke die eigentliche Bedeutung des Musters nie beeinflusst",
+     "Ohne die Lücke wären die zwei roten Kerzen für sich weniger bedeutsam",
+     "Weil die Lücke das Signal des Musters stets schwächt, nie stärkt"
+    ],
+    "e": "Ohne die Lücke wären die zwei roten Kerzen weniger bedeutsam; der Kontext gibt dem Muster sein Gewicht."
+   },
+   {
+    "q": "Mit welchem früher gelernten Prinzip hängt dieses Muster zusammen?",
+    "o": [
+     "Mit dem Konzept des R-Multiples",
+     "Mit der Dow-Theorie",
+     "Mit der Elliott-Wellen-Theorie",
+     "Mit der Gap-Fill-Theorie"
+    ],
+    "e": "Dieses Muster ist eine konkrete Erscheinungsform der früher gelernten Gap-Fill-Theorie, bei der man beobachtet, ob sich die Lücke füllt."
+   }
+  ]
+ },
+ "358": {
+  "t": "Der Qstick-Indikator",
+  "s": "Ein einfaches Maß, das die Richtung der Kerzenkörper zusammenfasst",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee von Qstick?",
+    "b": "<p><strong style=\"color:#CC66FF\">Qstick</strong> berechnet schlicht einen <strong style=\"color:#CC66FF\">gleitenden Durchschnitt</strong> der Differenzen zwischen Schluss und Eröffnung — er zeigt die durchschnittliche Richtung der Kerzenkörper.</p>"
+   },
+   {
+    "t": "Was signalisiert ein positiver Qstick-Wert?",
+    "b": "<p>Ein positiver Wert zeigt, dass es zuletzt <strong style=\"color:#CC66FF\">mehr/größere grüne Kerzen</strong> als rote gab — was bullische Stimmung nahelegt.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich von gleitenden Durchschnitten?",
+    "b": "<p>Qstick glättet nicht <strong style=\"color:#CC66FF\">den Kurs selbst</strong>, sondern die Richtung der Kerzenkörper — er zeigt die Marktstimmung aus einem anderen Blickwinkel.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn praktisch?",
+    "b": "<p>Eine <strong style=\"color:#CC66FF\">Kreuzung</strong> der Nulllinie kann als Signal dienen, wie bei anderen momentumbasierten Werkzeugen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee von Qstick?",
+    "o": [
+     "Die durchschnittliche Differenz zwischen Tageshoch und -tief",
+     "Ein gleitender Durchschnitt der Dochtlängen",
+     "Die durchschnittliche Länge oberer und unterer Dochte",
+     "Ein gleitender Durchschnitt der Differenzen Schluss minus Eröffnung, der die Richtung der Kerzenkörper zeigt"
+    ],
+    "e": "Qstick berechnet einen gleitenden Durchschnitt der Differenzen Schluss minus Eröffnung und zeigt die durchschnittliche Richtung der Kerzenkörper."
+   },
+   {
+    "q": "Was signalisiert ein positiver Qstick-Wert?",
+    "o": [
+     "Zuletzt mehr/größere rote Kerzen, was bärische Stimmung nahelegt",
+     "Zuletzt mehr/größere grüne Kerzen, was bullische Stimmung nahelegt",
+     "Nichts, der Qstick-Wert hat am Markt nie echte Bedeutung",
+     "Ein Übergewicht roter Körper und eine bärische Stimmung"
+    ],
+    "e": "Ein positiver Qstick-Wert zeigt zuletzt mehr/größere grüne als rote Kerzen, was bullische Stimmung nahelegt."
+   },
+   {
+    "q": "Worin unterscheidet sich Qstick von klassischen gleitenden Durchschnitten?",
+    "o": [
+     "Gleitende Durchschnitte glätten nie irgendwelche Daten, anders als Qstick",
+     "Qstick glättet den Kurs, der gleitende Durchschnitt die Kerzenkörper",
+     "Qstick liefert stets dasselbe Ergebnis wie jeder gleitende Durchschnitt",
+     "Er glättet die Richtung der Kerzenkörper statt des Kurses und gibt so einen anderen Blick"
+    ],
+    "e": "Qstick glättet die Richtung der Kerzenkörper statt des Kurses selbst und zeigt die Stimmung aus einem anderen Blickwinkel."
+   },
+   {
+    "q": "Wofür lässt sich Qstick praktisch nutzen?",
+    "o": [
+     "Zum Beobachten von Nulllinienkreuzungen, wie bei anderen Momentum-Werkzeugen",
+     "Zur Volatilitätsmessung",
+     "Zur genauen Prognose des Trendendes",
+     "Er misst die Länge der Kerzendochte"
+    ],
+    "e": "Eine Qstick-Nulllinienkreuzung kann als Signal dienen, wie bei anderen momentumbasierten Werkzeugen."
+   }
+  ]
+ },
+ "362": {
+  "t": "Der Vortex-Indikator",
+  "s": "Zwei Linien, die positive und negative Trendbewegung getrennt messen",
+  "cards": [
+   {
+    "t": "Worauf beruht der Vortex-Indikator?",
+    "b": "<p>Er besteht aus zwei Linien: <strong style=\"color:#CC66FF\">VI+</strong> (positive Trendbewegung) und <strong style=\"color:#CC66FF\">VI−</strong> (negative Trendbewegung), die die Richtung getrennt messen.</p>"
+   },
+   {
+    "t": "Was signalisiert eine VI+/VI−-Kreuzung?",
+    "b": "<p>Steigt <strong style=\"color:#CC66FF\">VI+ über</strong> VI−, kann das ein bullisches Signal sein; umgekehrt ein bärisches — wie bei anderen Zwei-Linien-Systemen.</p>"
+   },
+   {
+    "t": "Warum heißt er „Vortex“?",
+    "b": "<p>Sein Erfinder ließ sich von <strong style=\"color:#CC66FF\">Wirbelbewegungen in der Natur</strong> inspirieren, bei denen zwei Kräfte gegenläufig umeinander kreisen.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn praktisch?",
+    "b": "<p>Viele betrachten die Kreuzung als frühes <strong style=\"color:#CC66FF\">Signal</strong> eines Trendwechsels und kombinieren sie mit anderen Werkzeugen, um die Verlässlichkeit zu erhöhen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Worauf beruht der Vortex-Indikator?",
+    "o": [
+     "Auf einer einzigen kumulativen Linie, ohne weitere Komponente im System",
+     "Auf zwei Linien: VI+ (positive Trendbewegung) und VI− (negative Trendbewegung)",
+     "Auf einer einzigen Linie, die die Richtung des Volumens zeigt",
+     "Auf einer Linie, die allein das Volumen abbildet"
+    ],
+    "e": "Der Vortex-Indikator hat zwei Linien, VI+ (positive Trendbewegung) und VI− (negative Trendbewegung), die die Richtung getrennt messen."
+   },
+   {
+    "q": "Was signalisiert eine VI+/VI−-Kreuzung?",
+    "o": [
+     "Steigt VI+ über VI−, kann das bullisch sein; umgekehrt bärisch",
+     "Nur steigende Volatilität, ohne Richtung",
+     "Nichts, Kreuzungen haben bei diesem Indikator nie echte Bedeutung",
+     "Sinkende Volatilität, ohne Richtung"
+    ],
+    "e": "Steigt VI+ über VI−, kann das bullisch sein; umgekehrt bärisch, wie bei anderen Zwei-Linien-Systemen."
+   },
+   {
+    "q": "Warum heißt dieser Indikator „Vortex“?",
+    "o": [
+     "Weil sein Erfinder zufällig Vortex hieß",
+     "Weil der Indikator nur für wirbelnde Märkte gilt",
+     "Sein Erfinder ließ sich von Wirbelbewegungen in der Natur inspirieren",
+     "Weil das Wort Vortex vom offiziellen Produktnamen des Brokers stammt"
+    ],
+    "e": "Sein Erfinder ließ sich von natürlichen Wirbelbewegungen inspirieren, bei denen zwei Kräfte gegenläufig umeinander kreisen."
+   },
+   {
+    "q": "Wofür lässt sich der Vortex-Indikator praktisch nutzen?",
+    "o": [
+     "Allein zum Erkennen von Volumendivergenz",
+     "Zur Vorhersage, wie viel täglich gehandelt wird",
+     "Zur Berechnung der täglichen Kursspanne",
+     "Als frühes Trendwechselsignal, mit anderen Werkzeugen kombiniert für Verlässlichkeit"
+    ],
+    "e": "Viele betrachten die VI+/VI−-Kreuzung als frühes Trendwechselsignal und kombinieren sie mit anderen Werkzeugen für Verlässlichkeit."
+   }
+  ]
+ },
+ "363": {
+  "t": "Das Homing-Pigeon-Muster",
+  "s": "Der Verwandte des Harami, bei dem beide Kerzen rot sind",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Homing-Pigeon-Muster?",
+    "b": "<p>Zwei <strong style=\"color:#CC66FF\">rote Kerzen</strong> im Abwärtstrend, wobei der Körper der zweiten, kleineren Kerze im Körper der ersten liegt — beide zeigen in dieselbe Richtung.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"22.5\" width=\"16\" height=\"94.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"75.3\" x2=\"166.0\" y2=\"122.7\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"85.8\" width=\"16\" height=\"26.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Homing Pigeon: zwei rote Kerzen, die zweite innerhalb der ersten</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich vom klassischen (bullischen) Harami?",
+    "b": "<p>Das klassische bullische Harami besteht aus Kerzen <strong style=\"color:#CC66FF\">entgegengesetzter Farbe</strong> — beide Homing-Pigeon-Kerzen sind rot, und doch kann es ein bullisches Signal geben.</p>"
+   },
+   {
+    "t": "Was signalisiert die Homing Pigeon?",
+    "b": "<p>Obwohl beide Kerzen rot sind, kann sie <strong style=\"color:#CC66FF\">nachlassendes Abwärtsmomentum</strong> signalisieren — die zweite, kleinere rote Kerze zeigt weniger Verkaufsdruck.</p>"
+   },
+   {
+    "t": "Warum zählt auch hier die Bestätigung?",
+    "b": "<p>Wie die meisten Harami-artigen Muster gilt sie für sich als <strong style=\"color:#CC66FF\">schwächeres Signal</strong> und braucht Bestätigung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Homing-Pigeon-Muster?",
+    "o": [
+     "Eine einzelne lange rote Kerze ohne Dochte",
+     "Zwei grüne Kerzen im Aufwärtstrend, im Widerspruch zum bärischen Kontext",
+     "Zwei grüne Kerzen im Aufwärtstrend, die zweite größer",
+     "Zwei rote Kerzen im Abwärtstrend, die zweite kleiner und im Körper der ersten"
+    ],
+    "e": "Die Homing Pigeon sind zwei rote Kerzen im Abwärtstrend, wobei der Körper der zweiten, kleineren im Körper der ersten liegt."
+   },
+   {
+    "q": "Worin unterscheidet sich die Homing Pigeon vom klassischen bullischen Harami?",
+    "o": [
+     "Das bullische Harami hat Kerzen entgegengesetzter Farbe; beide Homing-Pigeon-Kerzen sind rot",
+     "Beide Homing-Pigeon-Kerzen sind grün",
+     "Die Homing Pigeon hat stets einen größeren Körper als jedes Harami",
+     "Das bullische Harami kommt in der echten Marktpraxis nie vor"
+    ],
+    "e": "Das klassische bullische Harami hat Kerzen entgegengesetzter Farbe, während beide Homing-Pigeon-Kerzen rot sind und es dennoch bullisch sein kann."
+   },
+   {
+    "q": "Was kann das Homing-Pigeon-Muster signalisieren?",
+    "o": [
+     "Nachlassendes Abwärtsmomentum, da die kleinere zweite Kerze weniger Verkaufsdruck zeigt",
+     "Den Beginn einer neuen, starken Verkaufswelle",
+     "Einen sich verstärkenden Abwärtstrend",
+     "Einen sich beschleunigenden Fall und wachsenden Verkaufsdruck"
+    ],
+    "e": "Die Homing Pigeon kann nachlassendes Abwärtsmomentum signalisieren, da die kleinere zweite rote Kerze weniger Verkaufsdruck zeigt."
+   },
+   {
+    "q": "Warum zählt auch bei der Homing Pigeon die Bestätigung?",
+    "o": [
+     "Weil die Homing Pigeon stets ein Fehlsignal gibt und stets zu ignorieren ist",
+     "Weil Bestätigung das ursprüngliche Signal stets schwächt, nie stärkt",
+     "Wie die meisten Harami-artigen Muster gilt sie für sich als schwächeres Signal",
+     "Weil die Homing Pigeon stets ein starkes, eigenständiges Signal ist"
+    ],
+    "e": "Wie die meisten Harami-artigen Muster gilt die Homing Pigeon für sich als schwächeres Signal und braucht Bestätigung."
+   }
+  ]
+ },
+ "368": {
+  "t": "Der Percentage Price Oscillator (PPO)",
+  "s": "Eine prozentuale, vergleichbare Version des MACD",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des PPO?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Percentage Price Oscillator</strong> ähnelt dem MACD, drückt die Differenz der beiden gleitenden Durchschnitte aber <strong style=\"color:#CC66FF\">in Prozent</strong> aus, nicht in rohen Kurseinheiten.</p>"
+   },
+   {
+    "t": "Warum ist der Ausdruck in Prozent nützlich?",
+    "b": "<p>Der PPO macht die Momentumstärke über Werte mit unterschiedlichen Kursen <strong style=\"color:#CC66FF\">vergleichbar</strong> — der rohe MACD-Wert taugt dafür nicht.</p>"
+   },
+   {
+    "t": "Warum lässt sich der MACD nicht direkt zwischen zwei verschiedenen Werten vergleichen?",
+    "b": "<p>Die MACD-Werte eines 10-$- und eines 1.000-$-Werts sind roh <strong style=\"color:#CC66FF\">nicht vergleichbar</strong> — der PPO löst das mit seinem Prozentausdruck.</p>"
+   },
+   {
+    "t": "Wofür nutzt man den PPO praktisch?",
+    "b": "<p>Er ist nützlich, wenn man <strong style=\"color:#CC66FF\">das Momentum mehrerer Werte</strong> vergleichen will, um zu sehen, welcher einen relativ stärkeren Trend zeigt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des PPO?",
+    "o": [
+     "Eine MACD-Variante, die nur das Volumen berücksichtigt",
+     "Eine prozentuale Version des RSI",
+     "Eine absolute, punktbasierte Version des MACD",
+     "Wie der MACD, drückt aber die Lücke zwischen zwei gleitenden Durchschnitten in Prozent aus"
+    ],
+    "e": "Der PPO ähnelt dem MACD, drückt die Differenz der beiden gleitenden Durchschnitte aber in Prozent aus, nicht im rohen Kurs."
+   },
+   {
+    "q": "Warum ist der Prozentausdruck beim PPO nützlich?",
+    "o": [
+     "Weil er Signale stets schneller macht als beim MACD",
+     "Weil der rohe Wert stets genauer ist als ein Prozentsatz",
+     "Weil ein Prozentausdruck nie mit der Momentummessung zusammenhängt",
+     "Er macht die Momentumstärke über Werte mit unterschiedlichen Kursen vergleichbar"
+    ],
+    "e": "Der Prozentausdruck macht die Momentumstärke über unterschiedlich bepreiste Werte vergleichbar, was der rohe MACD nicht kann."
+   },
+   {
+    "q": "Warum lässt sich der MACD nicht direkt zwischen zwei verschiedenen Werten vergleichen?",
+    "o": [
+     "Weil sich der MACD für unterschiedlich bepreiste Werte nie berechnen lässt",
+     "Lässt er sich, der MACD bewegt sich für jeden Wert stets auf derselben Skala",
+     "Weil der MACD nur für einen einzelnen Wert gilt, nie für Vergleiche",
+     "Die MACD-Werte eines 10-$- und eines 1.000-$-Werts sind roh nicht vergleichbar"
+    ],
+    "e": "Die MACD-Werte eines 10-$- und eines 1.000-$-Werts sind roh nicht vergleichbar, weil sie vom absoluten Kurs abhängen."
+   },
+   {
+    "q": "Wofür lässt sich der PPO praktisch nutzen?",
+    "o": [
+     "Zur Berechnung des genauen Einstiegszeitpunkts",
+     "Zur Wahl des Ordertyps",
+     "Zum Vergleich des Momentums mehrerer Werte, um zu sehen, welcher Trend relativ stärker ist",
+     "Zur Berechnung der optimalen Hebelhöhe"
+    ],
+    "e": "Der PPO ist nützlich, um das Momentum mehrerer Werte zu vergleichen und zu sehen, welcher einen relativ stärkeren Trend zeigt."
+   }
+  ]
+ },
+ "371": {
+  "t": "Der Relative Vigor Index (RVI)",
+  "s": "Misst die Stärke des Schlusses gegenüber der Eröffnung, geglättet",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Relative Vigor Index?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">RVI</strong> misst, wie kräftig der Kurs innerhalb der Tagesspanne gegenüber der Eröffnung schließt, in geglätteter Form.</p>"
+   },
+   {
+    "t": "Warum ähnelt er dem früher gelernten Stochastik?",
+    "b": "<p>Beide messen die <strong style=\"color:#CC66FF\">Lage</strong> des Schlusskurses innerhalb einer Spanne — der RVI betrachtet die Differenz Eröffnung–Schluss, der Stochastik die Hoch-Tief-Spanne.</p>"
+   },
+   {
+    "t": "Was zeigt eine Kreuzung der RVI-Signallinie an?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">Signallinienkreuzung</strong> des RVI spielt eine ähnliche Rolle wie die Signallinie des MACD — sie kann Ein-/Ausstiegssignale geben.</p>"
+   },
+   {
+    "t": "Warum heißt er „Vigor“?",
+    "b": "<p>Der Name versucht den <strong style=\"color:#CC66FF\">„Schwung“, die Lebenskraft</strong> des Marktes einzufangen — wie entschieden er sich in eine Richtung bewegt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des Relative Vigor Index?",
+    "o": [
+     "Er misst die Breite der täglichen Kursspanne",
+     "Er misst das Tagesvolumen im Verhältnis zum Durchschnitt",
+     "Er misst, wie kräftig der Kurs gegenüber der Eröffnung schließt, in geglätteter Form",
+     "Das Verhältnis von heutigem zu gestrigem Volumen"
+    ],
+    "e": "Der RVI misst, wie kräftig der Kurs innerhalb der Tagesspanne gegenüber der Eröffnung schließt, in geglätteter Form."
+   },
+   {
+    "q": "Worin ähnelt der RVI dem früher gelernten Stochastik?",
+    "o": [
+     "Keine nennenswerte Ähnlichkeit; beide beruhen auf völlig unabhängiger Logik",
+     "Beide messen die Lage des Schlusskurses in einer Spanne, mit verschiedenen Bezugspunkten",
+     "Der Stochastik betrachtet allein die Differenz Eröffnung–Schluss, wie der RVI",
+     "Der RVI misst nie die Lage des Schlusskurses, anders als der Stochastik"
+    ],
+    "e": "Beide messen die Lage des Schlusskurses in einer Spanne; der RVI nutzt die Differenz Eröffnung–Schluss, der Stochastik die Hoch-Tief-Spanne."
+   },
+   {
+    "q": "Was zeigt eine Kreuzung der RVI-Signallinie an?",
+    "o": [
+     "Die Spitze der Volatilität",
+     "Die Spitze des Tagesvolumens",
+     "Sie spielt eine Rolle wie die MACD-Signallinie und gibt Ein-/Ausstiegssignale",
+     "Einen plötzlichen Volumensprung"
+    ],
+    "e": "Eine Kreuzung der RVI-Signallinie spielt eine Rolle wie die MACD-Signallinie und kann Ein-/Ausstiegssignale geben."
+   },
+   {
+    "q": "Warum heißt der RVI „Vigor“?",
+    "o": [
+     "Weil der RVI nur für gesundheitsbezogene Märkte gilt",
+     "Weil ein Broker das Wort „Vigor“ als Marke eintragen ließ",
+     "Weil der Erfinder das Wort zufällig wählte, ohne Bedeutung",
+     "Der Name versucht den Schwung, die Lebenskraft des Marktes einzufangen"
+    ],
+    "e": "Der Name versucht den Schwung, die Lebenskraft des Marktes einzufangen — wie entschieden er sich in eine Richtung bewegt."
+   }
+  ]
+ },
+ "374": {
+  "t": "Das Kicking-Muster — die Marubozu-Lücken-Version",
+  "s": "Zwei durch eine Lücke getrennte Marubozus — ein extrem starkes Signal",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Kicking-Muster?",
+    "b": "<p>Zwei <strong style=\"color:#CC66FF\">Marubozu-Kerzen</strong> (dochtlose Körper, die klare Dominanz zeigen), voneinander durch eine <strong style=\"color:#CC66FF\">Lücke</strong> getrennt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"73.9\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"27.5\" width=\"16\" height=\"38.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"66.1\" x2=\"166.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"120.3\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Kicking: zwei gegenfarbige Marubozus, durch eine Lücke getrennt</p>"
+   },
+   {
+    "t": "Warum ist es ein extrem starkes Signal?",
+    "b": "<p>Das Kicking-Muster ähnelt dem früher gelernten <strong style=\"color:#CC66FF\">Kicker-Muster</strong>, doch seine Marubozu-förmigen Kerzen zeigen eine noch <strong style=\"color:#CC66FF\">sauberere, klarere</strong> Dominanz.</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich vom einfachen Kicker?",
+    "b": "<p>Die Kerzen eines einfachen Kickers können kleine Dochte haben — beim Kicking-Muster ist die <strong style=\"color:#CC66FF\">Marubozu-Form</strong> (null Dochte) eine strengere Bedingung.</p>"
+   },
+   {
+    "t": "Warum ist es seltener als der einfache Kicker?",
+    "b": "<p>Wegen der <strong style=\"color:#CC66FF\">strengeren Bedingungen</strong> (beide Kerzen Marubozu) erscheint das Kicking-Muster in echten Marktdaten seltener in perfekter Form.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Kicking-Muster?",
+    "o": [
+     "Zwei Doji-Kerzen mit gleichem Schluss",
+     "Zwei Kerzen mit völlig unterschiedlicher Körpergröße und ganz ohne Dochte",
+     "Zwei Kerzen mit kleinem Körper ohne Lücke",
+     "Zwei durch eine Lücke getrennte Marubozu-Kerzen"
+    ],
+    "e": "Das Kicking-Muster sind zwei durch eine Lücke getrennte Marubozu-Kerzen (dochtlose, klar dominante Körper)."
+   },
+   {
+    "q": "Warum ist das Kicking-Muster ein extrem starkes Signal?",
+    "o": [
+     "Weil es stets ein schwächeres Signal gibt als der einfache Kicker",
+     "Weil das Muster selten erscheint, aber stets ein Fehlsignal gibt",
+     "Seine Marubozu-Kerzen zeigen eine noch sauberere, klarere Dominanz als der Kicker",
+     "Weil das Kicking-Muster aus Kerzen mit Dochten besteht"
+    ],
+    "e": "Das Kicking-Muster ähnelt dem früher gelernten Kicker, doch seine Marubozu-Kerzen zeigen eine noch sauberere, klarere Dominanz."
+   },
+   {
+    "q": "Worin unterscheidet sich Kicking vom einfachen Kicker-Muster?",
+    "o": [
+     "Der einfache Kicker kommt in der echten Marktpraxis nie vor",
+     "Das Kicking-Muster ist stets kleiner als jedes Kicker-Muster",
+     "Die Kerzen eines Kickers können kleine Dochte haben; Kicking verlangt streng die Marubozu-Form",
+     "Das Kicking-Muster verlangt Kerzen mit Dochten"
+    ],
+    "e": "Die Kerzen eines einfachen Kickers können kleine Dochte haben, während Kicking streng die Marubozu-Form (null Dochte) verlangt."
+   },
+   {
+    "q": "Warum ist Kicking seltener als der einfache Kicker?",
+    "o": [
+     "Weil das Kicking-Muster nur theoretisch ist und praktisch nie vorkommt",
+     "Seine strengeren Bedingungen (beide Kerzen Marubozu) lassen es seltener perfekt erscheinen",
+     "Ist es nicht; es ist an echten Märkten so häufig wie der einfache Kicker",
+     "Weil Kicking nur im Forex vorkommt, nie in anderen Anlageklassen"
+    ],
+    "e": "Wegen der strengeren Bedingungen (beide Kerzen Marubozu) erscheint das Kicking-Muster in echten Daten seltener in perfekter Form."
+   }
+  ]
+ },
+ "378": {
+  "t": "Der Fisher-Transform-Indikator",
+  "s": "Bringt den Kurs näher an eine Normalverteilung und gibt schärfere Signale",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee der Fisher Transform?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">Fisher Transform</strong> transformiert den Kurs mathematisch, um ihn näher an eine <strong style=\"color:#CC66FF\">Normalverteilung</strong> zu bringen, was schärfere, klarere Hochs und Tiefs ergibt.</p>"
+   },
+   {
+    "t": "Warum sind schärfere Hochs/Tiefs nützlich?",
+    "b": "<p>Schärfere Signale liefern <strong style=\"color:#CC66FF\">leichter erkennbare</strong> Wendepunkte als der rohe Kurs oder andere geglättete Indikatoren.</p>"
+   },
+   {
+    "t": "Welches Signal gibt die Signallinie der Fisher Transform?",
+    "b": "<p>Eine <strong style=\"color:#CC66FF\">Signallinienkreuzung</strong> spielt eine ähnliche Rolle wie bei anderen Momentum-Oszillatoren — sie kann Ein-/Ausstiegssignale geben.</p>"
+   },
+   {
+    "t": "Warum warnen viele vor den Extremsignalen der Fisher Transform?",
+    "b": "<p>Wegen ihrer schärferen Signale <strong style=\"color:#CC66FF\">reagiert die Fisher Transform schnell</strong>, was in volatilen Märkten auch mehr Fehlsignale erzeugen kann.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee der Fisher Transform?",
+    "o": [
+     "Sie projiziert den Kurs auf eine logarithmische Skala, ohne seine Verteilung zu ändern",
+     "Sie transformiert den Kurs mathematisch und bringt ihn näher an eine Normalverteilung",
+     "Eine einfache, ungewichtete Glättung des Kurses",
+     "Ein einfacher, gerundeter gleitender Durchschnitt des Kurses"
+    ],
+    "e": "Die Fisher Transform transformiert den Kurs mathematisch, um ihn näher an eine Normalverteilung zu bringen, was schärfere Hochs und Tiefs ergibt."
+   },
+   {
+    "q": "Warum sind schärfere Hochs/Tiefs bei der Fisher Transform nützlich?",
+    "o": [
+     "Weil schärfere Signale nie mit dem Erkennen von Wendepunkten zusammenhängen",
+     "Weil die Fisher Transform stets langsamer reagiert als jeder andere Indikator",
+     "Sie liefern leichter erkennbare Wendepunkte als der rohe Kurs",
+     "Weil Fehlsignale dann völlig verschwinden"
+    ],
+    "e": "Schärfere Signale liefern leichter erkennbare Wendepunkte als der rohe Kurs oder andere geglättete Indikatoren."
+   },
+   {
+    "q": "Was zeigt eine Signallinienkreuzung der Fisher Transform an?",
+    "o": [
+     "Nur die Trendstärke, ohne Einstiegssignal",
+     "Die Abweichung des Kurses von einer Normalverteilung, ohne Einstiegssignal",
+     "Sie spielt eine Rolle wie bei anderen Momentum-Oszillatoren und gibt Ein-/Ausstiegssignale",
+     "Das endgültige Ende des Trends"
+    ],
+    "e": "Eine Signallinienkreuzung spielt eine Rolle wie bei anderen Momentum-Oszillatoren und kann Ein-/Ausstiegssignale geben."
+   },
+   {
+    "q": "Warum warnen viele vor den Extremsignalen der Fisher Transform?",
+    "o": [
+     "Weil Extremsignale ausnahmslos stets garantiert genau sind",
+     "Weil Extremsignale ausnahmslos stets den besten Einstiegspunkt zeigen",
+     "Weil die Fisher Transform unter keinen Bedingungen Extremsignale gibt",
+     "Ihre schärferen Signale reagieren schnell, daher können in volatilen Märkten mehr Fehlsignale auftreten"
+    ],
+    "e": "Wegen ihrer schärferen Signale reagiert die Fisher Transform schnell, was in volatilen Märkten mehr Fehlsignale erzeugen kann."
+   }
+  ]
+ }
+});
