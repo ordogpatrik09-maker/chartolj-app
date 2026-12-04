@@ -2377,3 +2377,1191 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 3: Lektionen 79–117 ----
+Object.assign(window.LESSONS_DE, {
+ "79": {
+  "t": "Pivot-Punkte",
+  "s": "Vorab berechnete Niveaus, die viele Trader gemeinsam beobachten",
+  "cards": [
+   {
+    "t": "Was ist ein Pivot-Punkt?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Pivot-Punkt</strong> ist ein vorab mit einer mathematischen Formel (aus Hoch, Tief und Schluss des Vortags) berechnetes Kursniveau, das im Tagesverlauf als mögliche Unterstützung/Widerstand beobachtet wird.</p>"
+   },
+   {
+    "t": "Unterstützungs- und Widerstandsniveaus um den Pivot",
+    "b": "<p>Neben dem Haupt-Pivot werden mit derselben Formel typischerweise <strong style=\"color:#CC66FF\">mehrere Unterstützungs- (S1, S2, S3) und Widerstandsniveaus (R1, R2, R3)</strong> berechnet — zusammen bilden sie die erwartete Handels-„Landkarte“ des Tages.</p>"
+   },
+   {
+    "t": "Warum können sie sich selbst erfüllende Prophezeiungen sein?",
+    "b": "<p>Weil <strong style=\"color:#CC66FF\">viele Trader Pivot-Punkte mit derselben Standardformel berechnen</strong>, beobachten viele dieselben Niveaus — was an sich ihre Relevanz erhöhen kann, ähnlich wie bei Fibonacci-Niveaus.</p>"
+   },
+   {
+    "t": "Warum ist auch das kein Wundermittel?",
+    "b": "<p>Wie jedes technische Werkzeug sind Pivot-Punkte <strong style=\"color:#CC66FF\">nur Wahrscheinlichkeitswegweiser</strong>, keine garantierten Niveaus — nutze sie kombiniert mit anderen Analysewerkzeugen (Volumen, Kerzenmuster).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Worauf beruht ein Pivot-Punkt?",
+    "o": [
+     "Auf dem unveränderten Eröffnungskurs des Tages",
+     "Auf dem gewichteten Durchschnitt des Tagesvolumens",
+     "Allein auf dem Vortageshoch",
+     "Auf einem Durchschnitt aus Eröffnung, Hoch, Tief und Schluss der vorherigen Periode"
+    ],
+    "e": "Ein Pivot-Punkt ist ein formelbasierter Durchschnitt aus Eröffnung, Hoch, Tief und Schluss der vorherigen Periode (meist des Tages)."
+   },
+   {
+    "q": "Wofür werden Pivot-Punkte in der Praxis genutzt?",
+    "o": [
+     "Allein zur Festlegung der offiziellen Öffnungszeiten",
+     "Als mögliche Unterstützungs-/Widerstandsniveaus fürs Daytrading",
+     "Stets allein zur Berechnung des Durchschnittsvolumens",
+     "Zur genauen Vorhersage des Tagesumsatzes"
+    ],
+    "e": "Pivot-Punkte dienen als mögliche Unterstützungs-/Widerstandsniveaus fürs Daytrading."
+   },
+   {
+    "q": "Warum sind Pivot-Punkte auch bei institutionellen Tradern beliebt?",
+    "o": [
+     "Viele beobachten dieselben Niveaus, was echte Konzentration erzeugt",
+     "Weil das Gesetz Institutionen ausschließlich zu Pivot-Punkten verpflichtet",
+     "Sind sie nicht, nur Privattrader nutzen dieses Werkzeug",
+     "Weil Pivot-Punkte in jedem Fall Tagesgewinn garantieren"
+    ],
+    "e": "Weil viele dieselben Pivot-Niveaus beobachten, kann echte, handelbare Konzentration am Markt entstehen."
+   },
+   {
+    "q": "Warum sind Pivot-Punkte objektiver als manche anderen Werkzeuge?",
+    "o": [
+     "Weil der Broker die Pivot-Niveaus täglich manuell festlegt",
+     "Sie werden aus einer festen Formel berechnet, nicht subjektiv gezeichnet",
+     "Weil sich Pivot-Punkte täglich zufällig ändern",
+     "Sind sie nicht, sie sind so subjektiv wie jede andere Methode"
+    ],
+    "e": "Pivot-Punkte werden aus einer festen mathematischen Formel berechnet und sind daher objektiver als subjektive Trendlinien."
+   },
+   {
+    "q": "Was bedeuten R1 und S1 im Pivot-System?",
+    "o": [
+     "Zwei verschiedene Berechnungsweisen der Tagesprovision des Brokers",
+     "Zwei verschiedene Gesamtmaße des durchschnittlichen Tagesvolumens",
+     "Das erste Unterstützungs- (Resistance) und Widerstandsniveau (Support), vertauscht",
+     "Das erste Widerstands- (R1) und das erste Unterstützungsniveau (S1)"
+    ],
+    "e": "R1 markiert im Pivot-System den ersten Widerstand, S1 die erste Unterstützung."
+   }
+  ]
+ },
+ "80": {
+  "t": "Versteckte Divergenz",
+  "s": "Die weniger bekannte, aber wichtige Schwester der Divergenz",
+  "cards": [
+   {
+    "t": "Worin unterscheidet sich die versteckte von der regulären Divergenz?",
+    "b": "<p>Während die „reguläre“ Divergenz eine <strong style=\"color:#CC66FF\">Umkehr</strong> signalisiert, kann <strong style=\"color:#CC66FF\">die versteckte Divergenz eine Trend-FORTSETZUNG</strong> signalisieren — viele ignorieren dieses weniger bekannte, aber nützliche Signal.</p>"
+   },
+   {
+    "t": "Bullische versteckte Divergenz",
+    "b": "<p>Macht der Kurs im Aufwärtstrend ein <strong style=\"color:#CC66FF\">höheres Tief</strong>, der Indikator (z. B. RSI) aber ein TIEFERES Tief, ist das eine bullische versteckte Divergenz — ein Signal, dass der Trend weiterlaufen dürfte.</p>"
+   },
+   {
+    "t": "Bärische versteckte Divergenz",
+    "b": "<p>Macht der Kurs im Abwärtstrend ein <strong style=\"color:#CC66FF\">tieferes Hoch</strong>, der Indikator aber ein HÖHERES Hoch, ist das eine bärische versteckte Divergenz — ein Signal, dass der Abwärtstrend weiterlaufen dürfte.</p>"
+   },
+   {
+    "t": "Warum ist die Unterscheidung von der regulären Divergenz nützlich?",
+    "b": "<p>Verwechselst du beide, triffst du womöglich <strong style=\"color:#CC66FF\">genau die gegenteilige Entscheidung</strong> — die versteckte Divergenz stützt eine Position mit dem Trend, die reguläre eine gegen ihn, daher kann eine Fehldeutung einen ernsten Fehler verursachen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist versteckte Divergenz?",
+    "o": [
+     "Eine Divergenz, die Trendfortsetzung statt Umkehr signalisiert",
+     "In jeder Hinsicht dasselbe wie reguläre Divergenz",
+     "Die volle Tagesänderung der Marktkapitalisierung eines Unternehmens",
+     "Der mathematische Zusammenhang zwischen Tagesvolumen und Brokerprovision"
+    ],
+    "e": "Versteckte Divergenz signalisiert Trendfortsetzung, anders als die reguläre Divergenz, die Umkehr signalisiert."
+   },
+   {
+    "q": "Was kennzeichnet bullische versteckte Divergenz?",
+    "o": [
+     "Sie signalisiert stets einen sofortigen, scharfen Fall in der nächsten Minute",
+     "Nichts, dieses Phänomen kommt an echten Märkten nie vor",
+     "Der Kurs macht ein tieferes Tief, der Indikator ein höheres",
+     "Der Kurs macht ein höheres Tief, der Indikator ein tieferes"
+    ],
+    "e": "Bei bullischer versteckter Divergenz macht der Kurs ein höheres Tief, der Indikator ein tieferes."
+   },
+   {
+    "q": "Warum ist das für Trendfolgestrategien nützlich?",
+    "o": [
+     "Sie kann bestätigen, dass der Trend nach einem Rücksetzer weiterläuft",
+     "Weil sie stets eine sofortige, vollständige Trendumkehr signalisiert",
+     "Weil sie den Bedarf an einem Stop-Loss völlig aufhebt",
+     "Ist sie nicht, sie gibt dem Trader stets ein irreführendes Signal"
+    ],
+    "e": "Versteckte Divergenz kann bestätigen, dass der Haupttrend nach einem Rücksetzer weiterläuft."
+   },
+   {
+    "q": "Worin unterscheidet sie sich von der regulären Divergenz?",
+    "o": [
+     "Kein wesentlicher Unterschied, genau dasselbe Phänomen",
+     "Reguläre Divergenz kommt an echten Märkten nie vor",
+     "Versteckte Divergenz ist stets ein viel stärkeres Signal",
+     "Die reguläre signalisiert Umkehr, die versteckte Fortsetzung"
+    ],
+    "e": "Reguläre Divergenz signalisiert eine Trendumkehr, versteckte Divergenz eine Trendfortsetzung."
+   },
+   {
+    "q": "Wann sollte man nach bullischer versteckter Divergenz suchen?",
+    "o": [
+     "Bei einem Rücksetzer innerhalb eines Aufwärtstrends",
+     "Nur vor der offiziellen Markteröffnung, nur vorbörslich",
+     "Am Ende eines Abwärtstrends, auf eine Umkehr wartend",
+     "Nie, sie ist theoretisch und praktisch nicht anwendbar"
+    ],
+    "e": "Nach bullischer versteckter Divergenz sucht man bei einem Rücksetzer im Aufwärtstrend, um die Fortsetzung zu bestätigen."
+   }
+  ]
+ },
+ "89": {
+  "t": "Rounding Top und Rounding Bottom",
+  "s": "Das Muster einer langsamen, allmählichen Umkehr",
+  "cards": [
+   {
+    "t": "Was ist ein Rounding Top?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Rounding Top</strong> (gerundetes Hoch) ist ein langsames, allmähliches Umkehrmuster am Ende eines Aufwärtstrends — der Kurs dreht nicht plötzlich, sondern zeichnet ein langes, gebogenes Hoch, bevor er zu fallen beginnt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"38.0\" y1=\"76.1\" x2=\"38.0\" y2=\"124.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"30.0\" y=\"82.2\" width=\"16\" height=\"39.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"70.0\" y1=\"45.6\" x2=\"70.0\" y2=\"85.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"62.0\" y=\"51.7\" width=\"16\" height=\"30.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"21.2\" x2=\"102.0\" y2=\"54.7\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"27.3\" width=\"16\" height=\"24.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"30.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"18.1\" width=\"16\" height=\"9.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"15.1\" x2=\"166.0\" y2=\"36.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"18.1\" width=\"16\" height=\"12.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"36.4\" x2=\"198.0\" y2=\"60.8\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"30.3\" width=\"16\" height=\"24.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"230.0\" y1=\"60.8\" x2=\"230.0\" y2=\"91.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"222.0\" y=\"54.7\" width=\"16\" height=\"30.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"262.0\" y1=\"97.5\" x2=\"262.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"254.0\" y=\"85.3\" width=\"16\" height=\"36.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Rounding Top: ein langsames, gebogenes Hoch, dann ein allmählicher Rückgang</p>"
+   },
+   {
+    "t": "Was ist ein Rounding Bottom?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Rounding Bottom</strong> (gerundeter Boden) ist sein Spiegelbild: ein langsames, gebogenes Tief am Ende eines Abwärtstrends, bevor der Anstieg beginnt — ähnlich der Tasse eines Cup and Handle, aber ohne „Henkel“.</p>"
+   },
+   {
+    "t": "Warum ist dieses Muster schwerer rechtzeitig zu erkennen?",
+    "b": "<p>Ein Rounding Top/Bottom <strong style=\"color:#CC66FF\">bildet sich extrem langsam</strong>, oft über Wochen oder Monate — daher ist es in Echtzeit viel schwerer zu erkennen als ein schärferes, schnelleres Muster.</p>"
+   },
+   {
+    "t": "Was signalisiert der langsame, allmähliche Charakter?",
+    "b": "<p>Die allmähliche Form deutet darauf hin, dass sich die <strong style=\"color:#CC66FF\">Marktstimmung langsam und organisch ändert</strong>, nicht wegen eines plötzlichen Schocks — das kann manchmal einen verlässlicheren, dauerhafteren Trendwechsel signalisieren als eine scharfe, plötzliche Wende.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Rounding-Bottom-Muster?",
+    "o": [
+     "Eine plötzliche, scharfe V-förmige Wende",
+     "Eine scharfe, plötzliche V-Umkehr innerhalb einer einzigen Kerze",
+     "Eine plötzliche V-förmige Wende nach oben",
+     "Ein langsamer, allmählicher, U-förmiger Übergang vom Fall zum Anstieg"
+    ],
+    "e": "Ein Rounding Bottom zeigt einen langsamen, allmählichen, U-förmigen Übergang vom Fall zum Anstieg."
+   },
+   {
+    "q": "Was signalisiert ein Rounding Top?",
+    "o": [
+     "Einen plötzlichen Anstieg",
+     "Einen langsamen, allmählichen Übergang vom Steigen zum Fallen",
+     "Einen schnellen Anstieg nach einem Hoch",
+     "Eine abrupte Umkehr direkt wieder nach oben"
+    ],
+    "e": "Ein Rounding Top zeigt einen langsamen, allmählichen Übergang vom Steigen zum Fallen."
+   },
+   {
+    "q": "Warum ist dieses Muster schwerer rechtzeitig zu erkennen?",
+    "o": [
+     "Durch den langsamen Übergang ist die Wende kein scharfer, klarer Punkt",
+     "Weil dieses Muster unter echten Marktbedingungen nie vorkommt",
+     "Ist es nicht, es ist stets sofort und klar erkennbar",
+     "Weil das Volumen den genauen Wendepunkt stets eindeutig vorab anzeigt"
+    ],
+    "e": "Der langsame, allmähliche Übergang macht es schwer festzustellen, wann genau die echte Umkehr eintritt."
+   },
+   {
+    "q": "Auf welchem Zeitrahmen erscheint dieses Muster typischerweise?",
+    "o": [
+     "Nur innerhalb eines einzigen Handelstags, nie länger",
+     "Nur binnen Minuten, stets auf extrem kurzem Zeitrahmen",
+     "Nur an Wochenenden, wenn die Märkte sonst überall geschlossen sind",
+     "Auf längeren Zeitrahmen; es kann sich über Wochen oder Monate bilden"
+    ],
+    "e": "Rounding Tops/Bottoms bilden sich typischerweise auf längeren Zeitrahmen, sogar über Wochen oder Monate."
+   },
+   {
+    "q": "Warum zählt Geduld bei diesem Muster?",
+    "o": [
+     "Tut sie nicht, man muss stets sofort und schnell entscheiden",
+     "Weil es sich langsam bildet, kann ein hastiger Einstieg verfrüht sein",
+     "Weil Geduld die Qualität von Trading-Entscheidungen nie beeinflusst",
+     "Weil sich das Muster stets vollständig an einem Tag bildet"
+    ],
+    "e": "Weil sich das Muster langsam bildet, kann ein hastiger Einstieg vor bestätigter Umkehr leicht verfrüht sein."
+   }
+  ]
+ },
+ "90": {
+  "t": "Der Keltner-Kanal",
+  "s": "Die ATR-basierte Schwester der Bollinger-Bänder",
+  "cards": [
+   {
+    "t": "Was ist der Keltner-Kanal?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Keltner-Kanal</strong> besteht aus einem mittleren gleitenden Durchschnitt und zwei aus dem ATR (Volatilität) berechneten Bändern — ein ähnliches Konzept wie Bollinger-Bänder, aber auf anderer mathematischer Grundlage.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich von Bollinger-Bändern?",
+    "b": "<p>Während Bollinger-Bänder zur Berechnung die <strong style=\"color:#CC66FF\">statistische Standardabweichung</strong> nutzen, nutzt der Keltner-Kanal den <strong style=\"color:#CC66FF\">ATR</strong> — meist ergibt das glattere, weniger „sprunghafte“ Bänder.</p>"
+   },
+   {
+    "t": "Eine Squeeze-Strategie aus beiden Indikatoren",
+    "b": "<p>Viele Trader <strong style=\"color:#CC66FF\">nutzen Bollinger-Bänder und Keltner-Kanal gemeinsam</strong> — wenn sich die Bollinger-Bänder INNERHALB des Keltner-Kanals verengen, signalisiert das einen „Squeeze“, oft den Vorboten einer großen Bewegung.</p>"
+   },
+   {
+    "t": "Warum ist diese Kombination im Daytrading nützlich?",
+    "b": "<p>Einen Squeeze zu erkennen hilft, dich <strong style=\"color:#CC66FF\">auf steigende Volatilität vorzubereiten</strong>, bevor sie tatsächlich eintritt — ein Timing-Vorteil bei ausbruchsbasierten Strategien.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Woraus besteht der Keltner-Kanal?",
+    "o": [
+     "Aus zwei Fibonacci-Niveaus und einer Mittellinie",
+     "Aus einer Mittellinie (EMA) und ATR-basierten oberen/unteren Bändern",
+     "Aus zwei abweichungsbasierten Bändern um einen einfachen Durchschnitt",
+     "Aus zwei gleitenden Durchschnitten und dem Histogramm dazwischen"
+    ],
+    "e": "Der Keltner-Kanal besteht aus einer EMA-Mittellinie und aus dem ATR berechneten oberen/unteren Bändern."
+   },
+   {
+    "q": "Worin unterscheidet er sich von Bollinger-Bändern?",
+    "o": [
+     "Der Keltner-Kanal ist unter echten Marktbedingungen nie anwendbar",
+     "Bollinger ist in jedem Fall viel genauer als Keltner",
+     "Keltner nutzt den ATR, Bollinger die Standardabweichung für die Bandbreite",
+     "Kein wesentlicher Unterschied, stets genau derselbe Indikator"
+    ],
+    "e": "Der Keltner-Kanal nutzt den ATR (Volatilität), Bollinger-Bänder die Standardabweichung zur Bestimmung der Bandbreite."
+   },
+   {
+    "q": "Warum ist der Keltner-Kanal typischerweise glatter als Bollinger?",
+    "o": [
+     "Die ATR-basierte Berechnung reagiert weniger auf plötzliche Spitzen",
+     "Ist er nicht, er ist stets viel unruhiger als Bollinger",
+     "Weil der Keltner-Kanal auf keine Kursbewegung reagiert",
+     "Weil Bollinger-Bänder stets fest und unverändert bleiben"
+    ],
+    "e": "Die ATR-basierte Berechnung reagiert weniger empfindlich auf plötzliche Kursspitzen, daher kann der Keltner-Kanal glatter sein."
+   },
+   {
+    "q": "Was kann es signalisieren, wenn der Kurs ständig am oberen Band entlangläuft?",
+    "o": [
+     "Nichts, stets ein bedeutungsloser Zufall im Chart",
+     "Eine bevorstehende Abwärts-Trendumkehr",
+     "Einen starken, anhaltenden Aufwärtstrend und Momentum",
+     "Einen seitwärts laufenden, richtungslosen Markt"
+    ],
+    "e": "Läuft der Kurs ständig am oberen Band entlang, kann das einen starken, anhaltenden Aufwärtstrend und Momentum signalisieren."
+   },
+   {
+    "q": "Wann kann der Keltner-Kanal helfen, einen Squeeze zu erkennen?",
+    "o": [
+     "Wenn der Kurs über den Keltner-Kanal ausbricht",
+     "Wenn sich die Bollinger-Bänder innerhalb des Keltner-Kanals verengen",
+     "Nie, das ist allein eine Funktion der Bollinger-Bänder",
+     "Wenn sich der Keltner-Kanal über die Bollinger-Bänder hinaus weitet"
+    ],
+    "e": "Verengen sich die Bollinger-Bänder innerhalb des Keltner-Kanals, ist das ein bekanntes Squeeze-Signal vor einem möglichen Ausbruch."
+   }
+  ]
+ },
+ "91": {
+  "t": "Trendlinien-Trading in der Praxis",
+  "s": "Wie man eine Trendlinie als echten Einstiegspunkt nutzt",
+  "cards": [
+   {
+    "t": "Die Trendlinie als dynamische Unterstützung/Widerstand",
+    "b": "<p>Eine gut gezeichnete <strong style=\"color:#CC66FF\">Trendlinie kann selbst als dynamische Unterstützung/Widerstand wirken</strong> — der Kurs prallt oft von ihr ab, ähnlich wie von einem horizontalen Niveau.</p>"
+   },
+   {
+    "t": "Einstieg beim Abprall von der Trendlinie",
+    "b": "<p>Viele Trader steigen im Moment eines <strong style=\"color:#CC66FF\">Rücksetzers zur Trendlinie und des Abpralls davon</strong> ein, in Erwartung einer Trendfortsetzung — das kann ein besseres Chance-Risiko-Verhältnis bieten als ein Einstieg mitten im Trend.</p>"
+   },
+   {
+    "t": "Warum zählen mehrere Berührungspunkte?",
+    "b": "<p>Je <strong style=\"color:#CC66FF\">öfter der Kurs dieselbe Trendlinie berührt und davon abgeprallt</strong> ist, ohne sie zu brechen, desto relevanter und „schärfer“ kann diese Linie gelten.</p>"
+   },
+   {
+    "t": "Ein Trendlinienbruch als Ausstiegssignal",
+    "b": "<p>Wird eine zuvor <strong style=\"color:#CC66FF\">beständig haltende</strong> Trendlinie plötzlich überzeugend (per Schlusskurs) gebrochen, ist das oft ein Zeichen, die Position zu schließen oder zumindest das Risiko zu überprüfen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Wie lässt sich eine Trendlinie für einen Einstieg nutzen?",
+    "o": [
+     "Ein Abprall von der Trendlinie, Einstieg in Trendrichtung",
+     "Gar nicht, eine Trendlinie taugt nur für nachträgliche Analyse",
+     "Sofortiger Einstieg, wenn sich die Farbe der Trendlinie ändert",
+     "In jedem Fall nur Einstieg, bevor die Trendlinie bricht"
+    ],
+    "e": "Viele Trader nutzen einen Abprall von der Trendlinie als Einstiegssignal in Trendrichtung."
+   },
+   {
+    "q": "Warum zählt Bestätigung beim Abprall von einer Trendlinie?",
+    "o": [
+     "Weil eine Trendlinie nie ein nützliches, echtes Handelssignal gibt",
+     "Tut sie nicht, der Abprall allein ist stets ein ausreichendes Signal",
+     "Eine bloße Berührung garantiert noch keinen echten Abprall",
+     "Weil die Berührung selbst den Abprall garantiert"
+    ],
+    "e": "Eine bloße Berührung garantiert keinen echten Abprall, daher lohnt es sich, auf Bestätigung zu warten."
+   },
+   {
+    "q": "Wohin gehört der Stop-Loss beim Trendlinien-Trading?",
+    "o": [
+     "Etwas jenseits der Trendlinie, mit Spielraum für normale Schwankung",
+     "Auf den Tageseröffnungskurs, unabhängig von der Trendlinie",
+     "Genau auf die Trendlinie, ohne einen Pixel Spielraum",
+     "Beim Handel an einer Trendlinie braucht man keinen Stop-Loss"
+    ],
+    "e": "Den Stop etwas jenseits der Trendlinie setzen, mit Spielraum für normale Marktschwankung."
+   },
+   {
+    "q": "Warum sollte man einer einzelnen Trendlinie nicht blind vertrauen?",
+    "o": [
+     "Man kann, eine einzelne Trendlinie ist stets ausreichender Beweis",
+     "Weil Trendlinien unter keinen Marktbedingungen brechen können",
+     "Weil eine Trendlinie stets eine objektive, mathematisch exakte Linie ist",
+     "Eine Trendlinie ist subjektiv, und ein Bruch kann das Trendende markieren"
+    ],
+    "e": "Eine Trendlinie wird subjektiv gezeichnet, und ihr Bruch kann eine Abschwächung oder das Ende des Trends signalisieren."
+   },
+   {
+    "q": "Warum nach einer von mehreren Berührungspunkten gestützten Trendlinie suchen?",
+    "o": [
+     "Weil nur die jüngste Berührung zählt, die anderen sind egal",
+     "Weil die Genauigkeit einer Trendlinie nur von der Chartfarbe abhängt",
+     "Mehr Berührungen stärken echte Relevanz und Verlässlichkeit der Linie",
+     "Unnötig, eine einzige Berührung reicht stets"
+    ],
+    "e": "Eine an mehreren Punkten berührte und gestützte Trendlinie gilt als stärkeres, verlässlicheres Niveau."
+   }
+  ]
+ },
+ "92": {
+  "t": "Das Marubozu-Kerzenmuster",
+  "s": "Die „kahle“ Kerze, die keinen Zweifel an der Stimmung der Sitzung lässt",
+  "cards": [
+   {
+    "t": "Was ist eine Marubozu-Kerze?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Marubozu</strong> (japanisch für „kahl“) ist eine Kerze OHNE oder mit minimalen Dochten — die Eröffnung ist das Tief der Periode und der Schluss das Hoch (im bullischen Fall), oder umgekehrt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"12.0\" width=\"16\" height=\"116.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bullischer Marubozu: keine Dochte, Eröffnung ist das Tief, Schluss das Hoch</p>"
+   },
+   {
+    "t": "Warum signalisiert sie eine so starke, klare Stimmung?",
+    "b": "<p>Das Fehlen von Dochten bedeutet, dass <strong style=\"color:#CC66FF\">die Käufer (im bullischen Fall) den Kurs die ganze Periode kontrollierten</strong> — es gab keinen ernsten Widerstand oder Rücksetzer, was die Stärke der Richtung zeigt.</p>"
+   },
+   {
+    "t": "Bullischer vs. bärischer Marubozu",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">bullischer Marubozu</strong> (grün, ohne Dochte) signalisiert starke Kontrolle der Käufer; ein <strong style=\"color:#CC66FF\">bärischer Marubozu</strong> (rot, ohne Dochte) starke Kontrolle der Verkäufer.</p>"
+   },
+   {
+    "t": "Wann ist dieses Signal am verlässlichsten?",
+    "b": "<p>Ein Marubozu ist das stärkste Signal <strong style=\"color:#CC66FF\">mit hohem Volumen an einem wichtigen Niveau</strong> (ein Ausbruch, Trendbeginn) — allein, mitten in einer Seitwärtsphase, ist er weniger bedeutsam.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet eine Marubozu-Kerze?",
+    "o": [
+     "Nur eine lange Gerade ganz ohne Körper und Docht",
+     "Eine Kerze mit kleinem Körper und langen Dochten auf beiden Seiten",
+     "Eine Kerze mit großem Körper und praktisch ohne Dochte",
+     "Eine Kerze mit kleinem Körper und zwei langen Dochten"
+    ],
+    "e": "Ein Marubozu ist eine Kerze mit großem Körper praktisch ohne Dochte, die an den Extremen eröffnet und schließt."
+   },
+   {
+    "q": "Was signalisiert ein bullischer Marubozu?",
+    "o": [
+     "Unentschlossenheit und ausgeglichene Kräfte",
+     "Starke Dominanz der Verkäufer",
+     "Unentschlossenheit und einen ausgeglichenen Kampf der Marktteilnehmer",
+     "Starke, einseitige Käuferkontrolle über die ganze Periode"
+    ],
+    "e": "Ein bullischer Marubozu signalisiert starke, einseitige Käuferkontrolle, da Käufer die ganze Periode ohne Dochte dominierten."
+   },
+   {
+    "q": "Warum hat ein Marubozu keine Dochte?",
+    "o": [
+     "Weil der Broker die Dochte bei der Chartanzeige manuell löscht",
+     "Eröffnung und Schluss fallen mit den Extremen der Periode zusammen",
+     "Weil der Marubozu nur theoretisch ist und nie wirklich vorkommt",
+     "Zufällig, am Markt steckt kein logischer Grund dahinter"
+    ],
+    "e": "Beim Marubozu fallen Eröffnung und Schluss mit Hoch und Tief der Periode zusammen, daher hat er keine Dochte."
+   },
+   {
+    "q": "Warum ist das Auftreten eines Marubozu ein starkes Signal?",
+    "o": [
+     "Weil lange Dochte Unentschlossenheit signalisieren",
+     "Weil ein Marubozu stets das Trendende signalisiert",
+     "Weil Dochte stets eine Umkehr signalisieren",
+     "Einseitige, dochtlose Dominanz zeigt klare Marktstärke"
+    ],
+    "e": "Die einseitige, dochtlose Dominanz eines Marubozu zeigt eine klare, starke Marktüberzeugung in diese Richtung."
+   },
+   {
+    "q": "Warum zählt auch bei der Deutung eines Marubozu der Kontext?",
+    "o": [
+     "Am Trendbeginn oder im Seitwärtsmarkt kann das Muster Verschiedenes bedeuten",
+     "Weil der Kontext die Bedeutung keines Kerzenmusters beeinflusst",
+     "Weil ein Marubozu nur auf Tagescharts vorkommt",
+     "Tut er nicht, ein Marubozu bedeutet unabhängig von allem stets dasselbe"
+    ],
+    "e": "Am Trendbeginn (Fortsetzung) oder im Seitwärtsmarkt (Ausbruch) kann ein Marubozu Verschiedenes bedeuten."
+   }
+  ]
+ },
+ "98": {
+  "t": "Das Inside-Bar-Muster",
+  "s": "Eine Kerze, die vollständig in die vorherige passt",
+  "cards": [
+   {
+    "t": "Was ist ein Inside Bar?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Inside Bar</strong> ist eine Kerze, deren Hoch und Tief beide INNERHALB der Spanne der VORHERIGEN Kerze liegen — optisch scheint sie sich in die vorherige „einzunisten“.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"49.4\" width=\"16\" height=\"74.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"38.2\" x2=\"166.0\" y2=\"98.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"68.1\" width=\"16\" height=\"18.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Inside Bar: die zweite Kerze liegt vollständig in der Spanne der ersten</p>"
+   },
+   {
+    "t": "Was signalisiert ein Inside Bar?",
+    "b": "<p>Ein Inside Bar signalisiert <strong style=\"color:#CC66FF\">Konsolidierung und Unentschlossenheit</strong> — der Markt „ruht“, bevor er entscheidet, wohin es geht. Er erscheint oft nach einer starken Bewegung, als kurze Pause.</p>"
+   },
+   {
+    "t": "Wie nutzt man ihn als Ausbruchsstrategie?",
+    "b": "<p>Viele Trader <strong style=\"color:#CC66FF\">steigen beim Bruch der Inside-Bar-Spanne ein</strong> — bricht der Kurs über das Hoch des Inside Bar, ist das bullisch; unter sein Tief, bärisch.</p>"
+   },
+   {
+    "t": "Warum zählt auch hier der Kontext?",
+    "b": "<p>Ein Inside Bar lässt sich am verlässlichsten <strong style=\"color:#CC66FF\">mitten in einem starken Trend, als Fortsetzungssignal</strong> deuten — mitten in einem Seitwärtsmarkt, ohne Kontext, ist er weit weniger aussagekräftig.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Inside-Bar-Muster?",
+    "o": [
+     "Eine Kerze, die die Spanne der vorherigen vollständig umschließt",
+     "Eine Kerze, deren ganze Spanne innerhalb der vorherigen liegt",
+     "Eine Kerze vollständig außerhalb der Spanne der vorherigen",
+     "Eine Kerze, die in beide Richtungen größer ist als die vorherige"
+    ],
+    "e": "Ein Inside Bar ist eine Kerze, deren ganze Kursspanne (Hoch und Tief) innerhalb der vorherigen Kerze liegt."
+   },
+   {
+    "q": "Was signalisiert das Auftreten eines Inside Bar typischerweise?",
+    "o": [
+     "Einen starken Einbahntrend und hohe Volatilität",
+     "Konsolidierung und Unentschlossenheit, oft als Fortsetzungssignal",
+     "Eine sofortige, scharfe Trendumkehr",
+     "Einen starken, beschleunigten Trend und Ausbruch"
+    ],
+    "e": "Ein Inside Bar signalisiert Konsolidierung und vorübergehende Unentschlossenheit, oft als Fortsetzungssignal für den Haupttrend."
+   },
+   {
+    "q": "Wie nutzen viele den Inside Bar als Einstiegssignal?",
+    "o": [
+     "Sie steigen nur nach dem offiziellen Marktschluss ein, nie früher",
+     "Sie steigen bei einem Inside Bar nie ein, weil er stets ein Fehlsignal ist",
+     "Sie steigen beim Bruch eines Inside-Bar-Extrems in Ausbruchsrichtung ein",
+     "Sie steigen stets genau in der Mitte des Inside Bar ein, ohne Ausbruch"
+    ],
+    "e": "Viele steigen beim Bruch von Hoch oder Tief des Inside Bar in Ausbruchsrichtung ein."
+   },
+   {
+    "q": "Warum ist ein Inside Bar an einem wichtigen Niveau ein stärkeres Signal?",
+    "o": [
+     "Weil ein Inside Bar nie mit einem technischen Niveau zusammenhängt",
+     "Ist er nicht, er ist unabhängig vom Kontext stets gleich bedeutsam",
+     "Der Kontext (Trend, Niveau) kann die echte Bedeutung der Konsolidierung bestätigen",
+     "Weil der Kontext die Verlässlichkeit keines Kerzenmusters beeinflusst"
+    ],
+    "e": "Erscheint ein Inside Bar an einem wichtigen Niveau oder im Trend, kann der Kontext seine Bedeutung bestätigen."
+   },
+   {
+    "q": "Warum nennt man die vorherige, größere Kerze manchmal „Mother Bar“?",
+    "o": [
+     "Weil diese Kerze stets lange Dochte auf beiden Seiten hat",
+     "Weil die nächste, kleinere Kerze (der Inside Bar) vollständig in ihr liegt",
+     "Weil diese Kerze stets die größte im ganzen Chart ist",
+     "Weil diese Kerze unabhängig von der Richtung stets grün ist"
+    ],
+    "e": "Sie heißt „Mother Bar“, weil der nächste, kleinere Inside Bar vollständig in ihrer Spanne liegt."
+   }
+  ]
+ },
+ "99": {
+  "t": "Überschneidungen der Handelssitzungen",
+  "s": "Wenn zwei Marktsitzungen gleichzeitig aktiv sind",
+  "cards": [
+   {
+    "t": "Was passiert bei einer Sitzungsüberschneidung?",
+    "b": "<p>Wenn sich zwei Haupthandelssitzungen <strong style=\"color:#CC66FF\">zeitlich überschneiden</strong> (z. B. die europäische und die US-Sitzung), steigen Liquidität und Volatilität typischerweise — mehr Marktteilnehmer sind gleichzeitig aktiv.</p>"
+   },
+   {
+    "t": "Warum ist das für viele Werte die aktivste Phase?",
+    "b": "<p>Während der Überschneidung handeln <strong style=\"color:#CC66FF\">institutionelle und private Teilnehmer beider Regionen</strong> gleichzeitig, was das Tagesvolumen stark in dieses engere Fenster konzentriert.</p>"
+   },
+   {
+    "t": "Warum achten Devisenhändler besonders darauf?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">Überschneidung London–New York</strong> ist eine der wichtigsten, aktivsten Phasen am Devisenmarkt — viele Forex-Daytrader legen ihr aktives Handeln gezielt in dieses Fenster.</p>"
+   },
+   {
+    "t": "Warum ist diese Phase nicht für jeden ideal?",
+    "b": "<p>Die erhöhte Volatilität <strong style=\"color:#CC66FF\">bietet größere Chancen auf schnellen Gewinn, aber auch auf schnellen Verlust</strong> — Anfänger sollten diese intensivere Phase womöglich vorsichtiger angehen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist eine Sitzungsüberschneidung?",
+    "o": [
+     "Der Teil des Handelstags, in dem nur eine Börse geöffnet ist",
+     "Wenn zwei Haupt-Börsensitzungen gleichzeitig aktiv sind",
+     "Wenn eine einzelne Börse geöffnet ist",
+     "Die offizielle Pflichtpause im Tageshandel für jeden Wert"
+    ],
+    "e": "Eine Sitzungsüberschneidung ist die Zeit, in der zwei Haupt-Börsensitzungen (z. B. London und New York) gleichzeitig aktiv sind."
+   },
+   {
+    "q": "Warum ist die Überschneidung London–New York für Devisenhändler wichtig?",
+    "o": [
+     "Weil der Markt dann für jeden Wert offiziell und zwangsweise stoppt",
+     "Weil nur dann überhaupt ein Währungspaar handelbar ist",
+     "Tagesliquidität und -volumen sind dann typischerweise am höchsten",
+     "Ist sie nicht, diese Phase bleibt stets völlig ruhig"
+    ],
+    "e": "Während der Überschneidung London–New York sind Tagesliquidität und Handelsvolumen am Devisenmarkt typischerweise am höchsten."
+   },
+   {
+    "q": "Warum ist die Volatilität während einer Überschneidung höher?",
+    "o": [
+     "Ist sie nicht, sie ist stets genau wie in jeder anderen Phase",
+     "Weil das Gesetz die Märkte verpflichtet, bei Überschneidungen die Volatilität zu erhöhen",
+     "Weil der Spread bei einer Überschneidung stets auf null fällt",
+     "Zwei gleichzeitig aktive große Märkte können die Kursbewegung verstärken"
+    ],
+    "e": "Zwei gleichzeitig aktive große Märkte können die Kursbewegung und die Tagesvolatilität verstärken."
+   },
+   {
+    "q": "Welche Sitzungsüberschneidung ist am Devisenmarkt am bekanntesten?",
+    "o": [
+     "Nur die Überschneidung der asiatischen und australischen Sitzung",
+     "Die Überschneidung der Sitzungen London und New York",
+     "Nur die Überschneidung von Tokio und Hongkong",
+     "Im Forex gibt es keine Überschneidung, Sitzungen folgen stets aufeinander"
+    ],
+    "e": "Die meistgenannte und wichtigste Überschneidung ist die Phase zwischen den Sitzungen London und New York."
+   },
+   {
+    "q": "Warum lohnt es sich, die für den eigenen Wert relevanten Sitzungen zu kennen?",
+    "o": [
+     "Es ist egal, jeder Wert verhält sich in jeder Phase gleich",
+     "Weil man nur so erfährt, wann die Börse offiziell öffnet",
+     "Weil Sitzungen das Verhalten keines Werts beeinflussen",
+     "Es hilft zu planen, wann der aktivste, liquideste Handel zu erwarten ist"
+    ],
+    "e": "Die Kenntnis der Sitzungen hilft zu planen, wann für den eigenen Wert der aktivste, liquideste Handel zu erwarten ist."
+   }
+  ]
+ },
+ "104": {
+  "t": "Golden Cross und Death Cross",
+  "s": "Die berühmte Kreuzung gleitender Durchschnitte, von der sogar die Nachrichten berichten",
+  "cards": [
+   {
+    "t": "Was ist ein Golden Cross?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Golden Cross</strong> tritt ein, wenn ein kürzerer gleitender Durchschnitt (z. B. 50 Tage) einen längeren (z. B. 200 Tage) von unten KREUZT — ein viel beachtetes, längerfristiges bullisches Signal.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"86.0\" y1=\"96.8\" x2=\"86.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"110.2\" width=\"16\" height=\"8.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"83.4\" x2=\"118.0\" y2=\"119.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"92.3\" width=\"16\" height=\"17.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"65.5\" x2=\"150.0\" y2=\"101.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"74.5\" width=\"16\" height=\"17.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"38.8\" x2=\"182.0\" y2=\"83.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"47.7\" width=\"16\" height=\"26.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"12.0\" x2=\"214.0\" y2=\"56.6\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"20.9\" width=\"16\" height=\"26.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Ein Aufwärtstrend, in dem ein schnellerer Durchschnitt einen langsameren von unten kreuzt</p>"
+   },
+   {
+    "t": "Was ist ein Death Cross?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Death Cross</strong> ist sein Spiegelbild: Der kürzere gleitende Durchschnitt kreuzt den längeren von OBEN — ein viel beachtetes bärisches Signal, das bei größeren Marktrückgängen oft in den Medien erwähnt wird.</p>"
+   },
+   {
+    "t": "Warum ist es ein „nachlaufendes“ Signal?",
+    "b": "<p>Weil beide gleitenden Durchschnitte <strong style=\"color:#CC66FF\">aus vergangenen Kursen berechnet werden</strong>, signalisiert das Golden/Death Cross den Trendwechsel stets SPÄT — wenn die Kreuzung eintritt, ist ein Großteil der Bewegung schon gelaufen.</p>"
+   },
+   {
+    "t": "Warum beobachten es trotzdem so viele, wenn es so stark nachläuft?",
+    "b": "<p>Das Golden/Death Cross ist ein <strong style=\"color:#CC66FF\">weithin bekanntes und beachtetes</strong> Signal — das allein kann ihm Marktrelevanz verleihen, da viele institutionelle und private Teilnehmer darauf reagieren, was eine sich selbst erfüllende Wirkung erzeugen kann.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Golden Cross?",
+    "o": [
+     "Ein längerer Durchschnitt kreuzt einen kürzeren von unten, mit bullischem Signal",
+     "Ein kürzerer Durchschnitt kreuzt den längeren von oben, mit bärischem Signal",
+     "Wenn zwei Durchschnitte parallel laufen, ohne sich zu kreuzen",
+     "Ein längerer Durchschnitt kreuzt einen kürzeren von oben, mit bärischem Signal"
+    ],
+    "e": "Ein Golden Cross tritt ein, wenn ein kürzerer gleitender Durchschnitt einen längeren von unten kreuzt, als bullisches Signal."
+   },
+   {
+    "q": "Was ist ein Death Cross?",
+    "o": [
+     "Das Spiegelbild des Golden Cross, ein bärisches Signal bei der Kreuzung",
+     "Ein kürzerer Durchschnitt kreuzt den längeren von unten",
+     "Zwei parallel laufende gleitende Durchschnitte",
+     "In jeder Hinsicht genau dasselbe wie ein Golden Cross"
+    ],
+    "e": "Ein Death Cross spiegelt das Golden Cross: Der kürzere Durchschnitt kreuzt den längeren von oben, ein bärisches Signal."
+   },
+   {
+    "q": "Welches Durchschnittspaar wird dafür am häufigsten genutzt?",
+    "o": [
+     "Nur Tageseröffnung und -schluss, ganz ohne gleitenden Durchschnitt",
+     "Nur die 5- und 10-Tage-Durchschnitte",
+     "Die Summe aus Tagesvolumen und Brokerprovision",
+     "Die 50- und 200-Tage-Durchschnitte"
+    ],
+    "e": "Die Kreuzung der 50- und 200-Tage-Durchschnitte wird am häufigsten als Golden/Death Cross beobachtet."
+   },
+   {
+    "q": "Warum kann das ein nachlaufendes Signal sein?",
+    "o": [
+     "Es beruht auf langperiodischen Durchschnitten, die von Natur aus langsam reagieren",
+     "Weil gleitende Durchschnitte nie mit der echten Trendrichtung zusammenhängen",
+     "Weil der Broker gerade dieses Signal bewusst verlangsamt",
+     "Ist es nicht, es signalisiert die Umkehr stets sofort in Echtzeit"
+    ],
+    "e": "Weil es auf langperiodischen (50/200-Tage-)Durchschnitten beruht, reagiert das Signal langsam auf Trendwechsel."
+   },
+   {
+    "q": "Warum ist bei diesem Signal Bestätigung mit anderen Werkzeugen wichtig?",
+    "o": [
+     "Weil das Golden/Death Cross nie nützliche, echte Information gibt",
+     "Wie jeder andere Indikator ist es für sich nicht zu 100 % verlässlich",
+     "Ist sie nicht, für sich ist es stets ein völlig ausreichendes Signal",
+     "Weil Bestätigung die Verlässlichkeit keines Signals verbessert"
+    ],
+    "e": "Wie jeder technische Indikator ist das Golden/Death Cross für sich nicht zu 100 % verlässlich und braucht Bestätigung."
+   }
+  ]
+ },
+ "105": {
+  "t": "Anchored VWAP",
+  "s": "Der VWAP, den du selbst ab einem wichtigen Punkt startest",
+  "cards": [
+   {
+    "t": "Was ist Anchored VWAP?",
+    "b": "<p>Während der klassische VWAP sich jeden Tag automatisch zurücksetzt, lässt dich der <strong style=\"color:#CC66FF\">Anchored VWAP</strong> (verankerter VWAP) den Startpunkt SELBST wählen — z. B. den Zeitpunkt einer wichtigen Nachricht oder ein bedeutendes Hoch/Tief.</p>"
+   },
+   {
+    "t": "Warum ist er nach einem wichtigen Ereignis nützlich?",
+    "b": "<p>Willst du nach einer großen Nachricht wissen, <strong style=\"color:#CC66FF\">wie „teuer“ oder „billig“ der Kurs seither war</strong>, gibt ein im Moment der Nachricht gestarteter Anchored VWAP eine genauere Referenz als der Tages-VWAP.</p>"
+   },
+   {
+    "t": "Anchored VWAP als dynamisches Niveau ab bedeutenden Punkten",
+    "b": "<p>Viele Trader starten einen Anchored VWAP ab einem <strong style=\"color:#CC66FF\">bedeutenden lokalen Hoch oder Tief</strong> und erhalten so eine eigene, an dieses Ereignis gebundene Unterstützungs-/Widerstandslinie.</p>"
+   },
+   {
+    "t": "Warum ist er flexibler als der klassische VWAP?",
+    "b": "<p>Der klassische VWAP <strong style=\"color:#CC66FF\">setzt sich jeden Tag starr zurück</strong> — der Anchored VWAP lässt sich dagegen ab jedem für dich relevanten Startpunkt verfolgen, was eine viel maßgeschneiderte Analyse erlaubt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Worin unterscheidet sich der Anchored VWAP vom klassischen VWAP?",
+    "o": [
+     "Der klassische VWAP ist unter echten Marktbedingungen nie anwendbar",
+     "Er rechnet ab einem beliebig gewählten Punkt, nicht ab der Tageseröffnung",
+     "Er rechnet nur ab Volumenspitzen",
+     "Der Anchored VWAP ist in jedem anderen Fall stets viel genauer"
+    ],
+    "e": "Der Anchored VWAP rechnet ab einem beliebig gewählten Punkt (z. B. große Nachricht oder Hoch), nicht ab der Tageseröffnung."
+   },
+   {
+    "q": "Wann ist es nützlich, ab dem Zeitpunkt eines bedeutenden Ereignisses zu verankern?",
+    "o": [
+     "Weil der Anchored VWAP nur für Intraday-Ereignisse gilt",
+     "Nie, die Tageseröffnung ist stets der beste Startpunkt",
+     "Weil ein bedeutendes Ereignis die Relevanz des Durchschnittskurses nie beeinflusst",
+     "Er zeigt den Durchschnittskurs seit einem wichtigen Ereignis und gibt Kontext"
+    ],
+    "e": "Die Verankerung ab einem bedeutenden Ereignis zeigt den Durchschnittskurs seither und gibt dem aktuellen Kurs Kontext."
+   },
+   {
+    "q": "Warum ist er flexibler als der klassische Tages-VWAP?",
+    "o": [
+     "Er lässt sich ab jedem Startpunkt anwenden, nicht nur ab der Tageseröffnung",
+     "Weil der klassische VWAP sich nie zurücksetzt und laufend rechnet",
+     "Weil der Anchored VWAP nur auf dem Wochenzeitrahmen sinnvoll ist",
+     "Ist er nicht, er ist stets weniger nützlich als der klassische VWAP"
+    ],
+    "e": "Der Anchored VWAP ist flexibler, weil er an jedem Punkt starten kann, nicht nur an der Tageseröffnung."
+   },
+   {
+    "q": "Wofür können Swingtrader den Anchored VWAP nutzen?",
+    "o": [
+     "Nur für minutengenaue Intraday-Entscheidungen, sonst nichts",
+     "Um täglich den Hebel festzulegen",
+     "Um den genauen Zeitpunkt des Tageshochs vorherzusagen",
+     "Um den Durchschnittskurs seit einem bedeutenden Hoch oder Tief zu verfolgen"
+    ],
+    "e": "Swingtrader können ihn nutzen, um den Durchschnittskurs seit einem bedeutenden Hoch oder Tief über einen längeren Horizont zu verfolgen."
+   },
+   {
+    "q": "Warum ist die Anwendung des Anchored VWAP subjektiv?",
+    "o": [
+     "Weil der Anchored VWAP stets allen dasselbe Ergebnis liefert",
+     "Die Wahl des Startpunkts (Anker) kann sich zwischen Tradern unterscheiden",
+     "Ist sie nicht, der Anker steht für alle eindeutig fest",
+     "Weil die Software den Ankerpunkt stets zufällig wählt"
+    ],
+    "e": "Die Anwendung ist subjektiv, weil die Wahl des Ankerpunkts zwischen Tradern abweichen kann."
+   }
+  ]
+ },
+ "106": {
+  "t": "Fibonacci-Extensionen",
+  "s": "Kursziele jenseits des Retracements setzen",
+  "cards": [
+   {
+    "t": "Worin unterscheidet sich eine Extension vom Retracement?",
+    "b": "<p>Während ein Fibonacci-<strong style=\"color:#CC66FF\">Retracement</strong> mögliche Unterstützung/Widerstand INNERHALB einer Bewegung markiert, schätzt eine Fibonacci-<strong style=\"color:#CC66FF\">Extension</strong> mögliche Kursziele JENSEITS der Bewegung.</p>"
+   },
+   {
+    "t": "Wann nutzt man Extensionen?",
+    "b": "<p>Extensionen dienen typischerweise <strong style=\"color:#CC66FF\">zum Setzen von Take-Profit-Niveaus</strong>, wenn ein Trend weiterläuft — wohin der Kurs nach dem Bruch eines früheren Hochs/Tiefs als Nächstes laufen könnte.</p>"
+   },
+   {
+    "t": "Die meistbeachteten Extensionsniveaus",
+    "b": "<p>Die gebräuchlichsten Niveaus sind <strong style=\"color:#CC66FF\">127,2 %, 161,8 % und 261,8 %</strong> — wie die Retracement-Niveaus mathematisch aus Verhältnissen der Fibonacci-Folge abgeleitet.</p>"
+   },
+   {
+    "t": "Warum nur ein Wegweiser, kein garantiertes Ziel?",
+    "b": "<p>Wie jedes Fibonacci-Werkzeug sind Extensionen ein <strong style=\"color:#CC66FF\">Wahrscheinlichkeitswegweiser</strong> — eine nützliche Referenz zum Setzen von Take-Profits, aber entscheide nie allein darauf, ohne weitere Bestätigung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Worin unterscheidet sich eine Fibonacci-Extension vom Retracement?",
+    "o": [
+     "Extensionen gelten nur in Seitwärtsmärkten",
+     "Retracements sind stets viel genauer als Extensionen",
+     "Kein wesentlicher Unterschied, praktisch stets dasselbe Werkzeug",
+     "Eine Extension schätzt mögliche Ziele jenseits der ursprünglichen Bewegung"
+    ],
+    "e": "Eine Fibonacci-Extension schätzt mögliche Ziele JENSEITS der ursprünglichen Bewegung, ein Retracement misst die Korrektur."
+   },
+   {
+    "q": "Wofür werden Extensionsniveaus in der Praxis genutzt?",
+    "o": [
+     "Um mögliche Kursziele bei Trendfortsetzung zu schätzen",
+     "Zur Berechnung des Tagesvolumens",
+     "Zur Berechnung des genauen Einstiegskurses",
+     "Zur Berechnung des genauen Stop-Loss-Niveaus"
+    ],
+    "e": "Extensionsniveaus dienen zur Schätzung möglicher Kursziele, wenn ein Trend über die ursprüngliche Bewegung hinaus weiterläuft."
+   },
+   {
+    "q": "Welches ist eines der meistbeachteten Extensionsverhältnisse?",
+    "o": [
+     "Das 10-%-Niveau, ein extrem niedriges Verhältnis",
+     "Das 161,8-%-Niveau",
+     "Das 0-%-Niveau, also lediglich der Ausgangspunkt der Bewegung",
+     "Das 50-%-Niveau, stets das gebräuchlichste Verhältnis"
+    ],
+    "e": "Viele halten das 161,8-%-Niveau für eines der wichtigsten Fibonacci-Extensionsniveaus zur Zielschätzung."
+   },
+   {
+    "q": "Warum ist auch die Anwendung von Extensionen subjektiv?",
+    "o": [
+     "Weil sich die Extensionsverhältnisse von Wert zu Wert ständig ändern",
+     "Weil die Software die Niveaus stets automatisch zufällig zeichnet",
+     "Weil Extensionsniveaus stets feste Zahlen sind",
+     "Die Wahl der Ankerpunkte kann sich zwischen Tradern unterscheiden"
+    ],
+    "e": "Extensionen sind subjektiv, weil die Wahl der Ankerpunkte (Anfang/Ende der Bewegung) zwischen Tradern abweichen kann."
+   },
+   {
+    "q": "Warum ist ein Extensionsniveau stärker, wenn es mit anderen Signalen zusammenfällt?",
+    "o": [
+     "Weil Extensionsniveaus nie mit anderen Signalen zusammenfallen",
+     "Zusammenfallende unabhängige Signale (Konfluenz) machen das Niveau verlässlicher",
+     "Ist es nicht, eine Extension ist für sich stets ein ausreichendes Signal",
+     "Weil ein Zusammenfallen stets ein zufälliges, bedeutungsloses Ereignis ist"
+    ],
+    "e": "Fällt ein Extensionsniveau nach dem Konfluenzprinzip mit anderen technischen Signalen zusammen, wird das Ziel verlässlicher."
+   }
+  ]
+ },
+ "107": {
+  "t": "Ablehnungsdochte",
+  "s": "Wenn ein langer Schatten für sich ein starkes Signal ist",
+  "cards": [
+   {
+    "t": "Was ist ein Ablehnungsdocht?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Ablehnungsdocht</strong> (Rejection Wick) ist ein ungewöhnlich langer Docht an einer Kerze, der zeigt, dass der Kurs in eine Richtung wollte, aber <strong style=\"color:#CC66FF\">kräftig zurückgedrängt</strong> wurde — der Körper ist im Vergleich klein.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"17.5\" width=\"16\" height=\"5.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Langer unterer Ablehnungsdocht: der Kurs tauchte tief ab, prallte aber stark zurück</p>"
+   },
+   {
+    "t": "Warum zählt das manchmal mehr als die Farbe der Kerze?",
+    "b": "<p>Eine Kerze mit langem unterem Docht <strong style=\"color:#CC66FF\">kann sogar rot sein</strong> und trotzdem als bullisches Signal gelten, wenn der Docht selbst eine starke Ablehnung tieferer Kurse durch Käufer zeigt.</p>"
+   },
+   {
+    "t": "Wo ist die Beobachtung von Ablehnungsdochten am wichtigsten?",
+    "b": "<p>Ablehnungsdochte sind <strong style=\"color:#CC66FF\">an wichtigen Unterstützungs-/Widerstandsniveaus</strong> am bedeutsamsten — wird der Kurs genau an einem erwarteten Niveau stark abgewiesen, bestätigt das die Relevanz des Niveaus.</p>"
+   },
+   {
+    "t": "Warum zählt das Volumen auch bei einem Ablehnungsdocht?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">von hohem Volumen begleiteter</strong> Ablehnungsdocht ist ein weit verlässlicheres Signal — er zeigt echte Marktkraft hinter dem Abprall, nicht nur zufällige Schwankung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet einen Ablehnungsdocht?",
+    "o": [
+     "Ein kurzer Docht, der starke Fortsetzung signalisiert",
+     "Ein langer Docht, der zeigt, dass der Markt eine Bewegung in diese Richtung abwies",
+     "Ein kurzer Docht mit großem Körper",
+     "Eine Kerze mit kleinem Körper und minimalen, kaum sichtbaren Dochten"
+    ],
+    "e": "Ein Ablehnungsdocht ist ein langer Docht, der zeigt, dass der Markt eine Bewegung in diese Richtung abwies."
+   },
+   {
+    "q": "Warum zählt ein langer unterer Docht an einer Unterstützung?",
+    "o": [
+     "Weil die Dochtlänge nur das Tagesvolumen beeinflusst",
+     "Tut er nicht, die Dochtlänge beeinflusst das Signal nie",
+     "Weil ein langer Docht stets einen garantiert weiteren Fall signalisiert",
+     "Er kann zeigen, dass Käufer den Rücksetzer an diesem Niveau zurückkauften"
+    ],
+    "e": "Ein langer unterer Docht an einer Unterstützung kann zeigen, dass Käufer den Rücksetzer an diesem Niveau kräftig zurückkauften."
+   },
+   {
+    "q": "Warum ist eine Ablehnung bei hohem Volumen stärker?",
+    "o": [
+     "Weil hohes Volumen stets Manipulation signalisiert",
+     "Weil Volumen nur bei Trendlinien ein relevanter Faktor ist",
+     "Sie signalisiert echte, bedeutende Marktkraft hinter der Ablehnung",
+     "Ist sie nicht, Volumen beeinflusst die Verlässlichkeit einer Ablehnung nie"
+    ],
+    "e": "Eine von hohem Volumen begleitete Ablehnung signalisiert echte, bedeutende Marktkraft hinter dem Niveau."
+   },
+   {
+    "q": "Mit welchen früher gelernten Mustern hängt dieses Konzept zusammen?",
+    "o": [
+     "Nur mit dem Doji, mit keinem anderen Muster",
+     "Auch mit Pin Bar, Hammer und Shooting Star",
+     "Nur mit dem Marubozu, mit keinem anderen Muster",
+     "Nur mit dem Engulfing-Muster, sonst nichts"
+    ],
+    "e": "Das Konzept des Ablehnungsdochts hängt eng mit den früher gelernten Mustern Pin Bar, Hammer und Shooting Star zusammen."
+   },
+   {
+    "q": "Warum zählt bei der Bewertung eines Ablehnungsdochts der Kontext?",
+    "o": [
+     "Weil die Dochtlänge stets dasselbe bedeutet",
+     "Tut er nicht, jeder Ablehnungsdocht ist stets ein gleich starkes Signal",
+     "Weil ein Ablehnungsdocht in jeder Lage dasselbe bedeutet",
+     "An einem wichtigen Niveau ist er weit bedeutsamer als an einem beliebigen Punkt"
+    ],
+    "e": "Ein Ablehnungsdocht an einem wichtigen technischen Niveau ist weit bedeutsamer als an einem beliebigen, unbedeutenden Punkt."
+   }
+  ]
+ },
+ "108": {
+  "t": "Kanal-Trading",
+  "s": "Wenn der Kurs zwischen zwei parallelen Linien hin- und herprallt",
+  "cards": [
+   {
+    "t": "Was ist ein Handelskanal?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Kanal</strong> besteht aus zwei parallelen Trendlinien — einer oberen (Widerstand) und einer unteren (Unterstützung) —, zwischen denen sich der Kurs hin und her bewegt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"54.0\" y1=\"64.2\" x2=\"54.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"46.0\" y=\"81.6\" width=\"16\" height=\"40.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"86.0\" y1=\"35.2\" x2=\"86.0\" y2=\"93.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"46.8\" width=\"16\" height=\"34.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"70.0\" x2=\"118.0\" y2=\"104.8\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"46.8\" width=\"16\" height=\"46.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"46.8\" x2=\"150.0\" y2=\"110.6\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"58.4\" width=\"16\" height=\"34.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"70.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"23.6\" width=\"16\" height=\"34.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"46.8\" x2=\"214.0\" y2=\"81.6\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"23.6\" width=\"16\" height=\"46.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"246.0\" y1=\"23.6\" x2=\"246.0\" y2=\"87.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"238.0\" y=\"35.2\" width=\"16\" height=\"34.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Steigender Kanal: der Kurs prallt im Aufwärtstrend zwischen parallelen Linien hin und her</p>"
+   },
+   {
+    "t": "Steigende, fallende und horizontale Kanäle",
+    "b": "<p>Ein Kanal kann <strong style=\"color:#CC66FF\">steigend</strong> (beide Linien steigen), <strong style=\"color:#CC66FF\">fallend</strong> (beide Linien fallen) oder <strong style=\"color:#CC66FF\">horizontal</strong> (Seitwärtsmarkt, Range-Trading) sein.</p>"
+   },
+   {
+    "t": "Wie handeln Trader innerhalb eines Kanals?",
+    "b": "<p>Viele Trader <strong style=\"color:#CC66FF\">kaufen (long) an der unteren Linie und verkaufen/shorten an der oberen</strong> — sie nutzen die Hin-und-her-Bewegung im Kanal, solange er gültig bleibt.</p>"
+   },
+   {
+    "t": "Was passiert, wenn der Kanal bricht?",
+    "b": "<p>Bricht der Kurs <strong style=\"color:#CC66FF\">überzeugend</strong> aus dem Kanal aus (nach oben oder unten), kann das oft den Beginn einer neuen, stärkeren Richtungsbewegung signalisieren — dann gilt die Kanalstrategie nicht mehr.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Handelskanal?",
+    "o": [
+     "Ein eigenständiger Chartindikator, der Volumen genau misst",
+     "Ein einzelnes horizontales Niveau, das der Kurs nie erreichte",
+     "Der Schnittpunkt einer steigenden und einer fallenden Trendlinie",
+     "Eine wiederkehrende Kursspanne zwischen zwei parallelen Trendlinien"
+    ],
+    "e": "Ein Handelskanal markiert eine wiederkehrende Kursspanne zwischen zwei parallelen Trendlinien."
+   },
+   {
+    "q": "Wie handeln viele Trader innerhalb eines Kanals?",
+    "o": [
+     "Sie warten stets auf den Ausbruch und handeln nie im Kanal",
+     "Sie handeln mit keiner Methode innerhalb eines Kanals",
+     "Kauf an der unteren Linie, Verkauf/Short an der oberen",
+     "Einstieg nur in der Kanalmitte, nie an den Rändern"
+    ],
+    "e": "Viele Trader kaufen an der unteren Kanallinie und verkaufen oder shorten an der oberen."
+   },
+   {
+    "q": "Warum kann ein Kanalausbruch ein wichtiges Ereignis signalisieren?",
+    "o": [
+     "Weil ein Kanalausbruch ein rein ästhetisches, dekoratives Ereignis ist",
+     "Kann er nicht, ein Ausbruch ist stets zufällig und bedeutungslos",
+     "Er markiert ein gebrochenes Gleichgewicht und eine womöglich bedeutende Folgebewegung",
+     "Weil der Ausbruch stets sofort in den ursprünglichen Kanal zurückkehrt"
+    ],
+    "e": "Ein Kanalausbruch kann ein gebrochenes Gleichgewicht markieren und zu einer bedeutenden Folgebewegung führen."
+   },
+   {
+    "q": "Warum zählt bei der Kanalbestimmung die Parallelität?",
+    "o": [
+     "Weil alle Trendlinien automatisch parallel zueinander sind",
+     "Weil Parallelität die Art des Musters nie beeinflusst",
+     "Nicht parallele Linien deuten eher auf ein Keil- oder Dreiecksmuster",
+     "Tut sie nicht, zwei beliebige Linien gelten stets als Kanal"
+    ],
+    "e": "Parallelität zählt, denn nicht parallele, zusammenlaufende Linien deuten eher auf einen Keil oder ein Dreieck als auf einen Kanal."
+   },
+   {
+    "q": "Warum sollte man nicht blind auf das Weiterbestehen eines Kanals vertrauen?",
+    "o": [
+     "Jeder Kanal endet irgendwann, mit Ausbruch oder Trendwechsel",
+     "Weil Kanäle unter keinen Marktbedingungen ausbrechen",
+     "Weil Kanal-Trading stets als risikolose Strategie gilt",
+     "Man kann, ein Kanal läuft stets unverändert ewig weiter"
+    ],
+    "e": "Jeder Kanal endet irgendwann mit Ausbruch oder Trendwechsel, daher sollte man nicht blind auf sein Fortbestehen vertrauen."
+   }
+  ]
+ },
+ "115": {
+  "t": "Grundlagen des Backtestings",
+  "s": "Wie du deine Strategie an historischen Daten testest, bevor du sie live ausprobierst",
+  "cards": [
+   {
+    "t": "Was ist Backtesting?",
+    "b": "<p><strong style=\"color:#CC66FF\">Backtesting</strong> bedeutet, eine Trading-Strategie an VERGANGENEN Kursdaten zu testen und zu simulieren, wie sie abgeschnitten hätte, hättest du sie damals angewandt.</p>"
+   },
+   {
+    "t": "Warum ist es nützlich, bevor man eine Strategie live ausprobiert?",
+    "b": "<p>Backtesting hilft, <strong style=\"color:#CC66FF\">objektive Daten</strong> zur Leistung der Strategie (Trefferquote, Erwartungswert, Drawdown) zu sammeln, bevor du echtes Geld darauf riskierst.</p>"
+   },
+   {
+    "t": "Die Gefahr des „Look-ahead Bias“",
+    "b": "<p>Der häufigste Backtesting-Fehler ist der <strong style=\"color:#CC66FF\">Look-ahead Bias</strong> (Vorgriffsfehler) — beim Test versehentlich Informationen zu nutzen, die man in dem Moment in Wirklichkeit nicht hätte kennen können (z. B. den Tagesschluss für eine Entscheidung am Mittag).</p>"
+   },
+   {
+    "t": "Warum ist gute vergangene Leistung keine Garantie?",
+    "b": "<p>„Vergangene Leistung garantiert keine künftigen Ergebnisse“ — eine Strategie, die <strong style=\"color:#CC66FF\">an historischen Daten gut abschnitt</strong>, schneidet künftig nicht unbedingt genauso ab, weil sich die Marktbedingungen ändern können.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Backtesting?",
+    "o": [
+     "Die Berechnung der Brokerprovision",
+     "Sofort im Live-Markt zu handeln",
+     "Eine Art Stop-Loss",
+     "Eine Strategie an historischen Daten zu testen"
+    ],
+    "e": "Backtesting bedeutet, eine Strategie an historischen Kursdaten zu testen."
+   },
+   {
+    "q": "Warum ist es vor dem Live-Gang nützlich?",
+    "o": [
+     "Es liefert risikofrei objektive Leistungsdaten",
+     "Es ist nur Zeitverschwendung",
+     "Es garantiert künftigen Erfolg",
+     "Ist es nicht, ein überflüssiger Schritt"
+    ],
+    "e": "Backtesting liefert objektive Daten zur Leistung einer Strategie, bevor du live Geld riskierst."
+   },
+   {
+    "q": "Was ist Look-ahead Bias?",
+    "o": [
+     "Die täglichen Nachrichten des Brokers",
+     "Die Wahl eines zu kurzen Testzeitraums",
+     "Versehentlich künftige Information im Test zu nutzen",
+     "Bewusst in die Zukunft zu schauen"
+    ],
+    "e": "Look-ahead Bias entsteht, wenn wir versehentlich Informationen nutzen, die wir damals noch nicht hätten kennen können."
+   },
+   {
+    "q": "Warum ist vergangene Leistung keine Garantie?",
+    "o": [
+     "Die Marktbedingungen können sich ändern",
+     "Sie ist stets eine Garantie, wenn der Test gut war",
+     "Weil Backtesting nie genau ist",
+     "Weil Vergangenheit und Zukunft stets identisch sind"
+    ],
+    "e": "Die Marktbedingungen ändern sich mit der Zeit, daher garantiert gute vergangene Leistung keinen künftigen Erfolg."
+   },
+   {
+    "q": "Welche Zahlen eines Backtest-Ergebnisses lohnen die Prüfung?",
+    "o": [
+     "Nur der Endgewinn",
+     "Nur die Brokerprovision",
+     "Auch Trefferquote, Erwartungswert und Drawdown",
+     "Nur die Zahl der Trades"
+    ],
+    "e": "Neben dem Endgewinn sollte man auch Trefferquote, Erwartungswert und maximalen Drawdown prüfen."
+   }
+  ]
+ },
+ "116": {
+  "t": "Die Opening-Range-Breakout-Strategie (ORB)",
+  "s": "Die klassische Strategie auf Basis der Spanne nach der Eröffnung",
+  "cards": [
+   {
+    "t": "Was ist die Opening Range?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">Opening Range</strong> (Eröffnungsspanne) ist die Spanne zwischen höchstem und tiefstem Kurs der ersten festgelegten Periode nach Markteröffnung (z. B. 5, 15 oder 30 Minuten).</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"46.8\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"81.6\" width=\"16\" height=\"23.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"104.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"35.2\" width=\"16\" height=\"46.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"58.4\" x2=\"182.0\" y2=\"116.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"35.2\" width=\"16\" height=\"58.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Die ersten Kerzen bilden die Opening Range</p>"
+   },
+   {
+    "t": "Wie funktioniert die ORB-Strategie?",
+    "b": "<p>Der Kern der <strong style=\"color:#CC66FF\">ORB-Strategie</strong>: Bricht der Kurs über die Obergrenze der Opening Range aus, ist das ein Long-Einstiegssignal; unter ihre Untergrenze ein Short-Signal — auf Basis eines Ausbruchs aus der Spanne nach der Eröffnung.</p>"
+   },
+   {
+    "t": "Warum ist dieser Ansatz logisch?",
+    "b": "<p>Die Opening Range spiegelt oft das <strong style=\"color:#CC66FF\">anfängliche Gleichgewicht bei der Eröffnung</strong> zwischen Käufern und Verkäufern — ein überzeugender Ausbruch daraus kann zeigen, welche Seite die „Schlacht“ gewonnen hat.</p>"
+   },
+   {
+    "t": "Warum zählt auch hier das Filtern von Fehlausbrüchen?",
+    "b": "<p><strong style=\"color:#CC66FF\">Fehlausbrüche sind</strong> auch beim ORB <strong style=\"color:#CC66FF\">häufig</strong> — viele warten auf eine bestätigende Kerze oder hohes Volumen, bevor sie sich voll auf die Ausbruchsrichtung festlegen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Opening Range?",
+    "o": [
+     "Ein einziger Gesamtwert des täglichen Durchschnittskurses",
+     "Die gesamte Tagesprovision des Brokers in Forint",
+     "Die ganze Tageshandelsspanne von Eröffnung bis Schluss",
+     "Die Kursspanne der ersten festgelegten Periode nach der Eröffnung"
+    ],
+    "e": "Die Opening Range ist die Kursspanne der ersten festgelegten Periode nach der Eröffnung (z. B. 15–30 Minuten)."
+   },
+   {
+    "q": "Wie funktioniert die ORB-Strategie?",
+    "o": [
+     "Sie steigt nirgends ein, sie beobachtet den Markt nur passiv",
+     "Sie steigt stets genau im Moment der Eröffnung ein",
+     "Sie steigt bei einem Ausbruch über/unter die Opening Range ein",
+     "Sie steigt nur kurz vor dem offiziellen Marktschluss ein"
+    ],
+    "e": "Die ORB-Strategie steigt bei einem Ausbruch über/unter die Opening Range in Ausbruchsrichtung ein."
+   },
+   {
+    "q": "Was spiegelt die Opening Range oft?",
+    "o": [
+     "Stets das genaue Tageshoch und -tief",
+     "Das anfängliche Gleichgewicht zwischen Käufern und Verkäufern bei der Eröffnung",
+     "Nur die eigene interne Vorliebe des Brokers für den Tag",
+     "Nichts, nur zufällige, bedeutungslose Marktbewegung"
+    ],
+    "e": "Die Opening Range spiegelt oft das anfängliche Gleichgewicht zwischen Käufern und Verkäufern bei der Eröffnung."
+   },
+   {
+    "q": "Warum zählt auch hier das Filtern von Fehlausbrüchen?",
+    "o": [
+     "Weil es nur an Wochenenden relevant ist, nie an Wochentagen",
+     "Fehlausbrüche sind auch beim ORB häufig, daher ist Bestätigung nötig",
+     "Weil die ORB-Strategie in keiner Marktlage funktioniert",
+     "Tut es nicht, jeder Ausbruch ist stets echt und verlässlich"
+    ],
+    "e": "Fehlausbrüche sind auch beim ORB häufig, daher lohnt es sich, auf Bestätigung zu warten."
+   },
+   {
+    "q": "Welche Dauern werden typischerweise für die Opening Range genutzt?",
+    "o": [
+     "Stets der ganze Handelstag, von Eröffnung bis Schluss",
+     "5, 15 oder 30 Minuten",
+     "Nur 1 Sekunde, eine vernachlässigbar kurze Dauer",
+     "Eine volle Woche, eine extrem lange Dauer"
+    ],
+    "e": "Die Opening Range wird typischerweise mit 5, 15 oder 30 Minuten definiert."
+   }
+  ]
+ },
+ "117": {
+  "t": "Konfluenz von Unterstützung/Widerstand",
+  "s": "Wenn mehrere Signale auf dasselbe Niveau zeigen",
+  "cards": [
+   {
+    "t": "Was ist Konfluenz?",
+    "b": "<p><strong style=\"color:#CC66FF\">Konfluenz</strong> liegt vor, wenn MEHRERE unabhängige technische Signale (z. B. ein Fibonacci-Niveau, ein gleitender Durchschnitt und eine frühere Unterstützung) auf dasselbe oder nahezu dasselbe Kursniveau zeigen.</p>"
+   },
+   {
+    "t": "Warum ist ein Konfluenzniveau stärker als ein einzelnes Signal?",
+    "b": "<p>Markiert nur ein Werkzeug (z. B. nur eine Trendlinie) ein Niveau, ist es <strong style=\"color:#CC66FF\">weniger verlässlich</strong>, als wenn 3–4 verschiedene Analysemethoden auf dieselbe Stelle zeigen — das bestätigt die echte Relevanz des Niveaus.</p>"
+   },
+   {
+    "t": "Ein Beispiel für eine starke Konfluenzzone",
+    "b": "<p>Liegen eine <strong style=\"color:#CC66FF\">frühere horizontale Unterstützung, ein 61,8-%-Fibonacci-Retracement und der 200-Tage-Durchschnitt</strong> alle in derselben engen Kurszone, ist das ein besonders starkes, beachtenswertes Niveau.</p>"
+   },
+   {
+    "t": "Warum nicht auf eine perfekte Übereinstimmung warten?",
+    "b": "<p>Konfluenzniveaus stimmen selten <strong style=\"color:#CC66FF\">exakt</strong> überein — Nähe innerhalb eines kleinen Toleranzbands kann reichen, um die Zone als relevant zu betrachten, wie du es früher bei Unterstützungs-/Widerstandszonen gelernt hast.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Konfluenz?",
+    "o": [
+     "Mehrere unabhängige Signale zeigen auf dasselbe Niveau",
+     "Ein einzelnes technisches Signal, für sich und isoliert",
+     "Die monatliche Gesamtprovisionsabrechnung des Brokers",
+     "Das einfache Durchschnittsniveau des Tagesvolumens"
+    ],
+    "e": "Konfluenz liegt vor, wenn mehrere unabhängige technische Signale auf dasselbe Niveau zeigen."
+   },
+   {
+    "q": "Warum ist ein Konfluenzniveau stärker als ein einzelnes Signal?",
+    "o": [
+     "Ist es nicht, beide Fälle sind gleich verlässlich",
+     "Weil Konfluenz stets ein garantiertes, risikoloses Niveau ergibt",
+     "Die Übereinstimmung mehrerer Methoden bestätigt die echte Relevanz des Niveaus",
+     "Weil es stets nur Zufall ist"
+    ],
+    "e": "Die Übereinstimmung mehrerer unabhängiger Methoden bestätigt die echte Relevanz des Niveaus."
+   },
+   {
+    "q": "Was könnte ein Beispiel für eine starke Konfluenzzone sein?",
+    "o": [
+     "Nur eine einzelne Trendlinie im Chart",
+     "Nur eine einzelne, isolierte Volumenspitze",
+     "Eine frühere Unterstützung, ein Fibonacci-Niveau und ein gleitender Durchschnitt fallen zusammen",
+     "Nur die Tageseröffnung, ohne weiteres Signal"
+    ],
+    "e": "Ein Beispiel für eine starke Zone: Eine frühere Unterstützung, ein Fibonacci-Niveau und ein gleitender Durchschnitt fallen zusammen."
+   },
+   {
+    "q": "Warum nicht auf eine perfekte Übereinstimmung warten?",
+    "o": [
+     "Niveaus stimmen selten exakt überein; Nähe kann reichen",
+     "Weil Konfluenz in der echten Marktpraxis nie funktioniert",
+     "Weil jedes Niveau stets genau auf demselben Kurs liegt",
+     "Sie müssen stets ausnahmslos exakt übereinstimmen"
+    ],
+    "e": "Niveaus stimmen selten exakt überein; Nähe innerhalb eines Toleranzbands kann reichen."
+   },
+   {
+    "q": "Warum lohnt sich die Suche nach Konfluenzzonen?",
+    "o": [
+     "Lohnt sich nicht, stets eine unnötige, zeitraubende Komplikation",
+     "Sie kann Entscheidungen durch Bestätigung mehrerer Methoden verlässlicher machen",
+     "Weil sie den Bedarf an Risikomanagement vollständig ersetzt",
+     "Weil sie in jedem Fall stets Gewinn garantiert"
+    ],
+    "e": "Die Suche nach Konfluenzzonen kann die Verlässlichkeit von Entscheidungen durch Bestätigung mehrerer Methoden erhöhen."
+   }
+  ]
+ }
+});
