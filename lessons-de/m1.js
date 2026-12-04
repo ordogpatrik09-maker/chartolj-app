@@ -1189,3 +1189,1191 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 2: Lektionen 43–78 ----
+Object.assign(window.LESSONS_DE, {
+ "43": {
+  "t": "Doppeltop und Doppelboden erkennen",
+  "s": "Wenn der Markt dasselbe Niveau zweimal testet",
+  "cards": [
+   {
+    "t": "Was ist ein Doppeltop?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Doppeltop</strong> entsteht, wenn der Kurs zweimal ein ähnliches Hoch erreicht, aber beide Male zurückprallt — er zeichnet eine Form wie den Buchstaben „M“.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"54.0\" y1=\"49.4\" x2=\"54.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"46.0\" y=\"56.9\" width=\"16\" height=\"67.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"86.0\" y1=\"41.9\" x2=\"86.0\" y2=\"86.8\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"56.9\" width=\"16\" height=\"22.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"83.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"19.5\" width=\"16\" height=\"59.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"49.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"19.5\" width=\"16\" height=\"22.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"30.7\" x2=\"182.0\" y2=\"79.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"41.9\" width=\"16\" height=\"29.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"19.5\" x2=\"214.0\" y2=\"75.6\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"27.0\" width=\"16\" height=\"44.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"246.0\" y1=\"19.5\" x2=\"246.0\" y2=\"68.1\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"238.0\" y=\"27.0\" width=\"16\" height=\"33.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Doppeltop: zwei ähnlich hohe Hochs mit einem tieferen Tal dazwischen</p>"
+   },
+   {
+    "t": "Was ist ein Doppelboden?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Doppelboden</strong> ist sein Spiegelbild: Der Kurs erreicht zweimal ein ähnliches Tief und prallt beide Male ab — er zeichnet eine Form wie den Buchstaben „W“, als bullisches Signal.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"54.0\" y1=\"12.0\" x2=\"54.0\" y2=\"71.9\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"46.0\" y=\"15.7\" width=\"16\" height=\"48.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"86.0\" y1=\"56.9\" x2=\"86.0\" y2=\"109.3\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"64.4\" width=\"16\" height=\"37.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"90.6\" x2=\"118.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"101.8\" width=\"16\" height=\"18.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"71.9\" x2=\"150.0\" y2=\"124.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"79.4\" width=\"16\" height=\"41.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"75.6\" x2=\"182.0\" y2=\"120.5\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"79.4\" width=\"16\" height=\"33.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"83.1\" x2=\"214.0\" y2=\"116.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"90.6\" width=\"16\" height=\"22.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"246.0\" y1=\"34.5\" x2=\"246.0\" y2=\"94.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"238.0\" y=\"41.9\" width=\"16\" height=\"48.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Doppelboden: zwei ähnlich tiefe Tiefs mit einem höheren Hoch dazwischen</p>"
+   },
+   {
+    "t": "Warum auf Bestätigung warten?",
+    "b": "<p>Das Muster gilt erst als bestätigt, wenn der Kurs <strong style=\"color:#CC66FF\">das Zwischenhoch/-tief bricht</strong> (die „Nackenlinie“) — zwei ähnliche Niveaus allein garantieren keine Umkehr.</p>"
+   },
+   {
+    "t": "Warum zählt nachlassendes Volumen am zweiten Hoch/Tief?",
+    "b": "<p>Ist das <strong style=\"color:#CC66FF\">Volumen am zweiten Hoch/Tief niedriger</strong> als am ersten, kann das bestätigen, dass das zugrunde liegende Momentum nachlässt, was die Wahrscheinlichkeit einer Umkehr erhöht.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Doppeltop-Muster?",
+    "o": [
+     "Eine ununterbrochen gerade steigende Linie ohne Halt",
+     "Zwei ähnlich hohe Hochs mit einem Tief dazwischen",
+     "Drei gleich große Hochs gleicher Höhe hintereinander",
+     "Nur ein einziges Hoch im ganzen Chartmuster"
+    ],
+    "e": "Ein Doppeltop besteht aus zwei ähnlich hohen Hochs mit einem Tief (Tal) dazwischen."
+   },
+   {
+    "q": "Was signalisiert das Doppelboden-Muster?",
+    "o": [
+     "Stets einen sofortigen, extremen Absturz in der nächsten Minute",
+     "Eine starke Fortsetzung des Abwärtstrends",
+     "Einen garantiert anhaltenden starken Fall in der nächsten Zeit",
+     "Eine mögliche Aufwärtsumkehr am Ende eines Abwärtstrends"
+    ],
+    "e": "Ein Doppelboden kann eine mögliche Aufwärtsumkehr signalisieren, typischerweise am Ende eines Abwärtstrends."
+   },
+   {
+    "q": "Warum zählt es, dass die beiden Hochs/Tiefs ähnlich hoch sind?",
+    "o": [
+     "Weil ein großer Unterschied stets ein stärkeres, verlässlicheres Signal gibt",
+     "Tut es nicht, jede andere Höhe ist stets akzeptabel",
+     "Weil ähnliche Höhen in echten Marktdaten nie vorkommen",
+     "Es bestätigt, dass das Niveau der Bewegung zweimal standhielt"
+    ],
+    "e": "Ähnlich hohe Hochs/Tiefs bestätigen, dass das Niveau der Kursbewegung zweimal standhielt."
+   },
+   {
+    "q": "Welche Rolle hat das Zwischentief/-hoch (Nackenlinie)?",
+    "o": [
+     "Es markiert den höchsten Punkt des Musters",
+     "Sein Bruch bestätigt die Gültigkeit des Umkehrmusters",
+     "Es ist nur Zierde; die Ausbruchsrichtung ist davon unabhängig",
+     "Es zeigt nur die Symmetrie des Musters, ohne Bedeutung"
+    ],
+    "e": "Der Bruch des Zwischenniveaus (Nackenlinie) bestätigt die Gültigkeit des Doppeltop-/Doppelboden-Signals."
+   },
+   {
+    "q": "Warum ist auch bei diesem Muster Bestätigung nötig?",
+    "o": [
+     "Ist sie nicht, das Muster allein ist stets ein völlig ausreichendes Signal",
+     "Wie jedes Chartmuster ist es für sich nicht zu 100 % verlässlich",
+     "Weil dieses Muster stets ein falsches, irreführendes Signal gibt",
+     "Weil Bestätigung die Entscheidungsqualität in keinem Fall verbessert"
+    ],
+    "e": "Wie bei jedem Chartmuster zählt Bestätigung, weil keines für sich zu 100 % verlässlich ist."
+   }
+  ]
+ },
+ "44": {
+  "t": "Bull-Flag- und Bear-Flag-Muster",
+  "s": "Eine kurze Pause nach einer starken Bewegung, bevor sie weiterläuft",
+  "cards": [
+   {
+    "t": "Was ist eine Bull Flag?",
+    "b": "<p>Eine <strong style=\"color:#CC66FF\">Bull Flag</strong> ist eine kurze, leicht abwärts oder seitwärts gerichtete Konsolidierung (die „Flagge“) nach einem starken Anstieg (dem „Mast“) — sie setzt sich typischerweise nach oben, in die frühere Richtung, fort.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"38.0\" y1=\"113.5\" x2=\"38.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"30.0\" y=\"117.1\" width=\"16\" height=\"3.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"70.0\" y1=\"66.4\" x2=\"70.0\" y2=\"120.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"62.0\" y=\"73.6\" width=\"16\" height=\"43.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"12.0\" x2=\"102.0\" y2=\"77.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"19.2\" width=\"16\" height=\"54.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"15.6\" x2=\"134.0\" y2=\"37.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"19.2\" width=\"16\" height=\"10.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"26.5\" x2=\"166.0\" y2=\"48.2\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"30.1\" width=\"16\" height=\"10.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"33.8\" x2=\"198.0\" y2=\"55.5\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"41.0\" width=\"16\" height=\"7.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"230.0\" y1=\"37.4\" x2=\"230.0\" y2=\"59.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"222.0\" y=\"44.6\" width=\"16\" height=\"3.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"262.0\" y1=\"30.1\" x2=\"262.0\" y2=\"48.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"254.0\" y=\"37.4\" width=\"16\" height=\"7.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bull Flag: nach einem starken Mast (Anstieg) eine sanft abwärts geneigte Konsolidierung</p>"
+   },
+   {
+    "t": "Was ist eine Bear Flag?",
+    "b": "<p>Eine <strong style=\"color:#CC66FF\">Bear Flag</strong> ist ihr Spiegelbild: eine kurze, leicht aufwärts oder seitwärts gerichtete Konsolidierung nach einem starken Fall („Mast“), die sich typischerweise nach unten fortsetzt.</p>"
+   },
+   {
+    "t": "Warum zählt sinkendes Volumen in der Flaggenphase?",
+    "b": "<p>Während der Flaggen-Konsolidierung <strong style=\"color:#CC66FF\">sinkt das Volumen typischerweise</strong> — ein Zeichen, dass der Markt nach der großen Bewegung nur Luft holt, keine echte Trendwende.</p>"
+   },
+   {
+    "t": "Wo liegt der typische Einstiegspunkt?",
+    "b": "<p>Viele Trader steigen <strong style=\"color:#CC66FF\">beim Bruch der oberen (Bull Flag) oder unteren (Bear Flag) Trendlinie der Flagge</strong> ein, in Erwartung einer Fortsetzung in Mastrichtung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Bull-Flag-Muster?",
+    "o": [
+     "Eine langsame, U-förmige Rundung mit anschließendem scharfem Fall",
+     "Vier gleich große Kerzen gleicher Höhe hintereinander",
+     "Ein scharfer Anstieg (Mast), dann eine sanft geneigte, enge Konsolidierung",
+     "Ein scharfer Fall, dann eine lange, langsame, richtungslose Konsolidierung"
+    ],
+    "e": "Eine Bull Flag besteht aus einem scharfen Anstieg (Mast) und einer sanft geneigten, engen Flaggen-Konsolidierung."
+   },
+   {
+    "q": "Was signalisiert ein Bull-Flag-Ausbruch typischerweise?",
+    "o": [
+     "Das Trendende und eine Seitwärtsphase",
+     "Die Fortsetzung der früheren Aufwärtsbewegung",
+     "Eine dauerhafte, vollständige Umkehr nach unten, stets garantiert",
+     "Das Ende des früheren Anstiegs und eine Wende nach unten"
+    ],
+    "e": "Ein Bull-Flag-Ausbruch signalisiert typischerweise die Fortsetzung der früheren starken Aufwärtsbewegung."
+   },
+   {
+    "q": "Warum sinkt das Volumen in der Flaggenphase typischerweise?",
+    "o": [
+     "Weil der Markt in der Flaggenphase offiziell geschlossen ist",
+     "In der Pause handeln weniger aktive Teilnehmer",
+     "Weil der Broker den Handel in solchen Zeiten bewusst einschränkt",
+     "Es sinkt nicht, es steigt während der Konsolidierung stets"
+    ],
+    "e": "In der Flaggenphase (Konsolidierung) sinkt das Volumen typischerweise, weil weniger aktive Teilnehmer handeln."
+   },
+   {
+    "q": "Was ist eine Bear Flag?",
+    "o": [
+     "Ein symmetrisches Dreieck ohne Trend",
+     "Eine steigende Flagge nach einem starken Anstieg",
+     "Das Spiegelbild der Bull Flag: ein scharfer Fall, dann eine leicht steigende Konsolidierung",
+     "In jeder Hinsicht genau dasselbe wie eine Bull Flag"
+    ],
+    "e": "Eine Bear Flag spiegelt die Bull Flag: Nach einem scharfen Fall folgt eine leicht steigende, enge Konsolidierung."
+   },
+   {
+    "q": "Warum zählt die Länge des Masts zur Zielschätzung?",
+    "o": [
+     "Weil das Ziel stets genau der Breite der Flagge entspricht",
+     "Viele projizieren die Mastlänge vom Ausbruch aus, um das Ziel zu schätzen",
+     "Tut sie nicht, das Ziel ist stets ein fester, vorgegebener Wert",
+     "Weil die Mastlänge nur das Volumen beeinflusst, nicht das Ziel"
+    ],
+    "e": "Viele projizieren die Länge des Anfangsmasts vom Ausbruchspunkt aus, um ein mögliches Ziel zu schätzen."
+   }
+  ]
+ },
+ "45": {
+  "t": "Der Stochastik-Oszillator",
+  "s": "Ein weiteres Momentum-Messgerät, mit anderer Logik als der RSI",
+  "cards": [
+   {
+    "t": "Was ist der Stochastik-Oszillator?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Stochastik-Oszillator</strong> ist ein Momentum-Indikator von 0–100, der misst, wo der Schlusskurs zwischen dem Höchst- und Tiefstkurs eines Zeitraums liegt.</p>"
+   },
+   {
+    "t": "Die %K- und %D-Linien",
+    "b": "<p>Der Indikator hat zwei Linien: <strong style=\"color:#CC66FF\">%K (schneller) und %D (ein geglätteter Durchschnitt von %K, langsamer)</strong> — ihre Kreuzungen dienen oft als Handelssignale.</p>"
+   },
+   {
+    "t": "Überkaufte und überverkaufte Zonen",
+    "b": "<p>Traditionell gilt <strong style=\"color:#CC66FF\">über 80 als überkauft, unter 20 als überverkauft</strong> — ähnlich wie beim RSI, doch die Stochastik reagiert schneller und empfindlicher auf kurzfristige Kursänderungen.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sie sich wirklich vom RSI?",
+    "b": "<p>Während der RSI <strong style=\"color:#CC66FF\">Geschwindigkeit und Ausmaß</strong> von Kursänderungen misst, betrachtet die Stochastik, wo der Schluss innerhalb der Spanne liegt — daher signalisiert die Stochastik oft früher, aber verrauschter als der RSI.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was misst der Stochastik-Oszillator?",
+    "o": [
+     "Die monatliche Gesamtänderung der Marktkapitalisierung eines Unternehmens",
+     "Das Verhältnis von Volumen und Kurs",
+     "Die Lage des Schlusskurses innerhalb der jüngsten Kursspanne",
+     "Die genaue Tagesprovision des Brokers in Forint"
+    ],
+    "e": "Die Stochastik misst, wo der Schlusskurs innerhalb der jüngsten Kursspanne liegt."
+   },
+   {
+    "q": "In welchem Bereich bewegt sich ihr Wert?",
+    "o": [
+     "Nur positive ganze Zahlen, ohne Obergrenze",
+     "Stets genau null, ein fester Wert, der sich nie ändert",
+     "Zwischen −50 und +50",
+     "Zwischen 0 und 100, auf der eigenen Skala der Stochastik"
+    ],
+    "e": "Der Wert der Stochastik bewegt sich zwischen 0 und 100."
+   },
+   {
+    "q": "Was signalisiert beim Stochastik-Oszillator traditionell einen überkauften Zustand?",
+    "o": [
+     "Ein Wert von genau 50, der Mittelpunkt",
+     "Ein Wert unter 20, ein niedriges Niveau",
+     "Ein negativer Wert, der theoretisch nie vorkommen kann",
+     "Ein Wert über 80"
+    ],
+    "e": "Traditionell gilt ein Stochastik-Wert über 80 als überkauft."
+   },
+   {
+    "q": "Wie hängen die %K- und %D-Linien zusammen?",
+    "o": [
+     "Die beiden Linien sind völlig voneinander unabhängig",
+     "%D ist eine geglättete, gleitende Version von %K",
+     "Es gibt nur eine Linie, die andere ist fiktiv",
+     "%K ist in jedem Moment stets das Doppelte von %D"
+    ],
+    "e": "Die %D-Linie ist eine geglättete, gleitende Durchschnittsversion der %K-Linie."
+   },
+   {
+    "q": "Wann kann die Stochastik verlässlichere Signale geben?",
+    "o": [
+     "Während eines kräftigen Einbahntrends, durchgehend",
+     "In einem seitwärts laufenden Markt, in dem Extreme oft drehen",
+     "Nur wenn der Markt an dem Tag ganz geschlossen ist",
+     "Sie gibt in keiner Marktlage verlässliche Signale"
+    ],
+    "e": "Die Stochastik kann in einem seitwärts laufenden, spannengebundenen Markt verlässlichere Signale geben."
+   }
+  ]
+ },
+ "46": {
+  "t": "Multi-Timeframe-Analyse",
+  "s": "Warum du nicht nur einen Chart ansehen solltest",
+  "cards": [
+   {
+    "t": "Was ist Multi-Timeframe-Analyse?",
+    "b": "<p><strong style=\"color:#CC66FF\">Multi-Timeframe-Analyse</strong> bedeutet, denselben Wert auf mehreren Zeitrahmen (z. B. Tag, 1 Stunde, 5 Minuten) zu untersuchen, bevor man entscheidet.</p>"
+   },
+   {
+    "t": "Warum zählt das Verständnis des „größeren Bildes“?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">auf kurzem Zeitrahmen (z. B. 1 Minute) gesehenes Signal</strong> ist weit verlässlicher, wenn es mit dem Haupttrend auf längerem Zeitrahmen (z. B. Tag) übereinstimmt — kurzfristige Signale gegen den Trend sind riskanter.</p>"
+   },
+   {
+    "t": "Typischer Ansatz: Top-down",
+    "b": "<p>Viele erfahrene Trader <strong style=\"color:#CC66FF\">beginnen beim längeren Zeitrahmen</strong> (allgemeinen Trend und Schlüsselniveaus bestimmen) und gehen dann zu immer kürzeren Zeitrahmen, um das genaue Einstiegstiming zu finden.</p>"
+   },
+   {
+    "t": "Warum können zu viele Zeitrahmen gleichzeitig verwirren?",
+    "b": "<p>Versuchst du, <strong style=\"color:#CC66FF\">zu viele widersprüchliche Signale</strong> auf verschiedenen Zeitrahmen gleichzeitig abzuwägen, gerätst du leicht in eine „Analyse-Lähmung“ — es lohnt sich, sich auf 2–3 Zeitrahmen zu beschränken.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Kern der Multi-Timeframe-Analyse?",
+    "o": [
+     "Mehrere Zeitrahmen gemeinsam zu untersuchen, um das größere Bild zu verstehen",
+     "Einen einzigen Zeitrahmen möglichst minutengenau zu analysieren",
+     "Allein die aufsummierte Gesamtmenge des Tagesvolumens",
+     "In jedem Fall nur den einzigen kürzesten Zeitrahmen zu untersuchen"
+    ],
+    "e": "Multi-Timeframe-Analyse bedeutet, mehrere Zeitrahmen gemeinsam zu untersuchen, um das größere Marktbild zu verstehen."
+   },
+   {
+    "q": "Warum ist es wichtig, auch den höheren Zeitrahmen anzusehen?",
+    "o": [
+     "Weil das Gesetz jeden Trader zur Nutzung des Tagescharts verpflichtet",
+     "Es hilft, ein wichtiges, größeres Niveau nicht zu übersehen",
+     "Ist es nicht, nur der Handelszeitrahmen zählt wirklich",
+     "Weil der höhere Zeitrahmen den kürzeren stets automatisch übersteuert"
+    ],
+    "e": "Der Blick auf den höheren Zeitrahmen hilft, ein wichtiges, größeres Niveau nicht zu übersehen."
+   },
+   {
+    "q": "Warum ist ein Niveau stärker, wenn es auf mehreren Zeitrahmen sichtbar ist?",
+    "o": [
+     "Mehrere Trader mit unterschiedlichen Horizonten beobachten womöglich dasselbe Niveau",
+     "Weil kürzere Zeitrahmen stets genauere Niveaus zeigen",
+     "Weil ein Multi-Timeframe-Niveau stets bloßer Zufall ist",
+     "Ist es nicht, es ist auf jedem Zeitrahmen gleich bedeutsam"
+    ],
+    "e": "Ein auf mehreren Zeitrahmen sichtbares Niveau ist stärker, weil es ein breiterer Kreis von Tradern mit verschiedenen Horizonten beobachtet."
+   },
+   {
+    "q": "Welchen praktischen Ansatz empfehlen viele?",
+    "o": [
+     "Nur den kürzesten Zeitrahmen ansehen und alles andere ignorieren",
+     "Den Trend auf einem höheren und den genauen Einstieg auf einem niedrigeren Zeitrahmen finden",
+     "Nur den höchsten Zeitrahmen ansehen und auch den Einstieg darauf stützen",
+     "Zeitrahmen zufällig wechseln, ohne Analyse oder Logik"
+    ],
+    "e": "Viele bestimmen den Haupttrend auf einem höheren Zeitrahmen und suchen dann den genauen Einstieg auf einem niedrigeren."
+   },
+   {
+    "q": "Ein Sonderfall welches früher gelernten Prinzips ist diese Technik?",
+    "o": [
+     "Des Konfluenzprinzips",
+     "Des Kelly-Kriteriums, das nur die Einsatzgröße betrifft",
+     "Des täglichen Verlustlimits, das das Risikomanagement betrifft",
+     "Des Ausführungsmodells des Brokers, das Gebühren betrifft"
+    ],
+    "e": "Die Multi-Timeframe-Analyse ist ein Sonderfall der Konfluenz, bei dem sich Zeitrahmen statt Indikatoren gegenseitig bestätigen."
+   }
+  ]
+ },
+ "47": {
+  "t": "Grundlagen von Tape Reading und Orderflow",
+  "s": "Rohe Orderdaten lesen, ohne Chart",
+  "cards": [
+   {
+    "t": "Was ist Tape Reading?",
+    "b": "<p><strong style=\"color:#CC66FF\">Tape Reading</strong> bedeutet, Echtzeit-Trades (Time & Sales) zu beobachten — wer wann zu welchem Kurs wie viel verkauft/gekauft hat — und rohe Marktaktivität ohne Chart zu lesen.</p>"
+   },
+   {
+    "t": "Was ist Orderflow?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">Orderflow</strong>-Analyse untersucht, wie Orders in Echtzeit eintreffen und ausgeführt werden — sie hilft einzuschätzen, ob in einem Moment Kauf- oder Verkaufsdruck überwiegt.</p>"
+   },
+   {
+    "t": "Warum ist diese Fähigkeit schwer zu meistern?",
+    "b": "<p>Tape Reading verlangt <strong style=\"color:#CC66FF\">extrem schnelle, intensive Mustererkennung</strong> — viele erfahrene Trader verbringen Jahre damit, die „Sprache“ des Orderflows zu lernen, bevor sie wirklich nutzbares Wissen daraus ziehen.</p>"
+   },
+   {
+    "t": "Warum ist es als Ergänzung zur technischen Analyse wichtig?",
+    "b": "<p>Während chartbasierte Analyse den <strong style=\"color:#CC66FF\">vergangenen</strong> Kurs zeigt, kann Tape Reading echten Kauf-/Verkaufsdruck <strong style=\"color:#CC66FF\">genau jetzt</strong> offenlegen, noch bevor er im Chart erscheint.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Tape Reading?",
+    "o": [
+     "Das Lesen des Jahresberichts eines Unternehmens",
+     "Die Analyse von Chartmustern",
+     "Die einfache Differenz zwischen Tageseröffnung und -schluss",
+     "Das Beobachten von Echtzeit-Trades (Time & Sales)"
+    ],
+    "e": "Tape Reading heißt, Echtzeit-Trades zu beobachten: wer wann wie viel gehandelt hat."
+   },
+   {
+    "q": "Was untersucht die Orderflow-Analyse?",
+    "o": [
+     "Nur den täglichen Schlusskurs",
+     "Den Inhalt des Quartalsberichts des Unternehmens",
+     "Wie Orders in Echtzeit eintreffen und ausgeführt werden",
+     "Die Marktkapitalisierung des Unternehmens"
+    ],
+    "e": "Die Orderflow-Analyse untersucht, wie Orders in Echtzeit eintreffen und ausgeführt werden."
+   },
+   {
+    "q": "Warum ist Tape Reading schwer zu meistern?",
+    "o": [
+     "Es braucht schnelle, intensive Mustererkennung und kann Jahre dauern",
+     "Weil es auf den meisten Plattformen verboten ist",
+     "Weil es nur ein theoretischer Begriff ist",
+     "Ist es nicht, man kann es sofort"
+    ],
+    "e": "Tape Reading erfordert schnelle, intensive Mustererkennung, die viele über Jahre lernen."
+   },
+   {
+    "q": "Warum ist es eine nützliche Ergänzung zur Chartanalyse?",
+    "o": [
+     "Es zeigt nur historische Daten",
+     "Es ist nur für langfristige Anleger nützlich",
+     "Es kann echten Druck genau jetzt zeigen, bevor er im Chart erscheint",
+     "Ist es nicht, es ist überflüssig"
+    ],
+    "e": "Tape Reading kann echten Kauf-/Verkaufsdruck im aktuellen Moment zeigen, vor dem Chart."
+   },
+   {
+    "q": "Was bedeuten „Time & Sales“-Daten?",
+    "o": [
+     "Das Gründungsjahr der börsennotierten Firma",
+     "Die Öffnungszeiten des Brokers",
+     "Die Eröffnungs- und Schlusszeiten des Tages",
+     "Eine Echtzeitliste der Trades: Zeit, Kurs, Menge"
+    ],
+    "e": "„Time & Sales“ ist eine Echtzeitliste der Trades: Zeit, Kurs und Menge."
+   }
+  ]
+ },
+ "58": {
+  "t": "Das Cup-and-Handle-Muster",
+  "s": "Tasse und Henkel — ein Fortsetzungsmuster",
+  "cards": [
+   {
+    "t": "Was ist Cup and Handle?",
+    "b": "<p><strong style=\"color:#CC66FF\">Cup and Handle</strong> (Tasse mit Henkel) ist ein Fortsetzungsmuster: eine abgerundete, U-förmige Senke (die Tasse), gefolgt von einer kleineren, leicht abwärts geneigten Konsolidierung (dem Henkel), bevor sich der Trend nach oben fortsetzt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"6.0\" y1=\"16.3\" x2=\"6.0\" y2=\"42.1\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"-2.0\" y=\"20.6\" width=\"16\" height=\"12.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"38.0\" y1=\"29.2\" x2=\"38.0\" y2=\"85.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"30.0\" y=\"33.5\" width=\"16\" height=\"43.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"70.0\" y1=\"72.1\" x2=\"70.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"62.0\" y=\"76.4\" width=\"16\" height=\"43.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"85.0\" x2=\"102.0\" y2=\"123.7\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"93.6\" width=\"16\" height=\"25.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"55.0\" x2=\"134.0\" y2=\"97.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"63.6\" width=\"16\" height=\"30.1\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"29.2\" x2=\"166.0\" y2=\"67.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"37.8\" width=\"16\" height=\"25.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"20.6\" x2=\"198.0\" y2=\"46.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"29.2\" width=\"16\" height=\"8.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"230.0\" y1=\"24.9\" x2=\"230.0\" y2=\"55.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"222.0\" y=\"29.2\" width=\"16\" height=\"17.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"262.0\" y1=\"37.8\" x2=\"262.0\" y2=\"63.6\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"254.0\" y=\"46.4\" width=\"16\" height=\"8.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"294.0\" y1=\"12.0\" x2=\"294.0\" y2=\"59.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"286.0\" y=\"20.6\" width=\"16\" height=\"34.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Cup and Handle: abgerundete U-Form (Tasse), dann ein kleinerer Rücksetzer (Henkel)</p>"
+   },
+   {
+    "t": "Warum zählt die abgerundete Form?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">abgerundete, nicht V-förmige</strong> Form der Tasse zeigt, dass der Verkaufsdruck allmählich nachließ und sich dann der Kaufdruck allmählich aufbaute — keine plötzliche Panikumkehr.</p>"
+   },
+   {
+    "t": "Die Rolle des „Henkels“",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Henkel</strong> ist ein kurzer, milder Rücksetzer nach dem rechten Tassenrand — er „schüttelt“ ungeduldige Trader ab, bevor der echte Ausbruch erfolgt.</p>"
+   },
+   {
+    "t": "Wo liegt der typische Einstiegspunkt?",
+    "b": "<p>Viele Trader steigen <strong style=\"color:#CC66FF\">beim Bruch der oberen Henkel-Trendlinie</strong> ein, in Erwartung eines Ausbruchs über den Tassenrand (den früheren Widerstand).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Woraus besteht das Cup-and-Handle-Muster?",
+    "o": [
+     "Nur aus einem einzigen scharfen, sofortigen Hoch im ganzen Muster",
+     "Aus zwei gleich großen parallelen horizontalen Linien nebeneinander",
+     "Aus einer V-förmigen Senke und einem scharfen Hoch",
+     "Aus einer abgerundeten, U-förmigen Senke und einem kleineren Rücksetzer"
+    ],
+    "e": "Cup and Handle besteht aus einer abgerundeten, U-förmigen Senke (Tasse) und einem kleineren Rücksetzer (Henkel)."
+   },
+   {
+    "q": "Was signalisiert der Ausbruch nach dem Henkel typischerweise?",
+    "o": [
+     "Eine starke bärische Umkehr",
+     "Eine dauerhafte Umkehr des Trends nach unten",
+     "Das Ende des Anstiegs und einen Fall unter die Tasse",
+     "Die Fortsetzung des Anstiegs vor der Tasse"
+    ],
+    "e": "Der Ausbruch nach dem Henkel signalisiert typischerweise die Fortsetzung der Aufwärtsbewegung vor der Tasse."
+   },
+   {
+    "q": "Warum zählt es, dass der Henkel-Rücksetzer flach und nicht tief ist?",
+    "o": [
+     "Ein tiefer Rücksetzer kann Gültigkeit und Verlässlichkeit des Musters schwächen",
+     "Tut es nicht, die Henkeltiefe beeinflusst das Signal nie",
+     "Weil die Henkeltiefe eine rein ästhetische Frage ist",
+     "Weil ein tieferer Henkel stets ein stärkeres Signal gibt"
+    ],
+    "e": "Ein zu tiefer Henkel-Rücksetzer kann die Gültigkeit des Musters schwächen und die Scheiterwahrscheinlichkeit erhöhen."
+   },
+   {
+    "q": "Was tun, wenn das Muster nicht wie erwartet vollendet wird?",
+    "o": [
+     "Wochenlang, unbegrenzt auf die Vollendung warten",
+     "Die Positionsgröße automatisch erhöhen, um die Verzögerung auszugleichen",
+     "Das Scheitern an einem vorab festgelegten Invalidierungspunkt akzeptieren",
+     "Die Zeichen des Scheiterns ignorieren und den Plan unverändert fortsetzen"
+    ],
+    "e": "Das Scheitern an einem vorab festgelegten Invalidierungspunkt akzeptieren und die Position diszipliniert schließen."
+   },
+   {
+    "q": "Warum zählt das Volumen beim Ausbruch auch bei diesem Muster?",
+    "o": [
+     "Weil die Tassenform bei niedrigem Volumen sauberer ist",
+     "Weil Volumen bei diesem Muster egal ist",
+     "Hohes Volumen kann bestätigen, dass der Ausbruch echt und dauerhaft ist",
+     "Weil der Ausbruch bei niedrigem Volumen verlässlicher ist"
+    ],
+    "e": "Hohes Volumen beim Ausbruch kann bestätigen, dass er echt ist und die Bewegung anhält."
+   }
+  ]
+ },
+ "59": {
+  "t": "Keilmuster",
+  "s": "Steigende und fallende Keile — wann sie Fortsetzung, wann Umkehr signalisieren",
+  "cards": [
+   {
+    "t": "Was ist ein steigender Keil?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">steigender Keil</strong> (Rising Wedge) ist eine sich verengende, aufwärts geneigte Formation, in der Hochs und Tiefs steigen, die Tiefs aber schneller — oft ein BÄRISCHES Signal, selbst im Aufwärtstrend.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"70.0\" y1=\"101.2\" x2=\"70.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"62.0\" y=\"105.7\" width=\"16\" height=\"17.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"70.0\" x2=\"102.0\" y2=\"110.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"78.9\" width=\"16\" height=\"26.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"52.2\" x2=\"134.0\" y2=\"87.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"61.1\" width=\"16\" height=\"17.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"34.3\" x2=\"166.0\" y2=\"65.5\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"43.2\" width=\"16\" height=\"17.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"20.9\" x2=\"198.0\" y2=\"47.7\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"29.8\" width=\"16\" height=\"13.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"230.0\" y1=\"12.0\" x2=\"230.0\" y2=\"38.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"222.0\" y=\"20.9\" width=\"16\" height=\"8.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Steigender Keil: sich verengende, aufwärts geneigte Formation — kann oft einen Fall signalisieren</p>"
+   },
+   {
+    "t": "Was ist ein fallender Keil?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">fallender Keil</strong> (Falling Wedge) ist sein Spiegelbild: eine sich verengende, abwärts geneigte Formation, oft ein BULLISCHES Signal, selbst im Abwärtstrend.</p>"
+   },
+   {
+    "t": "Warum ist das Signal entgegengesetzt zur scheinbaren Richtung?",
+    "b": "<p>Bei Keilen <strong style=\"color:#CC66FF\">signalisiert die sich verengende Spanne nachlassendes Momentum</strong> — im steigenden Keil erfolgt der Anstieg mit immer weniger Kraft, was eine baldige Umkehr ankündigen kann.</p>"
+   },
+   {
+    "t": "Wann ist dieses Signal am verlässlichsten?",
+    "b": "<p>Ein Keil ist am verlässlichsten, wenn <strong style=\"color:#CC66FF\">sinkendes Volumen seine Bildung begleitet</strong> und danach erhöhtes Volumen den Ausbruch bestätigt — das stützt die Theorie der Momentum-Erschöpfung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet ein Keilmuster?",
+    "o": [
+     "Nur eine einzige Gerade im ganzen Chartmuster",
+     "Zwei zusammenlaufende Trendlinien mit gleicher Neigungsrichtung",
+     "Zwei parallele horizontale Trendlinien",
+     "Zwei parallele horizontale Linien, die sich nie treffen"
+    ],
+    "e": "Ein Keil ist durch zwei zusammenlaufende Trendlinien mit gleicher Neigungsrichtung gekennzeichnet."
+   },
+   {
+    "q": "Was signalisiert ein steigender Keil typischerweise?",
+    "o": [
+     "Eine sichere Fortsetzung des bestehenden Anstiegs",
+     "Eine Beschleunigung des Anstiegs",
+     "Dass sich der Aufwärtstrend beschleunigt und verstärkt",
+     "Trotz Aufwärtsneigung eine mögliche Abwärtsumkehr"
+    ],
+    "e": "Trotz seiner Aufwärtsneigung signalisiert ein steigender Keil oft eine mögliche Abwärtsumkehr, bei nachlassendem Momentum."
+   },
+   {
+    "q": "Warum sinkt das Volumen während der Keilbildung typischerweise?",
+    "o": [
+     "Es kann eine abnehmende Marktüberzeugung während der zusammenlaufenden Bewegung spiegeln",
+     "Weil der Broker den Handel während eines Keils einschränkt",
+     "Es sinkt nicht, es steigt während der Keilbildung stets",
+     "Weil der Markt während der Keilbildung offiziell geschlossen ist"
+    ],
+    "e": "Sinkendes Volumen während eines Keils kann abnehmende Überzeugung und nachlassendes Momentum spiegeln."
+   },
+   {
+    "q": "Worin unterscheidet sich ein Keil von einem Dreieck?",
+    "o": [
+     "Beim Keil neigen beide Linien in dieselbe Richtung; beim Dreieck kann das abweichen",
+     "Kein wesentlicher Unterschied, praktisch dasselbe Muster",
+     "Ein Keil ist stets viel größer als jedes Dreieck",
+     "Dreiecke kommen unter echten Marktbedingungen nie vor"
+    ],
+    "e": "Beim Keil neigen beide Linien in dieselbe Richtung, beim Dreieck kann das abweichen."
+   },
+   {
+    "q": "Warum ist es bei diesem Muster wichtig, die Ausbruchsrichtung abzuwarten?",
+    "o": [
+     "Die Neigung des Keils allein kann über die tatsächliche Ausbruchsrichtung täuschen",
+     "Ist es nicht, die Ausbruchsrichtung lässt sich stets genau vorhersagen",
+     "Weil der Ausbruch stets in Neigungsrichtung des Keils erfolgt",
+     "Weil das Volumen die Ausbruchsrichtung stets eindeutig vorab anzeigt"
+    ],
+    "e": "Die Neigung des Keils allein kann täuschen, daher lohnt es sich, die tatsächliche Ausbruchsrichtung abzuwarten."
+   }
+  ]
+ },
+ "60": {
+  "t": "Three White Soldiers und Three Black Crows",
+  "s": "Drei aufeinanderfolgende Kerzen als starkes Signal",
+  "cards": [
+   {
+    "t": "Was ist Three White Soldiers?",
+    "b": "<p><strong style=\"color:#CC66FF\">Three White Soldiers</strong> (drei weiße Soldaten) besteht aus drei aufeinanderfolgenden grünen Kerzen mit langem Körper, die jeweils höher schließen, mit kleinen Dochten — ein Zeichen starken, anhaltenden Kaufdrucks.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"87.2\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"90.4\" width=\"16\" height=\"34.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"49.6\" x2=\"150.0\" y2=\"93.5\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"52.8\" width=\"16\" height=\"37.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"55.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"15.1\" width=\"16\" height=\"37.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Three White Soldiers: drei aufeinanderfolgende starke grüne Kerzen</p>"
+   },
+   {
+    "t": "Was ist Three Black Crows?",
+    "b": "<p><strong style=\"color:#CC66FF\">Three Black Crows</strong> (drei schwarze Krähen) ist das Spiegelbild: drei aufeinanderfolgende rote Kerzen mit langem Körper, die jeweils tiefer schließen — ein Zeichen starken, anhaltenden Verkaufsdrucks.</p>"
+   },
+   {
+    "t": "Warum ist es im Vergleich zu Einzelkerzen ein starkes Signal?",
+    "b": "<p>Während eine starke Kerze nur kurzfristiges Momentum zeigt, signalisieren <strong style=\"color:#CC66FF\">drei aufeinanderfolgende Kerzen in dieselbe Richtung</strong> anhaltendes, überzeugendes Momentum, nicht nur eine vorübergehende Spitze.</p>"
+   },
+   {
+    "t": "Warum auch bei diesem Muster Vorsicht?",
+    "b": "<p>Nach einem so starken Drei-Kerzen-Lauf entsteht oft ein <strong style=\"color:#CC66FF\">kurzfristig überkaufter/überverkaufter Zustand</strong> — es lohnt sich, auf eine kleine Konsolidierung zu warten, bevor man auf Fortsetzung setzt, um nicht genau am Hoch/Tief der Bewegung einzusteigen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Muster Three White Soldiers?",
+    "o": [
+     "Drei aufeinanderfolgende große grüne Kerzen, jede höher schließend",
+     "Drei aufeinanderfolgende rote Kerzen, jede tiefer schließend",
+     "Ein Paar gleichfarbiger, gleicher Kerzen nebeneinander",
+     "Nur eine einzige Kerze im ganzen Chartmuster"
+    ],
+    "e": "Three White Soldiers besteht aus drei aufeinanderfolgenden grünen Kerzen mit großem Körper, die jeweils höher schließen."
+   },
+   {
+    "q": "Was signalisiert das Muster Three Black Crows?",
+    "o": [
+     "Bullische Fortsetzung und stärkeres Kaufen",
+     "Starkes bullisches Momentum und Aufwärtsfortsetzung",
+     "Eine bullische Umkehr am Ende eines Abwärtstrends",
+     "Starkes, anhaltendes bärisches Momentum und eine mögliche Abwärtsumkehr"
+    ],
+    "e": "Three Black Crows signalisiert starkes, anhaltendes bärisches Momentum mit möglicher Abwärtsumkehr."
+   },
+   {
+    "q": "Warum ist dieses Musterpaar ein starkes Signal?",
+    "o": [
+     "Drei aufeinanderfolgende große Kerzen in dieselbe Richtung zeigen starke Dominanz",
+     "Ist es nicht, ein unbedeutendes Muster, das man oft ignorieren kann",
+     "Weil es stets eine sofortige, garantierte Trendumkehr signalisiert",
+     "Weil es nur Chartdekoration ohne echte Bedeutung ist"
+    ],
+    "e": "Drei aufeinanderfolgende Kerzen mit großem Körper in dieselbe Richtung zeigen starke, klare Marktdominanz."
+   },
+   {
+    "q": "Warum Vorsicht, wenn sich das Muster zu schnell bildet?",
+    "o": [
+     "Weil schnelle Bildung stets einen längerfristigen Trend garantiert",
+     "Weil die Geschwindigkeit die echte Verlässlichkeit nie beeinflusst",
+     "Keine Vorsicht nötig, je schneller, desto verlässlicher",
+     "Nach einer zu schnellen, parabolischen Bewegung kann früher eine Korrektur kommen"
+    ],
+    "e": "Bildet sich das Muster zu schnell, mit parabolischer Bewegung, kann eine Korrektur früher kommen."
+   },
+   {
+    "q": "Warum zählen kurze Dochte bei diesem Muster?",
+    "o": [
+     "Tun sie nicht, die Dochtlänge zählt bei diesem Muster nie",
+     "Kurze Dochte zeigen starke, anhaltende Dominanz über den ganzen Zeitraum",
+     "Weil die Dochtlänge nur das Volumen beeinflusst, sonst nichts",
+     "Weil lange Dochte stets ein stärkeres Signal geben als kurze"
+    ],
+    "e": "Kurze Dochte zeigen, dass eine Seite (Käufer oder Verkäufer) den ganzen Zeitraum dominierte."
+   }
+  ]
+ },
+ "61": {
+  "t": "Grundlagen der Ichimoku-Wolke",
+  "s": "Ein komplexer japanischer All-in-one-Indikator",
+  "cards": [
+   {
+    "t": "Was ist die Ichimoku-Wolke?",
+    "b": "<p><strong style=\"color:#CC66FF\">Ichimoku Kinko Hyo</strong> (kurz Ichimoku-Wolke) ist ein komplexes japanisches Indikatorsystem, das Trend, Momentum und Unterstützungs-/Widerstandsniveaus gleichzeitig in einem Chart zeigt.</p>"
+   },
+   {
+    "t": "Die Rolle der „Wolke“ (Kumo)",
+    "b": "<p>Das auffälligste Element des Indikators ist die <strong style=\"color:#CC66FF\">Wolke (Kumo)</strong> — eine gefüllte Fläche zwischen zwei Linien, die als dynamische Unterstützungs-/Widerstandszone wirkt. Kurs über der Wolke deutet auf eine bullische Tendenz, darunter auf eine bärische.</p>"
+   },
+   {
+    "t": "Die Linien Tenkan-sen und Kijun-sen",
+    "b": "<p>Kreuzungen der Linien <strong style=\"color:#CC66FF\">Tenkan-sen (schneller)</strong> und <strong style=\"color:#CC66FF\">Kijun-sen (langsamer)</strong> funktionieren mit ähnlicher Logik wie eine Kreuzung gleitender Durchschnitte, als Handelssignal.</p>"
+   },
+   {
+    "t": "Warum kann sie anfangs kompliziert wirken?",
+    "b": "<p>Ichimoku zeigt <strong style=\"color:#CC66FF\">fünf verschiedene Linien/Flächen</strong> gleichzeitig, was für Anfänger überladen wirken kann — es lohnt sich, jedes Element einzeln zu verstehen, bevor man das ganze System nutzt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Hauptzweck der Ichimoku-Wolke?",
+    "o": [
+     "Allein ein einfaches Gesamtmaß des Tagesvolumens",
+     "Trend, Momentum und Niveaus mit einem einzigen Indikator zu zeigen",
+     "Die offizielle Öffnungszeit des Marktes genau vorab zu bestimmen",
+     "Die genaue Monatsprovision des Brokers in Forint zu berechnen"
+    ],
+    "e": "Ichimoku zeigt Trend, Momentum und Schlüsselniveaus mit einem einzigen, umfassenden Indikatorsystem."
+   },
+   {
+    "q": "Was bedeutet es, wenn der Kurs über der Wolke liegt?",
+    "o": [
+     "Ein klar bärisches, negatives Signal zur Marktstimmung",
+     "Ein bärisches, nach unten zeigendes Signal",
+     "Ein bullisches Signal",
+     "Nichts, die Lage der Wolke hat nie eine echte Bedeutung"
+    ],
+    "e": "Kurs über der Wolke gilt allgemein als bullisches Signal."
+   },
+   {
+    "q": "Wofür wird die Tenkan-sen/Kijun-sen-Kreuzung genutzt?",
+    "o": [
+     "Zur Berechnung der gesamten Tagesprovision des Brokers",
+     "Allein zur genauen zahlenmäßigen Messung des Tagesvolumens",
+     "Für nichts, sie ist nur ein dekoratives Element",
+     "Als kurzfristiges Momentumsignal, wie eine Kreuzung gleitender Durchschnitte"
+    ],
+    "e": "Die Tenkan-sen/Kijun-sen-Kreuzung gibt ein kurzfristiges Momentumsignal, wie eine Kreuzung gleitender Durchschnitte."
+   },
+   {
+    "q": "Warum kann auch die Dicke der Wolke aussagekräftig sein?",
+    "o": [
+     "Ist sie nicht, die Dicke trägt nie Information",
+     "Eine dickere Wolke kann eine stärkere, dauerhaftere Unterstützungs-/Widerstandszone anzeigen",
+     "Weil eine dünnere Wolke stets eine stärkere Zone bedeutet",
+     "Weil die Wolkendicke eine rein ästhetische Frage ist"
+    ],
+    "e": "Eine dickere Wolke kann eine stärkere, dauerhaftere Unterstützungs-/Widerstandszone anzeigen als eine dünne."
+   },
+   {
+    "q": "Warum ist sie für Anfänger komplexer als andere Indikatoren?",
+    "o": [
+     "Sie hat mehrere Komponenten, die gemeinsam gedeutet werden müssen",
+     "Ist sie nicht, sie ist für jeden sofort leicht verständlich",
+     "Weil das Gesetz Privatpersonen den Zugang einschränkt",
+     "Weil Ichimoku nur auf japanische Märkte anwendbar ist"
+    ],
+    "e": "Ichimoku hat mehrere Komponenten (Wolke, Tenkan, Kijun, Chikou), die gemeinsam gedeutet werden müssen."
+   }
+  ]
+ },
+ "62": {
+  "t": "Parabolic SAR",
+  "s": "Punkte im Chart, die beim Folgen des Trends helfen",
+  "cards": [
+   {
+    "t": "Was ist der Parabolic SAR?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Parabolic SAR (Stop and Reverse)</strong> ist ein Indikator, der Punkte über oder unter den Kurs setzt und so die Trendrichtung und ein mögliches Trailing-Stop-Niveau zeigt.</p>"
+   },
+   {
+    "t": "Wie zeigt er die Trendrichtung?",
+    "b": "<p>Liegen die Punkte <strong style=\"color:#CC66FF\">UNTER dem Kurs</strong>, zeigen sie einen Aufwärtstrend; liegen sie <strong style=\"color:#CC66FF\">DARÜBER</strong>, einen Abwärtstrend.</p>"
+   },
+   {
+    "t": "Warum wird er auch als Stop-Loss-Niveau genutzt?",
+    "b": "<p>Viele Trader nutzen die Punkte des Parabolic SAR auch als <strong style=\"color:#CC66FF\">dynamisches, mitlaufendes Stop-Loss-Niveau</strong> — mit fortschreitendem Trend rücken die Punkte immer näher an den Kurs und ziehen den Stop automatisch nach.</p>"
+   },
+   {
+    "t": "Wann ist dieser Indikator am schwächsten?",
+    "b": "<p>Der Parabolic SAR gibt <strong style=\"color:#CC66FF\">in einem seitwärts laufenden, trendlosen Markt</strong> oft Fehlsignale, weil die Punkte ständig die Seite wechseln — an einem starken Trendtag kann er dagegen gut funktionieren.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Parabolic SAR?",
+    "o": [
+     "Ein Kerzenmuster, das dem Doji stark ähnelt",
+     "Ein Trendfolge-Indikator, der das Stop-Niveau mit Punkten markiert",
+     "Eine mathematische Berechnung des durchschnittlichen Tagesvolumens",
+     "Der offizielle Name der monatlichen Wartungsgebühr des Brokers"
+    ],
+    "e": "Der Parabolic SAR ist ein Trendfolge-Indikator, der ein mögliches Stop-Niveau mit Punkten markiert."
+   },
+   {
+    "q": "Wo liegen die Punkte in einem Aufwärtstrend?",
+    "o": [
+     "Über dem Kurs, in stetig schrumpfendem Abstand",
+     "Unter dem Kurs, allmählich näher rückend",
+     "Stets genau in der Mitte des Kurses, an fester Stelle",
+     "Zufällig ohne Muster im Chart verstreut"
+    ],
+    "e": "Im Aufwärtstrend liegen die Punkte unter dem Kurs und rücken allmählich näher."
+   },
+   {
+    "q": "Was signalisiert es, wenn die Punkte auf die andere Seite des Kurses springen?",
+    "o": [
+     "Stets eine Verstärkung des Trends in dieselbe Richtung",
+     "Die offizielle geplante Wartung des Brokersystems",
+     "Eine mögliche Trendumkehr",
+     "Nichts, es ist ein technischer Fehler des Indikators"
+    ],
+    "e": "Wechseln die Punkte die Seite, kann das eine mögliche Trendumkehr signalisieren."
+   },
+   {
+    "q": "Warum ist der Parabolic SAR im Seitwärtsmarkt problematisch?",
+    "o": [
+     "Er kann viele Fehlsignale geben, weil er für Trendfolge entworfen wurde",
+     "Weil er nur in einem Trendmarkt überhaupt angezeigt werden kann",
+     "Ist er nicht, er ist im Seitwärtsmarkt das genaueste Werkzeug",
+     "Weil er im Seitwärtsmarkt gar keine Punkte zeigt"
+    ],
+    "e": "Im Seitwärtsmarkt kann er viele Fehlsignale geben, da er gezielt für Trendfolge entworfen wurde."
+   },
+   {
+    "q": "Wofür ist er in der Praxis vor allem nützlich?",
+    "o": [
+     "Zur Bestimmung der offiziellen Öffnungszeit des Marktes",
+     "Zur genauen Vorausberechnung der Brokerprovision",
+     "Nur dazu, das Tagesvolumen genau zu beziffern",
+     "Zum Setzen eines dynamischen, mitlaufenden Trailing-Stop-Niveaus"
+    ],
+    "e": "Der Parabolic SAR dient vor allem als dynamisches Trailing-Stop-Niveau, das mit dem Trend wandert."
+   }
+  ]
+ },
+ "63": {
+  "t": "Orderblöcke und Zonen-Trading",
+  "s": "Wo große Akteure früher einstiegen — und es vielleicht wieder tun",
+  "cards": [
+   {
+    "t": "Was ist ein Orderblock?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Orderblock</strong> ist eine Kurszone im Chart, in der möglicherweise bedeutende, konzentrierte institutionelle Käufe oder Verkäufe stattfanden — typischerweise erkennbar am unmittelbaren Startpunkt einer starken Bewegung.</p>"
+   },
+   {
+    "t": "Warum beobachtet man diese Zonen?",
+    "b": "<p>Die Annahme ist: Waren große Akteure in einer Zone früher aktiv, <strong style=\"color:#CC66FF\">haben sie dort womöglich noch offene Orders</strong>, die erneut ausgelöst werden könnten, wenn der Kurs zurückkehrt.</p>"
+   },
+   {
+    "t": "Ein Orderblock ist eine Zone, keine genaue Linie",
+    "b": "<p>Wie klassische Unterstützung/Widerstand sollte man einen Orderblock <strong style=\"color:#CC66FF\">als Zone, nicht als einen exakten Kurs</strong> behandeln — der Kurs reagiert oft innerhalb der Zone, nicht an einem genauen Niveau.</p>"
+   },
+   {
+    "t": "Warum ist seine Bestimmung subjektiv?",
+    "b": "<p>Die Bestimmung eines Orderblocks ist <strong style=\"color:#CC66FF\">weitgehend subjektiv</strong> — es gibt keine exakte mathematische Formel, daher können Trader unterschiedlich sehen, wo genau die Zonengrenzen liegen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Orderblock?",
+    "o": [
+     "Eine Kurszone, in der bedeutende institutionelle Aktivität stattgefunden haben könnte",
+     "Ein Indikator, der sich stets mit einer exakten Formel berechnen lässt",
+     "Ein von der Börse festgelegtes Pflicht-Kursband",
+     "Der offizielle Name der jährlichen Provisionsabrechnung des Brokers"
+    ],
+    "e": "Ein Orderblock ist eine Kurszone, in der vermutlich früher bedeutende institutionelle Käufe/Verkäufe stattfanden."
+   },
+   {
+    "q": "Warum beobachten Trader Orderblock-Zonen?",
+    "o": [
+     "Weil das Gesetz jeden Trader zur Beobachtung verpflichtet",
+     "Weil dort stets sicherer, garantierter Gewinn wartet",
+     "Sie haben nie einen Grund, sie zu beobachten",
+     "Dort könnten noch offene Orders liegen und erneut ausgelöst werden"
+    ],
+    "e": "Die Annahme ist, dass große Akteure, die dort früher aktiv waren, womöglich noch offene Orders dort haben."
+   },
+   {
+    "q": "Warum sollte man einen Orderblock als Zone behandeln?",
+    "o": [
+     "Weil er stets auf den Cent genau ist, nichts anderes",
+     "Weil er rein theoretisch und praktisch nicht anwendbar ist",
+     "Der Kurs reagiert oft innerhalb der Zone, nicht an einem genauen Niveau",
+     "Weil das Orderblock-Konzept an echten Märkten nie funktioniert"
+    ],
+    "e": "Ein Orderblock sollte als Zone behandelt werden, weil der Kurs oft innerhalb davon reagiert."
+   },
+   {
+    "q": "Warum ist die Bestimmung eines Orderblocks subjektiv?",
+    "o": [
+     "Es gibt keine exakte Formel, daher können Trader die Grenzen unterschiedlich ziehen",
+     "Weil der Broker ihn stets für jeden Trader genau gleich angibt",
+     "Weil es nur eine einzige, allgemein akzeptierte richtige Methode gibt",
+     "Ist sie nicht, es gibt überall eine exakte mathematische Formel"
+    ],
+    "e": "Die Bestimmung von Orderblöcken ist subjektiv, weil es dafür keine exakte mathematische Formel gibt."
+   },
+   {
+    "q": "Wo bildet sich ein Orderblock am ehesten?",
+    "o": [
+     "Am unmittelbaren Startpunkt einer starken Kursbewegung",
+     "Stets mitten am Tag, in einer Seitwärtsphase, ausnahmslos",
+     "Nur nach dem offiziellen Marktschluss, nie davor",
+     "Nur an Wochenenden, wenn der Markt sonst geschlossen ist"
+    ],
+    "e": "Ein Orderblock ist typischerweise am unmittelbaren Startpunkt einer starken Bewegung erkennbar."
+   }
+  ]
+ },
+ "74": {
+  "t": "Dreiecksmuster",
+  "s": "Symmetrische, aufsteigende und absteigende Dreiecke",
+  "cards": [
+   {
+    "t": "Symmetrisches Dreieck",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">symmetrisches Dreieck</strong> entsteht, wenn sich der Kurs in einer immer engeren Spanne bewegt, in der Hochs und Tiefs zusammenlaufen — für sich zeigt es keine Richtung an, nur dass ein Ausbruch bevorsteht.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"86.0\" y1=\"12.0\" x2=\"86.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"39.6\" width=\"16\" height=\"82.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"23.0\" x2=\"118.0\" y2=\"100.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"39.6\" width=\"16\" height=\"44.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"45.1\" x2=\"150.0\" y2=\"111.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"61.7\" width=\"16\" height=\"22.1\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"50.7\" x2=\"182.0\" y2=\"94.9\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"61.7\" width=\"16\" height=\"16.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"56.2\" x2=\"214.0\" y2=\"89.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"67.2\" width=\"16\" height=\"11.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Symmetrisches Dreieck: eine von beiden Seiten enger werdende Spanne</p>"
+   },
+   {
+    "t": "Aufsteigendes Dreieck",
+    "b": "<p>Beim <strong style=\"color:#CC66FF\">aufsteigenden Dreieck</strong> ist die Obergrenze horizontal (ein Widerstand), während die Tiefs allmählich steigen — typischerweise ein bullisches (nach oben ausbrechendes) Signal.</p>"
+   },
+   {
+    "t": "Absteigendes Dreieck",
+    "b": "<p>Beim <strong style=\"color:#CC66FF\">absteigenden Dreieck</strong> ist die Untergrenze horizontal (eine Unterstützung), während die Hochs allmählich fallen — typischerweise ein bärisches (nach unten ausbrechendes) Signal.</p>"
+   },
+   {
+    "t": "Warum zählt das Volumen beim Ausbruch?",
+    "b": "<p>Wie bei jedem Konsolidierungsmuster ist ein Dreiecksausbruch <strong style=\"color:#CC66FF\">verlässlicher, wenn er von hohem Volumen begleitet wird</strong> — ein Ausbruch mit niedrigem Volumen erweist sich eher als falsch (Fakeout).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet ein symmetrisches Dreieck?",
+    "o": [
+     "Eine fallende obere und eine steigende untere Trendlinie, die zusammenlaufen",
+     "Zwei parallele steigende Trendlinien",
+     "Eine horizontale obere und eine steigende untere Trendlinie",
+     "Eine horizontale obere und eine fallende untere Linie"
+    ],
+    "e": "Beim symmetrischen Dreieck laufen eine fallende obere und eine steigende untere Trendlinie allmählich zusammen."
+   },
+   {
+    "q": "Was kennzeichnet ein aufsteigendes Dreieck?",
+    "o": [
+     "Zwei völlig unabhängige, unverbundene Trendlinien",
+     "Fallender oberer Widerstand mit horizontaler unterer Unterstützung",
+     "Fallende obere und untere Linie, beide abwärts geneigt",
+     "Horizontaler oberer Widerstand mit steigender unterer Unterstützungslinie"
+    ],
+    "e": "Ein aufsteigendes Dreieck hat einen horizontalen oberen Widerstand und eine steigende untere Unterstützungslinie, mit bullischer Tendenz."
+   },
+   {
+    "q": "Warum sinkt das Volumen während der Dreiecksbildung typischerweise?",
+    "o": [
+     "Es sinkt nicht, es steigt während der Dreiecksbildung stets",
+     "Weil der Markt während der Dreiecksbildung offiziell geschlossen ist",
+     "Weil der Broker den Handel in solchen Zeiten stets bewusst einschränkt",
+     "Konsolidierung und Gleichgewichtssuche gehen oft mit sinkendem Volumen einher"
+    ],
+    "e": "Während der Dreiecksbildung gehen Konsolidierung und Gleichgewichtssuche oft mit sinkendem Volumen einher."
+   },
+   {
+    "q": "Warum ist es beim symmetrischen Dreieck wichtig, die Ausbruchsrichtung abzuwarten?",
+    "o": [
+     "Weil ein symmetrisches Dreieck stets nach oben ausbricht",
+     "Weil das Volumen die genaue Ausbruchsrichtung stets eindeutig vorab anzeigt",
+     "Weil jedes symmetrische Dreieck stets nach oben ausbricht",
+     "Anders als die anderen beiden hat ein symmetrisches Dreieck keine eingebaute Tendenz"
+    ],
+    "e": "Anders als die auf-/absteigenden Versionen hat ein symmetrisches Dreieck keine eingebaute Richtungstendenz."
+   },
+   {
+    "q": "Warum steigt das Volumen im Moment des Ausbruchs typischerweise?",
+    "o": [
+     "Es steigt nicht, es fällt im Moment des Ausbruchs stets",
+     "Die plötzliche Entladung aufgestauter Spannung zieht mehr Teilnehmer an",
+     "Weil der Broker das Volumen in solchen Zeiten künstlich automatisch erhöht",
+     "Weil Volumen nie mit der echten Stärke des Ausbruchs zusammenhängt"
+    ],
+    "e": "Die plötzliche Entladung der aufgestauten Konsolidierungsspannung beim Ausbruch zieht oft mehr Teilnehmer an."
+   }
+  ]
+ },
+ "75": {
+  "t": "Das Harami-Kerzenmuster",
+  "s": "Eine kleine Kerze „schwanger“ in einer größeren — ein Zeichen von Unentschlossenheit",
+  "cards": [
+   {
+    "t": "Was ist das Harami-Muster?",
+    "b": "<p>Das <strong style=\"color:#CC66FF\">Harami</strong> (japanisch für „schwanger“) ist ein Zwei-Kerzen-Muster: Auf eine Kerze mit großem Körper folgt eine viel kleinere Kerze INNERHALB des vorherigen Körpers — ein Zeichen plötzlicher Momentumverlangsamung.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"23.0\" width=\"16\" height=\"99.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"39.6\" x2=\"166.0\" y2=\"67.2\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"50.7\" width=\"16\" height=\"5.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bärisches Harami: eine große grüne Kerze, dann eine kleine Kerze in ihrem Körper</p>"
+   },
+   {
+    "t": "Bullisches und bärisches Harami",
+    "b": "<p>Folgt auf eine <strong style=\"color:#CC66FF\">große rote Kerze</strong> eine kleine Kerze in ihrem Körper, ist das ein bullisches Harami (mögliche Aufwärtsumkehr); folgt sie auf eine <strong style=\"color:#CC66FF\">große grüne Kerze</strong>, ein bärisches Harami (mögliche Abwärtsumkehr).</p>"
+   },
+   {
+    "t": "Warum ist seine Logik das Gegenteil des Engulfing-Musters?",
+    "b": "<p>Während das Engulfing-Muster die <strong style=\"color:#CC66FF\">Stärke der zweiten Kerze</strong> betont (sie verschluckt die erste), zeigt das Harami die SCHWÄCHE der zweiten Kerze (sie passt in die erste) — beide können einen Momentumwechsel signalisieren, aber aus unterschiedlichen Gründen.</p>"
+   },
+   {
+    "t": "Warum Vorsicht bei diesem Muster?",
+    "b": "<p>Das Harami ist ein <strong style=\"color:#CC66FF\">schwächeres Signal</strong> als viele andere Umkehrmuster — es lohnt sich, auf eine dritte, bestätigende Kerze in diese Richtung zu warten, bevor man darauf basierend eine Position eröffnet.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Harami-Muster?",
+    "o": [
+     "Drei gleich große Kerzen hintereinander",
+     "Eine große Kerze, gefolgt von einer stets noch größeren",
+     "Ein Muster aus nur einer Kerze mit langem Docht",
+     "Eine Kerze mit großem Körper, gefolgt von einer kleineren in ihrem Körper"
+    ],
+    "e": "Beim Harami folgt auf eine Kerze mit großem Körper eine viel kleinere Kerze innerhalb des vorherigen Körpers."
+   },
+   {
+    "q": "Was signalisiert ein bullisches Harami?",
+    "o": [
+     "Stets einen sofortigen, starken, garantierten Anstieg",
+     "Einen sicher anhaltenden starken Fall in den nächsten Tagen",
+     "Nichts, dieses Muster hat nie eine echte Bedeutung",
+     "Eine mögliche Aufwärtsumkehr nach einer großen roten Kerze"
+    ],
+    "e": "Ein bullisches Harami ist eine kleinere Kerze nach einer großen roten und signalisiert eine mögliche Aufwärtsumkehr."
+   },
+   {
+    "q": "Worin unterscheidet sich die Logik des Harami vom Engulfing?",
+    "o": [
+     "Das Harami ist in jedem Fall ein viel stärkeres Signal",
+     "Zwischen beiden besteht nie ein wesentlicher Unterschied",
+     "Das Harami zeigt die Schwäche der zweiten Kerze, das Engulfing ihre Stärke",
+     "Nur die Farben der Kerzen unterscheiden sich"
+    ],
+    "e": "Während das Engulfing die Stärke der zweiten Kerze betont, zeigt das Harami ihre Schwäche."
+   },
+   {
+    "q": "Warum lohnt es sich, nach einem Harami auf eine bestätigende Kerze zu warten?",
+    "o": [
+     "Das Harami ist ein schwächeres Signal als viele andere Umkehrmuster",
+     "Weil das Harami an keinem Markt funktioniert",
+     "Weil Bestätigung stets automatisch Gewinn garantiert",
+     "Ist es nicht, man kann stets sofort ohne Nachdenken einsteigen"
+    ],
+    "e": "Das Harami gilt als schwächeres Signal, daher lohnt es sich, auf eine dritte, bestätigende Kerze zu warten."
+   },
+   {
+    "q": "Was ist ein bärisches Harami?",
+    "o": [
+     "Eine Kerze mit kleinem Körper nach einer großen grünen, mit bärischem Signal",
+     "Ein technischer Indikator, der Volumen zahlenmäßig misst",
+     "Eine Kerze mit kleinem Körper nach einer großen roten im Abwärtstrend",
+     "In jeder Hinsicht dasselbe wie ein bullisches Harami"
+    ],
+    "e": "Ein bärisches Harami ist eine kleinere Kerze nach einer großen grünen und signalisiert eine mögliche Abwärtsumkehr."
+   }
+  ]
+ },
+ "76": {
+  "t": "Morning Star und Evening Star",
+  "s": "Drei-Kerzen-Umkehrmuster mit einem „Stern“",
+  "cards": [
+   {
+    "t": "Was ist ein Morning Star?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Morning Star</strong> (Morgenstern) ist ein bullisches Drei-Kerzen-Umkehrmuster: eine große rote Kerze, dann eine Kerze mit kleinem Körper (oft Doji-artig), dann eine große grüne Kerze, die den Großteil des früheren Verlusts zurückholt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"22.1\" x2=\"118.0\" y2=\"112.9\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"27.1\" width=\"16\" height=\"75.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"102.8\" x2=\"150.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"112.9\" width=\"16\" height=\"5.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"123.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"22.1\" width=\"16\" height=\"95.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Morning Star: große rote – kleiner „Stern“ – große grüne Kerze</p>"
+   },
+   {
+    "t": "Was ist ein Evening Star?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Evening Star</strong> (Abendstern) ist sein Spiegelbild: eine große grüne Kerze, eine „Stern“-Kerze mit kleinem Körper, dann eine große rote Kerze — ein Signal bärischer Umkehr.</p>"
+   },
+   {
+    "t": "Warum zählt die geringe Größe der mittleren „Stern“-Kerze?",
+    "b": "<p>Die geringe Größe der mittleren Kerze signalisiert <strong style=\"color:#CC66FF\">Unentschlossenheit, ein Stocken des Momentums</strong> in Richtung des vorherigen Trends — diese „Pause“ geht der von der dritten Kerze bestätigten Umkehr voraus.</p>"
+   },
+   {
+    "t": "Warum ist es ein stärkeres Signal als ein einfacher Doji?",
+    "b": "<p>Das Drei-Kerzen-Muster <strong style=\"color:#CC66FF\">erzählt eine vollständige Geschichte</strong>: eine starke Bewegung, Unentschlossenheit, dann eine starke Gegenbewegung — weit überzeugender als ein einzelnes Zeichen von Unentschlossenheit.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Woraus besteht das Morning-Star-Muster?",
+    "o": [
+     "Aus drei Kerzen: große rote, eine mit kleinem Körper, dann große grüne",
+     "Aus nur zwei gleich großen Kerzen derselben Farbe",
+     "Aus vier gleich großen Kerzen hintereinander",
+     "Aus nur einer Kerze mit langem Docht im Chart"
+    ],
+    "e": "Der Morning Star hat drei Kerzen: eine große rote, eine kleine Übergangskerze, dann eine große grüne."
+   },
+   {
+    "q": "Was ist ein Evening Star?",
+    "o": [
+     "Ein bullisches Umkehrmuster am Ende eines Abwärtstrends",
+     "Der offizielle, täglich angekündigte Abendschluss des Marktes",
+     "Das Spiegelbild des Morning Star, bärisch am Ende eines Aufwärtstrends",
+     "In jeder Hinsicht genau dasselbe wie ein Morning Star"
+    ],
+    "e": "Der Evening Star spiegelt den Morning Star und gibt am Ende eines Aufwärtstrends ein bärisches Signal."
+   },
+   {
+    "q": "Welche Rolle hat die mittlere Kerze im Muster?",
+    "o": [
+     "Sie markiert den Moment der Unentschlossenheit und des Übergangs zwischen den zwei starken Kerzen",
+     "Sie ist stets die Kerze mit dem größten Körper im ganzen Muster",
+     "Keine, Dekoration, die man völlig ignorieren kann",
+     "Sie hat stets genau dieselbe Farbe wie die erste Kerze"
+    ],
+    "e": "Die mittlere Kerze mit kleinem Körper markiert den Moment der Unentschlossenheit zwischen den zwei starken Kerzen."
+   },
+   {
+    "q": "Warum ist das Signal stärker, wenn die dritte Kerze tief in die erste eindringt?",
+    "o": [
+     "Weil tieferes Eindringen stets ein Fehlsignal bedeutet",
+     "Weil sich dann stets die Farbe der dritten Kerze ändert",
+     "Eine tiefere Erholung gibt ein stärkeres Umkehrsignal",
+     "Ist es nicht, die Eindringtiefe zählt nie"
+    ],
+    "e": "Je tiefer die dritte Kerze in den Körper der ersten eindringt, desto stärker das Umkehrsignal."
+   },
+   {
+    "q": "Warum zählt das Volumen auch bei diesen Mustern?",
+    "o": [
+     "Hohes Volumen an der dritten Kerze bestätigt das Signal",
+     "Tut es nicht, Volumen beeinflusst das Signal nie",
+     "Weil eine ruhige dritte Kerze den Stern stets am besten bestätigt",
+     "Weil Volumen nur an der ersten Kerze zählt, nicht an den anderen"
+    ],
+    "e": "Hohes Volumen an der dritten, bestätigenden Kerze erhöht die Verlässlichkeit des Signals."
+   }
+  ]
+ },
+ "77": {
+  "t": "Volume Profile",
+  "s": "Wo am meisten gehandelt wurde, nicht nur wann",
+  "cards": [
+   {
+    "t": "Was ist Volume Profile?",
+    "b": "<p><strong style=\"color:#CC66FF\">Volume Profile</strong> ist ein horizontales Histogramm, das zeigt, auf welchen KURSNIVEAUS im Zeitraum am meisten gehandelt wurde — anders als der klassische Volumenindikator, der das Volumen über die ZEIT zeigt.</p>"
+   },
+   {
+    "t": "Point of Control (POC)",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Point of Control</strong> ist das Kursniveau, an dem sich das meiste Volumen konzentrierte — er wirkt oft wie ein starker Magnet, zu dem der Kurs gern zurückkehrt.</p>"
+   },
+   {
+    "t": "High Volume Node vs. Low Volume Node",
+    "b": "<p><strong style=\"color:#CC66FF\">Hochvolumen-Knoten (HVN)</strong> wirken oft als starke Unterstützung/Widerstand (viele Trader „akzeptierten“ diesen Kurs), während <strong style=\"color:#CC66FF\">Niedrigvolumen-Knoten (LVN)</strong> oft schnell durchquert werden, weil dort wenig gehandelt wurde.</p>"
+   },
+   {
+    "t": "Warum ist das zur Bestimmung von Unterstützung/Widerstand nützlich?",
+    "b": "<p>Auf Volume Profile basierende Niveaus sind oft <strong style=\"color:#CC66FF\">verlässlicher</strong> als rein kursbasierte Unterstützung/Widerstand, weil sie echte Handelsaktivität (nicht nur den Kurs) spiegeln.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was zeigt Volume Profile?",
+    "o": [
+     "Eine automatische, marktbasierte Anpassung des Stop-Loss",
+     "Wann die Börse zum Handel geöffnet ist",
+     "Zu welchem Kurs die Sitzung eröffnete",
+     "Auf welchen Kursniveaus am meisten gehandelt wurde"
+    ],
+    "e": "Volume Profile ist ein Histogramm, das zeigt, auf welchen Kursniveaus sich das meiste Handelsvolumen konzentrierte."
+   },
+   {
+    "q": "Was ist der Point of Control (POC) im Volume Profile?",
+    "o": [
+     "Der Hauptsitz des Brokers",
+     "Das Kursniveau, an dem sich das meiste Volumen konzentrierte",
+     "Der tägliche Schlusskurs",
+     "Der Höchstkurs der Sitzung"
+    ],
+    "e": "Der POC ist das Kursniveau, an dem sich das meiste Handelsvolumen konzentrierte."
+   },
+   {
+    "q": "Was kennzeichnet High-Volume-Node-Zonen?",
+    "o": [
+     "Bereiche, die schnell durchquert werden",
+     "Sie zählen nie",
+     "Starke Unterstützung/Widerstand, weil dort viel gehandelt wurde",
+     "Sie zeigen stets niedriges Volumen"
+    ],
+    "e": "Hochvolumen-Knoten (HVN) wirken oft als starke Unterstützung/Widerstand."
+   },
+   {
+    "q": "Was kennzeichnet Low-Volume-Node-Zonen?",
+    "o": [
+     "Stets starke, dauerhafte Niveaus",
+     "Bereiche mit wenig Handel, die schnell durchquert werden",
+     "Einen solchen Begriff gibt es nicht",
+     "Sie zeigen stets das höchste Volumen"
+    ],
+    "e": "Niedrigvolumen-Knoten (LVN) sind typischerweise Bereiche, die der Kurs schnell durchquert."
+   },
+   {
+    "q": "Warum können diese Niveaus verlässlicher sein als rein kursbasierte?",
+    "o": [
+     "Weil Volume Profile sich nie irrt",
+     "Weil sie aus einer mathematischen Formel berechnet werden",
+     "Sie sind nicht verlässlicher",
+     "Sie spiegeln echte Handelsaktivität, nicht nur den Kurs"
+    ],
+    "e": "Volume-Profile-Niveaus spiegeln echte Handelsaktivität, nicht nur das Kursmuster."
+   }
+  ]
+ },
+ "78": {
+  "t": "On-Balance Volume (OBV)",
+  "s": "Der kumulative Volumenindikator, der den Geldfluss verfolgt",
+  "cards": [
+   {
+    "t": "Was ist OBV?",
+    "b": "<p><strong style=\"color:#CC66FF\">On-Balance Volume (OBV)</strong> ist ein kumulativer Indikator: An einem Aufwärtstag addiert er das Tagesvolumen zu einer laufenden Summe, an einem Abwärtstag zieht er es ab — er versucht, den „Geldfluss“ zu messen.</p>"
+   },
+   {
+    "t": "Warum zählt der Trend des OBV, nicht sein absoluter Wert?",
+    "b": "<p>Die absolute OBV-Zahl ist <strong style=\"color:#CC66FF\">für sich nicht aussagekräftig</strong> — entscheidend ist der TREND der OBV-LINIE: steigt oder fällt sie, und wie verhält sich das zum Kurstrend?</p>"
+   },
+   {
+    "t": "OBV-Divergenz",
+    "b": "<p>Macht der Kurs <strong style=\"color:#CC66FF\">ein neues Hoch, der OBV aber nicht</strong> (oder umgekehrt), ist das eine Divergenz — ein Hinweis, dass die zugrunde liegende volumenbasierte „Überzeugung“ die Kursbewegung nicht stützt.</p>"
+   },
+   {
+    "t": "Warum nutzen viele ihn als Bestätigungswerkzeug?",
+    "b": "<p>OBV ist selten ein primäres Handelssignal für sich — er dient eher dazu, <strong style=\"color:#CC66FF\">andere Analysewerkzeuge (Trend, Chartmuster) zu bestätigen</strong> und die Verlässlichkeit einer Entscheidung zu erhöhen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Grundprinzip des OBV?",
+    "o": [
+     "Die einfache Tagessumme des Volumens, ohne Vorzeichen",
+     "Das täglich neu berechnete Verhältnis von Volumen zu Kurs",
+     "Der Abstand zwischen höchstem und tiefstem Tageskurs",
+     "Kumulatives Volumen, an Aufwärtstagen addiert, an Abwärtstagen abgezogen"
+    ],
+    "e": "OBV ist ein kumulatives Volumenmaß, das das Tagesvolumen an Aufwärtstagen addiert und an Abwärtstagen abzieht."
+   },
+   {
+    "q": "Was kann eine OBV-Divergenz signalisieren?",
+    "o": [
+     "Das Erreichen der offiziellen Pflichtobergrenze für tägliche Trades",
+     "Stets nur einen bedeutungslosen Zufall im Chart",
+     "Die Tageszeit, zu der das Volumen am höchsten war",
+     "Nachlassenden oder stärker werdenden zugrunde liegenden Kauf-/Verkaufsdruck"
+    ],
+    "e": "Eine OBV-Divergenz kann nachlassenden oder stärker werdenden zugrunde liegenden Druck im Verhältnis zum Kurs signalisieren."
+   },
+   {
+    "q": "Warum ist OBV zur Bestätigung eines Trends nützlich?",
+    "o": [
+     "Ist er nicht, OBV hängt nie mit der echten Trendstärke zusammen",
+     "Weil OBV erst nach dem Tagesschluss überhaupt berechenbar ist",
+     "Weil OBV sich stets entgegen dem Kurs bewegt",
+     "Folgt OBV dem Kurstrend, bestätigt das die Echtheit der Bewegung"
+    ],
+    "e": "Folgt OBV dem Kurstrend, kann das echte, breite Beteiligung hinter der Bewegung bestätigen."
+   },
+   {
+    "q": "Warum ist OBV eher ein relatives Maß als ein absoluter Wert?",
+    "o": [
+     "Ist er nicht, er ist stets eine absolute, selbsterklärende Zahl",
+     "Trend und Richtung des OBV zählen, nicht sein genauer Zahlenwert allein",
+     "Weil OBV nur in Prozent ausgedrückt werden kann",
+     "Weil OBV jeden Handelstag stets bei null beginnt"
+    ],
+    "e": "Beim OBV zählen Richtung und Entwicklung des Trends, nicht die absolute Zahl für sich."
+   },
+   {
+    "q": "Wann kann OBV ein besonders nützliches Signal sein?",
+    "o": [
+     "Wenn der Kurs flach bleibt, der OBV aber deutlich steigt oder fällt",
+     "Wenn der Markt an dem Handelstag offiziell geschlossen ist",
+     "Wenn sich Kurs und OBV stets genau im selben Tempo bewegen",
+     "Wenn der Broker technische Wartung an der Plattform durchführt"
+    ],
+    "e": "Bleibt der Kurs flach, ändert sich der OBV aber deutlich, kann das ein frühes Zeichen einer kommenden Bewegung sein."
+   }
+  ]
+ }
+});
