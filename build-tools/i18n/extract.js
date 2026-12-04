@@ -9,10 +9,23 @@ const out=new Map(); // key -> {kind, ctx}
 function norm(s){return s.replace(/\s+/g,' ').trim();}
 function add(s,kind){ s=norm(s); if(!s) return; const plain=s.split(M).join(''); if(!isHU(plain)) return; if(!out.has(s)) out.set(s,kind); }
 const ATTRS=new Set(['title','placeholder','aria-label','alt','content','label','data-tip']);
-function walkHtml(node,inScript){
+const INLINE=new Set(['strong','b','i','em','span','a','br','code','small','u','sup','sub','mark','kbd','abbr']);
+function skeleton(node){
+  const kids=node.childNodes||[]; if(!kids.length) return null;
+  let sk='',i=0,textHas=false,inlineHas=false;
+  for(const c of kids){
+    if(c.nodeName==='#text'){ sk+=c.value; if(c.value.trim()) textHas=true; }
+    else if(c.nodeName==='#comment') continue;
+    else { if(!INLINE.has(c.nodeName)) return null; let t=''; for(const g of (c.childNodes||[])){ if(g.nodeName!=='#text') return null; t+=g.value; } if(t.trim()) inlineHas=true; sk+='<'+i+'>'+t+'</'+i+'>'; i++; }
+  }
+  if(!textHas||!inlineHas) return null;
+  return sk.replace(/\s+/g,' ').trim();
+}
+function walkHtml(node){
   if(node.nodeName==='#text'){ add(node.value,'t'); return; }
   if(node.attrs) for(const a of node.attrs){ if(ATTRS.has(a.name)) add(a.value,'a'); }
-  if(node.nodeName==='script'||node.nodeName==='style') return;
+  if(node.nodeName==='script'||node.nodeName==='style'||node.nodeName==='textarea') return;
+  if(node.tagName){ const sk=skeleton(node); if(sk!==null){ add(sk,'r'); for(const k of node.childNodes||[]) if(k.attrs) for(const a of k.attrs){ if(ATTRS.has(a.name)) add(a.value,'a'); } return; } }
   const kids=node.childNodes||[]; for(const k of kids) walkHtml(k);
   if(node.content) walkHtml(node.content);
 }

@@ -18711,15 +18711,74 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                 st.value = { hu, out };
             }
         }
+        // „Gazdag” bekezdés: csak szövegből és egyszerű, csak-szöveges inline
+        // elemekből (strong, b, em, span, a, code, br…) áll. Ezt EGÉSZBEN
+        // fordítjuk, különben a kiemelések darabokra vágnák a mondatot. A kulcs
+        // „váz”: az inline elemek <0>…</0>, <1>…</1> jelölést kapnak; a
+        // fordítás ugyanezeket a jelöléseket tartalmazza (sorrend szabad), és
+        // az eredeti elemek klónjai kerülnek a helyükre.
+        const I18N_INLINE = new Set(['STRONG', 'B', 'I', 'EM', 'SPAN', 'A', 'BR', 'CODE', 'SMALL', 'U', 'SUP', 'SUB', 'MARK', 'KBD', 'ABBR']);
+        const i18nRich = new WeakMap(); // Element -> {hu: Node[], huSk, out}
+        function i18nSkeleton(el) {
+            const kids = el.childNodes; if (!kids.length) return null;
+            let sk = '', i = 0, textHas = false, inlineHas = false;
+            for (let k = 0; k < kids.length; k++) {
+                const c = kids[k];
+                if (c.nodeType === 3) { const v = c.nodeValue; sk += v; if (v.trim()) textHas = true; }
+                else if (c.nodeType === 1) {
+                    if (!I18N_INLINE.has(c.tagName)) return null;
+                    for (let g = c.firstChild; g; g = g.nextSibling) if (g.nodeType !== 3) return null;
+                    const t = c.textContent; if (t.trim()) inlineHas = true;
+                    sk += '<' + i + '>' + t + '</' + i + '>'; i++;
+                } else if (c.nodeType !== 8) return null;
+            }
+            if (!textHas || !inlineHas) return null;
+            return sk.replace(/\s+/g, ' ').trim();
+        }
+        function i18nRichEl(el) {
+            const sk = i18nSkeleton(el);
+            const st = i18nRich.get(el);
+            if (sk === null) return false;
+            if (st && sk === st.out) {
+                if (currentLang === 'hu') { el.replaceChildren(...st.hu); i18nRich.delete(el); return true; }
+                if (st.lang === currentLang) return true;
+            }
+            const orig = (st && sk === st.out) ? st : { hu: Array.from(el.childNodes), huSk: sk };
+            if (currentLang === 'hu') return false;
+            const tr = i18nTranslate(orig.huSk); if (tr == null) { if (st && sk === st.out) { el.replaceChildren(...st.hu); i18nRich.delete(el); } return false; }
+            const inl = orig.hu.filter(n => n.nodeType === 1);
+            const parts = [], re = /<(\d+)>([\s\S]*?)<\/\1>/g; let last = 0, m;
+            while ((m = re.exec(tr))) {
+                if (m.index > last) parts.push(document.createTextNode(tr.slice(last, m.index)));
+                const src = inl[+m[1]];
+                if (src) { const c = src.cloneNode(false); if (m[2]) c.textContent = m[2]; parts.push(c); }
+                last = re.lastIndex;
+            }
+            if (last < tr.length) parts.push(document.createTextNode(tr.slice(last)));
+            el.replaceChildren(...parts);
+            i18nRich.set(el, { hu: orig.hu, huSk: orig.huSk, out: i18nSkeleton(el) || '', lang: currentLang });
+            return true;
+        }
         function i18nWalk(root) {
             if (!root) return;
-            if (root.nodeType === 3) { if (!i18nSkip(root.parentElement)) i18nText_node(root); return; }
+            if (root.nodeType === 3) {
+                const pe = root.parentElement; if (!pe || i18nSkip(pe)) return;
+                if (i18nRich.has(pe) || i18nSkeleton(pe) !== null) { i18nRichEl(pe); if (i18nRich.has(pe)) return; }
+                i18nText_node(root); return;
+            }
             if (root.nodeType !== 1 && root.nodeType !== 9 && root.nodeType !== 11) return;
-            if (root.nodeType === 1) { if (i18nSkip(root)) return; i18nAttrs(root); }
-            const tw = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
-                acceptNode: n => (n.nodeType === 1 && i18nSkip(n)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
-            });
-            let n; while ((n = tw.nextNode())) { if (n.nodeType === 3) i18nText_node(n); else i18nAttrs(n); }
+            if (root.nodeType === 1 && i18nSkip(root)) return;
+            const stack = [root];
+            while (stack.length) {
+                const n = stack.pop();
+                if (n.nodeType === 3) { i18nText_node(n); continue; }
+                if (n.nodeType === 1) {
+                    if (n !== root && i18nSkip(n)) continue;
+                    i18nAttrs(n);
+                    if (i18nRichEl(n)) { for (let c = n.firstChild; c; c = c.nextSibling) if (c.nodeType === 1) i18nAttrs(c); continue; }
+                }
+                for (let c = n.lastChild; c; c = c.previousSibling) if (c.nodeType === 1 || c.nodeType === 3) stack.push(c);
+            }
         }
         let i18nTitleHu = null;
         function i18nApplyTitle() {
@@ -18735,7 +18794,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                 for (let i = 0; i < muts.length; i++) {
                     const m = muts[i];
                     if (m.type === 'childList') { m.addedNodes.forEach(n => { if (n.isConnected) i18nWalk(n); }); }
-                    else if (m.type === 'characterData') { const t = m.target; if (t.isConnected && !i18nSkip(t.parentElement)) i18nText_node(t); }
+                    else if (m.type === 'characterData') { const t = m.target; if (t.isConnected) i18nWalk(t); }
                     else if (m.type === 'attributes') { const t = m.target; if (t.isConnected && !i18nSkip(t)) i18nAttrs(t); }
                 }
             });
