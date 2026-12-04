@@ -7109,3 +7109,1191 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 7: Lektionen 233–270 ----
+Object.assign(window.LESSONS_DE, {
+ "233": {
+  "t": "Fallstudie: Wenn alle Signale übereinstimmen",
+  "s": "Eine starke Konfluenzzone, Schritt für Schritt",
+  "cards": [
+   {
+    "t": "Die Ausgangslage",
+    "b": "<p>Ein Wert befindet sich im Aufwärtstrend. Der Kurs beginnt zurückzusetzen, und <strong style=\"color:#CC66FF\">vier verschiedene Signale</strong> zeigen gleichzeitig auf dieselbe enge Kurszone.</p>"
+   },
+   {
+    "t": "Signal 1: Fibonacci-Retracement",
+    "b": "<p>Der Rücksetzer erreicht genau das <strong style=\"color:#CC66FF\">61,8-%-Fibonacci-Niveau</strong> — eines der stärksten, meistbeachteten Retracement-Verhältnisse.</p>"
+   },
+   {
+    "t": "Signale 2–3: gleitender Durchschnitt und frühere Unterstützung",
+    "b": "<p>Am selben Niveau liegen <strong style=\"color:#CC66FF\">der 200-Tage-Durchschnitt UND eine frühere, klar sichtbare waagerechte Unterstützung</strong> — zwei völlig unabhängige technische Werkzeuge bestätigen denselben Punkt.</p>"
+   },
+   {
+    "t": "Signal 4: ein bullischer Pin Bar + die Entscheidung",
+    "b": "<p>Erreicht der Kurs diese Zone, erscheint ein <strong style=\"color:#CC66FF\">Pin Bar mit langem unterem Docht</strong> bei hohem Volumen. Das ist die vierte, unabhängige Bestätigung — die gemeinsame Stärke von vier Signalen ist weit verlässlicher als jedes einzelne für sich.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Wie viele unabhängige Signale stimmen in dieser Fallstudie überein?",
+    "o": [
+     "Nur 1, was für eine starke Konfluenzzone nicht reichen würde",
+     "4 (Fibonacci, gleitender Durchschnitt, frühere Unterstützung, Pin Bar)",
+     "Nur 2, weniger als beschrieben",
+     "Mehr als 10, eine Übertreibung für den gezeigten Fall"
+    ],
+    "e": "Vier unabhängige Signale stimmen überein: ein Fibonacci-Niveau, ein gleitender Durchschnitt, eine frühere Unterstützung und ein Pin Bar."
+   },
+   {
+    "q": "Warum ist diese vierfache Übereinstimmung stärker als jedes Signal allein?",
+    "o": [
+     "Weil nur das Fibonacci-Niveau zählt; die anderen Signale sind egal",
+     "Weil vier Signale stets den vierfachen Gewinn garantieren",
+     "Ist sie nicht, die Zahl übereinstimmender Signale beeinflusst das Ergebnis nicht",
+     "Durch Konfluenz erhöhen mehrere unabhängige Bestätigungen die Verlässlichkeit"
+    ],
+    "e": "Nach dem Konfluenzprinzip gilt: Je mehr unabhängige Signale ein Niveau bestätigen, desto verlässlicher das Signal."
+   },
+   {
+    "q": "Welche Rolle spielt das Volumen beim Erscheinen des Pin Bar?",
+    "o": [
+     "Hohes Volumen schwächt das Signal stets, gegen die Marktlogik",
+     "Auch in diesem Fall spielt das Volumen keine Rolle",
+     "Volumen ist bei Kerzenmustern in jedem Fall stets irrelevant",
+     "Hohes Volumen stärkt die Verlässlichkeit des Pin-Bar-Signals weiter"
+    ],
+    "e": "Ein Pin Bar bei hohem Volumen ist verlässlicher, weil er echte Marktkraft signalisiert."
+   },
+   {
+    "q": "Warum zählt, dass gleitender Durchschnitt und frühere Unterstützung unabhängig sind?",
+    "o": [
+     "Weil Unabhängigkeit nur eine ästhetische Frage ohne praktische Bedeutung ist",
+     "Unabhängigkeit heißt, sie stammen aus anderer Logik, was stärkere Bestätigung gibt",
+     "Weil abhängige Signale stets stärker sind als unabhängige",
+     "Tut es nicht, zwei beliebige Signale wären für die Entscheidung gleich gut"
+    ],
+    "e": "Unabhängigkeit heißt, sie entstehen aus unterschiedlicher Analyselogik, was stärkere Bestätigung gibt."
+   },
+   {
+    "q": "Was ist die Lehre, wenn alle Signale übereinstimmen?",
+    "o": [
+     "Konfluenz hat im echten Trading keine praktische Bedeutung",
+     "Die stärksten Entscheidungen beruhen oft auf mehreren übereinstimmenden unabhängigen Signalen",
+     "Je weniger Signale man nutzt, desto besser und verlässlicher die Entscheidung",
+     "Ein einziges Signal genügt für jede Entscheidung; andere sind überflüssig"
+    ],
+    "e": "Die stärksten, verlässlichsten Handelsentscheidungen beruhen oft auf mehreren übereinstimmenden unabhängigen technischen Signalen."
+   }
+  ]
+ },
+ "237": {
+  "t": "Fallstudie: Plötzliche Nachrichten bei offener Position",
+  "s": "Wenn mitten im Trade eine unerwartete Meldung kommt",
+  "cards": [
+   {
+    "t": "Die Lage: offene Position, unerwartete Nachricht",
+    "b": "<p>Zsófi hält eine offene Long-Position, als eine <strong style=\"color:#CC66FF\">unerwartete, negative Nachricht</strong> zum Wert erscheint. Der Kurs beginnt sofort scharf zu fallen.</p>"
+   },
+   {
+    "t": "Die erste Reaktion: Der Stop-Loss ist schon da",
+    "b": "<p>Weil Zsófi <strong style=\"color:#CC66FF\">den Stop-Loss gleich beim Eröffnen der Position auf dem Brokerserver gesetzt hat</strong> (statt nur manuell „aufzupassen“), löst der Stop aus, bevor sie überhaupt reagieren muss.</p>"
+   },
+   {
+    "t": "Was wäre ohne Stop-Loss passiert?",
+    "b": "<p>Hätte Zsófi keinen Stop vorab gesetzt und <strong style=\"color:#CC66FF\">versucht, manuell auf die Nachricht zu reagieren</strong>, hätte der Kurs in den Sekunden des Entscheidens viel weiter fallen können, bevor sie die Position schließen konnte.</p>"
+   },
+   {
+    "t": "Die Nachbetrachtung: die Nachrichtenkerze erkennen",
+    "b": "<p>Zsófi <strong style=\"color:#CC66FF\">markiert diesen Trade</strong> in ihrem Journal als nachrichtenbetroffen — das hilft ihr, dieses externe, ihre Statistik verzerrende Ereignis von der Leistung ihrer „normalen“ Setups zu trennen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum löste Zsófis Stop-Loss beim Erscheinen der Nachricht sofort aus?",
+    "o": [
+     "Weil der Broker ihn per menschlichem Eingriff manuell schloss",
+     "Zufällig; mit dem Stop hatte es nichts zu tun, nur ein Zufall",
+     "Weil Nachrichten in jedem Fall automatisch alle Positionen löschen",
+     "Weil sie den Stop vorab auf dem Brokerserver gesetzt hatte, der sofort reagierte"
+    ],
+    "e": "Zsófi hatte den Stop vorab auf dem Brokerserver gesetzt, der automatisch auf die Bewegung reagierte."
+   },
+   {
+    "q": "Was hätte passieren können, wenn Zsófi keinen Stop-Loss vorab gesetzt hätte?",
+    "o": [
+     "Der Broker hätte die Position sicher ohne jedes Zutun geschützt",
+     "Der Kurs hätte viel weiter fallen können, während sie manuell reagierte",
+     "Die Position wäre stets automatisch im Gewinn geblieben, risikolos",
+     "Kein Unterschied, das Ergebnis wäre in jedem Fall dasselbe gewesen"
+    ],
+    "e": "Ohne Stop-Loss hätte der Kurs während der manuellen Reaktionszeit viel weiter fallen können."
+   },
+   {
+    "q": "Was vermerkt Zsófi danach in ihrem Journal zu diesem Trade?",
+    "o": [
+     "Sie löscht ihn ganz, als hätte es den Trade nie gegeben",
+     "Sie markiert ihn als nachrichtenbetroffen und trennt ihn von „normalen“ Setups",
+     "Sie nutzt nur diesen Trade als Grundlage für ihre künftige Strategie",
+     "Nichts, nachrichtenbetroffene Trades lohnen keinen Journaleintrag"
+    ],
+    "e": "Zsófi markiert den Trade als nachrichtenbetroffen und trennt ihn so von der Leistung ihrer normalen Setups."
+   },
+   {
+    "q": "Mit welchen Konzepten hängt diese Fallstudie vor allem zusammen?",
+    "o": [
+     "Nur mit dem Kelly-Kriterium, das allein die Positionsgröße betrifft",
+     "Nur mit dem Ausführungsmodell des Brokers, das ebenfalls zu einem anderen Bereich gehört",
+     "Mit der Bedeutung des Stop-Loss und dem Erkennen von Nachrichtenkerzen",
+     "Nur mit der täglichen Saisonalität, die grundsätzlich ein anderes Thema betrifft"
+    ],
+    "e": "Der Fall hängt mit der Bedeutung des Stop-Loss und dem nachträglichen Erkennen von Nachrichtenkerzen zusammen."
+   },
+   {
+    "q": "Was ist die Lehre, wenn plötzliche Nachrichten eine offene Position treffen?",
+    "o": [
+     "Stop-Losses lohnen sich nie, weil sie den Gewinn begrenzen",
+     "Ein vorab auf dem Server gesetzter Stop-Loss gibt entscheidenden Schutz",
+     "Nachrichten beeinflussen offene Positionen in keinem Fall",
+     "Ein Journal ist bei nachrichtengetriebenen Trades überflüssig, in anderen Fällen nützlich"
+    ],
+    "e": "Ein vorab auf dem Server gesetzter Stop-Loss gibt entscheidenden Schutz gegen unerwartete, schnelle Bewegungen."
+   }
+  ]
+ },
+ "238": {
+  "t": "Fallstudie: Einen Trendtag erkennen",
+  "s": "Wenn der Markt den ganzen Tag in eine Richtung läuft, und warum man nicht dagegen kämpft",
+  "cards": [
+   {
+    "t": "Die Lage: ein ungewöhnlich gleichmäßiger Anstieg",
+    "b": "<p>Márk bemerkt, dass ein Wert seit der Eröffnung <strong style=\"color:#CC66FF\">gleichmäßig, ohne Pause steigt</strong> — keine nennenswerten Rücksetzer, jede kleine Korrektur wird schnell aufgesogen.</p>"
+   },
+   {
+    "t": "Das Erkennen: ADX und Marktstruktur",
+    "b": "<p>Márk prüft den <strong style=\"color:#CC66FF\">ADX-Indikator</strong> — ein hoher Wert über 40, der einen starken Trend signalisiert. Auch die Marktstruktur zeigt fortlaufend höhere Hochs und höhere Tiefs.</p>"
+   },
+   {
+    "t": "Die Versuchung: shorten, weil es „zu weit gelaufen“ ist",
+    "b": "<p>Viele in Márks Trading-Community beginnen zu shorten, mit der Begründung, der Anstieg sei <strong style=\"color:#CC66FF\">„übertrieben“ und „müsse bald fallen“</strong>. Márk erkennt den klassischen, früher gelernten Fehler: an einem Trendtag gegen den Trend handeln.</p>"
+   },
+   {
+    "t": "Die Entscheidung und das Ergebnis",
+    "b": "<p>Márk <strong style=\"color:#CC66FF\">schließt sich dem Trend mit Long-Positionen bei Rücksetzern an</strong>, statt dagegen zu handeln. Am Tagesende läuft der Trend weiter, und die frühen Shorts erleiden im squeezeartig fortgesetzten Anstieg deutliche Verluste.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welcher ADX-Wert bestätigte Márks Verdacht auf einen starken Trend?",
+    "o": [
+     "Ein Wert über 40",
+     "Genau 0, was gar keinen Trend bedeuten würde",
+     "Ein Wert unter 10, was eher einen schwachen Trend oder Seitwärtsmarkt bedeuten würde",
+     "Der ADX ist in dieser konkreten Handelssituation ohne Bedeutung"
+    ],
+    "e": "Ein ADX über 40 signalisiert einen starken Trend und bestätigt Márks Beobachtung des gleichmäßigen Anstiegs."
+   },
+   {
+    "q": "Welche Marktstruktur kennzeichnete den Trendtag?",
+    "o": [
+     "Zufällige, musterlose Sprünge, die nicht zur Beschreibung eines Trendtags passen",
+     "Höhere Hochs und höhere Tiefs",
+     "Tiefere Hochs und tiefere Tiefs, was auf einen Abwärtstrend deuten würde",
+     "Völlig flache Seitwärtsbewegung, im Widerspruch zum starken Trend"
+    ],
+    "e": "Die Marktstruktur zeigte fortlaufend höhere Hochs und höhere Tiefs, was auf einen gesunden Aufwärtstrend deutet."
+   },
+   {
+    "q": "Welchen klassischen Fehler erkennt Márk in seiner Community?",
+    "o": [
+     "Zu strenges Festhalten am Tageslimit, was nicht zu dieser Lage passt",
+     "Zu kleine Positionsgrößen, was ein anderes Problem wäre",
+     "Zu frühe Gewinnmitnahme, was eher zu einem anderen Thema gehört",
+     "Gegen den Trend zu handeln, nur weil er „zu weit gelaufen“ ist"
+    ],
+    "e": "Márk erkennt den klassischen Fehler: An einem starken Trendtag beginnen viele, gegen den Trend zu handeln."
+   },
+   {
+    "q": "Was tut Márk mit seinen eigenen Positionen?",
+    "o": [
+     "Er eröffnet sofort einen Maximaleinsatz in zufälliger Richtung, ohne Analyse",
+     "Er shortet auch und schließt sich Meinung und Panik der Menge an",
+     "Er schließt sich dem Trend mit Long-Positionen bei Rücksetzern an",
+     "Er bleibt den ganzen Tag ganz außerhalb des Marktes und meidet jede Entscheidung"
+    ],
+    "e": "Márk schließt sich dem Trend mit Long-Positionen bei Rücksetzern an, statt der Menge gegen den Trend zu folgen."
+   },
+   {
+    "q": "Was passiert bis Tagesende mit den frühen Shorts?",
+    "o": [
+     "Der Markt dreht und gibt ihnen recht, was ihre Entscheidung bestätigt",
+     "Sie machen deutliche Gewinne, was ihre konträre Strategie rechtfertigt",
+     "Sie enden bei genau null, ihr Risiko ist völlig neutralisiert",
+     "Sie erleiden deutliche Verluste, während der Anstieg weiterläuft"
+    ],
+    "e": "Die frühen Shorts erleiden deutliche Verluste, weil der Trend gegen sie weiterläuft."
+   }
+  ]
+ },
+ "242": {
+  "t": "Harmonische Muster — der Butterfly",
+  "s": "Der erweiterte Verwandte des Gartley, mit tieferem Retracement",
+  "cards": [
+   {
+    "t": "Was ist das Butterfly-Muster?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Butterfly</strong> (Schmetterling) ist ein weiteres harmonisches Fünf-Punkte-Muster (X, A, B, C, D) mit ähnlichem Aufbau wie der Gartley, doch Punkt „D“ REICHT ÜBER Punkt „X“ HINAUS, statt nur bis dorthin zurückzusetzen.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom Gartley?",
+    "b": "<p>Während Punkt „D“ beim Gartley typischerweise bei <strong style=\"color:#CC66FF\">einem 78,6-%-Retracement des X-A-Schenkels</strong> liegt, reicht Punkt „D“ beim Butterfly DARÜBER HINAUS, typischerweise bis zu einer 127–161,8-%-Extension, was eine extremere Bewegung signalisiert.</p>"
+   },
+   {
+    "t": "Warum zählt dieser Unterschied in der Praxis?",
+    "b": "<p>Der Butterfly signalisiert eine mögliche Umkehr <strong style=\"color:#CC66FF\">nach einer größeren, extremeren Bewegung</strong> als der Gartley — was bedeuten kann, dass man beim Butterfly zugleich auch auf anderen Indikatoren einen stärkeren Überkauft-/Überverkauft-Zustand sieht.</p>"
+   },
+   {
+    "t": "Warum verlangt auch er hohe Präzision?",
+    "b": "<p>Wie der Gartley verlangt der Butterfly <strong style=\"color:#CC66FF\">strenge Fibonacci-Verhältnisse</strong> — sind sie nicht exakt genug, kann man nicht von einem echten Butterfly sprechen, sondern nur von zufälliger Kursbewegung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet den Butterfly gegenüber dem Gartley?",
+    "o": [
+     "Er hat weniger Punkte, was einen einfacheren Aufbau ergibt",
+     "Punkt „D“ reicht über Punkt „X“ hinaus, statt nur bis dorthin zurückzusetzen",
+     "Er signalisiert stets eine kleinere Bewegung als der Gartley, was seine Wirkung begrenzt",
+     "Er enthält nie Fibonacci-Verhältnisse, anders als der Gartley"
+    ],
+    "e": "Beim Butterfly reicht Punkt „D“ über Punkt „X“ hinaus, anders als beim Retracement des Gartley."
+   },
+   {
+    "q": "Welches Verhältnis kennzeichnet typischerweise Punkt „D“ des Butterfly?",
+    "o": [
+     "Eine 127–161,8-%-Extension",
+     "Es gibt kein festgelegtes Verhältnis; der Trader kann frei wählen",
+     "50 %, was eher das Retracement-Niveau des Gartley ist",
+     "Stets genau 100 %, also die gesamte ursprüngliche Bewegung"
+    ],
+    "e": "Punkt „D“ des Butterfly liegt typischerweise bei einer 127–161,8-%-Extension."
+   },
+   {
+    "q": "Warum kann der Butterfly einen extremeren Marktzustand signalisieren als der Gartley?",
+    "o": [
+     "Weil der Butterfly stets bei kleineren Bewegungen erscheint",
+     "Seine größere Extension geht wohl auch anderswo mit stärkerem Überkauft-Zustand einher",
+     "Tut er nicht, er zeigt stets dieselbe moderate Bewegung",
+     "Weil der Butterfly sich in keiner Weise auf andere Indikatoren bezieht"
+    ],
+    "e": "Der Butterfly signalisiert eine Umkehr nach einer größeren, extremeren Bewegung, wohl mit stärkerem Überkauft-Zustand."
+   },
+   {
+    "q": "Warum verlangt auch der Butterfly hohe Präzision?",
+    "o": [
+     "Er verlangt strenge Fibonacci-Verhältnisse, sonst ist er kein echter Butterfly",
+     "Weil er nur theoretisch ist und in echten Marktdaten nicht existiert",
+     "Weil sich der Butterfly im praktischen Trading nie anwenden lässt",
+     "Tut er nicht, jedes ungefähre Verhältnis ist zur Erkennung akzeptabel"
+    ],
+    "e": "Auch der Butterfly verlangt strenge Fibonacci-Verhältnisse, sonst gilt er nicht als echtes Muster."
+   },
+   {
+    "q": "Was haben Gartley- und Butterfly-Muster gemeinsam?",
+    "o": [
+     "Beide sind Fünf-Punkte-Strukturen auf Basis von Fibonacci-Verhältnissen",
+     "Der Gartley enthält nie einen Punkt D, anders als der Butterfly",
+     "Nur der Butterfly existiert wirklich; der Gartley bleibt theoretisch",
+     "Beide sind völlig zufällige, musterlose Chartformationen"
+    ],
+    "e": "Beide sind Fünf-Punkte-Strukturen auf Basis von Fibonacci-Verhältnissen und unterscheiden sich nur in der Lage von Punkt D."
+   }
+  ]
+ },
+ "245": {
+  "t": "Das Harami-Cross-Muster",
+  "s": "Eine besondere Harami-Variante, bei der die zweite Kerze ein Doji ist",
+  "cards": [
+   {
+    "t": "Was ist das Harami Cross?",
+    "b": "<p>Das <strong style=\"color:#CC66FF\">Harami Cross</strong> ist eine besondere Variante des früher gelernten Harami, bei der die kleine zweite Kerze nicht nur klein, sondern tatsächlich ein <strong style=\"color:#CC66FF\">Doji</strong> ist — Eröffnung und Schluss fast identisch.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"23.0\" width=\"16\" height=\"99.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"67.2\" x2=\"166.0\" y2=\"89.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"72.8\" width=\"16\" height=\"5.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Harami Cross: die winzige zweite Kerze ist Doji-förmig</p>"
+   },
+   {
+    "t": "Warum ist es ein stärkeres Signal als ein einfaches Harami?",
+    "b": "<p>Weil ein Doji <strong style=\"color:#CC66FF\">schon für sich Unentschlossenheit signalisiert</strong>, vereint das Harami Cross die Stärke beider Muster — die Harami-Struktur (kleine Kerze in einer großen) UND die extreme Unentschlossenheit des Doji ergeben zusammen eine stärkere Warnung.</p>"
+   },
+   {
+    "t": "Wie passt es in die früher gelernte Rangfolge der Muster?",
+    "b": "<p>In der früher gelernten <strong style=\"color:#CC66FF\">Rangfolge der Kerzenmuster</strong> galt das einfache Harami als schwächeres Signal — das Harami Cross gleicht diese Schwäche durch den Doji teilweise aus, braucht aber weiterhin Bestätigung.</p>"
+   },
+   {
+    "t": "Wann ist dieses Muster am bedeutsamsten?",
+    "b": "<p>Wie jedes Unentschlossenheitssignal ist das Harami Cross <strong style=\"color:#CC66FF\">an einem wichtigen Niveau am Ende eines Trends</strong> am bedeutsamsten — warte auf die Bestätigung der nächsten Kerze, bevor du dich voll festlegst.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Harami Cross?",
+    "o": [
+     "Eine besondere Variante des Harami, bei der die zweite Kerze ein Doji ist",
+     "Ein völlig neues Muster ohne Bezug zum Harami",
+     "Eine Art Engulfing-Muster, das den Körper der vorigen Kerze verschluckt",
+     "Ein anderer Name für den Marubozu, eine starke Kerze ohne Dochte"
+    ],
+    "e": "Das Harami Cross ist eine besondere Variante des Harami, bei der die zweite Kerze ein Doji ist."
+   },
+   {
+    "q": "Warum ist das Harami Cross ein stärkeres Signal als ein einfaches Harami?",
+    "o": [
+     "Harami-Struktur und Unentschlossenheit des Doji ergeben zusammen ein stärkeres Signal",
+     "Weil ein Doji nie Unentschlossenheit signalisiert, entgegen seiner Definition",
+     "Weil das Harami Cross stets größer ist als ein einfaches Harami",
+     "Ist es nicht, es bleibt in jedem Fall genau gleich bedeutsam"
+    ],
+    "e": "Durch die Verbindung von Harami-Struktur und Doji-Unentschlossenheit gibt das Harami Cross ein stärkeres Signal."
+   },
+   {
+    "q": "Wie passt das Harami Cross in die früher gelernte Rangfolge der Muster?",
+    "o": [
+     "Es ist in jedem Vergleich stets stärker als das Engulfing",
+     "Es hat keinen Platz in der Rangfolge und fällt ganz aus den früheren Kategorien",
+     "Es gleicht die Schwäche des einfachen Harami teilweise aus, braucht aber weiterhin Bestätigung",
+     "Es gilt ausnahmslos stets als schwächstes Signal aller Muster"
+    ],
+    "e": "Das Harami Cross gleicht die Schwäche des Harami teilweise aus, braucht aber weiterhin Bestätigung."
+   },
+   {
+    "q": "Warum nach einem Harami Cross auf eine bestätigende Kerze warten?",
+    "o": [
+     "Weil das Harami-Muster an keinem Markt je funktioniert",
+     "Nicht nötig; man kann stets sofort ohne Überlegung oder Analyse einsteigen",
+     "Auch mit Doji bleibt die Harami-Familie ein bescheidenes Signal",
+     "Weil das Warten auf eine bestätigende Kerze den Trade risikolos macht"
+    ],
+    "e": "Das Harami gilt als schwächeres Signal, daher lohnt sich das Warten auf eine bestätigende Kerze."
+   },
+   {
+    "q": "Worin ähnelt das bärische Harami Cross dem einfachen bärischen Harami?",
+    "o": [
+     "Es ist ein Indikator zur genauen Volumenmessung, kein Kerzenmuster",
+     "Beide erscheinen nach einer großen grünen Kerze, als bärisches Signal",
+     "Es ist in jeder Hinsicht gleich dem bullischen Harami, ohne Unterschied",
+     "Eine Kerze mit kleinem Körper nach einer großen roten, was ein bullisches Signal gäbe"
+    ],
+    "e": "Beide folgen auf eine große grüne Kerze mit einer kleineren und geben ein bärisches Signal."
+   }
+  ]
+ },
+ "248": {
+  "t": "Piercing Line und Dark Cloud Cover",
+  "s": "Zwei-Kerzen-Muster, die tief in den vorigen Körper eindringen",
+  "cards": [
+   {
+    "t": "Was ist eine Piercing Line?",
+    "b": "<p>Eine <strong style=\"color:#CC66FF\">Piercing Line</strong> ist ein bullisches Muster: Auf eine große rote Kerze folgt eine grüne, die ÜBER DER MITTE des vorigen Körpers schließt (aber dessen Eröffnung nicht erreicht) — sie zeigt eine teilweise, aber deutliche Erholung.</p>"
+   },
+   {
+    "t": "Was ist eine Dark Cloud Cover?",
+    "b": "<p>Eine <strong style=\"color:#CC66FF\">Dark Cloud Cover</strong> (dunkle Wolkendecke) ist ihr Spiegelbild: Auf eine große grüne Kerze folgt eine rote, die UNTER der Mitte des vorigen Körpers schließt — ein bärisches Signal.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sie sich vom Engulfing-Muster?",
+    "b": "<p>Beim Engulfing-Muster <strong style=\"color:#CC66FF\">umschließt die zweite Kerze die erste VOLLSTÄNDIG</strong> — bei Piercing Line/Dark Cloud Cover dringt die zweite Kerze nur TEILWEISE ein (bis zur Körpermitte), was ein schwächeres, aber dennoch bedeutsames Signal gibt.</p>"
+   },
+   {
+    "t": "Warum zählt die Regel „mindestens über die Mitte“?",
+    "b": "<p>Erreicht die zweite Kerze <strong style=\"color:#CC66FF\">die Mitte des vorigen Körpers nicht</strong>, ist das Muster keine gültige Piercing Line oder Dark Cloud Cover — eine konkrete, messbare Schwelle, die es von einem schwächeren, unbedeutenden Rücksetzer trennt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist eine Piercing Line?",
+    "o": [
+     "Ein bärisches Muster, das stets tief und niedrig schließt",
+     "Ein bärisches Muster, bei dem die zweite Kerze unter dem Körper schließt",
+     "Ein bullisches Muster, bei dem die zweite Kerze über der Körpermitte schließt",
+     "Die vom Broker festgelegte Mindesteinsatzgröße"
+    ],
+    "e": "Die Piercing Line ist ein bullisches Muster, bei dem die zweite Kerze über der Mitte des vorigen Körpers schließt."
+   },
+   {
+    "q": "Was ist eine Dark Cloud Cover?",
+    "o": [
+     "Das Spiegelbild der Piercing Line, mit bärischem Signal",
+     "Ein bullisches Muster, eine Variante der Piercing Line",
+     "Ein technischer Indikator, der das Volumen verfolgt",
+     "In jeder Hinsicht genau dasselbe wie die Piercing Line"
+    ],
+    "e": "Die Dark Cloud Cover spiegelt die Piercing Line: ein bärisches Signal mit einer Kerze, die unter der Körpermitte schließt."
+   },
+   {
+    "q": "Worin unterscheidet sie sich vom Engulfing?",
+    "o": [
+     "Das Engulfing-Muster hat nie eine echte Bedeutung",
+     "Das Engulfing umschließt vollständig; dieses Muster reicht nur bis zur Mitte",
+     "Die Piercing Line hat stets einen größeren Körper als das Engulfing",
+     "Piercing Line und Engulfing unterscheiden sich in nichts"
+    ],
+    "e": "Beim Engulfing umschließt die zweite Kerze die erste vollständig; hier reicht sie nur bis zur Mitte."
+   },
+   {
+    "q": "Warum zählt die Regel „mindestens bis zur Mitte“?",
+    "o": [
+     "Weil sich diese Regel an einem echten Markt nie anwenden lässt",
+     "Tut sie nicht, jedes kleine Eindringen reicht stets",
+     "Sie gibt eine konkrete Schwelle, die es von einem unbedeutenden Rücksetzer trennt",
+     "Weil sich die Mitte mit keinem Werkzeug genau messen lässt"
+    ],
+    "e": "Die Regel gibt eine konkrete, messbare Schwelle, die ein gültiges Muster von einem unbedeutenden Rücksetzer trennt."
+   },
+   {
+    "q": "Was signalisiert eine Dark Cloud Cover?",
+    "o": [
+     "Mit Sicherheit einen weiter starken Anstieg in den nächsten Tagen",
+     "Nichts, sie ist nur ästhetische Dekoration im Chart",
+     "Ein bärisches Signal, eine mögliche Umkehr nach einem Aufwärtstrend",
+     "Stets einen sofortigen, extremen, garantierten Kursrückgang"
+    ],
+    "e": "Die Dark Cloud Cover ist ein bärisches Signal und deutet am Ende eines Aufwärtstrends auf eine mögliche Umkehr."
+   }
+  ]
+ },
+ "250": {
+  "t": "Harmonische Muster — der Bat",
+  "s": "Die dritte häufige harmonische Form, mit flacherem Retracement",
+  "cards": [
+   {
+    "t": "Was ist das Bat-Muster?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Bat</strong> (Fledermaus) ist das dritte häufige harmonische Fünf-Punkte-Muster — wie beim Gartley bleibt Punkt „D“ INNERHALB von Punkt „X“, aber bei einem FLACHEREN Retracement, typischerweise 88,6 %.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich von Gartley und Butterfly?",
+    "b": "<p>Die drei Muster unterscheiden sich in der Lage von Punkt „D“: <strong style=\"color:#CC66FF\">Gartley ~78,6 %, Bat ~88,6 % (beide innerhalb von X), Butterfly ~127–161,8 % (jenseits von X)</strong> — dieses Spektrum hilft, sie zu unterscheiden.</p>"
+   },
+   {
+    "t": "Warum zählt die genaue Unterscheidung?",
+    "b": "<p>Verwechselst du die Muster, setzt du womöglich <strong style=\"color:#CC66FF\">ein falsches Ziel- oder Stop-Niveau</strong> — jedes harmonische Muster hat eigene, spezifische Verhältnisse, die sich nicht austauschen lassen.</p>"
+   },
+   {
+    "t": "Warum musst du als Anfänger nicht alle drei auswendig lernen?",
+    "b": "<p>Die meisten Trading-Programme <strong style=\"color:#CC66FF\">erkennen und markieren</strong> diese Muster automatisch — es geht darum, das Konzept zu VERSTEHEN (exakte Fibonacci-Verhältnisse, die X-A-B-C-D-Struktur), nicht jedes Verhältnis aus dem Kopf zu berechnen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Bat-Muster?",
+    "o": [
+     "Punkt D reicht stets über X hinaus, was eher das Merkmal des Butterfly ist",
+     "Punkt D bleibt innerhalb von X, typischerweise bei einem 88,6-%-Retracement",
+     "Es kommt nur bei Kryptowährungen vor, nie in anderen Anlageklassen",
+     "Es enthält nie Fibonacci-Verhältnisse, gegen das Wesen harmonischer Muster"
+    ],
+    "e": "Beim Bat bleibt Punkt D innerhalb von X, typischerweise bei einem 88,6-%-Retracement."
+   },
+   {
+    "q": "Wie lassen sich die drei Muster nach der Lage von Punkt D ordnen?",
+    "o": [
+     "Alle liegen auf genau demselben Niveau, ohne Unterschied",
+     "Butterfly, Bat, Gartley, alle in derselben Lage",
+     "Gartley (~78,6 %), Bat (~88,6 %), Butterfly (~127–161,8 %, jenseits von X)",
+     "Kein Unterschied; die drei sind im Aufbau praktisch identisch"
+    ],
+    "e": "Die drei unterscheiden sich in der Lage von Punkt D: Gartley, Bat und Butterfly mit immer größerer Ausdehnung."
+   },
+   {
+    "q": "Warum zählt die genaue Unterscheidung harmonischer Muster?",
+    "o": [
+     "Weil eine Unterscheidung nie möglich ist; sie sind zu ähnlich",
+     "Weil in der Marktpraxis nur ein harmonisches Muster wirklich existiert",
+     "Eine Verwechslung kann zu falschem Ziel- oder Stop-Niveau führen",
+     "Für die Handelsentscheidung ist egal, welches man erkennt"
+    ],
+    "e": "Eine Verwechslung kann ein falsches Ziel- oder Stop-Niveau ergeben, weil jedes eigene Verhältnisse hat."
+   },
+   {
+    "q": "Warum müssen Anfänger nicht jedes harmonische Verhältnis aus dem Kopf berechnen?",
+    "o": [
+     "Die meisten Trading-Programme erkennen und markieren diese Muster automatisch",
+     "Weil sich harmonische Muster nie ohne exakte Berechnung nutzen lassen",
+     "Weil harmonische Muster veraltet sind und praktisch niemand sie nutzt",
+     "Weil diese Muster keine Präzision brauchen; jedes Verhältnis ist akzeptabel"
+    ],
+    "e": "Die meisten Trading-Programme erkennen und markieren harmonische Muster automatisch."
+   },
+   {
+    "q": "Was haben alle drei harmonischen Muster gemeinsam?",
+    "o": [
+     "Jedes bleibt eine völlig zufällige, musterlose Chartformation",
+     "Jedes beruht auf genau demselben Verhältnis, ohne Unterschied",
+     "Jedes folgt der X-A-B-C-D-Struktur mit exakten Fibonacci-Verhältnissen",
+     "Nur der Butterfly enthält Fibonacci-Verhältnisse; die anderen beiden nicht"
+    ],
+    "e": "Alle drei folgen derselben X-A-B-C-D-Struktur, mit exakten, aber unterschiedlichen Verhältnissen."
+   }
+  ]
+ },
+ "252": {
+  "t": "Der Williams-%R-Indikator",
+  "s": "Ein dem Stochastik ähnlicher Momentum-Oszillator, aber auf umgekehrter Skala",
+  "cards": [
+   {
+    "t": "Was ist Williams %R?",
+    "b": "<p><strong style=\"color:#CC66FF\">Williams %R</strong> ist ein Momentum-Oszillator, der misst, wo der Schlusskurs innerhalb der jüngsten Kursspanne liegt — wie der Stochastik, aber auf einer <strong style=\"color:#CC66FF\">umgekehrten Skala von 0 bis −100</strong>.</p>"
+   },
+   {
+    "t": "Welcher Bereich ist die Überkauft-/Überverkauft-Zone?",
+    "b": "<p>Traditionell gilt ein Wert über −20 als <strong style=\"color:#CC66FF\">überkauft</strong>, unter −80 als <strong style=\"color:#CC66FF\">überverkauft</strong>.</p>"
+   },
+   {
+    "t": "Warum ist die Skala gegenüber dem Stochastik umgekehrt?",
+    "b": "<p>Die ursprüngliche Formel von Larry Williams liefert <strong style=\"color:#CC66FF\">negative Werte</strong>, von 0 bis −100 — reine Rechenkonvention; die zugrunde liegende Logik ist dieselbe wie beim Stochastik.</p>"
+   },
+   {
+    "t": "Warum kann er schneller signalisieren als der RSI?",
+    "b": "<p>Williams %R reagiert <strong style=\"color:#CC66FF\">empfindlicher und schneller</strong> auf Kursbewegungen als der RSI — ein Vorteil für schnelle Signale, aber auch ein Nachteil, da er mehr Fehlsignale geben kann.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was misst Williams %R?",
+    "o": [
+     "Das gesamte tägliche Handelsvolumen, andere Daten ignorierend",
+     "Was dir der Broker pro Tag berechnet",
+     "Die genaue Bestimmung der offiziellen Marktöffnungszeit",
+     "Die Lage des Schlusskurses in der jüngsten Kursspanne, auf umgekehrter Skala"
+    ],
+    "e": "Williams %R misst, wo der Schlusskurs in der jüngsten Kursspanne liegt, auf einer Skala von 0 bis −100."
+   },
+   {
+    "q": "Welcher Wert signalisiert traditionell einen überkauften Zustand?",
+    "o": [
+     "0, was theoretisch in der Praxis nie vorkommen kann",
+     "Genau −50, der neutrale Mittelpunkt der Skala",
+     "Ein Wert über −20",
+     "Ein Wert unter −80, was eher die überverkaufte Zone bedeutet"
+    ],
+    "e": "Traditionell gilt auf der Williams-%R-Skala ein Wert über −20 als überkauft."
+   },
+   {
+    "q": "Worin ähnelt Williams %R dem Stochastik-Oszillator?",
+    "o": [
+     "Beide messen die Lage des Schlusskurses in der jüngsten Kursspanne",
+     "Der Stochastik nutzt nie eine Kursspanne und stützt sich ganz auf andere Daten",
+     "Williams %R misst nur das Volumen, überhaupt nicht den Kurs",
+     "Gar nicht, es sind Indikatoren mit völlig unabhängiger Logik"
+    ],
+    "e": "Beide Indikatoren messen, wo der Schlusskurs in der jüngsten Kursspanne liegt, nur auf verschiedenen Skalen."
+   },
+   {
+    "q": "Warum kann Williams %R empfindlicher sein als der RSI?",
+    "o": [
+     "Weil der RSI praktisch nie auf eine Kursbewegung reagiert",
+     "Ist er nicht, beide Indikatoren reagieren genau gleich schnell",
+     "Weil sich Williams %R nur auf Wochencharts berechnen lässt",
+     "Er reagiert schneller auf Kursbewegungen, kann daher aber mehr Fehlsignale geben"
+    ],
+    "e": "Williams %R reagiert empfindlicher und schneller als der RSI — ein Vorteil, aber durch mehr Fehlsignale auch ein Nachteil."
+   },
+   {
+    "q": "Wer hat den Williams-%R-Indikator entwickelt?",
+    "o": [
+     "Das Technikteam des Brokers, als interne Entwicklung",
+     "Ein unbekannter, nicht identifizierter Trader im frühen 20. Jahrhundert",
+     "Larry Williams",
+     "J. Welles Wilder, der eigentlich für andere Indikatoren bekannter ist"
+    ],
+    "e": "Williams %R wurde von Larry Williams entwickelt, nach dem der Indikator benannt ist."
+   }
+  ]
+ },
+ "253": {
+  "t": "CCI — Commodity Channel Index",
+  "s": "Misst, wie weit der Kurs von seinem statistischen Durchschnitt abweicht",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des CCI?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Commodity Channel Index (CCI)</strong> misst, wie weit der aktuelle Kurs vom <strong style=\"color:#CC66FF\">statistischen Durchschnittskurs</strong> abweicht — ursprünglich wurde er entwickelt, um Zyklen an Rohstoffmärkten zu erkennen.</p>"
+   },
+   {
+    "t": "Welches Niveau signalisiert einen Extremzustand?",
+    "b": "<p>Ein Wert <strong style=\"color:#CC66FF\">über +100</strong> kann überkauft, <strong style=\"color:#CC66FF\">unter −100</strong> überverkauft signalisieren, obwohl sich der CCI theoretisch in einem <strong style=\"color:#CC66FF\">unbegrenzten Bereich</strong> bewegen kann.</p>"
+   },
+   {
+    "t": "Wie unterscheidet sich das von der 0–100-Skala des RSI?",
+    "b": "<p>Der RSI ist stets zwischen 0 und 100 <strong style=\"color:#CC66FF\">begrenzt</strong>, während der CCI <strong style=\"color:#CC66FF\">theoretisch unbegrenzt ausschlagen</strong> kann — was hilft, die Stärke extremer Trends zu messen.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn heute in der Praxis?",
+    "b": "<p>Obwohl ursprünglich für Rohstoffe gedacht, wird er heute auf <strong style=\"color:#CC66FF\">jeden Wert</strong> angewandt — nützlich sowohl zur Trendfolge als auch zum Erkennen von Divergenzen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was misst der CCI?",
+    "o": [
+     "Wie weit der aktuelle Kurs vom statistischen Durchschnitt abweicht",
+     "Das Verhältnis von Tagesvolumen zu Durchschnittsvolumen",
+     "Die durchschnittliche Länge der Kerzendochte",
+     "Die Trendrichtung auf Basis zweier gleitender Durchschnitte"
+    ],
+    "e": "Der CCI misst, wie weit der aktuelle Kurs vom statistischen Durchschnitt eines Zeitraums abweicht."
+   },
+   {
+    "q": "Für welchen Markt wurde der CCI ursprünglich entwickelt?",
+    "o": [
+     "Nur für den Anleihemarkt, unter Ausschluss anderer Anlageklassen",
+     "Für Rohstoffmärkte",
+     "Nur für Forex, nie auf eine andere Anlageklasse angewandt",
+     "Nur für Kryptowährungen, die es damals noch gar nicht gab"
+    ],
+    "e": "Der CCI wurde ursprünglich zum Erkennen von Zyklen an Rohstoffmärkten entwickelt, daher sein Name."
+   },
+   {
+    "q": "Wie unterscheidet sich die CCI-Skala von der des RSI?",
+    "o": [
+     "Der RSI ist theoretisch unbegrenzt, der CCI bleibt stets in 0–100",
+     "Kein wesentlicher Unterschied, beide sind genau auf 0–100 begrenzt",
+     "Der CCI kann sich theoretisch unbegrenzt bewegen; der RSI ist auf 0–100 begrenzt",
+     "Der CCI kann nie über 100 steigen, anders als der unbegrenzte RSI"
+    ],
+    "e": "Der RSI ist stets auf 0–100 begrenzt, während sich der CCI theoretisch unbegrenzt bewegen kann."
+   },
+   {
+    "q": "Welcher Wert kann beim CCI einen extrem überkauften Zustand signalisieren?",
+    "o": [
+     "50, was in einer echten Berechnung theoretisch nie vorkommen kann",
+     "Ein Wert unter −100, was eher die überverkaufte Zone bedeutet",
+     "Ein Wert über +100",
+     "Genau 0, der neutrale Mittelpunkt der Skala"
+    ],
+    "e": "Ein CCI-Wert über +100 kann traditionell einen überkauften Zustand signalisieren."
+   },
+   {
+    "q": "Wofür lässt sich der CCI heute über seinen ursprünglichen Rohstoffzweck hinaus nutzen?",
+    "o": [
+     "Nur zur Bestimmung täglicher Öffnungszeiten, kein anderer Zweck",
+     "Weiterhin streng nur für Rohstoffe, für nichts anderes",
+     "Nur zum Aufaddieren von Handelsgebühren",
+     "Zur Trendfolge und zum Erkennen von Divergenzen bei jedem Wert"
+    ],
+    "e": "Heute lässt sich der CCI auf jeden Wert zur Trendfolge und zum Erkennen von Divergenzen anwenden."
+   }
+  ]
+ },
+ "254": {
+  "t": "Der Aroon-Indikator",
+  "s": "Misst Stärke und Beginn eines Trends in Abhängigkeit von der Zeit",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Aroon-Indikators?",
+    "b": "<p><strong style=\"color:#CC66FF\">Aroon</strong> misst, wie viel Zeit seit dem letzten Hoch oder Tief vergangen ist — der Name stammt aus dem Sanskrit und bedeutet <strong style=\"color:#CC66FF\">„erstes Licht der Morgendämmerung“</strong>, ein Verweis auf den Beginn eines neuen Trends.</p>"
+   },
+   {
+    "t": "Woraus besteht das Aroon-System?",
+    "b": "<p>Aus zwei Linien: <strong style=\"color:#CC66FF\">Aroon Up</strong> (auf Basis der Zeit seit dem jüngsten Hoch) und <strong style=\"color:#CC66FF\">Aroon Down</strong> (auf Basis der Zeit seit dem jüngsten Tief), beide auf einer Skala von 0–100.</p>"
+   },
+   {
+    "t": "Was signalisiert ein hohes Aroon Up bei niedrigem Aroon Down?",
+    "b": "<p>Es signalisiert einen <strong style=\"color:#CC66FF\">starken Aufwärtstrend</strong> — ein frisches Hoch, ein altes Tief, eine typisch bullische Konstellation.</p>"
+   },
+   {
+    "t": "Wann kreuzen sich die Aroon-Linien?",
+    "b": "<p>Eine <strong style=\"color:#CC66FF\">Kreuzung</strong> von Aroon Up und Down gilt oft als Zeichen eines Trendwechsels, ganz ähnlich wie eine Kreuzung gleitender Durchschnitte.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was misst der Aroon-Indikator?",
+    "o": [
+     "Die durchschnittliche Breite der täglichen Kursspanne",
+     "Den Abstand zwischen Volumenspitzen",
+     "Wie viel Zeit seit dem letzten Hoch oder Tief vergangen ist",
+     "Die Divergenz zwischen Volumen und Kurs"
+    ],
+    "e": "Aroon misst, wie viel Zeit innerhalb eines Zeitraums seit dem letzten Hoch oder Tief vergangen ist."
+   },
+   {
+    "q": "Woraus besteht das Aroon-System?",
+    "o": [
+     "Nur aus Zahlen, ohne sichtbare Linie im Chart",
+     "Aus einer einzigen Linie; der Indikator hat keine weitere Komponente",
+     "Aus den Linien Aroon Up und Aroon Down",
+     "Aus drei Linien, was den Indikator unnötig verkomplizieren würde"
+    ],
+    "e": "Das Aroon-System besteht aus zwei Linien, Aroon Up und Aroon Down, beide auf einer Skala von 0–100."
+   },
+   {
+    "q": "Was signalisiert ein hohes Aroon Up zusammen mit einem niedrigen Aroon Down?",
+    "o": [
+     "Einen starken Abwärtstrend, im Widerspruch zur Bedeutung eines hohen Aroon Up",
+     "Einen starken Aufwärtstrend",
+     "Nichts, diese Kombination hat am Markt nie echte Bedeutung",
+     "Völlige Unsicherheit über die Marktrichtung, ohne Muster"
+    ],
+    "e": "Ein hohes Aroon Up bei niedrigem Aroon Down signalisiert einen starken Aufwärtstrend."
+   },
+   {
+    "q": "Was kann eine Kreuzung der Linien Aroon Up und Down signalisieren?",
+    "o": [
+     "Nichts, Kreuzungen zählen in der Marktanalyse nie",
+     "Stets sofortige, extreme, garantierte Volatilität am Markt",
+     "Einen möglichen Trendwechsel",
+     "Dass die Börse für den Rest der Sitzung schließen muss"
+    ],
+    "e": "Eine Aroon-Kreuzung gilt oft als Zeichen eines möglichen Trendwechsels."
+   },
+   {
+    "q": "Woher stammt der Name Aroon?",
+    "o": [
+     "Aus einem Sanskrit-Wort, das „erstes Licht der Morgendämmerung“ bedeutet",
+     "Vom Namen einer Entwicklerfirma, die den Marktstandard des Indikators setzte",
+     "Aus einer zufälligen Buchstabenkombination ohne Bedeutung",
+     "Vom offiziellen Produktnamen des Brokers, zu Marketingzwecken"
+    ],
+    "e": "Der Name Aroon stammt aus einem Sanskrit-Wort für „erstes Licht der Morgendämmerung“, ein Verweis auf den Beginn eines neuen Trends."
+   }
+  ]
+ },
+ "260": {
+  "t": "Equal Highs und Equal Lows",
+  "s": "Wenn der Kurs zweimal dasselbe Niveau trifft und Liquidität sammelt",
+  "cards": [
+   {
+    "t": "Was ist das Equal-Highs-Phänomen (EQH)?",
+    "b": "<p><strong style=\"color:#CC66FF\">Equal Highs</strong> (gleiche Hochs) entstehen, wenn der Kurs dasselbe Hochniveau <strong style=\"color:#CC66FF\">zweimal oder öfter</strong> erreicht, ohne es nennenswert zu brechen.</p>"
+   },
+   {
+    "t": "Warum zählt das im Licht des früher gelernten Liquidity Grab?",
+    "b": "<p>Am Equal-Highs-Niveau platzieren viele Trader <strong style=\"color:#CC66FF\">Stop-Losses</strong> für Shorts — diese gebündelte Liquidität kann ein attraktives Ziel für einen Liquidity Grab sein.</p>"
+   },
+   {
+    "t": "Was ist das Gegenstück Equal Lows?",
+    "b": "<p><strong style=\"color:#CC66FF\">Equal Lows</strong> sind dasselbe Phänomen nach unten — ein zweimal berührtes Tief, an dem sich die Stops von Long-Haltern bündeln können.</p>"
+   },
+   {
+    "t": "Warum beobachten Trader diese Niveaus?",
+    "b": "<p>Nachdem ein Equal-High/Low-Niveau „abgeräumt“ wurde, kann oft eine <strong style=\"color:#CC66FF\">starke Umkehr</strong> folgen, weil die gebündelte Liquidität „aufgebraucht“ ist.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Equal-Highs-Phänomen?",
+    "o": [
+     "Wenn der Kurs immer höhere Hochs erreicht",
+     "Wenn der Kurs ununterbrochen ohne Halt steigt",
+     "Wenn zwei aufeinanderfolgende Hochs auf verschiedener Höhe schließen",
+     "Wenn der Kurs dasselbe Hochniveau zweimal oder öfter erreicht"
+    ],
+    "e": "Equal Highs entstehen, wenn der Kurs dasselbe Hochniveau zweimal oder öfter erreicht."
+   },
+   {
+    "q": "Warum hängen Equal Highs mit der früher gelernten Liquidity-Grab-Theorie zusammen?",
+    "o": [
+     "Weil ein Liquidity Grab sich nie auf ein bestimmtes Kursniveau bezieht",
+     "Am EQH-Niveau gebündelte Stops können ein attraktives Liquidity-Grab-Ziel sein",
+     "Tun sie nicht, es bleiben völlig unabhängige Konzepte",
+     "Weil Equal Highs einen Liquidity Grab stets völlig ausschließen"
+    ],
+    "e": "Die am Equal-Highs-Niveau gebündelte Liquidität (Stops) kann ein attraktives Ziel für einen Liquidity Grab sein."
+   },
+   {
+    "q": "Was ist das Equal-Lows-Phänomen?",
+    "o": [
+     "Ein zweimal berührtes Tief, an dem sich die Stops von Long-Haltern bündeln können",
+     "Der offizielle, vorab angekündigte Schluss des Tageshandels",
+     "Eine Folge immer tieferer Tiefs",
+     "In jeder Hinsicht dasselbe wie Equal Highs, ohne Unterschied"
+    ],
+    "e": "Equal Lows sind ein zweimal berührtes Tief, an dem sich die Stops von Long-Haltern bündeln können."
+   },
+   {
+    "q": "Was erwarten viele, nachdem diese Niveaus abgeräumt wurden?",
+    "o": [
+     "Nichts, auf ein Abräumen folgt nie eine nennenswerte Bewegung",
+     "Eine weitere Bewegung in Richtung des Abräumens",
+     "Eine starke Umkehr, weil die gebündelte Liquidität „aufgebraucht“ ist",
+     "Dass der Markt für diesen Handelstag offiziell angehalten wird"
+    ],
+    "e": "Nach dem Abräumen eines Equal High/Low kann oft eine starke Umkehr folgen, weil die gebündelte Liquidität aufgebraucht ist."
+   },
+   {
+    "q": "Warum brechen Equal-High/Low-Niveaus oft nicht viel weiter?",
+    "o": [
+     "Weil der Kurs diese Niveaus im echten Handel nie erreicht",
+     "Bei der zweiten Berührung holt sich der Kurs oft nur die Liquidität, bevor er umkehrt",
+     "Weil das Gesetz das Brechen solcher Niveaus an jedem Markt verbietet",
+     "Weil Trader ihre Positionen stets bei der ersten Berührung schließen"
+    ],
+    "e": "Bei der zweiten Berührung holt sich der Kurs oft nur die Liquidität und kehrt dann um, ohne viel weiter zu brechen."
+   }
+  ]
+ },
+ "261": {
+  "t": "Premium- und Discount-Zonen",
+  "s": "Ein relatives Preiskonzept, gemessen am Gleichgewicht des Marktes",
+  "cards": [
+   {
+    "t": "Was ist die Premium-Zone?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">Premium-Zone</strong> ist die obere Hälfte einer bestimmten Bewegung, in der der Kurs relativ zu dieser Spanne als „teuer“ gilt — typischerweise über dem 50-%-Niveau.</p>"
+   },
+   {
+    "t": "Was ist die Discount-Zone?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">Discount-Zone</strong> ist die untere Hälfte der Bewegung, in der der Kurs relativ zur Spanne als „billig“ gilt — typischerweise unter dem 50-%-Niveau.</p>"
+   },
+   {
+    "t": "Wie nutzt man dieses Konzept praktisch?",
+    "b": "<p>Viele suchen Kaufgelegenheiten in der <strong style=\"color:#CC66FF\">Discount-Zone</strong> und Verkaufs-/Short-Gelegenheiten in der <strong style=\"color:#CC66FF\">Premium-Zone</strong>, ganz ähnlich wie beim Fibonacci-Retracement.</p>"
+   },
+   {
+    "t": "Worin ähnelt es dem Fibonacci-Retracement?",
+    "b": "<p>Beide Konzepte untersuchen die <strong style=\"color:#CC66FF\">relative Lage</strong> innerhalb einer Bewegung — das 50-%-Niveau ist die Basis der Premium/Discount-Teilung, ganz wie das 50-%-Retracement-Niveau bei Fibonacci.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Premium-Zone?",
+    "o": [
+     "Jedes Kursband, in dem das Volumen überdurchschnittlich ist",
+     "Die obere Hälfte einer Bewegung, in der der Kurs relativ zur Spanne als teuer gilt",
+     "Die untere Hälfte einer Bewegung, in der der Kurs als billig gilt",
+     "Die untere Hälfte der Bewegung, in der der Kurs günstig ist"
+    ],
+    "e": "Die Premium-Zone ist die obere Hälfte einer Bewegung, in der der Kurs relativ zur Spanne als teuer gilt."
+   },
+   {
+    "q": "Was ist die Discount-Zone?",
+    "o": [
+     "Der obere Rand der Spanne, wo der Kurs am teuersten ist",
+     "Die obere Hälfte der Bewegung, in der der Kurs teuer ist",
+     "Die untere Hälfte einer Bewegung, in der der Kurs relativ zur Spanne als billig gilt",
+     "Das mittlere Drittel der gesamten Kursspanne"
+    ],
+    "e": "Die Discount-Zone ist die untere Hälfte einer Bewegung, in der der Kurs relativ zur Spanne als billig gilt."
+   },
+   {
+    "q": "Wo suchen viele mit diesem Konzept Kaufgelegenheiten?",
+    "o": [
+     "In der Premium-Zone, was eher Verkaufsgelegenheiten bedeutet",
+     "Stets genau in der Mitte der Spanne, unabhängig von der Zone",
+     "In der Discount-Zone",
+     "Mit diesem Konzept sucht man nie Kaufgelegenheiten"
+    ],
+    "e": "Viele suchen Kaufgelegenheiten in der Discount-Zone (der unteren Hälfte der Bewegung)."
+   },
+   {
+    "q": "Worin ähnelt das Premium/Discount-Konzept dem Fibonacci-Retracement?",
+    "o": [
+     "Das Fibonacci-Retracement bezieht sich nie auf die Lage innerhalb einer Bewegung",
+     "Keine nennenswerte Ähnlichkeit; sie sind völlig unabhängig",
+     "Das Premium/Discount-Konzept gilt nur für Forex",
+     "Beide untersuchen die relative Lage innerhalb einer Bewegung, um das 50-%-Niveau"
+    ],
+    "e": "Beide untersuchen die relative Lage innerhalb einer Bewegung; das 50-%-Niveau ist jeweils die Basis der Teilung."
+   },
+   {
+    "q": "Welches Niveau trennt typischerweise Premium- und Discount-Zone?",
+    "o": [
+     "Das 100-%-Niveau, das das Ende der gesamten Bewegung markieren würde",
+     "Das 50-%-Niveau",
+     "Es gibt kein bestimmtes Trennniveau; die Teilung ist völlig subjektiv",
+     "Das 0-%-Niveau, das den Startpunkt der Bewegung markieren würde"
+    ],
+    "e": "Das 50-%-Niveau trennt typischerweise die Premium-Zone (darüber) von der Discount-Zone (darunter)."
+   }
+  ]
+ },
+ "262": {
+  "t": "Matching Low und Matching High",
+  "s": "Zwei Kerzen mit fast gleichem Schluss — der körperbezogene Verwandte des Tweezer",
+  "cards": [
+   {
+    "t": "Was ist ein Matching Low?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Matching Low</strong> besteht aus zwei Kerzen, deren <strong style=\"color:#CC66FF\">Schlusskurse fast identisch</strong> sind — am Ende eines Abwärtstrends ein bullisches Signal.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"20.3\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"36.9\" width=\"16\" height=\"82.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"28.6\" width=\"16\" height=\"8.3\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Matching Low: zwei Kerzen mit gleichem Schluss</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich vom Tweezer Bottom?",
+    "b": "<p>Der Tweezer konzentriert sich auf die <strong style=\"color:#CC66FF\">Tiefs</strong> (Dochte), das Matching Low auf den <strong style=\"color:#CC66FF\">Schluss</strong> — eng verwandte, aber nicht identische Muster.</p>"
+   },
+   {
+    "t": "Was ist ein Matching High?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Matching High</strong> ist das Gegenstück: zwei Kerzen mit fast identischem Schluss am Ende eines Aufwärtstrends, als bärisches Signal.</p>"
+   },
+   {
+    "t": "Warum zählt auch hier der Kontext?",
+    "b": "<p>Wie jedes ähnliche Muster ist das Matching Low/High <strong style=\"color:#CC66FF\">an einem wichtigen Niveau am Ende eines Trends</strong> am bedeutsamsten und braucht Bestätigung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Matching-Low-Muster?",
+    "o": [
+     "Zwei Kerzen mit fast identischem Schluss, am Ende eines Abwärtstrends",
+     "Ein Muster aus nur einer Kerze, ohne weiteres Element",
+     "Vier gleich große Kerzen derselben Farbe in Folge",
+     "Zwei Kerzen mit völlig unterschiedlichen, unpassenden Schlusskursen"
+    ],
+    "e": "Ein Matching Low sind zwei Kerzen mit fast identischem Schluss, am Ende eines Abwärtstrends ein bullisches Signal."
+   },
+   {
+    "q": "Worin unterscheidet sich das Matching Low vom Tweezer Bottom?",
+    "o": [
+     "Der Tweezer kommt in der echten Marktpraxis nie vor",
+     "Das Matching Low hat stets einen größeren Körper als jeder Tweezer",
+     "Der Tweezer konzentriert sich auf die Tiefs (Dochte), das Matching Low auf den Schluss",
+     "Das Matching Low konzentriert sich auf die Dochte, der Tweezer auf den Schluss"
+    ],
+    "e": "Der Tweezer konzentriert sich auf die Tiefs (Dochte), das Matching Low auf den Schluss — verwandt, aber nicht identisch."
+   },
+   {
+    "q": "Was ist ein Matching High?",
+    "o": [
+     "Zwei Kerzen mit gleicher Eröffnung, mit bullischem Signal",
+     "Das Gegenstück des Matching Low, am Ende eines Aufwärtstrends, mit bärischem Signal",
+     "In jeder Hinsicht genau dasselbe wie das Matching Low",
+     "Zwei gleiche Tiefs in einem Abwärtstrend"
+    ],
+    "e": "Ein Matching High sind zwei Kerzen mit fast identischem Schluss am Ende eines Aufwärtstrends, ein bärisches Signal."
+   },
+   {
+    "q": "Wann ist dieses Musterpaar am bedeutsamsten?",
+    "o": [
+     "Mitten in einem starken Trend, unabhängig vom Kontext",
+     "In einem Seitwärtsmarkt, unabhängig vom Niveau",
+     "Am Ende eines Trends, an einem wichtigen Unterstützungs- oder Widerstandsniveau",
+     "Mitten in einem starken, weiterlaufenden Trend"
+    ],
+    "e": "Wie viele andere Signale ist das Matching Low/High an einem wichtigen Niveau am Ende eines Trends am bedeutsamsten."
+   },
+   {
+    "q": "Was solltest du nach dem Erscheinen eines Matching Low/High tun?",
+    "o": [
+     "Sofort risikolos in die Gegenrichtung handeln",
+     "Sofort ohne Bestätigung den vollen Einsatz eröffnen",
+     "Auf die Bestätigung durch die nächste Kerze warten",
+     "Es ganz ignorieren, weil es nie echte Bedeutung hat"
+    ],
+    "e": "Wie bei den meisten Kerzenmustern nach einem Matching Low/High auf die Bestätigung der nächsten Kerze warten."
+   }
+  ]
+ },
+ "263": {
+  "t": "Das Separating-Lines-Muster",
+  "s": "Zwei Kerzen ab derselben Eröffnung, in entgegengesetzte Richtungen",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Separating-Lines-Muster?",
+    "b": "<p><strong style=\"color:#CC66FF\">Separating Lines</strong> (trennende Linien) bestehen aus zwei Kerzen, die <strong style=\"color:#CC66FF\">vom selben Eröffnungskurs</strong> starten, sich aber in entgegengesetzte Richtungen bewegen.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"73.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"19.7\" width=\"16\" height=\"50.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"15.9\" x2=\"166.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"70.0\" width=\"16\" height=\"50.3\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Separating Lines: gleiche Eröffnung, zweite Kerze in Gegenrichtung</p>"
+   },
+   {
+    "t": "Was signalisieren bullische Separating Lines?",
+    "b": "<p>Im Aufwärtstrend eröffnet nach einer <strong style=\"color:#CC66FF\">roten Kerze</strong> eine <strong style=\"color:#CC66FF\">grüne Kerze</strong> auf demselben Niveau und steigt weiter — das signalisiert die Fortsetzung des Trends.</p>"
+   },
+   {
+    "t": "Warum ist es ein Fortsetzungs- und kein Umkehrsignal?",
+    "b": "<p>Trotz identischer Eröffnung <strong style=\"color:#CC66FF\">bestätigt die zweite Kerze die Richtung des Haupttrends erneut</strong>, als würde sie sich von der vorigen, gegenläufigen Kerze „abtrennen“.</p>"
+   },
+   {
+    "t": "Warum ist es ein selteneres, weniger bekanntes Muster?",
+    "b": "<p>Separating Lines sind <strong style=\"color:#CC66FF\">seltener und weniger erforscht</strong> als die Hauptmuster — nützlich zu kennen, aber keine Basis für eine primäre Strategie.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Separating-Lines-Muster?",
+    "o": [
+     "Zwei Kerzen mit völlig verschiedenen Eröffnungen, gegen die Definition",
+     "Vier gleich große Kerzen in Folge, die sich gleich bewegen",
+     "Eine einzelne, alleinstehende Kerze ohne alles andere",
+     "Zwei Kerzen ab derselben Eröffnung, die sich entgegengesetzt bewegen"
+    ],
+    "e": "Separating Lines sind zwei Kerzen, die von derselben Eröffnung starten, sich aber entgegengesetzt bewegen."
+   },
+   {
+    "q": "Was signalisieren bullische Separating Lines?",
+    "o": [
+     "Eine sofortige, vollständige Trendumkehr nach unten, gegen ihren Namen",
+     "Eine bärische Umkehr nach einer grünen Kerze",
+     "Die Fortsetzung des Trends nach oben nach einer Gegenkerze",
+     "Eine Trendumkehr nach unten"
+    ],
+    "e": "Bullische Separating Lines signalisieren die Fortsetzung des Trends nach oben, mit einer grünen Kerze nach einer roten."
+   },
+   {
+    "q": "Warum sind Separating Lines eher ein Fortsetzungs- als ein Umkehrsignal?",
+    "o": [
+     "Weil das Muster stets nur in einem richtungslosen Seitwärtsmarkt erscheint",
+     "Weil Separating Lines sich in keiner Weise auf die Trendrichtung beziehen",
+     "Weil es stets eine Umkehr signalisiert, gegen den eigenen Namen",
+     "Die zweite Kerze bestätigt den Haupttrend erneut und trennt sich von der ersten"
+    ],
+    "e": "Die zweite Kerze bestätigt die Richtung des Haupttrends erneut und trennt sich von der gegenläufigen ersten Kerze."
+   },
+   {
+    "q": "Warum sind Separating Lines weniger bekannt als andere Muster?",
+    "o": [
+     "Weil Separating Lines in der echten Marktpraxis nie vorkommen",
+     "Es kommt seltener vor und ist weniger erforscht als die Hauptmuster",
+     "Weil es nur theoretisch ist und Trader es praktisch nicht nutzen",
+     "Ist es nicht; es ist für jeden Trader das meistgenutzte Muster"
+    ],
+    "e": "Separating Lines sind seltener und weniger erforscht als die bekannteren Haupt-Kerzenmuster."
+   },
+   {
+    "q": "Wie solltest du das Separating-Lines-Muster in der Praxis behandeln?",
+    "o": [
+     "Es völlig ignorieren, weil es im Trading nie nützlich ist",
+     "Eine primäre, eigenständige Strategie allein auf dieses Muster bauen",
+     "Es ist nützlich zu kennen, taugt aber nicht als Basis einer primären Strategie",
+     "Jedes andere Muster verwerfen und sich nur darauf konzentrieren"
+    ],
+    "e": "Separating Lines sind nützlich zu kennen, aber als weniger bekanntes und getestetes Muster keine Basis für eine primäre Strategie."
+   }
+  ]
+ },
+ "264": {
+  "t": "Das Stick-Sandwich-Muster",
+  "s": "Eine grüne Kerze, „eingeklemmt“ zwischen zwei roten mit gleichem Schluss",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Stick-Sandwich-Muster?",
+    "b": "<p>Das <strong style=\"color:#CC66FF\">Stick Sandwich</strong> hat drei Kerzen: eine grüne Kerze, „eingeklemmt“ zwischen <strong style=\"color:#CC66FF\">zwei roten Kerzen mit gleichem Schluss</strong>.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"85.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"20.6\" width=\"16\" height=\"55.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"72.1\" x2=\"150.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"80.7\" width=\"16\" height=\"38.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"20.6\" x2=\"182.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"24.9\" width=\"16\" height=\"98.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Stick Sandwich: eine grüne Kerze zwischen zwei roten mit gleichem Schluss</p>"
+   },
+   {
+    "t": "Was signalisiert dieses Muster?",
+    "b": "<p>Das Stick Sandwich kann eine <strong style=\"color:#CC66FF\">bullische Umkehr</strong> signalisieren — der identische Schluss der beiden roten Kerzen zeigt, dass der Fall zweimal am selben Niveau stockte.</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich vom Tweezer Bottom?",
+    "b": "<p>Das Stick Sandwich hat <strong style=\"color:#CC66FF\">drei Kerzen</strong>, mit einer Gegenkerze dazwischen — ein Tweezer hat nur zwei Kerzen, direkt nebeneinander.</p>"
+   },
+   {
+    "t": "Warum gilt ein zweimal berührter Schluss als starkes Niveau?",
+    "b": "<p>Wenn der Kurs <strong style=\"color:#CC66FF\">zweimal am selben Niveau schließt</strong>, kann das auf starke, echte Unterstützung hindeuten — ganz ähnlich wie beim früher gelernten Equal-Lows-Konzept.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Stick-Sandwich-Muster?",
+    "o": [
+     "Drei rote Kerzen, jede tiefer schließend",
+     "Drei aufeinanderfolgende grüne Kerzen",
+     "Eine rote Kerze zwischen zwei grünen mit verschiedenen Schlusskursen",
+     "Eine grüne Kerze zwischen zwei roten mit gleichem Schluss"
+    ],
+    "e": "Das Stick Sandwich sind drei Kerzen: eine grüne zwischen zwei roten mit gleichem Schluss."
+   },
+   {
+    "q": "Was signalisiert das Stick-Sandwich-Muster?",
+    "o": [
+     "Eine bullische Umkehr, da der Fall zweimal am selben Niveau stockte",
+     "Bärische Fortsetzung nach der zweiten roten Kerze",
+     "Ein sicheres weiteres Abrutschen in den kommenden Sitzungen",
+     "Nichts — das Sandwich ist bedeutungsloses Chartrauschen"
+    ],
+    "e": "Das Stick Sandwich kann eine bullische Umkehr signalisieren, da die beiden identischen Schlusskurse zeigen, dass der Fall zweimal stockte."
+   },
+   {
+    "q": "Worin unterscheidet sich das Stick Sandwich vom Tweezer Bottom?",
+    "o": [
+     "Das Stick Sandwich besteht nur aus zwei Kerzen",
+     "Das Stick Sandwich hat stets einen kleineren Körper als jeder Tweezer",
+     "Es hat drei Kerzen mit einer Gegenkerze dazwischen; der Tweezer nur zwei",
+     "Kein wesentlicher Unterschied; praktisch dasselbe Muster"
+    ],
+    "e": "Das Stick Sandwich hat drei Kerzen mit einer Gegenkerze dazwischen, der Tweezer nur zwei benachbarte Kerzen."
+   },
+   {
+    "q": "Warum gilt ein zweimal berührter Schluss als starkes Niveau?",
+    "o": [
+     "Es ist egal; der Schluss hat nie echten Bezug zur Stärke eines Niveaus",
+     "Weil zweimaliges Berühren die echte Relevanz des Niveaus stets schwächt",
+     "Schließt der Kurs zweimal am selben Niveau, kann das auf starke, echte Unterstützung hindeuten",
+     "Weil der Schluss die Stärke von Unterstützungs-/Widerstandsniveaus nie beeinflusst"
+    ],
+    "e": "Schließt der Kurs zweimal am selben Niveau, kann das auf starke, echte Unterstützung hindeuten, wie bei Equal Lows."
+   },
+   {
+    "q": "Welchem früher gelernten Konzept ähnelt die Logik des Stick Sandwich?",
+    "o": [
+     "Dem Bull-Flag-Muster",
+     "Der Schulter-Kopf-Schulter-Formation",
+     "Dem Cup-and-Handle-Muster",
+     "Dem Equal-Lows-Konzept"
+    ],
+    "e": "Die Logik des Stick Sandwich ähnelt dem Equal-Lows-Konzept, bei dem zweimaliges Berühren das Niveau stärkt."
+   }
+  ]
+ },
+ "270": {
+  "t": "Der Donchian-Kanal",
+  "s": "Eines der ältesten Trendfolgewerkzeuge, nur auf Extremen aufgebaut",
+  "cards": [
+   {
+    "t": "Worauf beruht der Donchian-Kanal?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Donchian-Kanal</strong> markiert den <strong style=\"color:#CC66FF\">höchsten und tiefsten Kurs</strong> eines Zeitraums als oberes und unteres Band — eines der einfachsten, ältesten Trendfolgewerkzeuge.</p>"
+   },
+   {
+    "t": "Warum ist dieser Indikator so einfach?",
+    "b": "<p>Dahinter steht keine komplexe Formel — er markiert nur die <strong style=\"color:#CC66FF\">rohen, extremsten Kurse</strong>, und doch bauten berühmte Trader (z. B. die Turtle Traders) ganze Strategien darauf.</p>"
+   },
+   {
+    "t": "Wie handeln Trader den Donchian-Ausbruch?",
+    "b": "<p>Die klassische Strategie: kaufen, wenn der Kurs <strong style=\"color:#CC66FF\">das obere Band bricht</strong> (ein neues N-Tage-Hoch), shorten, wenn das untere Band bricht.</p>"
+   },
+   {
+    "t": "Warum beeinflusst die Periodenlänge die Signale stark?",
+    "b": "<p>Eine kürzere Periode (z. B. 10 Tage) gibt <strong style=\"color:#CC66FF\">häufigere, weniger bedeutsame</strong> Signale, eine längere (z. B. 55 Tage) <strong style=\"color:#CC66FF\">seltenere, gewichtigere</strong> Signale.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Worauf beruht der Donchian-Kanal?",
+    "o": [
+     "Auf dem exponentiellen Durchschnitt der Schlusskurse eines Zeitraums",
+     "Auf einer komplexen Formel, die das durchschnittliche Tagesvolumen berechnet",
+     "Auf dem einfachen Durchschnitt der Schlusskurse des Zeitraums",
+     "Auf dem höchsten und tiefsten Kurs eines Zeitraums"
+    ],
+    "e": "Der Donchian-Kanal markiert den höchsten und tiefsten Kurs eines Zeitraums als oberes und unteres Band."
+   },
+   {
+    "q": "Warum ist der Donchian-Kanal einfach und doch berühmt?",
+    "o": [
+     "Weil er auf einer extrem komplexen Formel beruht, was ihm Glaubwürdigkeit gibt",
+     "Weil er nur theoretisch ist und Trader ihn nie wirklich nutzten",
+     "Weil er nur bei Kryptowährungen funktioniert, nie in anderen Anlageklassen",
+     "Dahinter steht keine komplexe Formel, und doch bauten berühmte Trader Strategien darauf"
+    ],
+    "e": "Der Donchian-Kanal beruht auf einer einfachen, rohen Kursspanne, und doch bauten berühmte Trader (z. B. die Turtle Traders) Strategien darauf."
+   },
+   {
+    "q": "Was ist die klassische Donchian-Ausbruchsstrategie?",
+    "o": [
+     "Beim Bruch des unteren Bandes kaufen, beim Bruch des oberen shorten",
+     "Bandbrüche nie handeln, nur innerhalb des Kanals",
+     "Beim Bruch des oberen Bandes kaufen, beim Bruch des unteren shorten",
+     "Stets in der Kanalmitte einsteigen, unabhängig von Brüchen"
+    ],
+    "e": "Die klassische Strategie kauft beim Bruch des oberen Bandes (neues Hoch) und shortet beim Bruch des unteren."
+   },
+   {
+    "q": "Wie beeinflusst die Periodenlänge die Donchian-Signale?",
+    "o": [
+     "Nur die längste Periode (365 Tage) kann ein echtes, gültiges Signal geben",
+     "Die Periodenlänge beeinflusst nur das Tagesvolumen, nicht die Signale",
+     "Eine kürzere Periode gibt häufige, kleinere Signale; eine längere seltenere, gewichtigere",
+     "Gar nicht; jede Periode gibt stets genau dasselbe Signal"
+    ],
+    "e": "Eine kürzere Periode gibt häufigere, weniger bedeutsame Signale, eine längere seltenere, gewichtigere."
+   },
+   {
+    "q": "Welche berühmte Tradergruppe baute eine Strategie auf Donchian-Prinzipien?",
+    "o": [
+     "Die Turtle Traders",
+     "Wall-Street-Banker, die vor allem mit institutionellem Kapital handelten",
+     "Der hauseigene Handelstisch des Brokers, der das Werkzeug entwickelte",
+     "Moderne Krypto-Trader, die mit den neuesten Werkzeugen arbeiten"
+    ],
+    "e": "Die berühmten Turtle Traders bauten ihre Ausbruchsstrategie auf Prinzipien des Donchian-Kanals."
+   }
+  ]
+ }
+});
