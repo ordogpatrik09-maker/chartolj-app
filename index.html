@@ -18588,6 +18588,192 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             return str;
         }
 
+        // ================= TELJES FELÜLET-FORDÍTÁS (DOM-réteg) =================
+        // A felület magyar forrásszövegből épül. Idegen nyelven ez a réteg
+        // MINDEN megjelenő szöveget (szövegcsomópont + title/placeholder/
+        // aria-label/alt, alert/confirm/prompt, canvas-felirat, document.title)
+        // a szótár (i18n/en.js, i18n/de.js) alapján lecserél, a később
+        // megjelenőket MutationObserverrel. Az eredeti magyar szöveget
+        // csomópontonként megjegyzi, így a visszaváltás veszteségmentes.
+        // Kulcsformátum: normalizált (szóköz-összevont, trimelt) magyar szöveg;
+        // változó részt tartalmazó sablonoknál a változó helye \u0001, a
+        // fordításban {0}, {1}… (sorrend nyelvenként eltérhet).
+        const I18N_M = '\u0001';
+        const UI_DICT_FILES = { en: 'i18n/en.js', de: 'i18n/de.js' };
+        const I18N_ATTRS = ['title', 'placeholder', 'aria-label', 'alt'];
+        const i18nState = new WeakMap();      // Text -> {hu, out}
+        const i18nAttrState = new WeakMap();  // Element -> {attr: {hu, out}}
+        const i18nCompiled = {};              // lang -> {exact: Map, buckets: Map, any: []}
+        const i18nDictLoading = {};
+        let i18nObserver = null;
+        let i18nMemo = new Map();
+        const i18nEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        function i18nNorm(s) { return s.replace(/\s+/g, ' ').trim(); }
+        function i18nCompile(lang) {
+            if (i18nCompiled[lang]) return i18nCompiled[lang];
+            const dict = (window.UI_DICT && window.UI_DICT[lang]) || null;
+            if (!dict) return null;
+            const exact = new Map(), buckets = new Map(), any = [];
+            Object.keys(dict).forEach(k => {
+                const v = dict[k]; if (typeof v !== 'string' || !v) return;
+                if (k.indexOf(I18N_M) < 0) { exact.set(k, v); return; }
+                const parts = k.split(I18N_M);
+                if (!parts.some(p => /[A-Za-zÀ-ž]/.test(p))) return;
+                const re = new RegExp('^' + parts.map(i18nEsc).join('([\\s\\S]*?)') + '$');
+                const p = { re, tpl: v, lit: parts.join('').length };
+                if (parts[0].length >= 3) { const b = parts[0].slice(0, 3); if (!buckets.has(b)) buckets.set(b, []); buckets.get(b).push(p); }
+                else any.push(p);
+            });
+            const byLit = (a, b) => b.lit - a.lit;
+            buckets.forEach(arr => arr.sort(byLit)); any.sort(byLit);
+            return (i18nCompiled[lang] = { exact, buckets, any });
+        }
+        function i18nLookup(key, c, depth) {
+            const ex = c.exact.get(key); if (ex !== undefined) return ex;
+            if (depth > 1) return null;
+            const cand = (c.buckets.get(key.slice(0, 3)) || []).concat(c.any);
+            for (let i = 0; i < cand.length; i++) {
+                const m = cand[i].re.exec(key); if (!m) continue;
+                return cand[i].tpl.replace(/\{(\d)\}/g, (_, n) => {
+                    const v = m[+n + 1]; if (v === undefined) return '';
+                    const t = i18nNorm(v); if (!t || !/[A-Za-zÀ-ž]/.test(t)) return v;
+                    const r = i18nLookup(t, c, depth + 1);
+                    return r == null ? v : v.replace(t, r);
+                });
+            }
+            return null;
+        }
+        // Egy (magyar) szöveg fordítása az aktuális nyelvre; ha nincs, null.
+        function i18nTranslate(s, lang) {
+            lang = lang || currentLang;
+            if (lang === 'hu' || s == null) return null;
+            s = String(s);
+            const key = i18nNorm(s);
+            if (!key || !/[A-Za-zÀ-ž]/.test(key)) return null;
+            const c = i18nCompile(lang); if (!c) return null;
+            const mk = lang + '|' + key;
+            let r = i18nMemo.get(mk);
+            if (r === undefined) {
+                r = i18nLookup(key, c, 0);
+                // Többsoros szöveg (pl. alert): soronként is próbáljuk.
+                if (r == null && key !== s.trim() && /\n/.test(s)) {
+                    const lines = s.split('\n'); let hit = false;
+                    const tl = lines.map(l => { const t = i18nNorm(l); if (!t) return l; const x = i18nLookup(t, c, 0); if (x != null) { hit = true; return l.replace(t, x); } return l; });
+                    if (hit) { r = tl.join('\n'); if (i18nMemo.size > 30000) i18nMemo = new Map(); i18nMemo.set(mk, r); return r; }
+                }
+                if (i18nMemo.size > 30000) i18nMemo = new Map();
+                i18nMemo.set(mk, r);
+            }
+            if (r == null) return null;
+            if (r.indexOf('\n') >= 0 && /\n/.test(s) && key !== s) return r;
+            const lead = s.match(/^\s*/)[0], trail = s.match(/\s*$/)[0];
+            return lead + r + trail;
+        }
+        // Szöveg fordítása, ha van fordítás; különben az eredeti marad.
+        function i18nText(s) { const r = i18nTranslate(s); return r == null ? s : r; }
+        function i18nSkip(el) {
+            for (let e = el; e && e.nodeType === 1; e = e.parentElement) {
+                const t = e.tagName;
+                if (t === 'SCRIPT' || t === 'STYLE' || t === 'TEXTAREA' || t === 'CODE' || t === 'PRE') return true;
+                if (e.hasAttribute('data-no-i18n') || e.isContentEditable) return true;
+            }
+            return false;
+        }
+        function i18nText_node(n) {
+            const cur = n.nodeValue; if (!cur || !cur.trim()) return;
+            const st = i18nState.get(n);
+            const hu = (st && cur === st.out) ? st.hu : cur;
+            let out = hu;
+            if (currentLang !== 'hu') { const r = i18nTranslate(hu); if (r != null) out = r; }
+            if (out !== cur) n.nodeValue = out;
+            if (st && st.hu === hu && st.out === out) return;
+            i18nState.set(n, { hu, out });
+        }
+        function i18nAttrs(el) {
+            let st = i18nAttrState.get(el);
+            for (let i = 0; i < I18N_ATTRS.length; i++) {
+                const a = I18N_ATTRS[i]; if (!el.hasAttribute(a)) continue;
+                const cur = el.getAttribute(a); if (!cur) continue;
+                const s = st && st[a];
+                const hu = (s && cur === s.out) ? s.hu : cur;
+                let out = hu;
+                if (currentLang !== 'hu') { const r = i18nTranslate(hu); if (r != null) out = r; }
+                if (out !== cur) el.setAttribute(a, out);
+                if (!st) { st = {}; i18nAttrState.set(el, st); }
+                st[a] = { hu, out };
+            }
+            if ((el.tagName === 'INPUT') && (el.type === 'button' || el.type === 'submit') && el.value) {
+                const s = st && st.value, cur = el.value;
+                const hu = (s && cur === s.out) ? s.hu : cur;
+                let out = hu; if (currentLang !== 'hu') { const r = i18nTranslate(hu); if (r != null) out = r; }
+                if (out !== cur) el.value = out;
+                if (!st) { st = {}; i18nAttrState.set(el, st); }
+                st.value = { hu, out };
+            }
+        }
+        function i18nWalk(root) {
+            if (!root) return;
+            if (root.nodeType === 3) { if (!i18nSkip(root.parentElement)) i18nText_node(root); return; }
+            if (root.nodeType !== 1 && root.nodeType !== 9 && root.nodeType !== 11) return;
+            if (root.nodeType === 1) { if (i18nSkip(root)) return; i18nAttrs(root); }
+            const tw = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+                acceptNode: n => (n.nodeType === 1 && i18nSkip(n)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+            });
+            let n; while ((n = tw.nextNode())) { if (n.nodeType === 3) i18nText_node(n); else i18nAttrs(n); }
+        }
+        let i18nTitleHu = null;
+        function i18nApplyTitle() {
+            if (i18nTitleHu === null || (document.title !== i18nTitleOut)) i18nTitleHu = document.title;
+            i18nTitleOut = currentLang === 'hu' ? i18nTitleHu : i18nText(i18nTitleHu);
+            if (document.title !== i18nTitleOut) document.title = i18nTitleOut;
+        }
+        let i18nTitleOut = null;
+        function i18nStartObserver() {
+            if (i18nObserver || typeof MutationObserver === 'undefined') return;
+            i18nObserver = new MutationObserver(muts => {
+                if (currentLang === 'hu') return;
+                for (let i = 0; i < muts.length; i++) {
+                    const m = muts[i];
+                    if (m.type === 'childList') { m.addedNodes.forEach(n => { if (n.isConnected) i18nWalk(n); }); }
+                    else if (m.type === 'characterData') { const t = m.target; if (t.isConnected && !i18nSkip(t.parentElement)) i18nText_node(t); }
+                    else if (m.type === 'attributes') { const t = m.target; if (t.isConnected && !i18nSkip(t)) i18nAttrs(t); }
+                }
+            });
+            i18nObserver.observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: I18N_ATTRS.concat(['value']) });
+        }
+        function loadUiDict(lang) {
+            if (!UI_DICT_FILES[lang]) return Promise.resolve(false);
+            if (window.UI_DICT && window.UI_DICT[lang]) return Promise.resolve(true);
+            if (i18nDictLoading[lang]) return i18nDictLoading[lang];
+            return (i18nDictLoading[lang] = new Promise(res => {
+                const sc = document.createElement('script'); sc.src = UI_DICT_FILES[lang];
+                sc.onload = () => res(!!(window.UI_DICT && window.UI_DICT[lang]));
+                sc.onerror = () => { i18nDictLoading[lang] = null; res(false); };
+                document.head.appendChild(sc);
+            }));
+        }
+        // A teljes dokumentum (újra)fordítása az aktuális nyelvre / visszaállítása magyarra.
+        function i18nApplyAll() {
+            document.documentElement.setAttribute('lang', currentLang);
+            i18nWalk(document.body);
+            i18nApplyTitle();
+            if (currentLang !== 'hu') i18nStartObserver();
+        }
+        // Natív párbeszédablakok és canvas-feliratok is a választott nyelven.
+        (function i18nPatchNative() {
+            const oa = window.alert, oc = window.confirm, op = window.prompt;
+            if (oa) window.alert = function (m) { return oa.call(window, i18nText(m)); };
+            if (oc) window.confirm = function (m) { return oc.call(window, i18nText(m)); };
+            if (op) window.prompt = function (m, d) { return op.call(window, i18nText(m), d); };
+            try {
+                const P = CanvasRenderingContext2D.prototype;
+                ['fillText', 'strokeText', 'measureText'].forEach(fn => {
+                    const orig = P[fn];
+                    P[fn] = function (t, ...rest) { return orig.call(this, (currentLang !== 'hu' && typeof t === 'string') ? i18nText(t) : t, ...rest); };
+                });
+            } catch (e) { /* nincs canvas (pl. teszt-környezet) */ }
+        })();
+
         // ================= AKCENTSZÍN-TÉMA (UI téma-bővítés) =================
         // JAVÍTÁS (audit, önkorrekció): a funkció ELSŐ verziója localStorage-ban
         // perzisztálta a választott témát — ez NEM konzisztens a fentebbi
@@ -18691,15 +18877,18 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `).join('');
         }
 
-        function setLanguage(lang) {
+        async function setLanguage(lang) {
             if (!TRANSLATIONS[lang]) return;
+            if (lang !== 'hu') { const ok = await loadUiDict(lang); if (!ok) { showNotification && showNotification('A nyelvi csomag nem tölthető be — ellenőrizd a kapcsolatot.'); return; } }
             currentLang = lang;
+            i18nMemo = new Map();
             applyTranslations();
             // A leckék nyelve együtt vált a felülettel (552/552 lefordítva).
-            if (typeof setLessonLang === 'function' && typeof lessonLang !== 'undefined' && lessonLang !== lang) setLessonLang(lang);
-            if (typeof renderHomeScreen === 'function') renderHomeScreen();
-            if (typeof renderProgressScreen === 'function') renderProgressScreen();
-            if (typeof renderProfileScreen === 'function') renderProfileScreen();
+            if (typeof setLessonLang === 'function' && typeof lessonLang !== 'undefined' && lessonLang !== lang) await setLessonLang(lang);
+            try { if (typeof renderHomeScreen === 'function') renderHomeScreen(); } catch (e) {}
+            try { if (typeof renderProgressScreen === 'function') renderProgressScreen(); } catch (e) {}
+            try { if (typeof renderProfileScreen === 'function') renderProfileScreen(); } catch (e) {}
+            i18nApplyAll();
         }
 
         // Minden [data-i18n] jelölésű elem szövegét frissíti az aktuális
@@ -59079,7 +59268,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
         async function setLessonLang(lang) {
             lessonLang = (lang === 'en' || (lang === 'de' && Object.keys(LESSONS_DE_FILES).length)) ? lang : 'hu';
             const uiLang = (typeof TRANSLATIONS !== 'undefined' && TRANSLATIONS[lessonLang]) ? lessonLang : 'hu';
-            if (typeof currentLang !== 'undefined' && currentLang !== uiLang) { currentLang = uiLang; try { applyTranslations(); renderHomeScreen(); renderProgressScreen(); renderProfileScreen(); } catch (e) {} }
+            if (typeof currentLang !== 'undefined' && currentLang !== uiLang) { await setLanguage(uiLang); }
             try { localStorage.setItem('chartolj_lesson_lang', lessonLang); } catch (e) {}
             if (lessonLang !== 'hu') await loadLessonsLang(lessonLang);
             applyLessonLang();
