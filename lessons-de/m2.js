@@ -5051,3 +5051,1095 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 6: Lektionen 347–426 ----
+Object.assign(window.LESSONS_DE, {
+ "347": {
+  "t": "Verankerung am Tages-P&L",
+  "s": "Wenn das Netto-Tagesergebnis die Beurteilung einzelner Trades verzerrt",
+  "cards": [
+   {
+    "t": "Was ist diese Verzerrung?",
+    "b": "<p>War dein Tag <strong style=\"color:#00FF9D\">insgesamt profitabel</strong>, neigst du womöglich dazu, einzelne Trades aus schlechten Entscheidungen nachsichtiger zu beurteilen.</p>"
+   },
+   {
+    "t": "Warum ist das fürs Lernen gefährlich?",
+    "b": "<p>Eine gute Entscheidung bleibt gut, auch wenn sie verliert, eine schlechte bleibt schlecht, auch wenn sie gewinnt — das <strong style=\"color:#00FF9D\">aggregierte Tagesergebnis</strong> ändert daran nichts.</p>"
+   },
+   {
+    "t": "Wie hängt das mit dem früher gelernten Outcome Bias zusammen?",
+    "b": "<p>Das ist ein <strong style=\"color:#00FF9D\">Sonderfall</strong> des Outcome Bias — nicht das Ergebnis des einzelnen Trades, sondern das aggregierte Tagesergebnis verzerrt die Beurteilung einzelner Entscheidungen.</p>"
+   },
+   {
+    "t": "Wie kann man sich davor schützen?",
+    "b": "<p>Bewerte jeden Trade <strong style=\"color:#00FF9D\">für sich</strong>, ohne die Tagessumme zu kennen — betrachte isoliert, was im Entscheidungsmoment geschah.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Verankerung am Tages-P&L?",
+    "o": [
+     "Wir beurteilen einzelne Trades immer völlig isoliert und objektiv",
+     "Jeden Trade ohne Rücksicht auf das Tagesergebnis bewerten",
+     "Eine Tradebewertung, die das Tages-P&L völlig außer Acht lässt",
+     "Das aggregierte Tagesergebnis verzerrt die Beurteilung einzelner Trades"
+    ],
+    "e": "War der Tag insgesamt profitabel, beurteilen wir Trades aus schlechten Entscheidungen womöglich nachsichtiger."
+   },
+   {
+    "q": "Warum schadet die Verankerung am Tages-P&L dem Lernen?",
+    "o": [
+     "Weil das Tagesergebnis die objektive Qualität einer Einzelentscheidung immer übersteuert",
+     "Sie ist nicht gefährlich, sie verbessert stets die objektive Bewertung von Einzelentscheidungen",
+     "Eine gute Entscheidung bleibt gut, auch wenn sie verliert; das Tagesergebnis ändert das nicht",
+     "Weil Einzelentscheidungen das aggregierte Tagesergebnis nie beeinflussen"
+    ],
+    "e": "Eine gute Entscheidung bleibt gut, auch wenn sie verlor, eine schlechte bleibt schlecht, auch wenn sie gewann; das Tagesergebnis ändert das nicht."
+   },
+   {
+    "q": "Wie hängt das mit dem früher gelernten Outcome Bias zusammen?",
+    "o": [
+     "Diese Verzerrung wirkt stets entgegengesetzt zum Outcome Bias",
+     "Der Outcome Bias hat in keiner Weise mit dem aggregierten Tagesergebnis zu tun",
+     "Ein Sonderfall des Outcome Bias, bei dem die Tagessumme Einzelentscheidungen verzerrt",
+     "Der Outcome Bias tritt nur bei langfristigen Anlegern auf"
+    ],
+    "e": "Das ist ein Sonderfall des Outcome Bias, bei dem nicht das Ergebnis des einzelnen Trades, sondern das aggregierte Tagesergebnis das Urteil verzerrt."
+   },
+   {
+    "q": "Wie schützt man sich vor der Verankerung an der Tages-P&L-Summe?",
+    "o": [
+     "Indem man jeden Trade anhand der Tagessumme einzeln beurteilt",
+     "Indem man den ganzen Tag immer nach dem Ergebnis des letzten Trades beurteilt",
+     "Indem man einzelne Trades nie analysiert und nur das Tagesergebnis ansieht",
+     "Indem man jeden Trade für sich bewertet, ohne die Tagessumme zu kennen"
+    ],
+    "e": "Es lohnt sich, jeden Trade für sich, isoliert und ohne Kenntnis der Tagessumme zu bewerten und nur den Entscheidungsmoment zu betrachten."
+   }
+  ]
+ },
+ "353": {
+  "t": "Der Stückelungseffekt bei der Positionsgröße",
+  "s": "Wenn die „Form“ des Geldes die Risikobereitschaft beeinflusst",
+  "cards": [
+   {
+    "t": "Was ist der Stückelungseffekt?",
+    "b": "<p>Der <strong style=\"color:#00FF9D\">Stückelungseffekt</strong> (Denomination Effect) bedeutet, dass wir Geld in <strong style=\"color:#00FF9D\">kleinen Stückelungen</strong> leichter ausgeben als einen großen Schein, auch wenn der Betrag gleich ist.</p>"
+   },
+   {
+    "t": "Wie zeigt er sich im Trading?",
+    "b": "<p>Einen <strong style=\"color:#00FF9D\">kleinen %-Einsatz</strong> riskieren wir leichter als denselben Betrag in Dollar — die Darstellungsform beeinflusst das Gefühl.</p>"
+   },
+   {
+    "t": "Warum ist das für die Positionsgröße relevant?",
+    "b": "<p>Wenn die Plattform das <strong style=\"color:#00FF9D\">Risiko in % anzeigt</strong>, kann es sich psychologisch leichter anfühlen, als wenn du es als rohen Dollarbetrag sähest.</p>"
+   },
+   {
+    "t": "Was hilft, das echte Risiko objektiver zu sehen?",
+    "b": "<p>Es hilft, das Risiko vor jedem Trade <strong style=\"color:#00FF9D\">in beiden Formen</strong> (Dollar und %) anzusehen, damit dich nicht nur ein Rahmen beeinflusst.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Stückelungseffekt?",
+    "o": [
+     "Die Neigung, kleine Stückelungen bei gleichem Betrag leichter auszugeben als einen großen Schein",
+     "Die Neigung, Geld unabhängig von der Stückelung gleich zu behandeln",
+     "Die Neigung, große Scheine leichter auszugeben",
+     "Sich von Kleingeld schwerer zu trennen als von einem großen Schein"
+    ],
+    "e": "Der Stückelungseffekt bedeutet, dass wir kleine Stückelungen bei gleichem Betrag leichter ausgeben als einen großen Schein."
+   },
+   {
+    "q": "Wie zeigt sich der Stückelungseffekt im Trading?",
+    "o": [
+     "Einen kleinen %-Einsatz riskieren wir zögerlicher als denselben Betrag in Dollar",
+     "Er beeinflusst unsere Risikobereitschaft in keiner Weise",
+     "Wir nehmen Risiko unabhängig von der Darstellung immer gleich wahr",
+     "Einen kleinen %-Einsatz riskieren wir leichter als denselben Betrag in Dollar"
+    ],
+    "e": "Einen kleinen %-Einsatz riskieren wir leichter als denselben Betrag in Dollar; die Darstellungsform beeinflusst das Gefühl."
+   },
+   {
+    "q": "Warum ist der Effekt für die Positionsgröße relevant?",
+    "o": [
+     "Weil die Plattform Risiko nie in %, nur in Dollar anzeigen kann",
+     "Eine %-Anzeige kann sich psychologisch leichter anfühlen als der rohe Dollarbetrag",
+     "Es ist egal, die Darstellungsform beeinflusst die Entscheidung nie",
+     "Weil eine %-Anzeige immer objektiver ist als eine Dollaranzeige"
+    ],
+    "e": "Zeigt die Plattform das Risiko in %, kann es sich psychologisch leichter anfühlen als ein roher Dollarbetrag."
+   },
+   {
+    "q": "Was hilft, das echte Risiko trotz Stückelungseffekt objektiver zu sehen?",
+    "o": [
+     "Sich in keinem Fall um die genaue, zahlenmäßige Risikohöhe zu kümmern",
+     "Sich nur auf den Dollarbetrag zu stützen und die %-Form ganz zu ignorieren",
+     "Das Risiko vor jedem Trade in beiden Formen (Dollar und %) anzusehen",
+     "Sich nur auf die %-Form zu stützen und den Dollarbetrag zu ignorieren"
+    ],
+    "e": "Es hilft, das Risiko vor jedem Trade in beiden Formen (Dollar und %) anzusehen, damit nicht nur ein Rahmen wirkt."
+   }
+  ]
+ },
+ "360": {
+  "t": "Restraint Bias im Trading",
+  "s": "Wenn wir unsere Selbstkontrolle in verlockenden Situationen überschätzen",
+  "cards": [
+   {
+    "t": "Was ist Restraint Bias?",
+    "b": "<p><strong style=\"color:#00FF9D\">Restraint Bias</strong> (Selbstbeherrschungs-Verzerrung) bedeutet, dass wir unsere Selbstkontrolle in einer künftigen, verlockenden Situation <strong style=\"color:#00FF9D\">überschätzen</strong>.</p>"
+   },
+   {
+    "t": "Wie zeigt er sich bei der Einhaltung von Trading-Regeln?",
+    "b": "<p>Im ruhigen Zustand heißt es: „Den Stop-Loss halte ich garantiert ein“ — doch <strong style=\"color:#00FF9D\">in einer stressigen Live-Situation</strong> kann sich das als viel schwerer erweisen als gedacht.</p>"
+   },
+   {
+    "t": "Warum ist das bei der Risikomanagement-Planung gefährlich?",
+    "b": "<p>Wenn wir unsere Selbstkontrolle überschätzen, bauen wir womöglich <strong style=\"color:#00FF9D\">weniger strenge, automatisierte Schutzmechanismen</strong> ein und vertrauen unnötig auf bloße Willenskraft.</p>"
+   },
+   {
+    "t": "Was ist die praktische Lehre daraus?",
+    "b": "<p>Da wir unsere Selbstkontrolle <strong style=\"color:#00FF9D\">gern überschätzen</strong>, ist es besser, sich auf automatisierte, mechanische Schutzsysteme (Kill Switch) zu verlassen, nicht nur auf Vorsätze.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Restraint Bias?",
+    "o": [
+     "Die Neigung, die Selbstkontrolle in einer künftigen, verlockenden Lage zu überschätzen",
+     "Die Neigung, die Selbstkontrolle in einer künftigen, verlockenden Lage zu unterschätzen",
+     "Die Neigung, die Selbstkontrolle in einer verlockenden Lage realistisch einzuschätzen",
+     "Sich beim Widerstehen gegen Versuchungen unter Wert zu verkaufen"
+    ],
+    "e": "Restraint Bias bedeutet, dass wir unsere Selbstkontrolle in einer künftigen, verlockenden Situation überschätzen."
+   },
+   {
+    "q": "Wie zeigt sich das bei der Einhaltung von Trading-Regeln?",
+    "o": [
+     "Im ruhigen Zustand „halte ich garantiert ein“, in einer stressigen Live-Lage kann es schwerer sein",
+     "Regeln einzuhalten ist in Ruhe und unter Stress immer genau gleich leicht",
+     "Er beeinflusst die Regeleinhaltung nie und bleibt ein völlig neutraler Faktor",
+     "Wir unterschätzen unsere Selbstkontrolle immer, entgegen der Definition"
+    ],
+    "e": "Im ruhigen Zustand meinen wir, die Regel garantiert einzuhalten, doch in einer stressigen Live-Situation kann das viel schwerer sein."
+   },
+   {
+    "q": "Warum ist Restraint Bias bei der Risikomanagement-Planung gefährlich?",
+    "o": [
+     "Wir bauen womöglich weniger strenge Automatik-Schutzmechanismen ein und vertrauen auf Willenskraft",
+     "Weil Restraint Bias stets automatisch zu strengeren Schutzsystemen führt",
+     "Er ist nicht gefährlich, er verbessert Qualität und Wirkung der Planung immer",
+     "Weil Restraint Bias Risikomanagement-Entscheidungen in keiner Weise beeinflusst"
+    ],
+    "e": "Wenn wir unsere Selbstkontrolle überschätzen, bauen wir womöglich weniger strenge, automatisierte Schutzmechanismen ein und vertrauen unnötig auf Willenskraft."
+   },
+   {
+    "q": "Was ist die praktische Lehre aus dem Wissen um Restraint Bias?",
+    "o": [
+     "Man muss sich immer nur auf Vorsätze verlassen, ohne automatisierte Systeme",
+     "Das Wissen um Restraint Bias beeinflusst praktische Risikoentscheidungen nie",
+     "Ein Schutzsystem ist immer unnötig, Selbstkontrolle reicht",
+     "Besser auf automatisierte, mechanische Schutzsysteme setzen, nicht nur auf Vorsätze"
+    ],
+    "e": "Da wir unsere Selbstkontrolle gern überschätzen, ist es besser, sich auf automatisierte, mechanische Schutzsysteme (Kill Switch) zu verlassen."
+   }
+  ]
+ },
+ "366": {
+  "t": "Distinction Bias bei Trading-Entscheidungen",
+  "s": "Wenn der direkte Vergleich zweier Optionen den Unterschied überbewertet",
+  "cards": [
+   {
+    "t": "Was ist Distinction Bias?",
+    "b": "<p><strong style=\"color:#00FF9D\">Distinction Bias</strong> (Unterscheidungsverzerrung) bedeutet, dass wir beim <strong style=\"color:#00FF9D\">direkten Nebeneinander-Vergleich</strong> zweier Optionen den Unterschied zwischen ihnen stärker gewichten als bei getrennter Betrachtung.</p>"
+   },
+   {
+    "t": "Wie zeigt er sich beim Vergleich zweier ähnlicher Setups?",
+    "b": "<p>Wenn du zwei eigentlich <strong style=\"color:#00FF9D\">ähnlich gute</strong> Setups nebeneinander betrachtest, überschätzt du womöglich, wie viel besser das eine als das andere ist.</p>"
+   },
+   {
+    "t": "Warum ist das für Entscheidungen gefährlich?",
+    "b": "<p>Du kannst zu viel Zeit mit dem Abwägen <strong style=\"color:#00FF9D\">winziger Unterschiede</strong> verbringen, statt unter Berücksichtigung der echten Qualität beider Optionen schnell zu entscheiden.</p>"
+   },
+   {
+    "t": "Wie hilft kriterienbasiertes Entscheiden dagegen?",
+    "b": "<p>Wenn du vorab <strong style=\"color:#00FF9D\">konkrete Kriterien</strong> für die Annahme eines Setups festlegst, verleitet dich das weniger zu einem kleinlichen, verzerrten Vergleich zweier Optionen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Distinction Bias?",
+    "o": [
+     "Die Neigung, beim Nebeneinander-Vergleich den Unterschied zweier Optionen zu überschätzen",
+     "Die Neigung, zwei Optionen nur getrennt voneinander zu bewerten",
+     "Die Neigung, den echten Unterschied zweier nebeneinander gesehener Optionen zu unterschätzen",
+     "Zwei nebeneinanderliegende Optionen für ähnlicher zu halten, als sie sind"
+    ],
+    "e": "Distinction Bias bedeutet, dass wir beim Nebeneinander-Vergleich zweier Optionen den Unterschied überbewerten."
+   },
+   {
+    "q": "Wie zeigt sich das beim Vergleich zweier ähnlicher Setups?",
+    "o": [
+     "Es beeinflusst die Wahl zwischen Setups nie und bleibt völlig neutral",
+     "Wir unterschätzen die echte Qualität beider Setups stets gleich negativ",
+     "Wir behandeln beide ähnlich guten Setups objektiv und gleich gewichtet",
+     "Wir überschätzen womöglich, wie viel besser das eine als das andere ist"
+    ],
+    "e": "Bei zwei eigentlich ähnlich guten Setups nebeneinander überschätzen wir womöglich, wie viel besser das eine ist."
+   },
+   {
+    "q": "Warum ist Distinction Bias für Entscheidungen gefährlich?",
+    "o": [
+     "Weil Distinction Bias die Entscheidungsqualität stets automatisch verbessert",
+     "Er ist nicht gefährlich, er führt immer zu schnelleren, effizienteren Entscheidungen",
+     "Wir verbringen womöglich zu viel Zeit mit winzigen Unterschieden statt schnell zu entscheiden",
+     "Weil das Abwägen winziger Unterschiede das Trading-Ergebnis nie beeinflusst"
+    ],
+    "e": "Wir können zu viel Zeit mit winzigen Unterschieden verbringen, statt mit Blick auf die echte Qualität beider Optionen schnell zu entscheiden."
+   },
+   {
+    "q": "Wie hilft kriterienbasiertes Entscheiden gegen Distinction Bias?",
+    "o": [
+     "Weil kriterienbasiertes Entscheiden bei der Setup-Bewertung nie anwendbar ist",
+     "Legen wir vorab konkrete Kriterien fest, verleitet ein kleinlicher Vergleich weniger",
+     "Weil Kriterien den kleinlichen Vergleich zweier Optionen stets verstärken",
+     "Es hilft nicht, Kriterien beeinflussen die Wirkung von Distinction Bias nie"
+    ],
+    "e": "Legen wir vorab konkrete Annahmekriterien für ein Setup fest, verleitet uns das weniger zu einem kleinlichen, verzerrten Vergleich."
+   }
+  ]
+ },
+ "370": {
+  "t": "Die Empathielücke im Trading",
+  "s": "Wenn wir uns im ruhigen Zustand nicht vorstellen können, was wir unter Stress fühlen",
+  "cards": [
+   {
+    "t": "Was ist die Empathielücke?",
+    "b": "<p>Die <strong style=\"color:#00FF9D\">Empathielücke</strong> (Hot-Cold Empathy Gap) bedeutet, dass wir uns im ruhigen, „kalten“ Zustand <strong style=\"color:#00FF9D\">nicht genau vorstellen können</strong>, wie wir uns im emotional erregten, „heißen“ Zustand verhalten werden.</p>"
+   },
+   {
+    "t": "Wie zeigt sie sich bei der Trading-Planung?",
+    "b": "<p>In Ruhe denkt man leicht: „Ich würde nie in Verlustjagd verfallen“ — doch <strong style=\"color:#00FF9D\">mitten in einem Live-Verlust</strong> kann es sich völlig anders anfühlen.</p>"
+   },
+   {
+    "t": "Wie hängt sie mit dem früher gelernten Restraint Bias zusammen?",
+    "b": "<p>Die Empathielücke ist die <strong style=\"color:#00FF9D\">Grundlage</strong> dafür, dass wir unsere Selbstkontrolle überschätzen (Restraint Bias) — wir können unseren künftigen Gefühlszustand nicht genau simulieren.</p>"
+   },
+   {
+    "t": "Was hilft, diese Lücke zu überbrücken?",
+    "b": "<p>Wenn du dir <strong style=\"color:#00FF9D\">konkrete frühere Erfahrungen</strong> in Erinnerung rufst (keine theoretischen Annahmen), kannst du genauer für künftige Stresssituationen planen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Empathielücke?",
+    "o": [
+     "Entscheidungen in Ruhe und unter Stress stimmen vollkommen überein",
+     "In Ruhe können wir uns nicht genau vorstellen, wie wir uns unter Stress verhalten",
+     "Unter Stress sehen wir genau, wie wir in Ruhe entscheiden würden",
+     "Eine genaue Fähigkeit, das eigene Verhalten unter Stress vorherzusagen"
+    ],
+    "e": "Die Empathielücke bedeutet, dass wir uns im ruhigen, „kalten“ Zustand nicht genau vorstellen können, wie wir uns im erregten Zustand verhalten."
+   },
+   {
+    "q": "Wie zeigt sich das bei der Trading-Planung?",
+    "o": [
+     "In Ruhe sagen wir unser Verhalten unter Stress immer genau voraus",
+     "Sie verbessert unsere Stressbewältigung immer, ganz ohne Verzerrung",
+     "In Ruhe denkt man, nie in Verlustjagd zu verfallen, mitten im Verlust fühlt es sich anders an",
+     "Sie beeinflusst den Planungsprozess nie und bleibt ein völlig neutraler Faktor"
+    ],
+    "e": "In Ruhe meint man leicht, nie in Verlustjagd zu verfallen, doch mitten in einem Live-Verlust kann es sich völlig anders anfühlen."
+   },
+   {
+    "q": "Wie hängt die Empathielücke mit dem früher gelernten Restraint Bias zusammen?",
+    "o": [
+     "Die Empathielücke ist die Grundlage dafür, dass wir unsere Selbstkontrolle überschätzen",
+     "Die Empathielücke schwächt die Wirkung des Restraint Bias stets, statt sie zu verstärken",
+     "Wegen der Empathielücke unterschätzen wir unsere Selbstkontrolle immer",
+     "Restraint Bias hat nie mit der Simulation eines künftigen Gefühlszustands zu tun"
+    ],
+    "e": "Die Empathielücke ist die Grundlage dafür, dass wir unsere Selbstkontrolle überschätzen, weil wir unseren künftigen Gefühlszustand nicht genau simulieren können."
+   },
+   {
+    "q": "Was hilft, die Empathielücke zu überbrücken?",
+    "o": [
+     "Sich konkrete frühere Erfahrungen in Erinnerung zu rufen, nicht nur Annahmen",
+     "Immer anzunehmen, dass wir in jeder Lage ruhig reagieren",
+     "Sich ganz ohne frühere Erfahrung auf theoretische Annahmen zu stützen",
+     "Die eigenen früheren Stresssituationen in keinem Fall zu analysieren"
+    ],
+    "e": "Wer sich konkrete frühere Erfahrungen (keine theoretischen Annahmen) in Erinnerung ruft, kann genauer für künftige Stresssituationen planen."
+   }
+  ]
+ },
+ "375": {
+  "t": "Die Neugierlücke und Trading-Clickbait",
+  "s": "Warum „Geheimmethoden“-Versprechen verlockender sind als echtes Wissen",
+  "cards": [
+   {
+    "t": "Was ist die Neugierlücke?",
+    "b": "<p>Die <strong style=\"color:#00FF9D\">Neugierlücke</strong> (Curiosity Gap) ist die Spannung, die <strong style=\"color:#00FF9D\">fehlende Information</strong> erzeugt — psychologisch entsteht ein starker Wunsch, die Lücke zu füllen.</p>"
+   },
+   {
+    "t": "Wie nutzen Trading-„Clickbait“-Inhalte das?",
+    "b": "<p>„Das ist die <strong style=\"color:#00FF9D\">EINE Regel</strong>, die jeder Gewinner-Trader kennt“ — die Neugierlücke treibt den Klick, während der eigentliche Inhalt oft enttäuscht.</p>"
+   },
+   {
+    "t": "Warum ist das für echtes Lernen gefährlich?",
+    "b": "<p>Inhalte, die auf der Neugierlücke aufbauen, <strong style=\"color:#00FF9D\">wirken spannend</strong>, liefern aber selten echtes, tiefes Wissen — echter Fortschritt ist ein langsamerer, unspektakulärerer Prozess.</p>"
+   },
+   {
+    "t": "Wie erkennt man dieses Muster?",
+    "b": "<p>Verspricht eine Überschrift ein <strong style=\"color:#00FF9D\">Geheimnis, einen Trick oder eine einzige einfache Lösung</strong> für ein komplexes Problem, nutzt sie wahrscheinlich eher die Neugierlücke, als echten Inhalt zu bieten.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Neugierlücke?",
+    "o": [
+     "Die Ruhe, die vollständige Information mit sich bringt",
+     "Das bewusste Verringern der Informationsmenge",
+     "Die Spannung durch fehlende Information, die den Wunsch weckt, sie zu füllen",
+     "Das Gefühl, über ein Thema vollständiges, erschöpfendes Wissen zu haben"
+    ],
+    "e": "Die Neugierlücke ist die Spannung durch fehlende Information, die psychologisch einen starken Wunsch weckt, die Lücke zu füllen."
+   },
+   {
+    "q": "Wie nutzen Trading-„Clickbait“-Inhalte die Neugierlücke?",
+    "o": [
+     "Gar nicht, Trading-Inhalte sind immer objektiv und vollständig",
+     "Sie bieten immer sofort ausführliche, umfassende Analyse, auch ohne Klick",
+     "Mit Überschriften wie „Das ist die EINE Regel, die jeder Gewinner kennt“, die Spannung erzeugen",
+     "Die Neugierlücke ist im Trading-Kontext in keiner Weise anwendbar"
+    ],
+    "e": "Mit Überschriften wie „Das ist die EINE Regel, die jeder Gewinner-Trader kennt“ treibt die Neugierlücke den Klick."
+   },
+   {
+    "q": "Warum ist die Neugierlücke für echtes Lernen gefährlich?",
+    "o": [
+     "Weil Neugierlücken-Inhalte klassische Bildung stets übertreffen",
+     "Weil die Neugierlücke die Qualität des Lernprozesses nie beeinflusst",
+     "Sie wirkt spannend, liefert aber selten echtes Wissen; echter Fortschritt ist langsamer",
+     "Sie ist nicht gefährlich, sie liefert in jedem Fall echtes, tiefes Wissen"
+    ],
+    "e": "Neugierlücken-Inhalte wirken spannend, liefern aber selten echtes, tiefes Wissen; echter Fortschritt ist langsamer und unspektakulärer."
+   },
+   {
+    "q": "Wie erkennt man das Neugierlücken-Muster?",
+    "o": [
+     "Wenn eine Überschrift ein Geheimnis, einen Trick oder eine einfache Lösung für ein komplexes Problem verspricht",
+     "Wenn eine Überschrift lange, wissenschaftliche Sprache zum Thema verwendet",
+     "Wenn eine Überschrift im Inhalt ausführliche, konkrete Daten und Quellen verspricht",
+     "Die Neugierlücke ist nie erkennbar, sie bleibt dem Nutzer stets verborgen"
+    ],
+    "e": "Verspricht eine Überschrift ein Geheimnis, einen Trick oder eine einzige einfache Lösung für ein komplexes Problem, nutzt sie wahrscheinlich die Neugierlücke."
+   }
+  ]
+ },
+ "379": {
+  "t": "Der Kontrasteffekt beim Brokervergleich",
+  "s": "Wenn die Reihenfolge, in der wir Broker ansehen, die Entscheidung verzerrt",
+  "cards": [
+   {
+    "t": "Was ist der Kontrasteffekt?",
+    "b": "<p>Der <strong style=\"color:#00FF9D\">Kontrasteffekt</strong> bedeutet, dass die Beurteilung einer Option <strong style=\"color:#00FF9D\">davon abhängt</strong>, womit wir sie vergleichen, nicht nur von ihrer eigenen Qualität.</p>"
+   },
+   {
+    "t": "Wie zeigt er sich beim Brokervergleich?",
+    "b": "<p>Wenn du zuerst einen <strong style=\"color:#00FF9D\">schlechten Broker</strong> ansiehst, kann ein durchschnittlicher danach viel besser wirken, als er wirklich ist.</p>"
+   },
+   {
+    "t": "Warum kann Marketing das manipulieren?",
+    "b": "<p>Manche Unternehmen präsentieren bewusst <strong style=\"color:#00FF9D\">schlechtere „Konkurrenten“</strong>, damit ihr eigenes Angebot relativ günstiger wirkt.</p>"
+   },
+   {
+    "t": "Wie kann man sich davor schützen?",
+    "b": "<p>Es lohnt sich, einen Broker nach <strong style=\"color:#00FF9D\">absoluten, objektiven Kriterien</strong> zu bewerten (gemäß der früher gelernten Checkliste), nicht nur im relativen Vergleich.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Kontrasteffekt?",
+    "o": [
+     "Die Beurteilung einer Option hängt davon ab, womit wir sie vergleichen, nicht nur von ihrer Qualität",
+     "Die Beurteilung einer Option hängt allein von ihrer eigenen, absoluten Qualität ab",
+     "Die Beurteilung ist stets völlig unabhängig davon, womit wir vergleichen",
+     "Wir beurteilen eine Option immer für sich, ohne Vergleich"
+    ],
+    "e": "Der Kontrasteffekt bedeutet, dass die Beurteilung einer Option davon abhängt, womit wir sie vergleichen, nicht nur von ihrer eigenen Qualität."
+   },
+   {
+    "q": "Wie zeigt sich der Kontrasteffekt beim Brokervergleich?",
+    "o": [
+     "Sehen wir zuerst einen schlechten Broker an, kann ein durchschnittlicher viel besser wirken",
+     "Wir unterschätzen einen durchschnittlichen Broker immer, unabhängig von der Reihenfolge",
+     "Er beeinflusst unsere Brokerwahl nie und bleibt ein völlig neutraler Faktor",
+     "Wir beurteilen Broker unabhängig von der Vergleichsreihenfolge immer objektiv"
+    ],
+    "e": "Sehen wir zuerst einen schlechten Broker an, kann ein durchschnittlicher danach viel besser wirken, als er ist."
+   },
+   {
+    "q": "Warum kann Marketing den Kontrasteffekt manipulieren?",
+    "o": [
+     "Weil Marketing immer objektiver ist als unsere eigene, unabhängige Analyse",
+     "Manche Firmen zeigen bewusst schlechtere „Konkurrenten“, damit ihr Angebot günstiger wirkt",
+     "Weil der Kontrasteffekt nie bewusst für Marketingzwecke nutzbar ist",
+     "Er ist nicht manipulierbar, Marketing beeinflusst die objektive Brokerbewertung nie"
+    ],
+    "e": "Manche Unternehmen präsentieren bewusst schlechtere „Konkurrenten“, damit ihr eigenes Angebot relativ günstiger wirkt."
+   },
+   {
+    "q": "Wie schützt man sich bei der Brokerwahl vor dem Kontrasteffekt?",
+    "o": [
+     "Indem man Broker nie vergleicht und insgesamt nur einen ansieht",
+     "Durch Bewertung nach absoluten, objektiven Kriterien, nicht nur im relativen Vergleich",
+     "Indem man immer den ersten angesehenen Broker ganz ohne Analyse wählt",
+     "Indem man sich immer nur auf den relativen Vergleich mit anderen Brokern stützt"
+    ],
+    "e": "Es lohnt sich, einen Broker nach absoluten, objektiven Kriterien (gemäß der früheren Checkliste) zu bewerten, nicht nur relativ."
+   }
+  ]
+ },
+ "383": {
+  "t": "Selektive Wahrnehmung bei der Chartanalyse",
+  "s": "Wenn wir im Chart nur sehen, was wir ohnehin erwarten",
+  "cards": [
+   {
+    "t": "Was ist selektive Wahrnehmung?",
+    "b": "<p><strong style=\"color:#00FF9D\">Selektive Wahrnehmung</strong> bedeutet, dass wir dazu neigen, <strong style=\"color:#00FF9D\">nur die Informationen</strong> wahrzunehmen, die unsere vorherige Erwartung bestätigen.</p>"
+   },
+   {
+    "t": "Wie zeigt sie sich bei der Chartanalyse?",
+    "b": "<p>Hast du schon entschieden, dass <strong style=\"color:#00FF9D\">du einen Anstieg erwartest</strong>, „siehst“ du im Chart womöglich nur die bullischen Signale und übersiehst die bärischen.</p>"
+   },
+   {
+    "t": "Wie hängt sie mit dem früher gelernten Bestätigungsfehler zusammen?",
+    "b": "<p>Selektive Wahrnehmung ist die <strong style=\"color:#00FF9D\">visuelle, wahrnehmungsbezogene Erscheinungsform des Bestätigungsfehlers</strong> — nicht nur im Denken, wir „sehen“ den Chart buchstäblich anders.</p>"
+   },
+   {
+    "t": "Wie kann man sich davor schützen?",
+    "b": "<p>Es hilft, vor der Entscheidung bewusst nach <strong style=\"color:#00FF9D\">Signalen in beide Richtungen</strong> im Chart zu suchen — und ausdrücklich zu prüfen, was gegen die eigene Idee spricht.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist selektive Wahrnehmung?",
+    "o": [
+     "Die Neigung, nach Signalen zu suchen, die der eigenen Überzeugung widersprechen",
+     "Die Neigung, nur Informationen wahrzunehmen, die die vorherige Erwartung bestätigen",
+     "Die Neigung, alle Informationen gleich und objektiv ohne Verzerrung zu verarbeiten",
+     "Jede Information mit gleichem Gewicht zu registrieren"
+    ],
+    "e": "Selektive Wahrnehmung bedeutet, dass wir nur die Informationen wahrnehmen, die unsere vorherige Erwartung bestätigen."
+   },
+   {
+    "q": "Wie zeigt sich das bei der Chartanalyse?",
+    "o": [
+     "Es beeinflusst die Chartanalyse nie und bleibt ein völlig neutraler Faktor",
+     "Wir unterbewerten die bullischen Signale immer, wenn wir einen Anstieg erwarten",
+     "Erwarten wir einen Anstieg, „sehen“ wir im Chart womöglich nur die bullischen Signale",
+     "Wir nehmen bullische und bärische Signale immer objektiv und gleich gewichtet wahr"
+    ],
+    "e": "Erwarten wir bereits einen Anstieg, „sehen“ wir im Chart womöglich nur die bullischen Signale und übersehen die bärischen."
+   },
+   {
+    "q": "Wie hängt selektive Wahrnehmung mit dem früher gelernten Bestätigungsfehler zusammen?",
+    "o": [
+     "Sie ist die visuelle, wahrnehmungsbezogene Form des Bestätigungsfehlers, nicht nur im Denken",
+     "Selektive Wahrnehmung wirkt stets entgegengesetzt zum Bestätigungsfehler",
+     "Der Bestätigungsfehler hat nie mit dem visuellen Prozess der Chartanalyse zu tun",
+     "Selektive Wahrnehmung ist das Gegenteil des Bestätigungsfehlers"
+    ],
+    "e": "Selektive Wahrnehmung ist die visuelle, wahrnehmungsbezogene Erscheinungsform des Bestätigungsfehlers; wir „sehen“ den Chart buchstäblich anders."
+   },
+   {
+    "q": "Was hilft gegen selektive Wahrnehmung?",
+    "o": [
+     "Den Chart nie objektiv zu analysieren und immer nach Gefühl zu entscheiden",
+     "Im Chart nur nach Signalen zu suchen, die die vorherige Erwartung bestätigen",
+     "Sich immer auf den ersten Eindruck zu verlassen, ganz ohne weitere Analyse",
+     "Bewusst nach Signalen in beide Richtungen zu suchen und Gegenargumente zu prüfen"
+    ],
+    "e": "Es hilft, vor der Entscheidung bewusst nach Signalen in beide Richtungen zu suchen und ausdrücklich zu prüfen, was gegen die eigene Idee spricht."
+   }
+  ]
+ },
+ "387": {
+  "t": "Der Backfire-Effekt bei Trading-Überzeugungen",
+  "s": "Wenn eine Widerlegung die falsche Überzeugung paradoxerweise stärkt",
+  "cards": [
+   {
+    "t": "Was ist der Backfire-Effekt?",
+    "b": "<p>Der <strong style=\"color:#00FF9D\">Backfire-Effekt</strong> (Bumerang-Effekt) bedeutet, dass das Vorlegen <strong style=\"color:#00FF9D\">widersprechender Belege</strong> die ursprüngliche, falsche Überzeugung paradoxerweise noch verstärken kann.</p>"
+   },
+   {
+    "t": "Wie zeigt er sich beim Glauben an eine Trading-Strategie?",
+    "b": "<p>Glaubt jemand fest an eine <strong style=\"color:#00FF9D\">nicht funktionierende Strategie</strong>, kann ihn der Anblick negativer statistischer Belege noch stärker an sie binden.</p>"
+   },
+   {
+    "t": "Warum kann das psychologisch passieren?",
+    "b": "<p>Die Widerlegung ist eine <strong style=\"color:#00FF9D\">Bedrohung</strong> für unsere Identität („war ich ein schlechter Trader?“), die wir mit einer abwehrenden, verstärkenden Reaktion abzuwehren versuchen.</p>"
+   },
+   {
+    "t": "Was hilft, diese Falle zu vermeiden?",
+    "b": "<p>Es hilft, die eigene Strategie <strong style=\"color:#00FF9D\">nicht als Teil der eigenen Identität</strong> zu behandeln, sondern als zu testende Hypothese, die objektiv überprüft und verworfen werden kann.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Backfire-Effekt?",
+    "o": [
+     "Ein sofortiger Meinungswechsel als Reaktion auf widersprechende Belege",
+     "Widersprechende Belege kehren unsere Sicht augenblicklich um",
+     "Widersprechende Belege überzeugen einen Menschen immer leicht und sofort von seinem Irrtum",
+     "Widersprechende Belege können die ursprüngliche falsche Überzeugung paradoxerweise verstärken"
+    ],
+    "e": "Der Backfire-Effekt bedeutet, dass widersprechende Belege die ursprüngliche, falsche Überzeugung paradoxerweise noch verstärken können."
+   },
+   {
+    "q": "Wie zeigt sich das beim Glauben an eine Trading-Strategie?",
+    "o": [
+     "Es beeinflusst den Glauben an eine Strategie nie und bleibt völlig neutral",
+     "Negative statistische Belege können einen noch stärker an eine nicht funktionierende Strategie binden",
+     "Negative Statistiken überzeugen den Trader immer sofort, den Fehler anzuerkennen",
+     "Wir geben eine nicht funktionierende Strategie immer sofort ohne Widerstand auf"
+    ],
+    "e": "Glaubt jemand fest an eine nicht funktionierende Strategie, können negative statistische Belege ihn noch stärker an sie binden."
+   },
+   {
+    "q": "Warum kann der Backfire-Effekt psychologisch auftreten?",
+    "o": [
+     "Die Widerlegung bedroht unsere Identität, was wir mit einer Abwehrreaktion abzuwehren versuchen",
+     "Weil eine Widerlegung immer sofort ohne jeden Widerstand angenommen wird",
+     "Weil Menschen widersprechende Belege immer rational und ohne Emotion verarbeiten",
+     "Weil eine Widerlegung nie unsere Identität oder unser Selbstwertgefühl berührt"
+    ],
+    "e": "Die Widerlegung bedroht unsere Identität („war ich ein schlechter Trader?“), was wir mit einer abwehrenden, verstärkenden Reaktion abzuwehren versuchen."
+   },
+   {
+    "q": "Was hilft, die Falle des Backfire-Effekts zu vermeiden?",
+    "o": [
+     "Die Strategie stets als untrennbaren Teil der eigenen Identität zu behandeln",
+     "Nie eine Strategie zu überprüfen, um einer Widerlegung zu entgehen",
+     "Jeden negativen statistischen Beleg stets zu ignorieren",
+     "Die Strategie als zu testende Hypothese zu behandeln, die überprüft und verworfen werden kann"
+    ],
+    "e": "Es hilft, die eigene Strategie nicht als Teil der Identität, sondern als zu testende Hypothese zu behandeln, die objektiv überprüft und verworfen werden kann."
+   }
+  ]
+ },
+ "390": {
+  "t": "Aufwandsrechtfertigung beim Trading-Lernen",
+  "s": "Wenn wir mühsam erworbenes Wissen automatisch für wertvoller halten",
+  "cards": [
+   {
+    "t": "Was ist Aufwandsrechtfertigung?",
+    "b": "<p><strong style=\"color:#00FF9D\">Aufwandsrechtfertigung</strong> (Effort Justification) bedeutet, dass wir etwas <strong style=\"color:#00FF9D\">für wertvoller halten</strong>, wenn es viel Mühe gekostet hat, unabhängig von seiner tatsächlichen Qualität.</p>"
+   },
+   {
+    "t": "Wie hängt sie mit dem früher gelernten IKEA-Effekt zusammen, und worin unterscheidet sie sich?",
+    "b": "<p>Beim IKEA-Effekt geht es um die <strong style=\"color:#00FF9D\">eigene Schöpfung</strong>; die Aufwandsrechtfertigung ist breiter — sie gilt für alles, was mit Mühe erworben wurde (Wissen, ein Kurs).</p>"
+   },
+   {
+    "t": "Wie zeigt sie sich bei einem teuren, schweren Trading-Kurs?",
+    "b": "<p>War ein Kurs <strong style=\"color:#00FF9D\">teuer und schwer</strong>, überschätzen wir womöglich den echten Nutzen des Gelernten, allein wegen der Mühe.</p>"
+   },
+   {
+    "t": "Wie kann man sich davor schützen?",
+    "b": "<p>Es lohnt sich, die gelernte Methode anhand <strong style=\"color:#00FF9D\">objektiver, statistischer Daten</strong> zu bewerten, unabhängig davon, wie viel Mühe der Erwerb kostete.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Aufwandsrechtfertigung?",
+    "o": [
+     "Die Neigung, leicht Erworbenes höher zu bewerten",
+     "Das zu schätzen, was uns mühelos zugefallen ist",
+     "Die Neigung, etwas für wertvoller zu halten, wenn es viel Mühe gekostet hat",
+     "Das geringer zu schätzen, wofür wir hart gearbeitet haben"
+    ],
+    "e": "Aufwandsrechtfertigung bedeutet, etwas für wertvoller zu halten, wenn es viel Mühe gekostet hat, unabhängig von seiner Qualität."
+   },
+   {
+    "q": "Worin unterscheidet sich Aufwandsrechtfertigung vom früher gelernten IKEA-Effekt?",
+    "o": [
+     "Aufwandsrechtfertigung gilt nur für die eigene Schöpfung",
+     "Aufwandsrechtfertigung beschränkt sich auf Selbstgebautes, nie auf anderes",
+     "Der IKEA-Effekt hat entgegen seinem Namen nie mit Mühe zu tun",
+     "Der IKEA-Effekt betrifft die eigene Schöpfung; Aufwandsrechtfertigung ist breiter, alles mühsam Erworbene"
+    ],
+    "e": "Der IKEA-Effekt betrifft die eigene Schöpfung; Aufwandsrechtfertigung ist breiter und gilt für alles mühsam Erworbene (Wissen, Kurs)."
+   },
+   {
+    "q": "Wie zeigt sich das bei einem teuren, schweren Trading-Kurs?",
+    "o": [
+     "Wir unterschätzen den Nutzen eines teuren, schweren Kurses immer, entgegen dem Phänomen",
+     "Es beeinflusst unsere Meinung über den Kurs nie und bleibt völlig neutral",
+     "Wir überschätzen womöglich den echten Nutzen des Gelernten, allein wegen der Mühe",
+     "Wir beurteilen den echten Nutzen des Kurses objektiv, unabhängig von der Mühe"
+    ],
+    "e": "War ein Kurs teuer und schwer, überschätzen wir womöglich den echten Nutzen des Gelernten, allein wegen der Mühe."
+   },
+   {
+    "q": "Was hilft gegen Aufwandsrechtfertigung?",
+    "o": [
+     "Die Methode allein nach dem Maß der Mühe zu bewerten, ohne anderes Kriterium",
+     "Den echten Nutzen des erworbenen Wissens in keinem Fall zu überprüfen",
+     "Die Methode anhand objektiver, statistischer Daten zu bewerten, unabhängig von der Mühe",
+     "Immer die teuersten, schwersten Kurse zu wählen, weil sie sicher besser sind"
+    ],
+    "e": "Es lohnt sich, die gelernte Methode anhand objektiver, statistischer Daten zu bewerten, unabhängig vom Aufwand des Erwerbs."
+   }
+  ]
+ },
+ "394": {
+  "t": "Der Köder-Effekt bei Tarifen von Handelsplattformen",
+  "s": "Wenn eine dritte, schlechtere Option die Entscheidung in eine Richtung lenkt",
+  "cards": [
+   {
+    "t": "Was ist der Köder-Effekt?",
+    "b": "<p>Der <strong style=\"color:#00FF9D\">Köder-Effekt</strong> (Decoy Effect) bedeutet, dass eine hinzugefügte dritte „Köder“-Option die Entscheidung <strong style=\"color:#00FF9D\">gezielt in eine Richtung lenken</strong> kann, ohne dass der Köder selbst gewählt wird.</p>"
+   },
+   {
+    "t": "Wie zeigt er sich bei Broker-Tarifen?",
+    "b": "<p>Ist ein mittlerer Tarif im Vergleich zum Premiumtarif <strong style=\"color:#00FF9D\">schlecht bepreist</strong>, kann der Premiumtarif relativ günstiger wirken, als objektiv gerechtfertigt.</p>"
+   },
+   {
+    "t": "Warum kann uns das von unseren echten Bedürfnissen abbringen?",
+    "b": "<p>Wählen wir wegen einer Köder-Option einen <strong style=\"color:#00FF9D\">teureren Tarif</strong>, als wir wirklich brauchen, zahlen wir umsonst mehr.</p>"
+   },
+   {
+    "t": "Wie kann man sich davor schützen?",
+    "b": "<p>Es lohnt sich, die eigenen tatsächlichen <strong style=\"color:#00FF9D\">Bedürfnisse</strong> vorab festzulegen, bevor man die Preistabelle ansieht, um einen verzerrten Vergleich zu vermeiden.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Köder-Effekt?",
+    "o": [
+     "Das automatische Ablehnen der teuersten Option",
+     "Eine dritte Option, die die Entscheidung nie beeinflusst",
+     "Eine dritte „Köder“-Option, die die Entscheidung gezielt in eine Richtung lenken kann",
+     "Das automatische Wählen der billigsten Option"
+    ],
+    "e": "Der Köder-Effekt bedeutet, dass eine hinzugefügte dritte „Köder“-Option die Entscheidung gezielt in eine Richtung lenken kann."
+   },
+   {
+    "q": "Wie zeigt sich der Köder-Effekt bei Broker-Tarifen?",
+    "o": [
+     "Ist ein mittlerer Tarif schlecht bepreist, kann der Premiumtarif relativ günstiger wirken",
+     "Wenn alle Tarife gleich und proportional bepreist sind, ganz ohne Verzerrung",
+     "Wir wählen unabhängig von der Preisstruktur immer den billigsten Tarif",
+     "Er beeinflusst unsere Tarifwahl nie und bleibt völlig neutral"
+    ],
+    "e": "Ist ein mittlerer Tarif im Vergleich zum Premiumtarif schlecht bepreist, kann der Premiumtarif günstiger wirken, als objektiv gerechtfertigt."
+   },
+   {
+    "q": "Warum kann uns der Köder-Effekt von unseren echten Bedürfnissen abbringen?",
+    "o": [
+     "Wählen wir wegen des Köders einen teureren Tarif, zahlen wir umsonst mehr",
+     "Weil der Köder-Effekt uns immer zur billigsten, besten Option lenkt",
+     "Kann er nicht, wir entscheiden immer objektiv nach unseren Bedürfnissen",
+     "Weil die Köder-Option unsere endgültige Entscheidung in keiner Weise beeinflusst"
+    ],
+    "e": "Wählen wir wegen einer Köder-Option einen teureren Tarif, als wir brauchen, zahlen wir umsonst mehr."
+   },
+   {
+    "q": "Was hilft gegen den Köder-Effekt?",
+    "o": [
+     "Tarife nie zu vergleichen und immer die allererste Option zu wählen",
+     "Mit Blick auf die Preistabelle zu entscheiden, bevor wir unsere Bedürfnisse festlegen",
+     "Die eigenen tatsächlichen Bedürfnisse vorab festzulegen, bevor man die Preistabelle ansieht",
+     "Immer den teuersten Tarif zu wählen, um die Mühe des Entscheidens zu vermeiden"
+    ],
+    "e": "Es lohnt sich, die eigenen tatsächlichen Bedürfnisse vorab festzulegen, bevor man die Preistabelle ansieht."
+   }
+  ]
+ },
+ "398": {
+  "t": "Pluralistische Ignoranz in Trader-Communities",
+  "s": "Wenn jeder glaubt, er sei der Einzige, der nicht versteht, was passiert",
+  "cards": [
+   {
+    "t": "Was ist pluralistische Ignoranz?",
+    "b": "<p><strong style=\"color:#00FF9D\">Pluralistische Ignoranz</strong> ist das Phänomen, dass jedes Gruppenmitglied <strong style=\"color:#00FF9D\">insgeheim zweifelt</strong>, aber jeder glaubt, er sei der Einzige, der nicht zustimmt — deshalb meldet sich niemand.</p>"
+   },
+   {
+    "t": "Wie zeigt sie sich in Trading-Foren?",
+    "b": "<p>Gibt ein <strong style=\"color:#00FF9D\">beliebter „Guru“</strong> einen Rat, behalten viele ihre Zweifel womöglich für sich, im Glauben, alle anderen seien sich sicher, nur sie nicht.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sie sich vom früher gelernten Zuschauereffekt?",
+    "b": "<p>Beim Zuschauereffekt geht es um die <strong style=\"color:#00FF9D\">Verantwortungsdiffusion</strong>; bei der pluralistischen Ignoranz darum, dass alle die (stillen) Reaktionen der anderen falsch deuten.</p>"
+   },
+   {
+    "t": "Wie hilft es, dieses Phänomen zu erkennen?",
+    "b": "<p>Wenn du <strong style=\"color:#00FF9D\">an einem Rat zweifelst</strong>, alle anderen aber schweigen, heißt das nicht unbedingt, dass alle anderen sicher sind — sie schweigen vielleicht aus demselben Grund.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist pluralistische Ignoranz?",
+    "o": [
+     "Jedes Mitglied zweifelt insgeheim, glaubt aber, nur es sei anderer Meinung, und schweigt",
+     "Jedes Gruppenmitglied äußert seinen Widerspruch offen",
+     "Jedes Gruppenmitglied äußert seine Zweifel laut und offen",
+     "Gruppenmitglieder stellen die Mehrheitsmeinung offen infrage"
+    ],
+    "e": "Pluralistische Ignoranz ist das Phänomen, dass jedes Gruppenmitglied insgeheim zweifelt, aber glaubt, es sei das einzige, das nicht zustimmt."
+   },
+   {
+    "q": "Wie zeigt sie sich in Trading-Foren?",
+    "o": [
+     "Der Rat des „Gurus“ wird immer sofort gemeinsam hinterfragt",
+     "In Trading-Foren kommt sie nie vor, sie bleibt ein theoretischer Begriff",
+     "Gibt ein beliebter „Guru“ Rat, behalten viele ihre Zweifel für sich, weil sie andere für sicher halten",
+     "Jeder meldet sich immer offen, wenn er dem Rat eines „Gurus“ widerspricht"
+    ],
+    "e": "Gibt ein beliebter „Guru“ Rat, behalten viele ihre Zweifel womöglich für sich, im Glauben, alle anderen seien sich sicher."
+   },
+   {
+    "q": "Worin unterscheidet sich pluralistische Ignoranz vom früher gelernten Zuschauereffekt?",
+    "o": [
+     "Zuschauereffekt: Verantwortungsdiffusion; pluralistische Ignoranz: Fehldeutung der Reaktionen anderer",
+     "Pluralistische Ignoranz ist die Verantwortungsdiffusion",
+     "Pluralistische Ignoranz wirkt stets entgegengesetzt zum Zuschauereffekt",
+     "Der Zuschauereffekt hat in keiner Weise mit Verantwortungsgefühl zu tun"
+    ],
+    "e": "Beim Zuschauereffekt geht es um Verantwortungsdiffusion; bei pluralistischer Ignoranz darum, dass alle die (stillen) Reaktionen der anderen falsch deuten."
+   },
+   {
+    "q": "Wie hilft es, pluralistische Ignoranz zu erkennen?",
+    "o": [
+     "Schweigen heißt nicht unbedingt, dass andere sicher sind; sie schweigen vielleicht aus ähnlichem Grund",
+     "Das Erkennen pluralistischer Ignoranz hilft bei Trading-Entscheidungen nie",
+     "Wenn alle anderen schweigen, heißt das immer, dass alle dem Rat zustimmen",
+     "An einem Rat zu zweifeln lohnt sich nie, wenn andere nicht widersprechen"
+    ],
+    "e": "Zweifeln wir an einem Rat, während andere schweigen, heißt das nicht unbedingt, dass alle sicher sind — sie schweigen vielleicht aus demselben Grund."
+   }
+  ]
+ },
+ "403": {
+  "t": "Hyperbolische Diskontierung und Tagesziele",
+  "s": "Wenn eine nahe Belohnung unverhältnismäßig stärker zieht als eine ferne",
+  "cards": [
+   {
+    "t": "Was ist hyperbolische Diskontierung?",
+    "b": "<p><strong style=\"color:#00FF9D\">Hyperbolische Diskontierung</strong> bedeutet, dass die Bewertung künftiger Belohnungen <strong style=\"color:#00FF9D\">nicht linear</strong>, sondern hyperbolisch sinkt — eine sehr nahe Belohnung zieht unverhältnismäßig stärker.</p>"
+   },
+   {
+    "t": "Inwiefern ist sie feiner als die früher gelernte zeitliche Diskontierung?",
+    "b": "<p>Hyperbolische Diskontierung ist ein <strong style=\"color:#00FF9D\">mathematisch genaueres</strong> Modell dafür, wie wir das Sofortige bevorzugen — nicht gleichmäßig, sondern nahe der Gegenwart sprunghaft.</p>"
+   },
+   {
+    "t": "Wie zeigt sie sich beim Setzen täglicher Trading-Ziele?",
+    "b": "<p>Ein <strong style=\"color:#00FF9D\">„heute“ erreichbarer</strong> Gewinn kann viel attraktiver wirken als ein längerfristiges Ziel für nächste Woche, selbst wenn er objektiv kleiner ist.</p>"
+   },
+   {
+    "t": "Was hilft in der Praxis dagegen?",
+    "b": "<p>Wenn du <strong style=\"color:#00FF9D\">langfristige Ziele</strong> in kleinere, nähere Meilensteine zerlegst, kannst du die verzerrende Wirkung der hyperbolischen Diskontierung verringern.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist hyperbolische Diskontierung?",
+    "o": [
+     "Ein linearer, gleichmäßiger Wertverlust künftiger Belohnungen über die Zeit",
+     "Ein nichtlinearer, hyperbolischer Wertverlust künftiger Belohnungen, bei dem nahe Belohnungen unverhältnismäßig stärker ziehen",
+     "Eine zeitunabhängige, gleichmäßige Bewertung künftiger Belohnungen",
+     "Der Wert einer Belohnung schrumpft mit gleichbleibender, gerader Rate"
+    ],
+    "e": "Hyperbolische Diskontierung bedeutet, dass der Wert künftiger Belohnungen nicht linear, sondern hyperbolisch sinkt; eine sehr nahe Belohnung zieht unverhältnismäßig stärker."
+   },
+   {
+    "q": "Inwiefern ist hyperbolische Diskontierung feiner als die früher gelernte zeitliche Diskontierung?",
+    "o": [
+     "Sie ist ein mathematisch genaueres Modell, wie wir das Sofortige ungleichmäßig bevorzugen",
+     "Zeitliche Diskontierung ist immer genauer als hyperbolische",
+     "Hyperbolische Diskontierung hat in keiner Weise mit der Vorliebe fürs Sofortige zu tun",
+     "Kein wesentlicher Unterschied, praktisch dasselbe Modell"
+    ],
+    "e": "Hyperbolische Diskontierung ist ein mathematisch genaueres Modell, wie wir das Sofortige bevorzugen — nicht gleichmäßig, sondern nahe der Gegenwart sprunghaft."
+   },
+   {
+    "q": "Wie zeigt sich das beim Setzen täglicher Trading-Ziele?",
+    "o": [
+     "Wir bewerten heutige und nächstwöchige Ziele immer gleich, ohne Verzerrung",
+     "Es beeinflusst das Setzen von Tageszielen nie und bleibt völlig neutral",
+     "Ein Ziel für nächste Woche wirkt immer attraktiver als ein heute erreichbarer Gewinn",
+     "Ein „heute“ erreichbarer Gewinn kann viel attraktiver wirken als ein längerfristiges Wochenziel"
+    ],
+    "e": "Ein heute erreichbarer Gewinn kann viel attraktiver wirken als ein längerfristiges Ziel für nächste Woche, selbst wenn er objektiv kleiner ist."
+   },
+   {
+    "q": "Was hilft, die Wirkung der hyperbolischen Diskontierung zu verringern?",
+    "o": [
+     "Langfristige Ziele als einen einzigen fernen Meilenstein zu behandeln, ohne sie zu zerlegen",
+     "Langfristige Ziele in kleinere, nähere Meilensteine zu zerlegen",
+     "Nahe Belohnungen bei jeder Entscheidung völlig zu ignorieren",
+     "Nie langfristige Ziele zu planen und sich nur aufs Tagesergebnis zu konzentrieren"
+    ],
+    "e": "Wer langfristige Ziele in kleinere, nähere Meilensteine zerlegt, kann die verzerrende Wirkung der hyperbolischen Diskontierung verringern."
+   }
+  ]
+ },
+ "408": {
+  "t": "Der Spotlight-Effekt nach Trading-Fehlern",
+  "s": "Wenn wir überschätzen, wie sehr andere unsere Fehler bemerken",
+  "cards": [
+   {
+    "t": "Was ist der Spotlight-Effekt?",
+    "b": "<p>Der <strong style=\"color:#00FF9D\">Spotlight-Effekt</strong> bedeutet, dass wir <strong style=\"color:#00FF9D\">überschätzen</strong>, wie sehr andere unsere eigenen Fehler bemerken und beurteilen.</p>"
+   },
+   {
+    "t": "Wie zeigt er sich nach einem Fehler in einer Trading-Community?",
+    "b": "<p>Teilst du in einem Forum eine <strong style=\"color:#00FF9D\">schlechte Analyse</strong>, glaubst du womöglich, alle hätten es bemerkt und sich gemerkt — in Wahrheit achten andere weniger auf dich, als du denkst.</p>"
+   },
+   {
+    "t": "Warum ist das für die Lernbereitschaft gefährlich?",
+    "b": "<p>Übermäßige <strong style=\"color:#00FF9D\">Scham</strong> über einen öffentlichen Fehler kann dich davon abhalten, künftig Erfahrungen zu teilen oder Fragen zu stellen.</p>"
+   },
+   {
+    "t": "Wie hilft das Wissen um den Spotlight-Effekt?",
+    "b": "<p>Wenn du weißt, dass <strong style=\"color:#00FF9D\">andere sich</strong> an deine Fehler <strong style=\"color:#00FF9D\">weniger erinnern</strong> als du selbst, fällt es leichter, die Angst vor öffentlichen Fehlern zu überwinden.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Spotlight-Effekt?",
+    "o": [
+     "Die Neigung zu unterschätzen, wie sehr andere unsere Fehler bemerken",
+     "Die Neigung zu glauben, dass niemand je unsere Fehler bemerkt",
+     "Anzunehmen, dass andere uns viel weniger beachten, als sie es tun",
+     "Die Neigung zu überschätzen, wie sehr andere unsere Fehler bemerken und beurteilen"
+    ],
+    "e": "Der Spotlight-Effekt bedeutet, dass wir überschätzen, wie sehr andere unsere eigenen Fehler bemerken und beurteilen."
+   },
+   {
+    "q": "Wie zeigt er sich nach einem Fehler in einer Trading-Community?",
+    "o": [
+     "Wir unterbewerten stets, wie sehr andere unsere Fehler bemerken, entgegen dem Phänomen",
+     "Wir wissen objektiv, dass andere unsere Fehler kaum bemerken",
+     "Wir glauben womöglich, alle hätten unseren Fehler bemerkt und sich gemerkt",
+     "Er beeinflusst unsere Bereitschaft zur Community-Teilnahme nie"
+    ],
+    "e": "Teilen wir in einem Forum eine schlechte Analyse, glauben wir womöglich, alle hätten es bemerkt, obwohl andere weniger auf uns achten."
+   },
+   {
+    "q": "Warum ist der Spotlight-Effekt für die Lernbereitschaft gefährlich?",
+    "o": [
+     "Er ist nicht gefährlich, er fördert stets öffentliches Lernen und Erfahrungsaustausch",
+     "Weil Scham die künftige Community-Aktivität nie beeinflusst",
+     "Übermäßige Scham kann uns davon abhalten, künftig Erfahrungen zu teilen",
+     "Weil der Spotlight-Effekt die Teilnahmebereitschaft immer verbessert"
+    ],
+    "e": "Übermäßige Scham über einen öffentlichen Fehler kann uns davon abhalten, künftig Erfahrungen zu teilen oder Fragen zu stellen."
+   },
+   {
+    "q": "Wie hilft das Wissen um den Spotlight-Effekt?",
+    "o": [
+     "Es hilft, uns noch mehr um die Meinung anderer zu sorgen",
+     "Weil das Wissen die Angst vor öffentlichen Fehlern immer verstärkt",
+     "Wissen wir, dass andere sich an unsere Fehler weniger erinnern, überwinden wir die Angst leichter",
+     "Weil der Spotlight-Effekt durch keine bewusste Strategie gemildert werden kann"
+    ],
+    "e": "Wissen wir, dass andere sich an unsere Fehler weniger erinnern als wir selbst, fällt es leichter, die Angst vor öffentlichen Fehlern zu überwinden."
+   }
+  ]
+ },
+ "415": {
+  "t": "Naiver Realismus in Trading-Debatten",
+  "s": "Wenn jeder glaubt, den Markt objektiv zu sehen, und die anderen verzerrt",
+  "cards": [
+   {
+    "t": "Was ist naiver Realismus?",
+    "b": "<p><strong style=\"color:#00FF9D\">Naiver Realismus</strong> bedeutet, dass wir glauben, <strong style=\"color:#00FF9D\">wir sähen</strong> die Wirklichkeit <strong style=\"color:#00FF9D\">objektiv</strong>, während diejenigen, die sie anders sehen, verzerrt oder voreingenommen seien.</p>"
+   },
+   {
+    "t": "Wie zeigt er sich in einer Trading-Debatte?",
+    "b": "<p>Äußert jemand eine <strong style=\"color:#00FF9D\">gegenteilige Meinung</strong> zur Marktrichtung, neigen wir dazu zu denken, er irre sich oder sei voreingenommen, nicht wir.</p>"
+   },
+   {
+    "t": "Warum ist das fürs Lernen ein Problem?",
+    "b": "<p>Wenn wir immer <strong style=\"color:#00FF9D\">den anderen</strong> für voreingenommen halten, nehmen wir die möglichen Grenzen oder Fehler der eigenen Sicht nie ernst.</p>"
+   },
+   {
+    "t": "Wie hilft das Wissen um naiven Realismus?",
+    "b": "<p>Wenn du weißt, dass <strong style=\"color:#00FF9D\">jeder dazu neigt</strong>, die eigene Sicht für objektiv zu halten, bleibst du leichter offen für die abweichende Analyse anderer.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist naiver Realismus?",
+    "o": [
+     "Die Neigung zu glauben, andere seien objektiver als wir",
+     "Die Neigung zu glauben, alle sähen die Wirklichkeit gleich objektiv",
+     "Anzunehmen, dass alle Menschen die Wirklichkeit gleich wahrnehmen",
+     "Die Neigung zu glauben, wir sähen die Wirklichkeit objektiv und andere verzerrt"
+    ],
+    "e": "Naiver Realismus bedeutet, dass wir glauben, die Wirklichkeit objektiv zu sehen, während Andersdenkende verzerrt oder voreingenommen seien."
+   },
+   {
+    "q": "Wie zeigt sich naiver Realismus in einer Trading-Debatte?",
+    "o": [
+     "Er beeinflusst unsere Haltung in Trading-Debatten nie",
+     "Wir erkennen in einer Debatte die eigene Voreingenommenheit immer sofort an",
+     "Äußert jemand die Gegenmeinung, denken wir womöglich, er irre sich, nicht wir",
+     "Objektiv die Voreingenommenheit beider Seiten gleichermaßen anerkennen"
+    ],
+    "e": "Äußert jemand eine gegenteilige Meinung zur Marktrichtung, neigen wir zu denken, er irre sich oder sei voreingenommen, nicht wir."
+   },
+   {
+    "q": "Warum ist naiver Realismus fürs Lernen ein Problem?",
+    "o": [
+     "Halten wir immer den anderen für voreingenommen, nehmen wir die Grenzen der eigenen Sicht nie ernst",
+     "Weil naiver Realismus den Trading-Lernprozess nie beeinflusst",
+     "Er ist kein Problem, er verbessert den objektiven Lernprozess immer",
+     "Weil naiver Realismus stets hilft, eigene Fehler schneller zu erkennen"
+    ],
+    "e": "Halten wir immer den anderen für voreingenommen, nehmen wir die möglichen Grenzen oder Fehler der eigenen Sicht nie ernst."
+   },
+   {
+    "q": "Wie hilft das Wissen um naiven Realismus?",
+    "o": [
+     "Es hilft, andere davon zu überzeugen, dass wir recht haben",
+     "Weil das Wissen unsere Haltung zu fremden Meinungen nie beeinflusst",
+     "Wissen wir, dass jeder seine Sicht für objektiv hält, bleiben wir leichter offen",
+     "Weil das Wissen um naiven Realismus die eigene Voreingenommenheit stets verstärkt"
+    ],
+    "e": "Wissen wir, dass jeder dazu neigt, die eigene Sicht für objektiv zu halten, bleiben wir leichter offen für abweichende Analysen."
+   }
+  ]
+ },
+ "421": {
+  "t": "Reaktanz gegen Trading-Regeln",
+  "s": "Wenn das Gefühl der Einschränkung genau das Gegenteil auslöst",
+  "cards": [
+   {
+    "t": "Was ist psychologische Reaktanz?",
+    "b": "<p><strong style=\"color:#00FF9D\">Reaktanz</strong> ist das Phänomen, dass wir uns, wenn wir unsere Freiheit <strong style=\"color:#00FF9D\">eingeschränkt</strong> fühlen, zu genau dem gegenteiligen Verhalten motiviert fühlen, das die Regel erwartet.</p>"
+   },
+   {
+    "t": "Wie zeigt sie sich bei einer strengen, selbst gesetzten Regel?",
+    "b": "<p>Empfinden wir eine Regel als <strong style=\"color:#00FF9D\">zu einschränkend</strong>, neigen wir womöglich dazu, sie gerade deshalb zu brechen, weil sie uns einschränkt, nicht aus einem rationalen Grund.</p>"
+   },
+   {
+    "t": "Warum ist das beim Aufstellen von Regeln wichtig?",
+    "b": "<p>Sind deine Regeln <strong style=\"color:#00FF9D\">zu starr oder strafend</strong>, können sie wegen der Reaktanz leichter gebrochen werden als eine vernünftigere, annehmbare Regel.</p>"
+   },
+   {
+    "t": "Wie hilft das beim Aufstellen nachhaltiger Regeln?",
+    "b": "<p>Es lohnt sich, Regeln aufzustellen, die du <strong style=\"color:#00FF9D\">wirklich annimmst und verstehst</strong>, nicht nur solche, die du dir von außen aufzwingst — das senkt das Reaktanzrisiko.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist psychologische Reaktanz?",
+    "o": [
+     "Gefühlte Einschränkung motiviert zum Gegenteil dessen, was die Regel erwartet",
+     "Gesteigerter, freiwilliger Gehorsam gegenüber Regeln",
+     "Die Neigung, jede Regel stets gehorsam zu befolgen, ohne Einschränkungsgefühl",
+     "Automatische, widerstandslose Annahme von Regeln"
+    ],
+    "e": "Reaktanz ist das Phänomen, dass gefühlte Freiheitseinschränkung uns zum genauen Gegenteil dessen motiviert, was die Regel erwartet."
+   },
+   {
+    "q": "Wie zeigt sich Reaktanz bei einer strengen, selbst gesetzten Regel?",
+    "o": [
+     "Je strenger die Einschränkung, desto fester halten wir uns immer an die Regel",
+     "Wir halten sie immer automatisch ein, ohne uns je eingeschränkt zu fühlen",
+     "Wir neigen womöglich dazu, die Regel gerade deshalb zu brechen, weil sie einschränkt",
+     "Sie beeinflusst unsere Bereitschaft zur Regeleinhaltung in keinem Fall"
+    ],
+    "e": "Empfinden wir eine Regel als zu einschränkend, neigen wir womöglich dazu, sie gerade deshalb zu brechen, nicht aus rationalem Grund."
+   },
+   {
+    "q": "Warum ist das Wissen um Reaktanz beim Aufstellen von Regeln wichtig?",
+    "o": [
+     "Ist es nicht, die Strenge von Regeln beeinflusst ihre Einhaltung nie",
+     "Zu starre Regeln werden wegen Reaktanz leichter gebrochen als eine vernünftigere Regel",
+     "Weil Reaktanz nur bei fremden Regeln auftritt, nie bei eigenen",
+     "Weil starre Regeln immer leichter einzuhalten sind als flexiblere"
+    ],
+    "e": "Sind unsere Regeln zu starr oder strafend, können sie wegen Reaktanz leichter gebrochen werden als eine vernünftigere, annehmbare Regel."
+   },
+   {
+    "q": "Wie hilft das Wissen um Reaktanz beim Aufstellen nachhaltiger Regeln?",
+    "o": [
+     "Man muss immer die strengsten, einschränkendsten Regeln aufstellen, damit sie sicher gelten",
+     "Es lohnt sich, Regeln aufzustellen, die wir wirklich annehmen und verstehen, nicht nur aufzwingen",
+     "Regeln aufzustellen lohnt sich nie, weil sie immer Reaktanz auslösen",
+     "Das Wissen um Reaktanz beeinflusst das praktische Aufstellen von Regeln nie"
+    ],
+    "e": "Es lohnt sich, Regeln aufzustellen, die wir wirklich annehmen und verstehen, statt sie uns von außen aufzuzwingen; das senkt das Reaktanzrisiko."
+   }
+  ]
+ },
+ "426": {
+  "t": "Akteur-Beobachter-Verzerrung im Trading-Journal",
+  "s": "Wenn wir eigene Fehler anders erklären als die anderer",
+  "cards": [
+   {
+    "t": "Was ist die Akteur-Beobachter-Verzerrung?",
+    "b": "<p>Die <strong style=\"color:#00FF9D\">Akteur-Beobachter-Verzerrung</strong> bedeutet, dass wir unser eigenes Verhalten mit <strong style=\"color:#00FF9D\">äußeren Umständen</strong> erklären, ähnliches Verhalten anderer dagegen mit <strong style=\"color:#00FF9D\">persönlichen Eigenschaften</strong>.</p>"
+   },
+   {
+    "t": "Wie zeigt sie sich beim Journalschreiben?",
+    "b": "<p>„Ich habe <strong style=\"color:#00FF9D\">einen Fehler gemacht</strong>, weil der Markt ungewöhnlich war“ — macht aber ein anderer Trader einen Fehler, denken wir womöglich, er sei einfach ein schlechter Trader.</p>"
+   },
+   {
+    "t": "Wie hängt sie mit dem früher gelernten Self-Serving Bias zusammen?",
+    "b": "<p>Die Akteur-Beobachter-Verzerrung beschreibt dasselbe Phänomen <strong style=\"color:#00FF9D\">in einem breiteren Rahmen</strong> und dehnt es auf die Beurteilung anderer aus, nicht nur auf eigenen Erfolg/Misserfolg.</p>"
+   },
+   {
+    "t": "Warum ist ihr Erkennen für die Objektivität des Journals nützlich?",
+    "b": "<p>Wenn du weißt, dass <strong style=\"color:#00FF9D\">du dazu neigst</strong>, eigene Fehler mit äußeren Ursachen zu erklären, fällt es leichter, objektivere, selbstkritischere Journaleinträge anzustreben.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Akteur-Beobachter-Verzerrung?",
+    "o": [
+     "Wir erklären eigenes und fremdes Verhalten stets gleich und objektiv",
+     "Wir erklären eigenes und fremdes Verhalten mit denselben Ursachen",
+     "Wir erklären eigenes Verhalten mit äußeren Umständen, das anderer mit persönlichen Eigenschaften",
+     "Wir schreiben fremdes Verhalten den Umständen und eigenes dem Charakter zu"
+    ],
+    "e": "Die Akteur-Beobachter-Verzerrung bedeutet, dass wir eigenes Verhalten mit äußeren Umständen, ähnliches Verhalten anderer mit persönlichen Eigenschaften erklären."
+   },
+   {
+    "q": "Wie zeigt sich die Akteur-Beobachter-Verzerrung beim Trading-Journal?",
+    "o": [
+     "„Ich irrte, weil der Markt ungewöhnlich war“ — Fehler anderer schreiben wir aber ihren Eigenschaften zu",
+     "Wir beurteilen eigene Fehler immer strenger als die anderer",
+     "Wir erklären eigene und fremde Fehler objektiv und gleich",
+     "Sie beeinflusst nie, wie wir eigene oder fremde Fehler erklären"
+    ],
+    "e": "„Ich habe einen Fehler gemacht, weil der Markt ungewöhnlich war“ — macht aber ein anderer einen Fehler, halten wir ihn womöglich für einen schlechten Trader."
+   },
+   {
+    "q": "Wie hängt die Akteur-Beobachter-Verzerrung mit dem früher gelernten Self-Serving Bias zusammen?",
+    "o": [
+     "Sie gilt nur für die Beurteilung anderer, nie für uns selbst",
+     "Sie beschreibt dasselbe Phänomen breiter, ausgedehnt auch auf die Beurteilung anderer",
+     "Sie wirkt stets entgegengesetzt zum Self-Serving Bias",
+     "Der Self-Serving Bias hat nie mit der Beurteilung fremden Verhaltens zu tun"
+    ],
+    "e": "Die Akteur-Beobachter-Verzerrung beschreibt dasselbe Phänomen in einem breiteren Rahmen und dehnt es auf die Beurteilung anderer aus."
+   },
+   {
+    "q": "Warum ist das Erkennen dieser Verzerrung für die Objektivität des Journals nützlich?",
+    "o": [
+     "Weil das Erkennen nie beeinflusst, wie wir eigene Fehler notieren",
+     "Es nützt nichts, das Erkennen verbessert die Objektivität der Einträge nie",
+     "Weil die Akteur-Beobachter-Verzerrung die Journalqualität stets automatisch verbessert",
+     "Wissen wir um unsere Neigung zu äußeren Erklärungen, können wir ein objektiveres Journal anstreben"
+    ],
+    "e": "Wissen wir, dass wir eigene Fehler gern mit äußeren Ursachen erklären, fällt es leichter, objektivere, selbstkritische Journaleinträge anzustreben."
+   }
+  ]
+ }
+});
