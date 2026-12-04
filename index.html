@@ -12156,15 +12156,15 @@ Arany: -0.5,1.0,-0.9,0.4,-1.2,0.8,-0.3,1.3,-1.9,-2.3,-1.6,-2.8,-2.0,-2.6,-1.3,-3
             <div class="grid grid-cols-2 gap-2 mb-2">
                 <div>
                     <label class="text-[11px] font-semibold text-slate-400" for="premdisc-high">Range Magas (Swing High)</label>
-                    <input type="number" inputmode="decimal" id="premdisc-high" value="120" step="any" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-purple/50">
+                    <input type="number" inputmode="decimal" id="premdisc-high" value="120" step="any" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-purple/50">
                 </div>
                 <div>
                     <label class="text-[11px] font-semibold text-slate-400" for="premdisc-low">Range Alacsony (Swing Low)</label>
-                    <input type="number" inputmode="decimal" id="premdisc-low" value="100" step="any" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-purple/50">
+                    <input type="number" inputmode="decimal" id="premdisc-low" value="100" step="any" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-purple/50">
                 </div>
             </div>
             <label class="text-[11px] font-semibold text-slate-400" for="premdisc-price">Jelenlegi Ár</label>
-            <input type="number" inputmode="decimal" id="premdisc-price" value="112" step="any" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-neon-purple/50">
+            <input type="number" inputmode="decimal" id="premdisc-price" value="112" step="any" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-neon-purple/50">
 
             <button onclick="calcPremiumDiscount()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-purple text-white shadow-lg hover:brightness-110 active:scale-[0.98] transition">
                 Zóna Kiszámolása
@@ -12412,15 +12412,15 @@ Arany: -0.5,1.0,-0.9,0.4,-1.2,0.8,-0.3,1.3,-1.9,-2.3,-1.6,-2.8,-2.0,-2.6,-1.3,-3
             <div class="grid grid-cols-2 gap-2 mb-2">
                 <div>
                     <label class="text-[11px] font-semibold text-slate-400" for="orb-low">Opening Range alja</label>
-                    <input type="number" inputmode="decimal" id="orb-low" value="100" step="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-lime-400/50">
+                    <input type="number" inputmode="decimal" id="orb-low" value="100" step="0.01" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-lime-400/50">
                 </div>
                 <div>
                     <label class="text-[11px] font-semibold text-slate-400" for="orb-high">Opening Range teteje</label>
-                    <input type="number" inputmode="decimal" id="orb-high" value="105" step="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-lime-400/50">
+                    <input type="number" inputmode="decimal" id="orb-high" value="105" step="0.01" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-lime-400/50">
                 </div>
             </div>
             <label class="text-[11px] font-semibold text-slate-400" for="orb-current">Aktuális ár</label>
-            <input type="number" inputmode="decimal" id="orb-current" value="106.5" step="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-lime-400/50">
+            <input type="number" inputmode="decimal" id="orb-current" value="106.5" step="0.01" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-lime-400/50">
 
             <button onclick="calcORB()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-lime-400 text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition">
                 Kiszámolás
@@ -30331,6 +30331,21 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                 out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A Range Magas értéknek nagyobbnak kell lennie a Range Alacsony értéknél!</div>`;
                 return;
             }
+            // JAVÍTÁS (audit — hiányzó <= 0 ár-validáció): a fenti "high <= low"
+            // ellenőrzés önmagában nem zárta ki a negatív vagy pontosan nulla
+            // árakat (pl. Range Magas=-5, Alacsony=-20, Jelenlegi Ár=-10
+            // belsőleg konzisztens, de fogalmilag értelmetlen bemenet lett
+            // volna) — az árfolyam fogalmilag csak pozitív lehet. Ugyanaz a
+            // hibaosztály, mint a Pivot Pontok/Camarilla Pivot/Opening Range
+            // Breakout kalkulátoroknál korábban javított "hiányzó <= 0
+            // ár-validáció". A "Jelenlegi Ár" szándékosan lehet a Range
+            // Magas/Alacsony tartományán KÍVÜL (ez a "Range FELETT"/"Range
+            // ALATT" extrapolált zóna, a kalkulátor saját funkciója), csak a
+            // nullánál/negatívnál kisebb érték érvénytelen.
+            if (high <= 0 || low <= 0 || price <= 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg érvényes árakat — a Range Magas, Range Alacsony és a Jelenlegi Ár is nullánál nagyobb kell legyen!</div>`;
+                return;
+            }
 
             const range = high - low;
             const equilibrium = (high + low) / 2;
@@ -34623,6 +34638,17 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             }
             if (high <= low) {
                 out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Az Opening Range teteje nagyobb kell legyen, mint az alja!</div>`;
+                return;
+            }
+            // JAVÍTÁS (audit — hiányzó <= 0 ár-validáció): a fenti "high <= low"
+            // ellenőrzés önmagában nem zárta ki a negatív vagy pontosan nulla
+            // árakat (pl. Range alja=-10, teteje=-5, Aktuális ár=-7 belsőleg
+            // konzisztens, de fogalmilag értelmetlen "gyertya" lett volna) —
+            // az árfolyam fogalmilag csak pozitív lehet. Ugyanaz a hibaosztály,
+            // mint a Pivot Pontok/Camarilla Pivot kalkulátoroknál korábban
+            // javított "hiányzó H/L/C <= 0 validáció".
+            if (low <= 0 || high <= 0 || current <= 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg érvényes árakat — a Range alja, teteje és az Aktuális ár is nullánál nagyobb kell legyen!</div>`;
                 return;
             }
 
