@@ -8297,3 +8297,1041 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 8: Lektionen 279–325 ----
+Object.assign(window.LESSONS_DE, {
+ "279": {
+  "t": "Volumengewichteter gleitender Durchschnitt (VWMA)",
+  "s": "Der gleitende Durchschnitt, der das Volumen in die Berechnung einbezieht",
+  "cards": [
+   {
+    "t": "Was ist der VWMA?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">volumengewichtete gleitende Durchschnitt (VWMA)</strong> ist ein gleitender Durchschnitt, der <strong style=\"color:#CC66FF\">Perioden mit höherem Volumen mehr Gewicht gibt</strong>, anders als der einfache SMA, der jeden Tag gleich behandelt.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom VWAP?",
+    "b": "<p>Der VWAP <strong style=\"color:#CC66FF\">setzt sich jeden Tag zurück</strong>, während der VWMA ein <strong style=\"color:#CC66FF\">fortlaufender, rollierender gleitender Durchschnitt</strong> über mehrere Perioden ist, wie SMA/EMA.</p>"
+   },
+   {
+    "t": "Warum zählt die Volumengewichtung?",
+    "b": "<p>Bewegte sich der Kurs an einem Tag mit hohem Volumen stark, spiegelt das <strong style=\"color:#CC66FF\">einen bedeutsameren Marktkonsens</strong> als eine ähnliche Bewegung an einem Tag mit niedrigem Volumen — der VWMA berücksichtigt diesen Unterschied.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn in der Praxis?",
+    "b": "<p>Der VWMA <strong style=\"color:#CC66FF\">lässt sich wie</strong> jeder andere gleitende Durchschnitt nutzen — zur Trendfolge, als dynamische Unterstützung/Widerstand oder für Kreuzungen mit einem anderen gleitenden Durchschnitt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der VWMA?",
+    "o": [
+     "Ein gleitender Durchschnitt, der jeder Periode gleiches Gewicht gibt",
+     "Ein gleitender Durchschnitt, der den ältesten Perioden mehr Gewicht gibt",
+     "Schlicht ein eigenständiges Maß des gesamten täglichen Handelsvolumens",
+     "Ein gleitender Durchschnitt, der Perioden mit höherem Volumen mehr Gewicht gibt"
+    ],
+    "e": "Der VWMA ist ein gleitender Durchschnitt, der Perioden mit höherem Volumen mehr Gewicht gibt, anders als der einfache SMA."
+   },
+   {
+    "q": "Worin unterscheidet sich der VWMA vom VWAP?",
+    "o": [
+     "Der VWAP hat nie mit Volumen zu tun, entgegen seinem Namen",
+     "Kein wesentlicher Unterschied; praktisch derselbe Indikator",
+     "Der VWAP setzt sich täglich zurück; der VWMA ist ein fortlaufender, rollierender Durchschnitt",
+     "Der VWMA setzt sich stets täglich zurück, genau wie der VWAP"
+    ],
+    "e": "Der VWAP setzt sich jeden Tag zurück, während der VWMA ein fortlaufender, rollierender Durchschnitt über mehrere Perioden ist."
+   },
+   {
+    "q": "Warum zählt beim VWMA die Volumengewichtung?",
+    "o": [
+     "Weil Volumengewichtung die Genauigkeit des Durchschnitts stets verzerrt, nie verbessert",
+     "Tut sie nicht; Volumen hat mit der Berechnung eines gleitenden Durchschnitts nie zu tun",
+     "Weil Tage mit niedrigem Volumen stets mehr zählen als solche mit hohem",
+     "Eine Bewegung an einem Tag mit hohem Volumen spiegelt einen bedeutsameren Marktkonsens"
+    ],
+    "e": "Eine Bewegung an einem Tag mit hohem Volumen spiegelt einen bedeutsameren Marktkonsens und bekommt im VWMA daher mehr Gewicht."
+   },
+   {
+    "q": "Wofür lässt sich der VWMA in der Praxis nutzen?",
+    "o": [
+     "Zur Trendfolge, als dynamische Unterstützung/Widerstand und für Kreuzungen mit einem anderen Durchschnitt",
+     "Nur zur Bestimmung der Brokerprovision, für anderes ungeeignet",
+     "Nur zur Berechnung der durchschnittlichen täglichen Tradezahl, sonst nichts",
+     "Zur Bestimmung der offiziellen Marktöffnungszeiten, sonst nichts"
+    ],
+    "e": "Der VWMA lässt sich wie jeder gleitende Durchschnitt nutzen: zur Trendfolge, als dynamisches Niveau oder für Kreuzungen."
+   },
+   {
+    "q": "Worin ähnelt der VWMA den früher gelernten einfachen gleitenden Durchschnitten (SMA/EMA)?",
+    "o": [
+     "SMA/EMA berücksichtigen stets das Volumen, der VWMA dagegen nie",
+     "Der VWMA lässt sich nie zur Trendfolge nutzen, anders als SMA und EMA",
+     "Alle versuchen den Durchschnittskurs eines Zeitraums zu bestimmen, mit anderer Gewichtung",
+     "Gar nicht; er beruht auf völlig anderer, unvergleichbarer Logik"
+    ],
+    "e": "Wie SMA/EMA versucht der VWMA den Durchschnittskurs eines Zeitraums zu bestimmen, nur mit anderer Gewichtungslogik."
+   }
+  ]
+ },
+ "282": {
+  "t": "Der Supertrend-Indikator",
+  "s": "Eine ATR-basierte Trendfolgelinie mit einfachen Kauf-/Verkaufssignalen",
+  "cards": [
+   {
+    "t": "Worauf beruht der Supertrend?",
+    "b": "<p><strong style=\"color:#CC66FF\">Supertrend</strong> nutzt die ATR, um eine dynamische Linie zu zeichnen, die unter oder über dem Kurs liegt und ein einfaches, optisches Trendsignal gibt.</p>"
+   },
+   {
+    "t": "Was signalisiert der Farbwechsel der Linie?",
+    "b": "<p>Wandert die Supertrend-Linie <strong style=\"color:#CC66FF\">unter den Kurs und wird grün</strong>, ist das ein bullisches Signal; wandert sie darüber und wird rot, ein bärisches.</p>"
+   },
+   {
+    "t": "Warum ist er bei Anfängern beliebt?",
+    "b": "<p>Supertrend ist <strong style=\"color:#CC66FF\">extrem leicht</strong> zu lesen — keine komplexe Analyse nötig; die Farbe der Linie gibt das Signal ganz allein.</p>"
+   },
+   {
+    "t": "Was ist sein Hauptnachteil im Seitwärtsmarkt?",
+    "b": "<p>Wie viele Trendfolgewerkzeuge kann Supertrend in seitwärts gerichteten, richtungslosen Marktphasen <strong style=\"color:#CC66FF\">viele Fehlsignale</strong> geben.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was nutzt Supertrend zum Zeichnen seiner Linie?",
+    "o": [
+     "Die Breite der Bollinger-Bänder",
+     "Den RSI",
+     "Die ATR (Average True Range)",
+     "Die offizielle, verpflichtende Obergrenze der täglichen Tradezahl"
+    ],
+    "e": "Supertrend nutzt die ATR (Average True Range), um seine dynamische Linie zu zeichnen."
+   },
+   {
+    "q": "Was signalisiert es, wenn die Supertrend-Linie unter dem Kurs grün wird?",
+    "o": [
+     "Ein bärisches Signal",
+     "Ein bärisches Signal, das im System eher mit Rot käme",
+     "Ein bullisches Aufwärtssignal",
+     "Nichts, der Farbwechsel hat am Markt nie echte Bedeutung"
+    ],
+    "e": "Wandert die Supertrend-Linie unter den Kurs und wird grün, gilt das als bullisches Signal."
+   },
+   {
+    "q": "Warum ist Supertrend bei Anfängern beliebt?",
+    "o": [
+     "Er gibt ein extrem einfaches, optisch leicht lesbares Signal",
+     "Weil er nur auf professionellen, kostenpflichtigen Plattformen verfügbar ist",
+     "Weil er extrem komplex ist und seine Nutzung daher Prestige bringt",
+     "Weil er bei jedem einzelnen Trade Gewinn garantiert"
+    ],
+    "e": "Supertrend gibt ein extrem einfaches, optisch leicht lesbares Signal, was Anfänger anspricht."
+   },
+   {
+    "q": "Was ist der Hauptnachteil von Supertrend im Seitwärtsmarkt?",
+    "o": [
+     "Er kann viele Fehlsignale geben",
+     "Er lässt sich bei Seitwärtsbedingungen überhaupt nicht anzeigen",
+     "Die Linie verschwindet in Seitwärtsphasen automatisch aus dem Chart",
+     "Kein Nachteil; er gibt auch im Seitwärtsmarkt stets genaue Signale"
+    ],
+    "e": "Wie viele Trendfolgewerkzeuge kann Supertrend in seitwärts gerichteten, richtungslosen Märkten viele Fehlsignale geben."
+   }
+  ]
+ },
+ "284": {
+  "t": "Der TRIX-Indikator",
+  "s": "Ein dreifach geglätteter Momentum-Oszillator, der Rauschen herausfiltert",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des TRIX?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">TRIX</strong> misst die prozentuale Änderung eines dreifach geglätteten exponentiellen gleitenden Durchschnitts — dank der wiederholten Glättung <strong style=\"color:#CC66FF\">filtert er kurzfristiges Rauschen sehr sauber heraus</strong>.</p>"
+   },
+   {
+    "t": "Warum ist diese Rauschfilterung nützlich?",
+    "b": "<p>Viele andere Indikatoren können bei kleinen Kursbewegungen <strong style=\"color:#CC66FF\">Fehlsignale</strong> geben — die dreifache Glättung des TRIX hilft, sie herauszufiltern, und liefert ein saubereres Trendsignal.</p>"
+   },
+   {
+    "t": "Wie lässt sich der TRIX praktisch nutzen?",
+    "b": "<p>Eine <strong style=\"color:#CC66FF\">Kreuzung</strong> der Nulllinie dient oft als Signal: darüber bullisches, darunter bärisches Momentum.</p>"
+   },
+   {
+    "t": "Was ist der Hauptnachteil wiederholter Glättung?",
+    "b": "<p>Der TRIX gibt ein <strong style=\"color:#CC66FF\">deutlich nachlaufendes</strong> Signal — bis er signalisiert, kann ein Teil der Bewegung schon stattgefunden haben.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Worauf beruht der TRIX?",
+    "o": [
+     "Auf der einfachen Differenz zweier gleitender Durchschnitte",
+     "Auf der prozentualen Änderung eines dreifach geglätteten exponentiellen gleitenden Durchschnitts",
+     "Auf dem Tageswert eines einfachen, ungeglätteten gleitenden Durchschnitts",
+     "Auf einem einfachen Maß des gesamten täglichen Handelsvolumens"
+    ],
+    "e": "Der TRIX misst die prozentuale Änderung eines dreifach geglätteten exponentiellen gleitenden Durchschnitts."
+   },
+   {
+    "q": "Warum ist die dreifache Glättung des TRIX nützlich?",
+    "o": [
+     "Ist sie nicht, sie schwächt stets die Genauigkeit des Indikators",
+     "Sie hilft, kurzfristiges Rauschen herauszufiltern, und liefert ein saubereres Trendsignal",
+     "Weil der TRIX dem Trader nie echte Information signalisiert",
+     "Weil dreifache Glättung das Signal stets deutlich beschleunigt"
+    ],
+    "e": "Die dreifache Glättung hilft, kurzfristiges Rauschen herauszufiltern, und liefert ein saubereres, verlässlicheres Trendsignal."
+   },
+   {
+    "q": "Wie lässt sich die Nulllinienkreuzung beim TRIX nutzen?",
+    "o": [
+     "Sie dient allein zur Bestimmung der offiziellen Marktöffnungszeiten",
+     "Darüber signalisiert sie bullisches, darunter bärisches Momentum",
+     "Sie lässt sich nie als Signal nutzen; für Entscheidungen irrelevant",
+     "Sie eignet sich nur zur Berechnung des durchschnittlichen Tagesvolumens"
+    ],
+    "e": "Eine Nulllinienkreuzung dient oft als Signal: darüber bullisches, darunter bärisches Momentum."
+   },
+   {
+    "q": "Was ist der Hauptnachteil des TRIX?",
+    "o": [
+     "Sein Signal läuft wegen der wiederholten Glättung deutlich nach",
+     "Kein Nachteil; er gibt stets sofortige Echtzeitsignale",
+     "Weil sich der TRIX praktisch auf keinen Wert anwenden lässt",
+     "Weil der TRIX stets falsche, unverlässliche Rechenergebnisse liefert"
+    ],
+    "e": "Der TRIX gibt ein deutlich nachlaufendes Signal, da die dreifache Glättung ihn langsamer reagieren lässt."
+   }
+  ]
+ },
+ "288": {
+  "t": "Kreuzungen der Ichimoku-Chikou-Span",
+  "s": "Wo die nachlaufende Linie die Kurshistorie schneidet",
+  "cards": [
+   {
+    "t": "Was passiert, wenn die Chikou Span den vergangenen Kurs kreuzt?",
+    "b": "<p>Kreuzt die <strong style=\"color:#CC66FF\">Chikou Span</strong> den Kurs von vor 26 Perioden von unten nach oben, kann das eine zusätzliche <strong style=\"color:#CC66FF\">bullische Bestätigung</strong> geben.</p>"
+   },
+   {
+    "t": "Warum ist das stärker als die bloße Lage der Chikou?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Moment der Kreuzung</strong> liefert ein konkretes, zeitlich bestimmbares Ereignis, nicht nur einen statischen „darüber/darunter“-Zustand.</p>"
+   },
+   {
+    "t": "Mit welchen anderen Ichimoku-Signalen lohnt sich die Kombination?",
+    "b": "<p>Viele betrachten die Chikou-Kreuzung zusammen mit der <strong style=\"color:#CC66FF\">Tenkan/Kijun-Kreuzung</strong> und der Lage der Wolke, auf der Suche nach voller Konfluenz.</p>"
+   },
+   {
+    "t": "Warum ist sie in Echtzeit schwer zu verfolgen?",
+    "b": "<p>Die Chikou Span ist eine <strong style=\"color:#CC66FF\">zurückversetzte</strong> Linie, was schnelle Echtzeitdeutung ohne Übung schwer machen kann.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kann es signalisieren, wenn die Chikou Span den vergangenen Kurs von unten nach oben kreuzt?",
+    "o": [
+     "Ein starkes bärisches Signal",
+     "Ein bärisches Signal, im Widerspruch zur beschriebenen Kreuzungsrichtung",
+     "Nichts, Kreuzungen haben in der Marktanalyse nie echte Bedeutung",
+     "Zusätzliche bullische Bestätigung"
+    ],
+    "e": "Kreuzt die Chikou Span den vergangenen Kurs von unten nach oben, kann das zusätzliche bullische Bestätigung geben."
+   },
+   {
+    "q": "Warum ist eine Kreuzung ein stärkeres Signal als die bloße Lage der Chikou?",
+    "o": [
+     "Der Kreuzungsmoment liefert ein konkretes, zeitlich bestimmbares Ereignis, keinen statischen Zustand",
+     "Weil eine Kreuzung stets ein schwächeres Signal ist als eine statische Lage",
+     "Weil eine Kreuzung nie etwas mit der Funktion der Chikou Span zu tun hat",
+     "Ist sie nicht, sie entspricht in jedem Fall genau der statischen Lage"
+    ],
+    "e": "Der Kreuzungsmoment liefert ein konkretes, zeitlich bestimmbares Ereignis, anders als ein statischer „darüber/darunter“-Zustand."
+   },
+   {
+    "q": "Mit welchen anderen Ichimoku-Signalen lohnt es sich, die Chikou-Kreuzung zu kombinieren?",
+    "o": [
+     "Nur für sich, ohne andere Ichimoku-Signale einzubeziehen",
+     "Mit der Tenkan/Kijun-Kreuzung und der Lage der Wolke",
+     "Nur mit dem Tagesvolumen, alle anderen Ichimoku-Elemente ignorierend",
+     "Mit nichts, weil die anderen Ichimoku-Elemente nie mit der Chikou zusammenhängen"
+    ],
+    "e": "Viele betrachten die Chikou-Kreuzung mit der Tenkan/Kijun-Kreuzung und der Lage der Wolke, auf der Suche nach voller Konfluenz."
+   },
+   {
+    "q": "Warum ist die Chikou Span in Echtzeit schwer zu verfolgen?",
+    "o": [
+     "Ihre zurückversetzte Natur kann schnelle Echtzeitdeutung erschweren",
+     "Weil sich die Chikou Span nie in Echtzeitcharts anzeigen lässt",
+     "Weil sie nur im Wochenchart gezeichnet wird",
+     "Weil sie sich nur auf den Monatszeitrahmen anwenden lässt"
+    ],
+    "e": "Die zurückversetzte Natur der Chikou Span kann schnelle Echtzeitdeutung ohne Übung erschweren."
+   }
+  ]
+ },
+ "290": {
+  "t": "Der Elder-Ray-Index",
+  "s": "Zwei getrennte Maße, die die Stärke von Käufern und Verkäufern isolieren",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Elder-Ray-Index?",
+    "b": "<p>Alexander Elders Indikator hat zwei Teile: <strong style=\"color:#CC66FF\">Bull Power</strong> (Stärke der Käufer) und <strong style=\"color:#CC66FF\">Bear Power</strong> (Stärke der Verkäufer), beide an einem EMA gemessen.</p>"
+   },
+   {
+    "t": "Wie wird Bull Power berechnet?",
+    "b": "<p>Als Differenz zwischen dem <strong style=\"color:#CC66FF\">Tageshoch</strong> und dem EMA — je größer sie ist, desto stärker war der Kaufdruck an dem Tag.</p>"
+   },
+   {
+    "t": "Wie wird Bear Power berechnet?",
+    "b": "<p>Als Differenz zwischen dem <strong style=\"color:#CC66FF\">Tagestief</strong> und dem EMA — je negativer sie ist, desto stärker war der Verkaufsdruck.</p>"
+   },
+   {
+    "t": "Warum ist die getrennte Messung beider Kräfte nützlich?",
+    "b": "<p>Statt die Information in ein einziges Maß zu pressen, <strong style=\"color:#CC66FF\">zeigt Elder Ray getrennt</strong>, wie sich Kauf- und Verkaufsdruck entwickeln, was ein nuancierteres Bild gibt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Woraus besteht der Elder-Ray-Index?",
+    "o": [
+     "Aus einer Aufstellung der täglichen Handelsgebühren",
+     "Aus zwei getrennten Maßen, Bull Power und Bear Power",
+     "Aus einem einzigen Maß, ohne weitere Komponente im System",
+     "Nur aus der Summe der täglich gehandelten Aktien"
+    ],
+    "e": "Der Elder-Ray-Index hat zwei Teile: Bull Power (Stärke der Käufer) und Bear Power (Stärke der Verkäufer)."
+   },
+   {
+    "q": "Wie wird Bull Power berechnet?",
+    "o": [
+     "Als Differenz zwischen Tageshoch und EMA",
+     "Als Differenz zwischen Tagestief und EMA, so funktioniert Bear Power",
+     "Als genaue Tagesprovision des Brokers in Forint",
+     "Als genaue Bestimmung der offiziellen Marktöffnungszeit"
+    ],
+    "e": "Bull Power wird als Differenz zwischen Tageshoch und EMA (exponentiellem gleitendem Durchschnitt) berechnet."
+   },
+   {
+    "q": "Wer hat den Elder-Ray-Index entwickelt?",
+    "o": [
+     "John Bollinger",
+     "Donald Lambert",
+     "Alexander Elder",
+     "Gerald Appel"
+    ],
+    "e": "Der Elder-Ray-Index wurde von Alexander Elder entwickelt, nach dem das Werkzeug benannt ist."
+   },
+   {
+    "q": "Warum ist die getrennte Messung von Kauf- und Verkaufsdruck nützlich?",
+    "o": [
+     "Sie gibt ein nuancierteres, detaillierteres Bild als ein kombiniertes Maß",
+     "Weil sich die beiden Kräfte nie unterscheiden können und identisch sein müssen",
+     "Ist sie nicht, ein einziges kombiniertes Maß wäre stets aussagekräftiger",
+     "Weil getrenntes Messen stets irreführende, verzerrte Ergebnisse liefert"
+    ],
+    "e": "Die getrennte Messung von Kauf- und Verkaufsdruck gibt ein nuancierteres, detaillierteres Bild als ein kombiniertes Maß."
+   }
+  ]
+ },
+ "293": {
+  "t": "Scheiterquoten von Chartmustern im Blick behalten",
+  "s": "Warum kein Chartmuster 100 % verlässlich ist",
+  "cards": [
+   {
+    "t": "Was ist die Scheiterquote eines Chartmusters?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">Scheiterquote</strong> zeigt, in welchem Anteil ein bestimmtes Chartmuster laut historischen Daten <strong style=\"color:#CC66FF\">nicht wie erwartet aufgeht</strong>.</p>"
+   },
+   {
+    "t": "Warum sie bei jedem Muster im Kopf behalten?",
+    "b": "<p>Selbst die besten Muster haben eine <strong style=\"color:#CC66FF\">bedeutende, von null verschiedene</strong> Scheiterquote — deshalb ist richtiges Risikomanagement bei jedem einzelnen Trade entscheidend.</p>"
+   },
+   {
+    "t": "Wie kann die Scheiterquote je nach Markt variieren?",
+    "b": "<p>Dasselbe Muster kann bei verschiedenen Anlageklassen oder Marktbedingungen <strong style=\"color:#CC66FF\">unterschiedlich verlässlich</strong> aufgehen — eigene Tests lohnen sich.</p>"
+   },
+   {
+    "t": "Was ist die praktische Lehre?",
+    "b": "<p>Verlass dich nie <strong style=\"color:#CC66FF\">blind</strong> auf ein Muster — habe stets einen vorab festgelegten Stop und realistische Erwartungen an die Erfolgsquote.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Scheiterquote eines Chartmusters?",
+    "o": [
+     "Die durchschnittliche Dauer des Musters in Tagen",
+     "Die Zahl der Kerzen, die das Muster zur Bildung braucht",
+     "Der Anteil, in dem das Muster nicht wie erwartet aufgeht",
+     "Der Anteil, in dem das Muster stets genau wie erwartet aufgeht"
+    ],
+    "e": "Die Scheiterquote zeigt, in welchem Anteil ein bestimmtes Chartmuster nicht wie erwartet aufgeht."
+   },
+   {
+    "q": "Warum ist es wichtig, die Scheiterquote bei jedem Muster im Kopf zu behalten?",
+    "o": [
+     "Selbst die besten Muster haben eine bedeutende Scheiterquote, daher ist Risikomanagement entscheidend",
+     "Ist es nicht, die besten Muster sind in jedem Fall stets 100 % verlässlich",
+     "Weil die Scheiterquote die Qualität von Handelsentscheidungen nie beeinflusst",
+     "Weil Chartmuster in der echten Marktpraxis nie scheitern können"
+    ],
+    "e": "Selbst die besten Muster haben eine bedeutende, von null verschiedene Scheiterquote, daher ist richtiges Risikomanagement entscheidend."
+   },
+   {
+    "q": "Wie kann die Scheiterquote je nach Markt variieren?",
+    "o": [
+     "Es kann je nach Anlageklasse oder Bedingungen unterschiedlich verlässlich aufgehen",
+     "Sie variiert nie und bleibt an jedem Markt und in jeder Anlageklasse genau gleich",
+     "Die Scheiterquote hängt allein vom Brokertyp ab, von nichts anderem",
+     "Sie ist bei Krypto stets niedriger und bei anderen Anlageklassen stets höher"
+    ],
+    "e": "Dasselbe Muster kann bei verschiedenen Anlageklassen oder Marktbedingungen unterschiedlich verlässlich aufgehen."
+   },
+   {
+    "q": "Was ist die praktische Lehre aus dem Wissen um Scheiterquoten?",
+    "o": [
+     "Sich nie blind auf ein Muster verlassen; stets einen vorab festgelegten Stop haben",
+     "Chartmuster lohnen sich nie, weil sie alle unverlässlich sind",
+     "Stets die Muster mit der höchsten Scheiterquote suchen und befolgen",
+     "Das Wissen um die Scheiterquote beeinflusst praktische Handelsentscheidungen nie"
+    ],
+    "e": "Die Lehre: Sich nie blind auf ein Muster verlassen; stets einen vorab festgelegten Stop und realistische Erwartungen haben."
+   }
+  ]
+ },
+ "296": {
+  "t": "Three Inside Up und Three Inside Down",
+  "s": "Die bestätigte Drei-Kerzen-Erweiterung des Harami-Musters",
+  "cards": [
+   {
+    "t": "Was ist das Three-Inside-Up-Muster?",
+    "b": "<p><strong style=\"color:#CC66FF\">Three Inside Up</strong> ist ein bullisches Harami, gefolgt von einer <strong style=\"color:#CC66FF\">dritten, bestätigenden grünen Kerze</strong>, die über dem Schluss der ersten Kerze schließt.</p>"
+   },
+   {
+    "t": "Warum ist es stärker als das Harami allein?",
+    "b": "<p>Die dritte Kerze liefert <strong style=\"color:#CC66FF\">konkrete Bestätigung</strong> — genau das, was frühere Lektionen nach dem schwachen Harami-Signal empfahlen.</p>"
+   },
+   {
+    "t": "Was ist Three Inside Down?",
+    "b": "<p>Das <strong style=\"color:#CC66FF\">Spiegelbild</strong> von Three Inside Up: ein bärisches Harami, gefolgt von einer dritten, bestätigenden roten Kerze, die tiefer schließt.</p>"
+   },
+   {
+    "t": "Warum ist dieses Muster ein gutes Beispiel für die Anwendung früheren Wissens?",
+    "b": "<p>Dieses Muster <strong style=\"color:#CC66FF\">setzt konkret um</strong>, was früher gelernt wurde: „nach einem schwachen Signal auf Bestätigung warten“ — hier ist die Bestätigung selbst Teil des Musters.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Three-Inside-Up-Muster?",
+    "o": [
+     "Ein bullisches Harami, gefolgt von einer dritten, bestätigenden grünen Kerze",
+     "Drei grüne Kerzen, jede höher schließend",
+     "Ein bärisches Harami, das im Muster nie Bestätigung braucht",
+     "Ein Muster aus nur einer alleinstehenden Kerze, ohne weiteres Element"
+    ],
+    "e": "Three Inside Up ist ein bullisches Harami, gefolgt von einer dritten, bestätigenden grünen Kerze, die über dem Schluss der ersten Kerze schließt."
+   },
+   {
+    "q": "Warum ist Three Inside Up ein stärkeres Signal als das Harami allein?",
+    "o": [
+     "Weil das Harami stets Fehlsignale gibt, Three Inside Up nie",
+     "Die dritte Kerze liefert dem Muster konkrete Bestätigung",
+     "Nein — die dritte Kerze fügt dem Harami nichts hinzu",
+     "Weil die dritte Kerze das ursprüngliche Signal stets schwächt statt stärkt"
+    ],
+    "e": "Die dritte, bestätigende Kerze liefert konkrete Bestätigung — genau das, was nach einem schwachen Harami-Signal empfohlen wurde."
+   },
+   {
+    "q": "Was ist Three Inside Down?",
+    "o": [
+     "In jeder Hinsicht genau dasselbe wie Three Inside Up",
+     "Ein bullisches Engulfing mit einer bestätigenden grünen Kerze",
+     "Das Spiegelbild von Three Inside Up: ein bärisches Harami mit bestätigender roter Kerze",
+     "Drei grüne Kerzen, die jeweils höher schließen"
+    ],
+    "e": "Three Inside Down spiegelt Three Inside Up: ein bärisches Harami, gefolgt von einer dritten, bestätigenden roten Kerze."
+   },
+   {
+    "q": "Warum ist dieses Muster ein gutes Beispiel für die Anwendung früheren Wissens?",
+    "o": [
+     "Weil dieses Muster mit keinem früher gelernten Konzept zusammenhängt",
+     "Es setzt das Prinzip „nach schwachem Signal auf Bestätigung warten“ konkret um",
+     "Ist es nicht, weil es allen früher gelernten Prinzipien widerspricht",
+     "Weil der Begriff der Bestätigung hier zum ersten Mal auftaucht, ohne Vorläufer"
+    ],
+    "e": "Dieses Muster setzt das frühere Prinzip konkret um: Die Bestätigung ist selbst Teil des Musters."
+   }
+  ]
+ },
+ "300": {
+  "t": "Der Chande Momentum Oscillator (CMO)",
+  "s": "Eine RSI-Alternative, die Extreme weniger glättet",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des CMO?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Chande Momentum Oscillator</strong> dient einem ähnlichen Zweck wie der RSI, <strong style=\"color:#CC66FF\">wendet aber keine Glättung</strong> in seiner Berechnung an und zeigt so schärfere Ausschläge.</p>"
+   },
+   {
+    "t": "Auf welcher Skala bewegt sich der CMO?",
+    "b": "<p>Der CMO bewegt sich zwischen <strong style=\"color:#CC66FF\">−100 und +100</strong>, anders als die 0–100-Skala des RSI — hier ist die Nulllinie der neutrale Mittelpunkt.</p>"
+   },
+   {
+    "t": "Warum kann er schärfer signalisieren als der RSI?",
+    "b": "<p>Ohne Glättung reagiert der CMO <strong style=\"color:#CC66FF\">schneller und schärfer</strong> auf Momentumänderungen, kann dadurch aber auch verrauschter sein.</p>"
+   },
+   {
+    "t": "Wer hat den CMO entwickelt?",
+    "b": "<p>Er wurde von Tushar Chande entwickelt, der auch <strong style=\"color:#CC66FF\">mehrere andere Indikatoren</strong> schuf — als alternativen Ansatz zur Momentummessung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Hauptunterschied des CMO zum RSI?",
+    "o": [
+     "Der CMO reagiert in jedem Fall stets langsamer als der RSI",
+     "Der CMO wendet keine Glättung an und zeigt schärfere Ausschläge",
+     "Der RSI wendet nie Glättung an, anders als der CMO",
+     "Kein wesentlicher Unterschied; sie rechnen praktisch mit derselben Formel"
+    ],
+    "e": "Der CMO dient einem ähnlichen Zweck wie der RSI, wendet aber keine Glättung an und zeigt daher schärfere Ausschläge."
+   },
+   {
+    "q": "Auf welcher Skala bewegt sich der CMO?",
+    "o": [
+     "Ein konstanter Wert, der sich nie von null wegbewegt",
+     "Zwischen 0 und 100, genau wie die klassische RSI-Skala",
+     "Zwischen −100 und +100",
+     "Nur positive ganze Zahlen, ohne Obergrenze der Skala"
+    ],
+    "e": "Der CMO bewegt sich auf einer Skala von −100 bis +100, anders als die 0–100-Skala des RSI."
+   },
+   {
+    "q": "Warum kann der CMO schärfer signalisieren als der RSI?",
+    "o": [
+     "Weil der CMO auf keine Momentumänderung am Markt reagiert",
+     "Ohne Glättung reagiert er schneller und schärfer auf Momentumänderungen",
+     "Weil sich der CMO nur auf dem Wochenzeitrahmen berechnen lässt",
+     "Tut er nicht; er zeigt stets weichere, glattere Bewegung"
+    ],
+    "e": "Ohne Glättung reagiert der CMO schneller und schärfer auf Momentumänderungen, kann aber verrauschter sein."
+   },
+   {
+    "q": "Wer hat den CMO entwickelt?",
+    "o": [
+     "Martin Pring",
+     "Tushar Chande",
+     "Alexander Elder, der eigentlich für den Elder-Ray-Index bekannter ist",
+     "Welles Wilder"
+    ],
+    "e": "Der Chande Momentum Oscillator wurde von Tushar Chande entwickelt, der auch mehrere andere Indikatoren schuf."
+   }
+  ]
+ },
+ "303": {
+  "t": "Grundlagen der Volume Spread Analysis (VSA)",
+  "s": "Kerzenkörper, Docht und Volumen zusammen lesen",
+  "cards": [
+   {
+    "t": "Was ist Volume Spread Analysis (VSA)?",
+    "b": "<p><strong style=\"color:#CC66FF\">VSA</strong> analysiert Kerzenkörpergröße (Spread), Lage des Schlusskurses und <strong style=\"color:#CC66FF\">Volumen zusammen</strong>, um die Spuren professioneller Marktteilnehmer zu erkennen.</p>"
+   },
+   {
+    "t": "Was kennzeichnet ein „No Demand“-Signal in der VSA?",
+    "b": "<p>Eine Aufwärtskerze mit kleinem Körper und <strong style=\"color:#CC66FF\">niedrigem Volumen</strong> — in der VSA kann das fehlendes echtes Kaufinteresse signalisieren und eine geringe Fortsetzungschance nahelegen.</p>"
+   },
+   {
+    "t": "Was kennzeichnet ein „No Supply“-Signal in der VSA?",
+    "b": "<p>Eine Abwärtskerze mit kleinem Körper und <strong style=\"color:#CC66FF\">niedrigem Volumen</strong> — sie kann fehlenden Verkaufsdruck signalisieren, was als bullisches Zeichen gelten kann.</p>"
+   },
+   {
+    "t": "Warum braucht VSA Übung?",
+    "b": "<p>VSA verlangt, <strong style=\"color:#CC66FF\">drei Faktoren zugleich</strong> zu deuten (Körper, Schlusslage, Volumen), was anfangs schwer sein kann, sich mit Übung aber verbessert.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was analysiert die Volume Spread Analysis (VSA)?",
+    "o": [
+     "Nur das Volumen, unabhängig vom Kurs",
+     "Allein Kreuzungen gleitender Durchschnitte",
+     "Allein den Tagesdurchschnittskurs, alle anderen Daten ignorierend",
+     "Kerzenkörpergröße, Schlusslage und Volumen zusammen"
+    ],
+    "e": "VSA analysiert Kerzenkörpergröße (Spread), Lage des Schlusskurses und Volumen zusammen."
+   },
+   {
+    "q": "Was kennzeichnet ein „No Demand“-Signal in der VSA?",
+    "o": [
+     "Eine Aufwärtskerze mit kleinem Körper und niedrigem Volumen, die fehlendes echtes Kaufinteresse signalisiert",
+     "Eine Abwärtskerze mit kleinem Körper und hohem Volumen, die als bärisches Signal gilt",
+     "Eine Aufwärtskerze mit großem Körper und hohem Volumen, die starke Fortsetzung signalisiert",
+     "Eine Abwärtskerze mit großem Körper und niedrigem Volumen, die Verkaufsdruck signalisiert"
+    ],
+    "e": "„No Demand“ ist eine Aufwärtskerze mit kleinem Körper und niedrigem Volumen, die fehlendes echtes Kaufinteresse signalisieren kann."
+   },
+   {
+    "q": "Was kennzeichnet ein „No Supply“-Signal in der VSA?",
+    "o": [
+     "Eine Abwärtskerze mit kleinem Körper und niedrigem Volumen, die fehlenden Verkaufsdruck signalisiert",
+     "Eine Aufwärtskerze mit großem Körper und niedrigem Volumen, mit schwachem Kaufinteresse",
+     "Eine Aufwärtskerze mit kleinem Körper und hohem Volumen, die als bärisches Signal gilt",
+     "Eine Abwärtskerze mit großem Körper und hohem Volumen, mit starkem Verkaufsdruck"
+    ],
+    "e": "„No Supply“ ist eine Abwärtskerze mit kleinem Körper und niedrigem Volumen, die fehlenden Verkaufsdruck signalisieren kann, als bullisches Zeichen."
+   },
+   {
+    "q": "Warum braucht das Beherrschen der VSA Übung?",
+    "o": [
+     "Sie verlangt, drei Faktoren (Körper, Schlusslage, Volumen) zugleich zu deuten",
+     "Tut sie nicht, sie ist für jeden sofort leicht zu verstehen",
+     "Weil VSA nur theoretisch und praktisch unmöglich anzuwenden ist",
+     "Weil VSA allein auf mathematischen Formeln beruht, die ohne Übung nicht zu fassen sind"
+    ],
+    "e": "VSA verlangt, drei Faktoren (Körper, Schlusslage, Volumen) zugleich zu deuten, was anfangs schwer sein kann."
+   }
+  ]
+ },
+ "306": {
+  "t": "Marubozu und Doji gemeinsam analysieren",
+  "s": "Warum sich das Lernen der zwei extremen Kerzenformen ergänzt",
+  "cards": [
+   {
+    "t": "Was ist der grundlegende Gegensatz zwischen Marubozu und Doji?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Marubozu</strong> verkörpert vollständige, klare Dominanz (keine Dochte), während der <strong style=\"color:#CC66FF\">Doji</strong> vollständige Unentschlossenheit verkörpert (kein nennenswerter Körper).</p>"
+   },
+   {
+    "t": "Warum ist es nützlich, beide Extreme zusammen zu studieren?",
+    "b": "<p>Verstehst du <strong style=\"color:#CC66FF\">beide Enden</strong> des Spektrums, lassen sich die Zwischenformen (Spinning Top, Hammer, Pin Bar) leichter auf der Skala Dominanz–Unentschlossenheit einordnen.</p>"
+   },
+   {
+    "t": "Was bedeutet es, wenn auf einen Marubozu ein Doji folgt?",
+    "b": "<p>Ein Doji nach einer starken, einseitigen Kerze kann <strong style=\"color:#CC66FF\">plötzliche Unentschlossenheit</strong> signalisieren — die frühere Dominanz könnte ins Wanken geraten sein.</p>"
+   },
+   {
+    "t": "Warum zählt dieses kontextbezogene Denken?",
+    "b": "<p>Eine einzelne Kerze für sich zu betrachten reicht nicht — <strong style=\"color:#CC66FF\">die Beziehung zwischen benachbarten Kerzen</strong> liefert oft mehr Information als jede Kerze allein.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der grundlegende Gegensatz zwischen Marubozu und Doji?",
+    "o": [
+     "Beide zeigen genau denselben Grad an Dominanz am Markt",
+     "Der Marubozu signalisiert stets Unentschlossenheit, der Doji stets Dominanz",
+     "Kein wesentlicher Unterschied; sie bedeuten in jedem Fall praktisch dasselbe",
+     "Der Marubozu verkörpert vollständige Dominanz, der Doji vollständige Unentschlossenheit"
+    ],
+    "e": "Der Marubozu verkörpert vollständige, klare Dominanz (keine Dochte), der Doji vollständige Unentschlossenheit (kein nennenswerter Körper)."
+   },
+   {
+    "q": "Warum ist es nützlich, die beiden extremen Kerzenformen zusammen zu studieren?",
+    "o": [
+     "Zwischenformen (Spinning Top, Hammer) lassen sich leichter auf der Skala einordnen",
+     "Ist es nicht, sie bleiben völlig unabhängige, unverbundene Muster",
+     "Weil nur eine davon lernenswert ist; die andere wäre überflüssig",
+     "Weil Zwischenformen sich in keiner Weise auf die beiden Extreme beziehen"
+    ],
+    "e": "Wer beide Enden des Spektrums versteht, kann Zwischenformen leichter auf der Skala Dominanz–Unentschlossenheit einordnen."
+   },
+   {
+    "q": "Was kann es bedeuten, wenn auf einen Marubozu ein Doji folgt?",
+    "o": [
+     "Weiterhin starke einseitige Dominanz in der nächsten Periode",
+     "Stets eine sofortige, garantierte Umkehr in der nächsten Minute",
+     "Nichts, ihr Aufeinanderfolgen hat nie eine Bedeutung",
+     "Plötzliche Unentschlossenheit; die frühere Dominanz könnte ins Wanken geraten sein"
+    ],
+    "e": "Ein Doji nach einer starken, einseitigen Kerze (Marubozu) kann plötzliche Unentschlossenheit signalisieren, die frühere Dominanz könnte wanken."
+   },
+   {
+    "q": "Warum zählt kontextbezogenes Denken in der Kerzenanalyse?",
+    "o": [
+     "Tut es nicht, eine einzelne Kerze für sich zu betrachten reicht stets",
+     "Weil benachbarte Kerzen die Bedeutung der anderen nie beeinflussen",
+     "Weil jede Kerze unabhängig vom Kontext stets dasselbe bedeutet",
+     "Die Beziehung zwischen benachbarten Kerzen sagt oft mehr als eine Kerze allein"
+    ],
+    "e": "Die Beziehung zwischen benachbarten Kerzen (nicht nur eine Kerze allein) liefert oft nuanciertere Information über die Stimmung."
+   }
+  ]
+ },
+ "309": {
+  "t": "Der Force-Index-Indikator",
+  "s": "Verbindet Kursänderung und Volumen zu einem einzigen Maß",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Force Index?",
+    "b": "<p>Alexander Elders <strong style=\"color:#CC66FF\">Force Index</strong> verbindet Richtung und Größe der Kursänderung mit dem <strong style=\"color:#CC66FF\">Volumen</strong> in einer einfachen Formel, als einzige Zahl.</p>"
+   },
+   {
+    "t": "Wie wird er berechnet?",
+    "b": "<p>Die Formel: (heutiger Schluss − gestriger Schluss) × <strong style=\"color:#CC66FF\">Volumen</strong> — ein großer positiver Wert signalisiert starke Kaufkraft, ein großer negativer starke Verkaufskraft.</p>"
+   },
+   {
+    "t": "Warum ist dieser kombinierte Ansatz nützlich?",
+    "b": "<p>Eine große Kursänderung bei <strong style=\"color:#CC66FF\">niedrigem Volumen</strong> ist weniger überzeugend als dieselbe Änderung bei hohem Volumen — der Force Index erfasst diesen Unterschied in einer einzigen Zahl.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn praktisch?",
+    "b": "<p>Er wird oft in <strong style=\"color:#CC66FF\">geglätteter Form</strong> genutzt (z. B. mit einem 13-Tage-EMA), sowohl zum Erkennen von Divergenzen als auch zur Trendbestätigung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des Force Index?",
+    "o": [
+     "Er verbindet Richtung und Größe der Kursänderung mit dem Volumen",
+     "Er misst nur das Tagesvolumen und ignoriert die Kursänderung",
+     "Er misst nur die Volumenänderung von Tag zu Tag",
+     "Er misst nur die Richtung der Kursänderung und ignoriert das Volumen"
+    ],
+    "e": "Der Force Index verbindet Richtung und Größe der Kursänderung mit dem Volumen in einem einzigen Maß."
+   },
+   {
+    "q": "Wie lautet die Force-Index-Formel?",
+    "o": [
+     "Die monatliche Gesamtprovision des Brokers in Forint",
+     "Nur der Tagesdurchschnittskurs, ohne weiteren Faktor",
+     "(heutiger Schluss − gestriger Schluss) × Volumen",
+     "Die minutengenau berechnete offizielle Marktöffnungszeit"
+    ],
+    "e": "Die Force-Index-Formel: (heutiger Schluss minus gestriger Schluss) mal Volumen."
+   },
+   {
+    "q": "Warum ist die Verbindung von Kursänderung und Volumen nützlich?",
+    "o": [
+     "Weil das Volumen für die Bewertung der Kursänderung stets irrelevant ist",
+     "Eine große Kursänderung bei niedrigem Volumen ist weniger überzeugend als bei hohem",
+     "Ist sie nicht, das Volumen verzerrt die Bedeutung der Kursänderung",
+     "Weil die Kursänderung nie mit der Volumengröße zusammenhängt"
+    ],
+    "e": "Eine große Kursänderung bei niedrigem Volumen ist weniger überzeugend als bei hohem — der Force Index erfasst das."
+   },
+   {
+    "q": "Wie wird der Force Index oft genutzt?",
+    "o": [
+     "Allein zur Berechnung der Brokerprovision, sonst nichts",
+     "In geglätteter Form (z. B. mit 13-Tage-EMA), um Divergenzen zu erkennen",
+     "In roher, ungeglätteter Form als einzelner Tageswert",
+     "Stets streng roh, ohne jede Veränderung"
+    ],
+    "e": "Er wird oft in geglätteter Form (z. B. 13-Tage-EMA) zum Erkennen von Divergenzen und zur Trendbestätigung genutzt."
+   }
+  ]
+ },
+ "311": {
+  "t": "Das Concealing-Baby-Swallow-Muster",
+  "s": "Ein seltenes, bärisches Vier-Kerzen-Fortsetzungsmuster",
+  "cards": [
+   {
+    "t": "Was kennzeichnet die Concealing Baby Swallow?",
+    "b": "<p>Ein seltenes, <strong style=\"color:#CC66FF\">bärisches Vier-Kerzen</strong>-Fortsetzungsmuster, bei dem die letzten Kerzen einen Teil der früheren Bewegung „verbergen“ (umschließen).</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"70.0\" x2=\"134.0\" y2=\"93.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"73.9\" width=\"16\" height=\"15.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"73.9\" width=\"16\" height=\"46.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Vereinfachte Darstellung: ein kleiner Marubozu, dann eine große umschließende Kerze</p>"
+   },
+   {
+    "t": "Warum ist dieses Muster selten?",
+    "b": "<p>Die genaue, aus vier aufeinanderfolgenden Kerzen bestehende <strong style=\"color:#CC66FF\">Bedingungskette</strong> ist in echten Marktdaten selten perfekt erfüllt.</p>"
+   },
+   {
+    "t": "Warum auch seltene Muster kennen?",
+    "b": "<p>Obwohl sie selten vorkommt, ist die Concealing Baby Swallow <strong style=\"color:#CC66FF\">eine gute Übung</strong>, um die Erkennungslogik komplexerer, mehrkerziger Muster zu verstehen.</p>"
+   },
+   {
+    "t": "Was ist die praktische Lehre über seltene Muster?",
+    "b": "<p>Fürs Trading musst du nicht jedes seltene Muster <strong style=\"color:#CC66FF\">aktiv auswendig lernen</strong> — es reicht zu wissen, dass es sie gibt, und Software erkennt sie ohnehin automatisch.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Concealing-Baby-Swallow-Muster?",
+    "o": [
+     "Fünf gleich große Kerzen in Folge, die sich gleich bewegen",
+     "Ein Muster aus nur einer Kerze, ganz ohne weiteres Element",
+     "Ein bärisches Vier-Kerzen-Fortsetzungsmuster",
+     "Ein bullisches Zwei-Kerzen-Fortsetzungsmuster, im Widerspruch zur Beschreibung"
+    ],
+    "e": "Die Concealing Baby Swallow ist ein seltenes, bärisches Vier-Kerzen-Fortsetzungsmuster."
+   },
+   {
+    "q": "Warum ist dieses Muster in echten Marktdaten selten?",
+    "o": [
+     "Es ist nicht selten; es kommt ausnahmslos jeden Tag bei jedem Wert vor",
+     "Weil es nur auf Minutencharts erscheinen kann",
+     "Die genaue Vier-Kerzen-Bedingungskette ist selten perfekt erfüllt",
+     "Weil das Muster nur theoretisch ist und praktisch nie genutzt wird"
+    ],
+    "e": "Die genaue Bedingungskette aus vier aufeinanderfolgenden Kerzen ist in echten Marktdaten selten perfekt erfüllt."
+   },
+   {
+    "q": "Warum lohnt es sich, seltene Muster wie dieses zu kennen?",
+    "o": [
+     "Es ist eine gute Übung für die Erkennungslogik komplexer, mehrkerziger Muster",
+     "Weil seltene Muster stets verlässlicher sind als häufige",
+     "Es ist egal; für jeden Trader überflüssiges Wissen",
+     "Weil jedes seltene Muster im Trading aktiv angewandt werden muss"
+    ],
+    "e": "Obwohl selten, ist es eine gute Übung, um die Erkennungslogik komplexerer, mehrkerziger Muster zu verstehen."
+   },
+   {
+    "q": "Was ist die praktische Lehre über seltene Muster?",
+    "o": [
+     "Strategien nur auf seltene, nicht auf häufige Muster bauen",
+     "Seltene Muster lohnen nie die Mühe, weil sie alle nutzlos sind",
+     "Jedes seltene Muster muss aktiv auswendig gelernt und beim Handeln gesucht werden",
+     "Es reicht zu wissen, dass es sie gibt; Software erkennt sie ohnehin automatisch"
+    ],
+    "e": "Man muss nicht jedes seltene Muster aktiv auswendig lernen — es reicht zu wissen, dass es sie gibt; Software erkennt sie ohnehin."
+   }
+  ]
+ },
+ "315": {
+  "t": "Chaikin Money Flow (CMF)",
+  "s": "Misst den Geldfluss aus der Lage des Schlusskurses in der Spanne",
+  "cards": [
+   {
+    "t": "Worauf beruht Chaikin Money Flow?",
+    "b": "<p><strong style=\"color:#CC66FF\">CMF</strong> misst, wo der Schlusskurs innerhalb der täglichen Kursspanne liegt, und summiert dies <strong style=\"color:#CC66FF\">volumengewichtet</strong> über mehrere Perioden.</p>"
+   },
+   {
+    "t": "In welchem Bereich bewegt sich der CMF?",
+    "b": "<p>Der CMF kann Werte <strong style=\"color:#CC66FF\">zwischen −1 und +1</strong> annehmen — ein positiver Wert signalisiert Kaufdruck, ein negativer Verkaufsdruck.</p>"
+   },
+   {
+    "t": "Warum zählt die Lage des Schlusskurses in der Spanne?",
+    "b": "<p>Liegt der Schluss <strong style=\"color:#CC66FF\">oben in der Tagesspanne</strong>, signalisiert das starken Kaufdruck, selbst wenn sich der Kurs gegenüber der Eröffnung kaum bewegt hat.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn praktisch?",
+    "b": "<p>Viele beobachten die <strong style=\"color:#CC66FF\">Nulllinienkreuzungen</strong> des CMF oder suchen damit nach Divergenz zum Kurs.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Worauf beruht Chaikin Money Flow (CMF)?",
+    "o": [
+     "Auf der einfachen Differenz zwischen Eröffnung und Schluss",
+     "Auf der Lage des Schlusskurses in der Tagesspanne, volumengewichtet",
+     "Auf dem Produkt aus Tagesvolumen und Tageseröffnung",
+     "Er misst nur die Tageseröffnung und ignoriert alle anderen Daten"
+    ],
+    "e": "CMF misst, wo der Schlusskurs in der Tagesspanne liegt, volumengewichtet aufsummiert."
+   },
+   {
+    "q": "In welchem Bereich bewegt sich der CMF?",
+    "o": [
+     "0 bis 100, ähnlich der klassischen RSI-Skala",
+     "Ein begrenzter Prozentsatz von 0 % bis 100 %",
+     "−1 bis +1, wobei ein positiver Wert Kaufdruck bedeutet",
+     "Stets genau null, ein fester Wert, der sich in der Berechnung nie ändert"
+    ],
+    "e": "Der CMF kann Werte zwischen −1 und +1 annehmen; positiv bedeutet Kaufdruck, negativ Verkaufsdruck."
+   },
+   {
+    "q": "Warum zählt es, wenn der Schluss oben in der Tagesspanne liegt?",
+    "o": [
+     "Tut es nicht, die Lage des Schlusses beeinflusst den CMF-Wert nie",
+     "Es kann starken Kaufdruck signalisieren, auch wenn sich der Kurs gegenüber der Eröffnung kaum bewegte",
+     "Es ist nur relevant, wenn der Markt an dem Tag offiziell geschlossen ist",
+     "Es gibt stets ein bärisches Signal, gegen die Logik des Kaufdrucks"
+    ],
+    "e": "Ein Schluss oben in der Tagesspanne kann starken Kaufdruck signalisieren, auch wenn sich der Kurs kaum bewegte."
+   },
+   {
+    "q": "Wofür lässt sich der CMF praktisch nutzen?",
+    "o": [
+     "Zum Festlegen der offiziellen, verpflichtenden Obergrenze der täglichen Tradezahl",
+     "Zur genauen Prognose des Tagesschlusses",
+     "Zur genauen Prognose des Tageszielkurses",
+     "Zum Beobachten von Nulllinienkreuzungen oder zur Suche nach Divergenz"
+    ],
+    "e": "Viele beobachten die Nulllinienkreuzungen des CMF oder suchen damit nach Divergenz zum Kurs."
+   }
+  ]
+ },
+ "319": {
+  "t": "Der Klinger Volume Oscillator",
+  "s": "Vergleicht lang- und kurzfristigen Geldfluss",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Klinger Volume Oscillator?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Klinger-Oszillator</strong> vergleicht zwei volumenbasierte gleitende Durchschnitte verschiedener Perioden, um die Lücke zwischen <strong style=\"color:#CC66FF\">lang- und kurzfristigem Geldfluss</strong> zu erkennen.</p>"
+   },
+   {
+    "t": "Wozu taugt bei diesem Indikator die Nulllinienkreuzung?",
+    "b": "<p>Ein Wechsel über/unter die <strong style=\"color:#CC66FF\">Nulllinie</strong> kann eine Änderung im Verhältnis zwischen kurz- und langfristigem Trend signalisieren.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom OBV?",
+    "b": "<p>Während der OBV eine einzige <strong style=\"color:#CC66FF\">kumulative</strong> Linie liefert, beruht der Klinger auf dem Vergleich zweier Linien verschiedener Horizonte, was ein nuancierteres Signal gibt.</p>"
+   },
+   {
+    "t": "Wer hat diesen Indikator entwickelt?",
+    "b": "<p>Er wurde von Stephen Klinger entwickelt — <strong style=\"color:#CC66FF\">daher sein Name</strong>, wie bei anderen nach ihren Erfindern benannten Indikatoren.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des Klinger Volume Oscillator?",
+    "o": [
+     "Er vergleicht zwei gleitende Durchschnitte des Kurses, ohne Volumen",
+     "Er liefert eine einzige kumulative Volumenlinie, wie der OBV",
+     "Ein einzelnes, ungeglättetes Verhältnis von Kurs zu Volumen",
+     "Er vergleicht zwei volumenbasierte gleitende Durchschnitte verschiedener Perioden"
+    ],
+    "e": "Der Klinger-Oszillator vergleicht zwei volumenbasierte gleitende Durchschnitte verschiedener Perioden."
+   },
+   {
+    "q": "Wozu taugt die Nulllinienkreuzung beim Klinger-Indikator?",
+    "o": [
+     "Sie dient allein zur Berechnung der Brokerprovision",
+     "Sie kann eine Änderung im Verhältnis von kurz- zu langfristigem Trend signalisieren",
+     "Zu nichts, die Nulllinie hat bei diesem Indikator nie echte Bedeutung",
+     "Sie eignet sich allein zur Bestimmung der offiziellen Marktöffnungszeiten"
+    ],
+    "e": "Ein Wechsel über/unter die Nulllinie kann eine Änderung im Verhältnis zwischen kurz- und langfristigem Trend signalisieren."
+   },
+   {
+    "q": "Worin unterscheidet sich der Klinger-Oszillator vom OBV?",
+    "o": [
+     "Der OBV liefert zwei Linien, der Klinger eine einzige kumulative Linie",
+     "Der OBV nutzt stets zwei Linien verschiedener Horizonte, wie der Klinger",
+     "Der Klinger hat nie mit Volumen zu tun, anders als der OBV",
+     "Der OBV liefert eine einzige kumulative Linie; der Klinger vergleicht zwei Linien"
+    ],
+    "e": "Der OBV liefert eine einzige kumulative Linie, der Klinger vergleicht zwei Linien verschiedener Horizonte und gibt ein nuancierteres Signal."
+   },
+   {
+    "q": "Wer hat den Klinger Volume Oscillator entwickelt?",
+    "o": [
+     "Tushar Chande, bekannter für den Chande Momentum Oscillator",
+     "Marc Chaikin",
+     "Joseph Granville",
+     "Stephen Klinger"
+    ],
+    "e": "Der Klinger Volume Oscillator wurde von Stephen Klinger entwickelt, nach dem er benannt ist."
+   }
+  ]
+ },
+ "321": {
+  "t": "Das Ladder-Bottom-Muster",
+  "s": "Ein bullisches Vier-Kerzen-Muster, das einen schrittweisen Fall beendet",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Ladder-Bottom-Muster?",
+    "b": "<p>Vier aufeinanderfolgende <strong style=\"color:#CC66FF\">rote Kerzen</strong>, jede mit tieferem Schluss (wie eine „Leiter“), gefolgt von einer <strong style=\"color:#CC66FF\">kräftig nach oben drehenden</strong> grünen Kerze.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"102.0\" y1=\"12.0\" x2=\"102.0\" y2=\"58.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"23.6\" width=\"16\" height=\"29.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"52.6\" x2=\"134.0\" y2=\"93.2\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"58.4\" width=\"16\" height=\"29.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"87.4\" x2=\"166.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"93.2\" width=\"16\" height=\"29.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"70.0\" x2=\"198.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"81.6\" width=\"16\" height=\"40.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Ladder Bottom: ein schrittweise tieferer Fall, dann eine kräftige Umkehr</p>"
+   },
+   {
+    "t": "Was signalisiert dieses Muster?",
+    "b": "<p>Das Ladder Bottom kann nach dem schrittweisen, stufigen Fall eine <strong style=\"color:#CC66FF\">bullische Umkehr</strong> signalisieren — der Markt schaltet plötzlich um.</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich von einer scharfen, plötzlichen Umkehr?",
+    "b": "<p>Das Muster zeigt auch den Prozess der <strong style=\"color:#CC66FF\">schrittweisen Erschöpfung</strong>, nicht nur die finale Wende — die „Leitersprossen“ spiegeln den nachlassenden Verkaufsdruck.</p>"
+   },
+   {
+    "t": "Warum zählt die Größe der vierten Kerze?",
+    "b": "<p>Je <strong style=\"color:#CC66FF\">größer und kräftiger</strong> die abschließende, nach oben drehende Kerze, desto überzeugender das Umkehrsignal.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Ladder-Bottom-Muster?",
+    "o": [
+     "Vier aufeinanderfolgende rote Kerzen, dann eine kräftig nach oben drehende grüne",
+     "Vier grüne Kerzen, dann eine rote Umkehrkerze",
+     "Eine Reihe steigender grüner Kerzen, gekrönt von einem roten Balken",
+     "Vier gleich große Kerzen derselben Richtung nacheinander"
+    ],
+    "e": "Das Ladder Bottom sind vier aufeinanderfolgende rote Kerzen mit immer tieferem Schluss, gefolgt von einer kräftig nach oben drehenden grünen Kerze."
+   },
+   {
+    "q": "Was signalisiert das Ladder-Bottom-Muster?",
+    "o": [
+     "Eine Beschleunigung des Falls nach der vierten Kerze",
+     "Eine bullische Umkehr nach dem schrittweisen, stufigen Fall",
+     "Bärische Fortsetzung nach dem stufigen Fall",
+     "Einen sich beschleunigenden Ausverkauf"
+    ],
+    "e": "Das Ladder Bottom kann nach dem schrittweisen, stufigen Fall eine bullische Umkehr signalisieren, da der Markt plötzlich umschaltet."
+   },
+   {
+    "q": "Worin unterscheidet sich das Ladder Bottom von einer scharfen, plötzlichen Umkehr?",
+    "o": [
+     "Es zeigt auch den Prozess schrittweiser Erschöpfung, nicht nur die finale Wende",
+     "Kein wesentlicher Unterschied; praktisch derselbe Prozess",
+     "Eine scharfe Umkehr besteht stets aus vier Kerzen, wie das Ladder Bottom",
+     "Das Ladder Bottom ist stets viel schärfer als eine plötzliche Umkehr"
+    ],
+    "e": "Das Muster zeigt auch schrittweise Erschöpfung, nicht nur die finale Wende; die Sprossen spiegeln nachlassenden Verkaufsdruck."
+   },
+   {
+    "q": "Warum zählt beim Ladder Bottom die Größe der vierten Kerze?",
+    "o": [
+     "Weil die vierte Kerze nie größer sein kann als eine der drei vorigen",
+     "Weil nur die ersten drei Kerzen zählen; die vierte ist irrelevant",
+     "Je größer und kräftiger sie ist, desto überzeugender das Umkehrsignal",
+     "Tut sie nicht, die Größe der vierten Kerze beeinflusst das Signal nie"
+    ],
+    "e": "Je größer und kräftiger die abschließende, nach oben drehende Kerze, desto überzeugender das Umkehrsignal."
+   }
+  ]
+ },
+ "325": {
+  "t": "Der Ease-of-Movement-Indikator (EMV)",
+  "s": "Misst, wie „leicht“ sich der Kurs im Verhältnis zum Volumen ändert",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee von Ease of Movement?",
+    "b": "<p><strong style=\"color:#CC66FF\">Ease of Movement</strong> misst, wie viel Volumen eine bestimmte Kursbewegung erforderte — eine große Bewegung bei wenig Volumen gilt als „leichte“ Bewegung.</p>"
+   },
+   {
+    "t": "Was signalisiert ein hoher EMV-Wert?",
+    "b": "<p>Ein hoher, positiver EMV zeigt, dass der Kurs <strong style=\"color:#CC66FF\">leicht, mit wenig Widerstand</strong> stieg — was einen starken, gesunden Trend nahelegt.</p>"
+   },
+   {
+    "t": "Was signalisiert ein niedriger, nahe null liegender EMV?",
+    "b": "<p>Ein niedriger EMV zeigt, dass für eine kleine Bewegung <strong style=\"color:#CC66FF\">schweres Volumen nötig war</strong> — was auf schwierige, widerständige Marktbedingungen hindeutet.</p>"
+   },
+   {
+    "t": "Warum ist diese Analyse an der Nulllinie nützlich?",
+    "b": "<p>Die Bewegung des EMV <strong style=\"color:#CC66FF\">um die Nulllinie</strong> hilft, „gesunde“ Trendbewegung von „sich abmühender“, widerstandsreicher Bewegung zu unterscheiden.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee von Ease of Movement?",
+    "o": [
+     "Er misst nur den Tagesdurchschnittskurs und ignoriert andere Faktoren",
+     "Er misst, wie viel Volumen eine bestimmte Kursbewegung erforderte",
+     "Er misst, wie viele Tage der Kurs braucht, um zu seinem Durchschnitt zurückzukehren",
+     "Er misst, wie viele Kerzen ein bestimmter Trend dauerte"
+    ],
+    "e": "Ease of Movement misst, wie viel Volumen eine bestimmte Kursbewegung erforderte."
+   },
+   {
+    "q": "Was signalisiert ein hoher, positiver EMV-Wert?",
+    "o": [
+     "Der Kurs konnte sich nur mühsam, bei schwerem Volumen bewegen",
+     "Nichts, der EMV-Wert hat am Markt nie echte Bedeutung",
+     "Der Kurs stieg leicht, mit wenig Widerstand, was einen starken Trend nahelegt",
+     "Schwierige, widerständige Marktbedingungen, die schweres Volumen erfordern"
+    ],
+    "e": "Ein hoher, positiver EMV zeigt, dass der Kurs leicht, mit wenig Widerstand stieg, was einen starken, gesunden Trend nahelegt."
+   },
+   {
+    "q": "Was signalisiert ein niedriger, nahe null liegender EMV-Wert?",
+    "o": [
+     "Der Kurs bewegte sich leicht bei wenig Volumen",
+     "Einen starken, gesunden Trend, der wenig Volumen zur Bewegung braucht",
+     "Für eine kleine Bewegung war schweres Volumen nötig, was auf schwierige Bedingungen deutet",
+     "Nichts, ein niedriger Wert beeinflusst Handelsentscheidungen nie"
+    ],
+    "e": "Ein niedriger EMV zeigt, dass für eine kleine Bewegung schweres Volumen nötig war, was auf schwierige, widerständige Bedingungen deutet."
+   },
+   {
+    "q": "Warum ist die Nulllinienanalyse des EMV nützlich?",
+    "o": [
+     "Sie hilft, gesunde Trendbewegung von sich abmühender Bewegung zu unterscheiden",
+     "Weil die Nulllinie stets das durchschnittliche Tagesvolumen markiert, ohne andere Funktion",
+     "Weil sich der EMV in der echten Praxis nie um die Nulllinie bewegen kann",
+     "Ist sie nicht, die Nulllinie hat bei diesem Indikator nie Bedeutung"
+    ],
+    "e": "Die Bewegung des EMV um die Nulllinie hilft, gesunde Trendbewegung von sich abmühender, widerstandsreicher Bewegung zu unterscheiden."
+   }
+  ]
+ }
+});
