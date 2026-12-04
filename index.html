@@ -8630,11 +8630,11 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
             <div class="grid grid-cols-2 gap-2 mb-3">
                 <div>
                     <label class="text-[11px] font-semibold text-slate-400" for="tickvalue-entry">Belépési ár</label>
-                    <input type="number" inputmode="decimal" id="tickvalue-entry" value="4500" step="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-amber/50">
+                    <input type="number" inputmode="decimal" id="tickvalue-entry" value="4500" step="0.01" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-amber/50">
                 </div>
                 <div>
                     <label class="text-[11px] font-semibold text-slate-400" for="tickvalue-exit">Kilépési ár</label>
-                    <input type="number" inputmode="decimal" id="tickvalue-exit" value="4510" step="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-amber/50">
+                    <input type="number" inputmode="decimal" id="tickvalue-exit" value="4510" step="0.01" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-amber/50">
                 </div>
             </div>
 
@@ -12793,11 +12793,11 @@ Arany: -0.5,1.0,-0.9,0.4,-1.2,0.8,-0.3,1.3,-1.9,-2.3,-1.6,-2.8,-2.0,-2.6,-1.3,-3
             <div class="grid grid-cols-2 gap-2 mb-3">
                 <div>
                     <label class="text-[11px] font-semibold text-slate-400" for="spreadcost-bid">Bid ár</label>
-                    <input type="number" inputmode="decimal" id="spreadcost-bid" value="99.95" step="0.0001" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-amber-300/50">
+                    <input type="number" inputmode="decimal" id="spreadcost-bid" value="99.95" step="0.0001" min="0.0001" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-amber-300/50">
                 </div>
                 <div>
                     <label class="text-[11px] font-semibold text-slate-400" for="spreadcost-ask">Ask ár</label>
-                    <input type="number" inputmode="decimal" id="spreadcost-ask" value="100.05" step="0.0001" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-amber-300/50">
+                    <input type="number" inputmode="decimal" id="spreadcost-ask" value="100.05" step="0.0001" min="0.0001" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-amber-300/50">
                 </div>
             </div>
             <div class="grid grid-cols-2 gap-2 mb-4">
@@ -35586,6 +35586,20 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                 out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Az Ask árnak nagyobbnak kell lennie a Bid árnál!</div>`;
                 return;
             }
+            // JAVÍTÁS (audit — hiányzó <= 0 ár-validáció): a fenti "ask <= bid"
+            // ellenőrzés önmagában nem zárta ki a negatív vagy pontosan nulla
+            // árakat (pl. Bid=-5, Ask=-4 belsőleg konzisztens "ask > bid", de
+            // fogalmilag értelmetlen árfolyam-bemenet volt — a negatív "mid"
+            // miatt a "spreadPct" is hamis előjelű/nagyságú lett). Az árfolyam
+            // fogalmilag csak pozitív lehet — ugyanaz a hibaosztály, mint a
+            // Pivot Pontok/Camarilla Pivot/Opening Range Breakout/Premium-
+            // Discount Zóna kalkulátoroknál korábban javított "hiányzó <= 0
+            // ár-validáció". Mivel ask > bid már biztosított, elég a bid-et
+            // ellenőrizni: ha bid > 0, az ask automatikusan > 0 is.
+            if (bid <= 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg érvényes árakat — a Bid és az Ask árnak is nullánál nagyobb kell legyen!</div>`;
+                return;
+            }
             if (sizeRaw < 0 || count < 1) {
                 out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A pozícióméret nem lehet negatív, a trade-ek száma legalább 1 legyen!</div>`;
                 return;
@@ -44074,6 +44088,18 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
 
             if ([entry, exit, tickSize, tickDollar, contracts].some(v => !Number.isFinite(v))) {
                 out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg érvényes számokat minden mezőben!</div>`;
+                return;
+            }
+            // JAVÍTÁS (audit — hiányzó <= 0 ár-validáció): a Belépési/Kilépési
+            // ár korábban bármilyen véges (akár negatív vagy nulla) értéket
+            // elfogadott — a `priceDiff`/`ticks` számítás ettől még lefutott,
+            // de fogalmilag értelmetlen bemenet (pl. Belépés=-50, Kilépés=-45)
+            // volt. Az árfolyam fogalmilag csak pozitív lehet — ugyanaz a
+            // hibaosztály, mint a Pivot Pontok/Camarilla Pivot/Opening Range
+            // Breakout/Premium-Discount Zóna/Spread Költség kalkulátoroknál
+            // korábban javított "hiányzó <= 0 ár-validáció".
+            if (entry <= 0 || exit <= 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg érvényes árakat — a Belépési és a Kilépési árnak is nullánál nagyobb kell legyen!</div>`;
                 return;
             }
             if (tickSize <= 0) {
