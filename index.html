@@ -3361,6 +3361,13 @@
                                 <div class="text-[10px] text-slate-400">Nyereség/veszteség mindkét irányban, a kockázat-aszimmetriával</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('brokerscore-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-neon-cyan/10 text-neon-cyan border border-neon-cyan/30 flex items-center justify-center text-sm"><i class="fa-solid fa-scale-balanced"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Bróker Összehasonlító Pontozó</div>
+                                <div class="text-[10px] text-slate-400">Súlyozott 0-100 pontszám 6 szempont szerint, red flag-ekkel</div>
+                            </div>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -9656,6 +9663,117 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
 
             <div id="longshortpnl-result" role="status" aria-live="polite" class="mt-4"></div>
             <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Long pozíciónál az ár elméletileg nem mehet 0 alá, tehát a maximális veszteséged a befektetett tőke 100%-a — ennél rosszabb nem lehet. Short pozíciónál viszont az árfolyamnak NINCS felső határa, így minél magasabbra megy az ár ellened, annál nagyobb (elméletileg korlátlan) a veszteséged — ezért kritikus, hogy short pozíciót sosem nyiss stop-loss nélkül.</p>
+        </div>
+    </div>
+
+    <!-- ================= BRÓKER ÖSSZEHASONLÍTÓ PONTOZÓ (OKTATÁSI) ================= -->
+    <div id="brokerscore-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="brokerscore-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="brokerscore-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-scale-balanced text-neon-cyan"></i> Bróker Összehasonlító Pontozó
+                </h3>
+                <button onclick="closeToolModal('brokerscore-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-3 leading-relaxed">Értékelj 1 (leggyengébb) és 5 (legjobb) között 6 szempont szerint EGY vagy KÉT brókert — a kalkulátor egy súlyozott, 0-100-as pontszámot ad, ahol a súly a befektetővédelem és a költségek felé tolódik, mert ezek a leggyakoribb okai a komoly tőkeveszteségnek, nem a napi kényelemnek. A "Bróker B" kitöltése opcionális: ha az alapértékeken (3-as) hagyod és üresen a nevét, csak a "Bróker A" pontszáma jelenik meg.</p>
+
+            <div class="flex gap-1 mb-3 bg-dark-900/60 rounded-xl p-1">
+                <button type="button" id="brokerscore-tab-a" onclick="brokerscoreSwitchTab('a')" class="flex-1 py-1.5 rounded-lg text-[11px] font-bold transition bg-neon-cyan text-dark-950">Bróker A</button>
+                <button type="button" id="brokerscore-tab-b" onclick="brokerscoreSwitchTab('b')" class="flex-1 py-1.5 rounded-lg text-[11px] font-bold transition text-slate-400 hover:text-white">Bróker B (opcionális)</button>
+            </div>
+
+            <div id="brokerscore-section-a">
+                <label class="text-[11px] font-semibold text-slate-400" for="brokerscore-name-a">Bróker neve (opcionális)</label>
+                <input type="text" id="brokerscore-name-a" placeholder="pl. Bróker A" maxlength="40" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+                <div class="space-y-2 mb-3">
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-[11px] text-slate-300 flex-1" for="brokerscore-reg-a">Szabályozottság és befektetővédelem</label>
+                        <input type="number" inputmode="numeric" id="brokerscore-reg-a" value="3" min="1" max="5" step="1" class="w-14 shrink-0 bg-dark-850 border border-dark-750 rounded-lg px-2 py-1 font-mono text-xs text-white text-center focus:outline-none focus:border-neon-cyan/50">
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-[11px] text-slate-300 flex-1" for="brokerscore-fee-a">Költségek (spread/jutalék/díjak)</label>
+                        <input type="number" inputmode="numeric" id="brokerscore-fee-a" value="3" min="1" max="5" step="1" class="w-14 shrink-0 bg-dark-850 border border-dark-750 rounded-lg px-2 py-1 font-mono text-xs text-white text-center focus:outline-none focus:border-neon-cyan/50">
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-[11px] text-slate-300 flex-1" for="brokerscore-exec-a">Végrehajtási minőség (routing/slippage)</label>
+                        <input type="number" inputmode="numeric" id="brokerscore-exec-a" value="3" min="1" max="5" step="1" class="w-14 shrink-0 bg-dark-850 border border-dark-750 rounded-lg px-2 py-1 font-mono text-xs text-white text-center focus:outline-none focus:border-neon-cyan/50">
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-[11px] text-slate-300 flex-1" for="brokerscore-platform-a">Platform és eszközök (stabilitás, app, API)</label>
+                        <input type="number" inputmode="numeric" id="brokerscore-platform-a" value="3" min="1" max="5" step="1" class="w-14 shrink-0 bg-dark-850 border border-dark-750 rounded-lg px-2 py-1 font-mono text-xs text-white text-center focus:outline-none focus:border-neon-cyan/50">
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-[11px] text-slate-300 flex-1" for="brokerscore-security-a">Biztonság (2FA, kiberbiztonsági tanúsítvány)</label>
+                        <input type="number" inputmode="numeric" id="brokerscore-security-a" value="3" min="1" max="5" step="1" class="w-14 shrink-0 bg-dark-850 border border-dark-750 rounded-lg px-2 py-1 font-mono text-xs text-white text-center focus:outline-none focus:border-neon-cyan/50">
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-[11px] text-slate-300 flex-1" for="brokerscore-support-a">Ügyfélszolgálat minősége</label>
+                        <input type="number" inputmode="numeric" id="brokerscore-support-a" value="3" min="1" max="5" step="1" class="w-14 shrink-0 bg-dark-850 border border-dark-750 rounded-lg px-2 py-1 font-mono text-xs text-white text-center focus:outline-none focus:border-neon-cyan/50">
+                    </div>
+                </div>
+
+                <div class="space-y-1.5 mb-1">
+                    <label class="flex items-center gap-2 text-[10.5px] text-slate-400">
+                        <input type="checkbox" id="brokerscore-noreg-a" class="accent-neon-red">
+                        Nem szabályozott / ismeretlen szabályozó (súlyos red flag)
+                    </label>
+                    <label class="flex items-center gap-2 text-[10.5px] text-slate-400">
+                        <input type="checkbox" id="brokerscore-noseg-a" class="accent-neon-red">
+                        Nincs ügyfélpénz-elkülönítés / befektetővédelmi biztosítás (red flag)
+                    </label>
+                </div>
+            </div>
+
+            <div id="brokerscore-section-b" class="hidden">
+                <label class="text-[11px] font-semibold text-slate-400" for="brokerscore-name-b">Bróker neve (opcionális)</label>
+                <input type="text" id="brokerscore-name-b" placeholder="pl. Bróker B" maxlength="40" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+                <div class="space-y-2 mb-3">
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-[11px] text-slate-300 flex-1" for="brokerscore-reg-b">Szabályozottság és befektetővédelem</label>
+                        <input type="number" inputmode="numeric" id="brokerscore-reg-b" value="3" min="1" max="5" step="1" class="w-14 shrink-0 bg-dark-850 border border-dark-750 rounded-lg px-2 py-1 font-mono text-xs text-white text-center focus:outline-none focus:border-neon-cyan/50">
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-[11px] text-slate-300 flex-1" for="brokerscore-fee-b">Költségek (spread/jutalék/díjak)</label>
+                        <input type="number" inputmode="numeric" id="brokerscore-fee-b" value="3" min="1" max="5" step="1" class="w-14 shrink-0 bg-dark-850 border border-dark-750 rounded-lg px-2 py-1 font-mono text-xs text-white text-center focus:outline-none focus:border-neon-cyan/50">
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-[11px] text-slate-300 flex-1" for="brokerscore-exec-b">Végrehajtási minőség (routing/slippage)</label>
+                        <input type="number" inputmode="numeric" id="brokerscore-exec-b" value="3" min="1" max="5" step="1" class="w-14 shrink-0 bg-dark-850 border border-dark-750 rounded-lg px-2 py-1 font-mono text-xs text-white text-center focus:outline-none focus:border-neon-cyan/50">
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-[11px] text-slate-300 flex-1" for="brokerscore-platform-b">Platform és eszközök (stabilitás, app, API)</label>
+                        <input type="number" inputmode="numeric" id="brokerscore-platform-b" value="3" min="1" max="5" step="1" class="w-14 shrink-0 bg-dark-850 border border-dark-750 rounded-lg px-2 py-1 font-mono text-xs text-white text-center focus:outline-none focus:border-neon-cyan/50">
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-[11px] text-slate-300 flex-1" for="brokerscore-security-b">Biztonság (2FA, kiberbiztonsági tanúsítvány)</label>
+                        <input type="number" inputmode="numeric" id="brokerscore-security-b" value="3" min="1" max="5" step="1" class="w-14 shrink-0 bg-dark-850 border border-dark-750 rounded-lg px-2 py-1 font-mono text-xs text-white text-center focus:outline-none focus:border-neon-cyan/50">
+                    </div>
+                    <div class="flex items-center justify-between gap-2">
+                        <label class="text-[11px] text-slate-300 flex-1" for="brokerscore-support-b">Ügyfélszolgálat minősége</label>
+                        <input type="number" inputmode="numeric" id="brokerscore-support-b" value="3" min="1" max="5" step="1" class="w-14 shrink-0 bg-dark-850 border border-dark-750 rounded-lg px-2 py-1 font-mono text-xs text-white text-center focus:outline-none focus:border-neon-cyan/50">
+                    </div>
+                </div>
+
+                <div class="space-y-1.5 mb-1">
+                    <label class="flex items-center gap-2 text-[10.5px] text-slate-400">
+                        <input type="checkbox" id="brokerscore-noreg-b" class="accent-neon-red">
+                        Nem szabályozott / ismeretlen szabályozó (súlyos red flag)
+                    </label>
+                    <label class="flex items-center gap-2 text-[10.5px] text-slate-400">
+                        <input type="checkbox" id="brokerscore-noseg-b" class="accent-neon-red">
+                        Nincs ügyfélpénz-elkülönítés / befektetővédelmi biztosítás (red flag)
+                    </label>
+                </div>
+            </div>
+
+            <button onclick="calcBrokerScore()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-cyan text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition mt-2">
+                Pontszám kiszámítása
+            </button>
+
+            <div id="brokerscore-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Ez a pontozó SZUBJEKTÍV bemenetet dolgoz fel (a Te 1-5 értékeléseid) — nem helyettesíti a bróker tényleges szabályozói nyilvántartásának, a befektetővédelmi rendszer (pl. hazai vagy uniós kártalanítási alap) és a díjstruktúra önálló, hivatalos forrásokból történő ellenőrzését. A "nem szabályozott" vagy "nincs ügyfélpénz-elkülönítés" jelölés súlyos red flag — ilyen brókerrel elvi tőkevédelem nélkül kereskedsz, a nyers pontszámtól függetlenül.</p>
         </div>
     </div>
 
@@ -16318,6 +16436,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Long/Short P&L Kalkulátor</div>
                             <div class="text-[10px] text-slate-400">Nyereség/veszteség mindkét irányban, a kockázat-aszimmetriával</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('brokerscore-modal')" data-tool-title="bróker összehasonlító pontozó választás" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-scale-balanced"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Bróker Összehasonlító Pontozó</div>
+                            <div class="text-[10px] text-slate-400">Súlyozott 0-100 pontszám 6 szempont szerint, red flag-ekkel</div>
                         </div>
                     </button>
                 </div>
@@ -46331,6 +46456,161 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
+        // ================= BRÓKER ÖSSZEHASONLÍTÓ PONTOZÓ (OKTATÁSI) =================
+        // pontszám = Σ(1-5 értékelés_i × súly_i) × 20, ahol Σsúly_i = 1.00 —
+        // ezért a legjobb lehetséges pontszám (mind az 5 szempont 5-ös) PONTOSAN
+        // 100, a legrosszabb (mind az 5 szempont 1-es) PONTOSAN 20. A 20-as alsó
+        // korlát SZÁNDÉKOS: az 1-es skálaérték "nagyon gyenge", nem "nulla" — a
+        // tényleges "ne köss üzletet ezzel" jelzés a külön red flag jelölőnégyzet
+        // (nem szabályozott / nincs ügyfélpénz-elkülönítés), nem a numerikus
+        // pontszám alja. A súlyok (0.25/0.20/0.15/0.15/0.15/0.10 = 1.00) a
+        // befektetővédelem és a költségek felé tolódnak, mert ezek okozzák a
+        // legtöbb komoly, visszafordíthatatlan tőkeveszteséget, nem a napi
+        // kényelmi szempontok (ügyfélszolgálat).
+        const BROKERSCORE_CRITERIA = [
+            { key: 'reg', weight: 0.25, label: 'Szabályozottság és befektetővédelem' },
+            { key: 'fee', weight: 0.20, label: 'Költségek' },
+            { key: 'exec', weight: 0.15, label: 'Végrehajtási minőség' },
+            { key: 'platform', weight: 0.15, label: 'Platform és eszközök' },
+            { key: 'security', weight: 0.15, label: 'Biztonság' },
+            { key: 'support', weight: 0.10, label: 'Ügyfélszolgálat' },
+        ];
+
+        function brokerscoreSwitchTab(which) {
+            const tabA = document.getElementById('brokerscore-tab-a');
+            const tabB = document.getElementById('brokerscore-tab-b');
+            const secA = document.getElementById('brokerscore-section-a');
+            const secB = document.getElementById('brokerscore-section-b');
+            if (!tabA || !tabB || !secA || !secB) return;
+            const showA = which === 'a';
+            secA.classList.toggle('hidden', !showA);
+            secB.classList.toggle('hidden', showA);
+            tabA.classList.toggle('bg-neon-cyan', showA);
+            tabA.classList.toggle('text-dark-950', showA);
+            tabA.classList.toggle('text-slate-400', !showA);
+            tabB.classList.toggle('bg-neon-cyan', !showA);
+            tabB.classList.toggle('text-dark-950', !showA);
+            tabB.classList.toggle('text-slate-400', showA);
+        }
+
+        // Beolvassa az "a"/"b" bróker mezőit. NEM csendben vágja (clamp-eli) a
+        // tartományon kívüli/érvénytelen értékelést — ugyanaz a hibaosztály,
+        // amit a korábbi körök (pl. Drawdown Visszanyerési Kalkulátor) már
+        // kijavítottak máshol: egy néma clamp elrejtené a felhasználó elől,
+        // hogy amit beírt, nem azt számolta ki a kalkulátor. Helyette az
+        // `errors` tömb gyűjti az érvénytelen szempontokat, és a hívó explicit
+        // hibaüzenetet jelenít meg.
+        function brokerscoreReadBroker(suffix) {
+            const nameEl = document.getElementById(`brokerscore-name-${suffix}`);
+            const rawName = nameEl ? nameEl.value.trim() : '';
+            const ratings = {};
+            const errors = [];
+            let allDefault = true;
+            for (const c of BROKERSCORE_CRITERIA) {
+                const el = document.getElementById(`brokerscore-${c.key}-${suffix}`);
+                const raw = el ? el.value : '';
+                const v = raw === '' ? NaN : Number(raw);
+                if (!Number.isFinite(v) || !Number.isInteger(v) || v < 1 || v > 5) {
+                    errors.push(c.label);
+                } else {
+                    ratings[c.key] = v;
+                    if (v !== 3) allDefault = false;
+                }
+            }
+            const noRegEl = document.getElementById(`brokerscore-noreg-${suffix}`);
+            const noSegEl = document.getElementById(`brokerscore-noseg-${suffix}`);
+            const noReg = !!(noRegEl && noRegEl.checked);
+            const noSeg = !!(noSegEl && noSegEl.checked);
+            if (noReg || noSeg) allDefault = false;
+            if (rawName !== '') allDefault = false;
+            const isBlank = allDefault && errors.length === 0;
+            return {
+                suffix,
+                name: rawName || (suffix === 'a' ? 'Bróker A' : 'Bróker B'),
+                ratings, errors, noReg, noSeg, isBlank,
+            };
+        }
+
+        function brokerscoreComputeScore(ratings) {
+            let score = 0;
+            for (const c of BROKERSCORE_CRITERIA) score += ratings[c.key] * c.weight;
+            return score * 20;
+        }
+
+        function brokerscoreColorClass(score) {
+            if (score >= 80) return 'text-neon-green';
+            if (score >= 60) return 'text-neon-cyan';
+            if (score >= 40) return 'text-amber-400';
+            return 'text-neon-red';
+        }
+
+        function brokerscoreBarHtml(b) {
+            const safeScore = zeroSafeRound(b.score, 1);
+            const barPct = Math.max(0, Math.min(100, safeScore));
+            const colorClass = brokerscoreColorClass(b.score);
+            const barColor = b.score >= 80 ? 'bg-neon-green' : b.score >= 60 ? 'bg-neon-cyan' : b.score >= 40 ? 'bg-amber-400' : 'bg-neon-red';
+            const flagLabels = [b.noReg ? 'nincs megerősített szabályozás' : null, b.noSeg ? 'nincs ügyfélpénz-elkülönítés/biztosítás' : null].filter(Boolean);
+            return `
+                <div class="mb-3">
+                    <div class="flex justify-between items-center mb-1">
+                        <span class="text-xs font-bold text-white">${escapeHtml(b.name)}</span>
+                        <span class="font-mono text-sm font-extrabold ${colorClass}">${safeScore.toLocaleString('en-US', { maximumFractionDigits: 1, minimumFractionDigits: 1 })}/100</span>
+                    </div>
+                    <div class="h-2 rounded-full bg-dark-800 overflow-hidden"><div class="h-full ${barColor}" style="width:${barPct}%"></div></div>
+                    ${flagLabels.length > 0 ? `<div class="mt-1.5 text-[10px] text-neon-red font-semibold"><i class="fa-solid fa-triangle-exclamation mr-1"></i>Red flag: ${flagLabels.join(', ')}</div>` : ''}
+                </div>
+            `;
+        }
+
+        function calcBrokerScore() {
+            const out = document.getElementById('brokerscore-result');
+            if (!out) return;
+
+            const a = brokerscoreReadBroker('a');
+            const b = brokerscoreReadBroker('b');
+            const bActive = !b.isBlank;
+
+            if (a.errors.length > 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Bróker A: adj meg egész számot 1 és 5 között minden szempontnál! Hibás mező(k): ${escapeHtml(a.errors.join(', '))}.</div>`;
+                return;
+            }
+            if (bActive && b.errors.length > 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Bróker B: adj meg egész számot 1 és 5 között minden szempontnál! Hibás mező(k): ${escapeHtml(b.errors.join(', '))}.</div>`;
+                return;
+            }
+
+            a.score = brokerscoreComputeScore(a.ratings);
+            a.hasFlag = a.noReg || a.noSeg;
+            let html = brokerscoreBarHtml(a);
+
+            if (bActive) {
+                b.score = brokerscoreComputeScore(b.ratings);
+                b.hasFlag = b.noReg || b.noSeg;
+                html += brokerscoreBarHtml(b);
+
+                const candidates = [a, b].filter(x => !x.hasFlag);
+                if (candidates.length === 2) {
+                    const winner = a.score >= b.score ? a : b;
+                    const diff = Math.abs(a.score - b.score);
+                    if (diff < 0.05) {
+                        html += `<div class="text-xs text-neon-cyan font-semibold mt-1"><i class="fa-solid fa-equals mr-1"></i>A két bróker gyakorlatilag egyenlő pontszámú — a döntésnél nézd meg, melyik EGYEDI szempont (pl. szabályozottság) a fontosabb számodra.</div>`;
+                    } else {
+                        html += `<div class="text-xs text-neon-green font-semibold mt-1"><i class="fa-solid fa-circle-check mr-1"></i>Ajánlott: ${escapeHtml(winner.name)} (+${zeroSafeRound(diff, 1).toLocaleString('en-US', { maximumFractionDigits: 1, minimumFractionDigits: 1 })} ponttal jobb)</div>`;
+                    }
+                } else if (candidates.length === 1) {
+                    html += `<div class="text-xs text-neon-green font-semibold mt-1"><i class="fa-solid fa-circle-check mr-1"></i>Ajánlott: ${escapeHtml(candidates[0].name)} — a másik brókernél jelölt red flag miatt, a nyers pontszámtól FÜGGETLENÜL nem ajánlott.</div>`;
+                } else {
+                    html += `<div class="text-xs text-neon-red font-semibold mt-1"><i class="fa-solid fa-triangle-exclamation mr-1"></i>Egyik bróker sem ajánlott: mindkettőnél red flag szerepel. Keress egy harmadik, szabályozott és ügyfélpénz-elkülönítéssel rendelkező alternatívát.</div>`;
+                }
+            } else {
+                html += `<div class="text-[10px] text-slate-500 mt-1">Csak egy brókert értékeltél. Ha össze akarsz hasonlítani egy másikkal, válts a "Bróker B" fülre, és add meg az értékeit.</div>`;
+            }
+
+            html += `<div class="text-[9.5px] text-slate-600 mt-3 pt-2 border-t border-dark-750">Súlyok: Szabályozottság 25% • Költségek 20% • Végrehajtás 15% • Platform 15% • Biztonság 15% • Ügyfélszolgálat 10%</div>`;
+
+            out.innerHTML = html;
+        }
+
         // ================= DRAWDOWN VISSZANYERÉSI KALKULÁTOR (OKTATÁSI) =================
         function calcDrawdownRecovery() {
             const lossEl = document.getElementById('recovery-loss');
@@ -58607,6 +58887,17 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
         // valódi kereskedési terminállal, nem hagyva a tudást elszigetelt tényként.
         const LESSON_TOOL_MAP = {
             1: { tool: 'longshortpnl-modal', cta: 'Számold ki élesben egy Long és egy Short pozíció nyereségét/veszteségét, és lásd a kockázat-aszimmetriát' },
+            22: { tool: 'brokerscore-modal', cta: 'Pontozd ki élesben a Bróker Összehasonlító Pontozóval a számba jöhető brókereket, súlyozott szempontok szerint' },
+            125: { tool: 'brokerscore-modal', cta: 'Nézd meg élesben a Bróker Összehasonlító Pontozóban, mekkora súlyt kap a szabályozottság egy bróker összértékelésében' },
+            126: { tool: 'brokerscore-modal', cta: 'Jelöld be élesben a Bróker Összehasonlító Pontozóban az ügyfélpénz-védelem hiányát, és lásd, miért red flag ez a pontszámtól függetlenül' },
+            158: { tool: 'brokerscore-modal', cta: 'Értékeld ki élesben két bróker végrehajtási minőségét a Bróker Összehasonlító Pontozóval' },
+            227: { tool: 'brokerscore-modal', cta: 'Futtasd le élesben a Bróker Összehasonlítási Ellenőrzőlistát a Bróker Összehasonlító Pontozóval, és kapj egy súlyozott 0-100 pontszámot' },
+            343: { tool: 'brokerscore-modal', cta: 'Pontozd ki élesben egy bróker megbízhatóságát a Bróker Összehasonlító Pontozóval' },
+            373: { tool: 'brokerscore-modal', cta: 'Értékeld ki élesben egy bróker ügyfélszolgálatát a Bróker Összehasonlító Pontozó egyik szempontjaként' },
+            376: { tool: 'brokerscore-modal', cta: 'Hasonlíts össze élesben két bróker-típust a Bróker Összehasonlító Pontozóval' },
+            395: { tool: 'brokerscore-modal', cta: 'Értékeld ki élesben egy bróker kiberbiztonsági felkészültségét a Bróker Összehasonlító Pontozóval' },
+            401: { tool: 'brokerscore-modal', cta: 'Hasonlíts össze élesben két, különböző eszközosztályra specializálódott brókert a Bróker Összehasonlító Pontozóval' },
+            413: { tool: 'brokerscore-modal', cta: 'Pontozd ki élesben egy bróker regisztrációs folyamatának megbízhatóságát a Bróker Összehasonlító Pontozóval' },
             209: { tool: 'execlatency-modal', cta: 'Számold ki élesben, mennyi slippage-költség különbség adódhat egy lassabb és egy gyorsabb végrehajtási latencia között' },
             41: { tool: 'sessions-modal', cta: 'Nézd meg élesben a Piaci Szekciók Óráját, és lásd, mikor zárnak/nyitnak a fő szekciók a pre-market/after-hours idősávhoz képest' },
             488: { tool: 'fibonacci', cta: 'Húzz egy Fibonacci-t a charton, és gyakorold a rajzeszköz pontos használatát' },
@@ -59019,7 +59310,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
