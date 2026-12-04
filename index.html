@@ -27803,7 +27803,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-2 font-mono text-xs">
                     <div class="flex justify-between"><span class="text-slate-400">Adatpontok száma:</span><span class="text-white">${n}</span></div>
-                    <div class="flex justify-between"><span class="text-slate-400">Átlag:</span><span class="text-white">${mean.toFixed(3)}%</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Átlag:</span><span class="text-white">${zeroSafeRound(mean, 3).toFixed(3)}%</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Skewness (ferdeség):</span><span class="font-extrabold ${skewColorClass} text-sm">${fmtSignedFixed(skewness, 3)}</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Excess Kurtosis (csúcsosság):</span><span class="font-extrabold ${kurtColorClass} text-sm">${fmtSignedFixed(excessKurtosis, 3)}</span></div>
                 </div>
@@ -27903,7 +27903,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // "-0"-ként jelenít meg (a `===` nem különbözteti meg a ±0-t,
             // de a string-konverzió megtartja az előjel-bitet) — explicit
             // -0 → +0 normalizálással kerüljük ezt el.
-            const ASafe = A === 0 ? 0 : A;
+            const ASafe = zeroSafeRound(A, 10);
             const AFmt = ASafe.toLocaleString('en-US', { maximumFractionDigits: 10 });
 
             let verdictColor, verdict;
@@ -28676,15 +28676,15 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     </div>
                     <div class="flex items-center justify-between">
                         <span class="text-slate-400">Összes veszteség</span>
-                        <span class="text-neon-red font-bold">${totalLosses === 0 ? '0 Ft' : '−' + fmt(Math.abs(totalLosses))}</span>
+                        <span class="text-neon-red font-bold">${zeroSafeRound(totalLosses, 0) === 0 ? '0 Ft' : '−' + fmt(Math.abs(totalLosses))}</span>
                     </div>
                     <div class="flex items-center justify-between border-t border-dark-750 pt-1.5">
                         <span class="text-slate-400">NETTÓ eredmény (adóalap, ha pozitív)</span>
-                        <span class="${netResult >= 0 ? 'text-white' : 'text-neon-red'} font-bold">${netResult >= 0 ? '+' : '−'}${fmt(Math.abs(netResult))}</span>
+                        <span class="${zeroSafeRound(netResult, 0) >= 0 ? 'text-white' : 'text-neon-red'} font-bold">${zeroSafeRound(netResult, 0) >= 0 ? '+' : '−'}${fmt(Math.abs(netResult))}</span>
                     </div>
                     <div class="flex items-center justify-between border-t border-dark-750 pt-1.5">
                         <span class="text-slate-400">Nettó eredmény ADÓ UTÁN</span>
-                        <span class="text-amber-400 font-bold">${netAfterTax >= 0 ? '+' : '−'}${fmt(Math.abs(netAfterTax))}</span>
+                        <span class="text-amber-400 font-bold">${zeroSafeRound(netAfterTax, 0) >= 0 ? '+' : '−'}${fmt(Math.abs(netAfterTax))}</span>
                     </div>
                     ${totalGains > 0 ? `<div class="flex items-center justify-between">
                         <span class="text-slate-400">Effektív adókulcs a bruttó nyereségre</span>
@@ -28794,15 +28794,15 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     </div>
                     <div class="flex items-center justify-between">
                         <span class="text-slate-400">Összes veszteség</span>
-                        <span class="text-neon-red font-bold">${totalLosses === 0 ? '0 Ft' : '−' + fmt(Math.abs(totalLosses))}</span>
+                        <span class="text-neon-red font-bold">${zeroSafeRound(totalLosses, 0) === 0 ? '0 Ft' : '−' + fmt(Math.abs(totalLosses))}</span>
                     </div>
                     <div class="flex items-center justify-between border-t border-dark-750 pt-1.5">
                         <span class="text-slate-400">NETTÓ eredmény (adóalap, ha pozitív)</span>
-                        <span class="${netResult >= 0 ? 'text-white' : 'text-neon-red'} font-bold">${netResult >= 0 ? '+' : '−'}${fmt(Math.abs(netResult))}</span>
+                        <span class="${zeroSafeRound(netResult, 0) >= 0 ? 'text-white' : 'text-neon-red'} font-bold">${zeroSafeRound(netResult, 0) >= 0 ? '+' : '−'}${fmt(Math.abs(netResult))}</span>
                     </div>
                     <div class="flex items-center justify-between border-t border-dark-750 pt-1.5">
                         <span class="text-slate-400">Nettó eredmény ADÓ UTÁN</span>
-                        <span class="text-amber-400 font-bold">${netAfterTax >= 0 ? '+' : '−'}${fmt(Math.abs(netAfterTax))}</span>
+                        <span class="text-amber-400 font-bold">${zeroSafeRound(netAfterTax, 0) >= 0 ? '+' : '−'}${fmt(Math.abs(netAfterTax))}</span>
                     </div>
                     ${totalGains > 0 ? `<div class="flex items-center justify-between">
                         <span class="text-slate-400">Effektív adókulcs a bruttó nyereségre</span>
@@ -29129,7 +29129,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // átmegy a fenti Number.isFinite() ellenőrzésen. `.toLocaleString()`-re
             // váltva, ami nem rendelkezik ezzel a felső korláttal — ugyanaz a
             // hibaosztály, mint a DRIP Kalkulátor "fmtDiv" javításánál.
-            const fmtPrice = (v) => v.toLocaleString('en-US', { maximumFractionDigits: 4 });
+            const fmtPrice = (v) => zeroSafeRound(v, 4).toLocaleString('en-US', { maximumFractionDigits: 4 });
 
             if (meanAbsDeviation === 0) {
                 out.innerHTML = `
@@ -32020,7 +32020,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     <div class="text-xl font-extrabold ${colorClass}">${stc.toFixed(2)}</div>
                 </div>
                 <div class="glass-card rounded-xl p-3 space-y-2 mb-3 font-mono text-xs">
-                    <div class="flex justify-between"><span class="text-slate-400">MACD (${fastPeriod},${slowPeriod}) utolsó értéke:</span><span class="text-white">${lastMacd.toFixed(4)}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">MACD (${fastPeriod},${slowPeriod}) utolsó értéke:</span><span class="text-white">${zeroSafeRound(lastMacd, 4).toFixed(4)}</span></div>
                     ${prevStc !== null ? `<div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Előző STC:</span><span class="text-slate-300">${prevStc.toFixed(2)}</span></div>` : ''}
                     <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">STC:</span><span class="${colorClass} font-extrabold text-sm">${stc.toFixed(2)}</span></div>
                 </div>
@@ -32275,7 +32275,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // (pl. "1e15") vagy nagyon kicsi (pl. "1e-10") bemenet a JS
             // alapértelmezett szám→string konverziója miatt nyers
             // tudományos jelölést adott.
-            const LFmt = L.toLocaleString('en-US', { maximumFractionDigits: 10 });
+            const LFmt = zeroSafeRound(L, 10).toLocaleString('en-US', { maximumFractionDigits: 10 });
 
             let colorClass, verdict;
             if (ruinDay !== null) {
@@ -34043,8 +34043,8 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
 
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-2 mb-3 font-mono text-xs">
-                    <div class="flex justify-between"><span class="text-slate-400">VWMA (${period}):</span><span class="text-neon-cyan font-extrabold text-sm">${vwma.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
-                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Egyszerű SMA (${period}):</span><span class="text-white">${smaSimple.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">VWMA (${period}):</span><span class="text-neon-cyan font-extrabold text-sm">${zeroSafeRound(vwma, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Egyszerű SMA (${period}):</span><span class="text-white">${zeroSafeRound(smaSimple, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Eltérés:</span><span class="text-white">${fmtSignedFixed(diffPct, 3)}%</span></div>
                 </div>
                 <p class="text-[10px] text-slate-400">A VWMA és az SMA közti eltérés azt jelzi, mennyire torzítja a nagyobb volumenű periódusok hatása az átlagot az egyenlő súlyozású SMA-hoz képest.</p>
@@ -34094,7 +34094,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             const isDescending = smaValues.every((s, i) => i === 0 || smaValues[i - 1].value <= s.value);
 
             const rowsHtml = smaValues.map(s => `
-                <div class="flex justify-between"><span class="text-slate-400">SMA${s.period}:</span><span class="text-white">${s.value.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                <div class="flex justify-between"><span class="text-slate-400">SMA${s.period}:</span><span class="text-white">${zeroSafeRound(s.value, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
             `).join('');
 
             let trendNote;
@@ -34103,13 +34103,13 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             else trendNote = 'A szalag összefonódik/keresztezi egymást — konszolidációra vagy bizonytalan trendre utalhat.';
 
             const widthNote = spreadPct > 5
-                ? `Széles szalag (${spreadPct.toFixed(2)}% szórás) — erős, kibontakozó trendre utal.`
-                : `Szűk szalag (${spreadPct.toFixed(2)}% szórás) — konszolidációra, gyenge trendre utal.`;
+                ? `Széles szalag (${zeroSafeRound(spreadPct, 2).toFixed(2)}% szórás) — erős, kibontakozó trendre utal.`
+                : `Szűk szalag (${zeroSafeRound(spreadPct, 2).toFixed(2)}% szórás) — konszolidációra, gyenge trendre utal.`;
 
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-1.5 mb-3 font-mono text-xs">
                     ${rowsHtml}
-                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Szalag szórása:</span><span class="text-white">${spreadPct.toFixed(3)}%</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Szalag szórása:</span><span class="text-white">${zeroSafeRound(spreadPct, 3).toFixed(3)}%</span></div>
                 </div>
                 <p class="text-[10px] font-semibold text-orange-400">${trendNote}</p>
                 <p class="text-[10px] text-slate-400 mt-1">${widthNote}</p>
@@ -34202,7 +34202,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             const rowsHtml = last5.map((v, i) => {
                 const idxFromEnd = last5.length - i;
                 const label = idxFromEnd === 1 ? 'Utolsó (legfrissebb)' : `${idxFromEnd - 1} periódussal korábban`;
-                return `<div class="flex justify-between"><span class="text-slate-400">${label}:</span><span class="text-white num-wrap-safe">${v.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>`;
+                return `<div class="flex justify-between"><span class="text-slate-400">${label}:</span><span class="text-white num-wrap-safe">${zeroSafeRound(v, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>`;
             }).join('');
 
             const trendNote = prevHMA === null
@@ -34221,9 +34221,9 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
 
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-1.5 mb-3 font-mono text-xs">
-                    <div class="flex justify-between"><span class="text-slate-400">HMA(${period}) — utolsó érték:</span><span class="text-fuchsia-400 font-extrabold text-sm num-wrap-safe">${lastHMA.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
-                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">EMA(${period}) — összehasonlításhoz:</span><span class="text-white num-wrap-safe">${lastEMA.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
-                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Utolsó záróár:</span><span class="text-white num-wrap-safe">${lastClose.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">HMA(${period}) — utolsó érték:</span><span class="text-fuchsia-400 font-extrabold text-sm num-wrap-safe">${zeroSafeRound(lastHMA, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">EMA(${period}) — összehasonlításhoz:</span><span class="text-white num-wrap-safe">${zeroSafeRound(lastEMA, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Utolsó záróár:</span><span class="text-white num-wrap-safe">${zeroSafeRound(lastClose, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
                 </div>
                 <div class="glass-card rounded-xl p-3 space-y-1 mb-3 font-mono text-[10.5px]">
                     <div class="text-[10px] text-slate-500 uppercase font-bold mb-1">Utolsó ${last5.length} HMA-érték</div>
@@ -35522,8 +35522,8 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
 
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-1.5 mb-3 font-mono text-xs">
-                    <div class="flex justify-between"><span class="text-slate-400">Előző SMA${shortP} / SMA${longP}:</span><span class="text-white">${prevShort.toLocaleString('en-US', { maximumFractionDigits: 4 })} / ${prevLong.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
-                    <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400">Jelen SMA${shortP} / SMA${longP}:</span><span class="text-white">${currShort.toLocaleString('en-US', { maximumFractionDigits: 4 })} / ${currLong.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Előző SMA${shortP} / SMA${longP}:</span><span class="text-white">${zeroSafeRound(prevShort, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })} / ${zeroSafeRound(prevLong, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400">Jelen SMA${shortP} / SMA${longP}:</span><span class="text-white">${zeroSafeRound(currShort, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })} / ${zeroSafeRound(currLong, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
                 </div>
                 <p class="text-[10px] font-semibold ${colorClass}">${verdict}</p>
             `;
@@ -35617,9 +35617,9 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
 
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-1.5 mb-3 font-mono text-xs">
-                    <div class="flex justify-between"><span class="text-slate-400">Utolsó záróár:</span><span class="text-white">${price.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
-                    <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400">SMA(${period}):</span><span class="text-white">${smaLast.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
-                    <div class="flex justify-between"><span class="text-slate-400">EMA(${period}):</span><span class="text-white">${emaLast.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Utolsó záróár:</span><span class="text-white">${zeroSafeRound(price, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400">SMA(${period}):</span><span class="text-white">${zeroSafeRound(smaLast, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">EMA(${period}):</span><span class="text-white">${zeroSafeRound(emaLast, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400">Ár vs SMA:</span><span class="${Number.isFinite(distSmaPct) && distSmaPct < 0 ? 'text-neon-red' : 'text-neon-green'}">${srNote(distSmaPct)}</span></div>
                     <div class="flex justify-between"><span class="text-slate-400">Ár vs EMA:</span><span class="${Number.isFinite(distEmaPct) && distEmaPct < 0 ? 'text-neon-red' : 'text-neon-green'}">${srNote(distEmaPct)}</span></div>
                 </div>
@@ -37614,8 +37614,8 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
 
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-2 mb-3 font-mono text-xs">
-                    <div class="flex justify-between"><span class="text-slate-400">EMA19 (Net Advance):</span><span class="text-white">${ema19Last.toLocaleString('en-US', { maximumFractionDigits: 2 })}</span></div>
-                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">EMA39 (Net Advance):</span><span class="text-white">${ema39Last.toLocaleString('en-US', { maximumFractionDigits: 2 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">EMA19 (Net Advance):</span><span class="text-white">${zeroSafeRound(ema19Last, 2).toLocaleString('en-US', { maximumFractionDigits: 2 })}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">EMA39 (Net Advance):</span><span class="text-white">${zeroSafeRound(ema39Last, 2).toLocaleString('en-US', { maximumFractionDigits: 2 })}</span></div>
                     <!-- JAVÍTÁS (audit — "-0" szivárgás): zeroSafeRound a kiírt értéken. -->
                     <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">McClellan Oscillator:</span><span class="${colorClass} font-extrabold text-sm">${mcclellan >= 0 ? '+' : ''}${zeroSafeRound(mcclellan, 2).toLocaleString('en-US', { maximumFractionDigits: 2 })}</span></div>
                 </div>
@@ -37669,9 +37669,9 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
 
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-2 mb-3 font-mono text-xs">
-                    <div class="flex justify-between"><span class="text-slate-400">Súlyozott összeg (számláló):</span><span class="text-white">${num.toLocaleString('en-US', { maximumFractionDigits: 3 })}</span></div>
-                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Árak összege (nevező):</span><span class="text-white">${den.toLocaleString('en-US', { maximumFractionDigits: 3 })}</span></div>
-                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Center of Gravity:</span><span class="text-neon-purple font-extrabold text-sm">${cog.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Súlyozott összeg (számláló):</span><span class="text-white">${zeroSafeRound(num, 3).toLocaleString('en-US', { maximumFractionDigits: 3 })}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Árak összege (nevező):</span><span class="text-white">${zeroSafeRound(den, 3).toLocaleString('en-US', { maximumFractionDigits: 3 })}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Center of Gravity:</span><span class="text-neon-purple font-extrabold text-sm">${zeroSafeRound(cog, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
                 </div>
                 <p class="text-[10px] text-slate-500">A CoG abszolút értéke önmagában kevésbé informatív, mint az IRÁNYVÁLTÁSA (fordulópontja) — a legtöbb kereskedő a CoG és egy eltolt Signal vonal kereszteződését figyeli.</p>
             `;
@@ -37793,8 +37793,8 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
 
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-2 mb-3 font-mono text-xs">
-                    <div class="flex justify-between"><span class="text-slate-400">SMA(${period}):</span><span class="text-white">${sma.toLocaleString('en-US', { maximumFractionDigits: 3 })}</span></div>
-                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Eltolt záróár (−${shift} periódus):</span><span class="text-white">${shiftedClose.toLocaleString('en-US', { maximumFractionDigits: 3 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">SMA(${period}):</span><span class="text-white">${zeroSafeRound(sma, 3).toLocaleString('en-US', { maximumFractionDigits: 3 })}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Eltolt záróár (−${shift} periódus):</span><span class="text-white">${zeroSafeRound(shiftedClose, 3).toLocaleString('en-US', { maximumFractionDigits: 3 })}</span></div>
                     <!-- JAVÍTÁS (audit — "-0" szivárgás): zeroSafeRound a kiírt értéken. -->
                     <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">DPO:</span><span class="${colorClass} font-extrabold text-sm">${dpo >= 0 ? '+' : ''}${zeroSafeRound(dpo, 3).toLocaleString('en-US', { maximumFractionDigits: 3 })}</span></div>
                 </div>
@@ -37858,8 +37858,8 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
 
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-2 mb-3 font-mono text-xs">
-                    <div class="flex justify-between"><span class="text-slate-400">PPO (12,26):</span><span class="text-white font-extrabold">${lastPpo.toFixed(3)}%</span></div>
-                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Signal (EMA 9):</span><span class="text-amber-400 font-extrabold">${lastSignal.toFixed(3)}%</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">PPO (12,26):</span><span class="text-white font-extrabold">${zeroSafeRound(lastPpo, 3).toFixed(3)}%</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Signal (EMA 9):</span><span class="text-amber-400 font-extrabold">${zeroSafeRound(lastSignal, 3).toFixed(3)}%</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Histogram:</span><span class="${colorClass} font-extrabold text-sm">${fmtSignedFixed(histogram, 3)}%</span></div>
                 </div>
                 <p class="text-[10px] font-semibold ${colorClass}">${verdict}</p>
@@ -37987,7 +37987,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
 
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-2 mb-3 font-mono text-xs">
-                    <div class="flex justify-between"><span class="text-slate-400">EMA3 (háromszoros simítás) utolsó értéke:</span><span class="text-white">${ema3[ema3.length - 1].toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">EMA3 (háromszoros simítás) utolsó értéke:</span><span class="text-white">${zeroSafeRound(ema3[ema3.length - 1], 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
                     ${prevTrix !== null ? `<div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Előző TRIX:</span><span class="text-slate-300">${fmtSignedFixed(prevTrix, 3)}%</span></div>` : ''}
                     <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">TRIX:</span><span class="${colorClass} font-extrabold text-sm">${fmtSignedFixed(lastTrix, 3)}%</span></div>
                 </div>
@@ -38416,7 +38416,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                 const colorClass = deltas[i] >= 0 ? 'text-neon-green' : 'text-neon-red';
                 return `
                     <div class="flex items-center justify-between font-mono text-[11px] border-t border-dark-750 pt-1.5 mt-1.5 first:border-t-0 first:pt-0 first:mt-0">
-                        <span class="text-slate-400 num-wrap-safe">#${i + 1} (záróár ${r.close.toLocaleString('en-US', { maximumFractionDigits: 2 })}):</span>
+                        <span class="text-slate-400 num-wrap-safe">#${i + 1} (záróár ${zeroSafeRound(r.close, 2).toLocaleString('en-US', { maximumFractionDigits: 2 })}):</span>
                         <span class="font-extrabold ${colorClass} num-wrap-safe">Δ ${deltas[i] >= 0 ? '+' : ''}${zeroSafeRound(deltas[i], 0).toLocaleString('en-US', { maximumFractionDigits: 0 })} · Kum. ${cums[i] >= 0 ? '+' : ''}${zeroSafeRound(cums[i], 0).toLocaleString('en-US', { maximumFractionDigits: 0 })}</span>
                     </div>
                 `;
@@ -39164,7 +39164,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             const rowsHtml = (periods, emas) => periods.map((p, i) => `
                 <div class="flex items-center justify-between font-mono text-[11px] border-t border-dark-750 pt-1.5 mt-1.5 first:border-t-0 first:pt-0 first:mt-0">
                     <span class="text-slate-400">EMA(${p}):</span>
-                    <span class="font-extrabold text-white">${emas[i].toLocaleString('en-US', { maximumFractionDigits: 2 })}</span>
+                    <span class="font-extrabold text-white">${zeroSafeRound(emas[i], 2).toLocaleString('en-US', { maximumFractionDigits: 2 })}</span>
                 </div>
             `).join('');
 
@@ -39509,7 +39509,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Kalkulátor "fmtDiv" javításánál.
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-2 font-mono text-xs">
-                    <div class="flex justify-between"><span class="text-slate-400">SMA (periódus átlag):</span><span class="text-white">${sma.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">SMA (periódus átlag):</span><span class="text-white">${zeroSafeRound(sma, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
                     <div class="flex justify-between"><span class="text-slate-400">SMA fölötti árak a periódusban:</span><span class="text-white">${aboveCount} / ${period}</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Trend Intensity Index (TII):</span><span class="font-extrabold ${colorClass} text-sm">${tii.toFixed(2)}</span></div>
                 </div>
@@ -40016,8 +40016,8 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
 
             out.innerHTML = `
                 <div class="glass-card rounded-xl p-3 space-y-2 font-mono text-xs">
-                    <div class="flex justify-between"><span class="text-slate-400">Jelenlegi záróár:</span><span class="text-white">${latestClose.toLocaleString('en-US', { maximumFractionDigits: 8 })}</span></div>
-                    <div class="flex justify-between"><span class="text-slate-400">${period} periódussal korábbi záróár:</span><span class="text-white">${refClose.toLocaleString('en-US', { maximumFractionDigits: 8 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Jelenlegi záróár:</span><span class="text-white">${zeroSafeRound(latestClose, 8).toLocaleString('en-US', { maximumFractionDigits: 8 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">${period} periódussal korábbi záróár:</span><span class="text-white">${zeroSafeRound(refClose, 8).toLocaleString('en-US', { maximumFractionDigits: 8 })}</span></div>
                     <div class="flex justify-between"><span class="text-slate-400">Előző ROC:</span><span class="text-slate-300">${fmtSignedFixed(prevRoc, 2)}%</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">ROC (jelenlegi):</span><span class="font-extrabold ${colorClass} text-sm">${fmtSignedFixed(latestRoc, 2)}%</span></div>
                 </div>
@@ -40108,17 +40108,17 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                 <div class="grid grid-cols-2 gap-3 mb-3">
                     <div class="rounded-xl bg-neon-blue/5 border border-neon-blue/30 p-3">
                         <div class="text-[10px] text-neon-blue uppercase font-bold mb-1">Wilder-simítás (RMA)</div>
-                        <div class="text-lg font-extrabold text-white font-mono num-wrap-safe">${lastWilder.toLocaleString('en-US', { maximumFractionDigits: 4 })}</div>
+                        <div class="text-lg font-extrabold text-white font-mono num-wrap-safe">${zeroSafeRound(lastWilder, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</div>
                         <div class="text-[9.5px] text-slate-500 mt-0.5">α = 1/${period} = ${wilderAlpha.toFixed(4)}</div>
                     </div>
                     <div class="rounded-xl bg-amber-400/5 border border-amber-400/30 p-3">
                         <div class="text-[10px] text-amber-400 uppercase font-bold mb-1">EMA (azonos periódus)</div>
-                        <div class="text-lg font-extrabold text-white font-mono num-wrap-safe">${lastEma.toLocaleString('en-US', { maximumFractionDigits: 4 })}</div>
+                        <div class="text-lg font-extrabold text-white font-mono num-wrap-safe">${zeroSafeRound(lastEma, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</div>
                         <div class="text-[9.5px] text-slate-500 mt-0.5">α = 2/(${period}+1) = ${emaAlpha.toFixed(4)}</div>
                     </div>
                 </div>
                 <div class="glass-card rounded-xl p-3 space-y-1.5 font-mono text-xs mb-3">
-                    <div class="flex justify-between"><span class="text-slate-400">Legutóbbi ár:</span><span class="text-slate-300 num-wrap-safe">${lastPrice.toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Legutóbbi ár:</span><span class="text-slate-300 num-wrap-safe">${zeroSafeRound(lastPrice, 4).toLocaleString('en-US', { maximumFractionDigits: 4 })}</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400">Wilder félidő (periódus):</span><span class="font-bold text-neon-blue">${wilderHalfLife.toFixed(2)}</span></div>
                     <div class="flex justify-between"><span class="text-slate-400">EMA félidő (periódus):</span><span class="font-bold text-amber-400">${emaHalfLife.toFixed(2)}</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400">Wilder ennyi×lassabb félidőben:</span><span class="font-extrabold text-white">${halfLifeRatio.toFixed(2)}×</span></div>
