@@ -4472,7 +4472,18 @@
                 </div>
                 <div>
                     <label class="text-[11px] font-semibold text-slate-400" for="mc-riskpct">Kockázat / trade (%)</label>
-                    <input type="number" inputmode="decimal" id="mc-riskpct" value="1" step="0.1" min="0.1" max="100" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-purple/50">
+                    <!-- JAVÍTÁS (audit): a mező korábbi max="100" attribútuma azt sugallta
+                         a felhasználónak (és a szám-mező felfelé nyíl/spinner viselkedésének),
+                         hogy a 100 egy érvényes, elfogadott érték — valójában a
+                         runMonteCarloSimulation() a riskPct >= 100 esetet explicit elutasítja
+                         (ugyanúgy, ahogy a hibaüzenete is "(1-99%)"-ot ígér, nem "(1-100%)"-ot),
+                         így a pontosan 100-at beíró felhasználó egy, a mező saját határától
+                         eltérő, meglepő hibaüzenetet kapott. Ugyanaz a hibaosztály, mint amit a
+                         Drawdown Visszanyerési Kalkulátornál (recovery-modal, 0,1-99,9 tartomány)
+                         már dokumentáltan javítottunk: a HTML min/max attribútumot a ténylegesen
+                         elfogadott tartományhoz igazítjuk, formula- és hibaüzenet-változás nélkül
+                         — konzisztensen a testvérmező (mc-winrate, max="99") konvenciójával. -->
+                    <input type="number" inputmode="decimal" id="mc-riskpct" value="1" step="0.1" min="0.1" max="99" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-purple/50">
                 </div>
                 <div>
                     <label class="text-[11px] font-semibold text-slate-400" for="mc-numtrades">Trade-ek száma / út</label>
