@@ -3368,6 +3368,13 @@
                                 <div class="text-[10px] text-slate-400">Súlyozott 0-100 pontszám 6 szempont szerint, red flag-ekkel</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('scamcheck-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-neon-red/10 text-neon-red border border-neon-red/30 flex items-center justify-center text-sm"><i class="fa-solid fa-user-secret"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Kripto Csalás Kockázat-Ellenőrző</div>
+                                <div class="text-[10px] text-slate-400">Phishing/rug pull/pump-and-dump red flag-ek 0-100 pontszámra</div>
+                            </div>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -9785,6 +9792,60 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
 
             <div id="brokerscore-result" role="status" aria-live="polite" class="mt-4"></div>
             <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Ez a pontozó SZUBJEKTÍV bemenetet dolgoz fel (a Te 1-5 értékeléseid) — nem helyettesíti a bróker tényleges szabályozói nyilvántartásának, a befektetővédelmi rendszer (pl. hazai vagy uniós kártalanítási alap) és a díjstruktúra önálló, hivatalos forrásokból történő ellenőrzését. A "nem szabályozott" vagy "nincs ügyfélpénz-elkülönítés" jelölés súlyos red flag — ilyen brókerrel elvi tőkevédelem nélkül kereskedsz, a nyers pontszámtól függetlenül.</p>
+        </div>
+    </div>
+
+    <div id="scamcheck-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="scamcheck-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="scamcheck-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-user-secret text-neon-red"></i> Kripto Csalás Kockázat-Ellenőrző
+                </h3>
+                <button onclick="closeToolModal('scamcheck-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-3 leading-relaxed">Pipáld be, mely figyelmeztető jelek (phishing / rug pull / pump-and-dump mintázatok) igazak az ÉPPEN vizsgált kripto projektre vagy ajánlatra — a kalkulátor egy 0-100-as kockázati pontszámot ad. A seed phrase-kérés önmagában, a többi jeltől FÜGGETLENÜL azonnal "Kritikus" besorolást ad.</p>
+
+            <div class="space-y-2 mb-3">
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="scamcheck-cb-seed" class="accent-neon-red mt-0.5 shrink-0">
+                    <span>Elkérik vagy rákérdeznek a seed phrase-edre / privát kulcsodra (pl. "ellenőrzés", "support" ürüggyel)</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="scamcheck-cb-domain" class="accent-neon-red mt-0.5 shrink-0">
+                    <span>A domain/link apró részletben eltér a hivatalostól (extra kötőjel, más végződés, elgépelés)</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="scamcheck-cb-urgency" class="accent-neon-red mt-0.5 shrink-0">
+                    <span>Sürgetnek: "csak ma", "limitált idő", azonnali döntésre nyomnak</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="scamcheck-cb-yield" class="accent-neon-red mt-0.5 shrink-0">
+                    <span>Garantált vagy irreálisan magas, fix hozamot ígérnek (pl. napi %-os "garantált" nyereség)</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="scamcheck-cb-liquidity" class="accent-neon-red mt-0.5 shrink-0">
+                    <span>A likviditás nincs zárolva (locked), vagy ez nem ellenőrizhető publikusan</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="scamcheck-cb-anon" class="accent-neon-red mt-0.5 shrink-0">
+                    <span>A fejlesztői csapat teljesen anonim, és nincs nyilvános, auditált szerződés (audit riport)</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="scamcheck-cb-hype" class="accent-neon-red mt-0.5 shrink-0">
+                    <span>Hirtelen, koordinált hype jelenik meg közösségi médiában, ismeretlen/gyanús forrásokból</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="scamcheck-cb-referral" class="accent-neon-red mt-0.5 shrink-0">
+                    <span>Arra ösztönöznek, hogy hozz be másokat is — a hozamod mások befizetésétől függ (piramis-jelleg)</span>
+                </label>
+            </div>
+
+            <button onclick="calcScamCheck()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-red text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition mt-2">
+                Kockázat kiszámítása
+            </button>
+
+            <div id="scamcheck-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Ez az ellenőrzőlista oktatási célú MINTAFELISMERÉS, nem jogi vagy pénzügyi tanácsadás, és nem helyettesíti egy projekt szerződésének, auditjának és csapatának önálló, alapos utánajárását. Egyetlen bejelölt jel sem bizonyít önmagában csalást, de minél TÖBB jel igaz egyszerre, annál indokoltabb az óvatosság — és a seed phrase soha nem adható meg, senkinek, semmilyen ürüggyel.</p>
         </div>
     </div>
 
@@ -16454,6 +16515,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Bróker Összehasonlító Pontozó</div>
                             <div class="text-[10px] text-slate-400">Súlyozott 0-100 pontszám 6 szempont szerint, red flag-ekkel</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('scamcheck-modal')" data-tool-title="kripto csalás kockázat ellenőrző phishing rug pull pump and dump" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-user-secret"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Kripto Csalás Kockázat-Ellenőrző</div>
+                            <div class="text-[10px] text-slate-400">Phishing/rug pull/pump-and-dump red flag-ek 0-100 pontszámra</div>
                         </div>
                     </button>
                 </div>
@@ -46622,6 +46690,74 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             out.innerHTML = html;
         }
 
+        // ================= KRIPTO CSALÁS KOCKÁZAT-ELLENŐRZŐ (OKTATÁSI) =================
+        // Súlyozott red-flag ellenőrzőlista a "Gyakori Kripto Csalások Felismerése:
+        // Phishing, Rug Pull, Pump-and-Dump" leckéhez (ugyanaz a mintázat, mint a
+        // Bróker Összehasonlító Pontozónál: szubjektív, de SZÁMSZERŰSÍTETT bemenet
+        // egy 0-100-as pontszámra fordítva). A seed phrase-kérés pipa — a lecke
+        // explicit tanítása szerint ("SOHA ne adj meg seed phrase-t sehol") — nem
+        // egy súlyozható szempont a többi között, hanem önálló, azonnali "Kritikus"
+        // besorolást ad, függetlenül attól, hány másik jel van bejelölve (ugyanaz a
+        // "hard override" logika, mint a brokerscore nem-szabályozott/nincs
+        // ügyfélpénz-elkülönítés pipáinál).
+        const SCAMCHECK_ITEMS = [
+            { id: 'scamcheck-cb-domain', points: 15 },
+            { id: 'scamcheck-cb-urgency', points: 10 },
+            { id: 'scamcheck-cb-yield', points: 20 },
+            { id: 'scamcheck-cb-liquidity', points: 20 },
+            { id: 'scamcheck-cb-anon', points: 15 },
+            { id: 'scamcheck-cb-hype', points: 10 },
+            { id: 'scamcheck-cb-referral', points: 10 },
+        ];
+        function calcScamCheck() {
+            const out = document.getElementById('scamcheck-result');
+            if (!out) return;
+
+            const seedEl = document.getElementById('scamcheck-cb-seed');
+            const seedChecked = !!(seedEl && seedEl.checked);
+
+            let score = 0;
+            let checkedCount = seedChecked ? 1 : 0;
+            SCAMCHECK_ITEMS.forEach(item => {
+                const el = document.getElementById(item.id);
+                if (el && el.checked) { score += item.points; checkedCount++; }
+            });
+
+            let level, levelClass, barClass, advice;
+            if (seedChecked || score >= 70) {
+                level = 'Kritikus kockázat'; levelClass = 'text-neon-red'; barClass = 'bg-neon-red';
+                advice = seedChecked
+                    ? 'Seed phrase-t vagy privát kulcsot kértek — ezt SOHA, SENKINEK nem szabad megadni. Ez önmagában elég ok a teljes elutasításhoz, a pontszámtól függetlenül.'
+                    : 'Nagyon sok egyidejű figyelmeztető jel — ez a klasszikus rug pull / pump-and-dump mintázat. Ne fektess be, amíg ezek tisztázatlanok.';
+            } else if (score >= 45) {
+                level = 'Magas kockázat'; levelClass = 'text-orange-400'; barClass = 'bg-orange-400';
+                advice = 'Több komoly figyelmeztető jel is igaz — csak alapos, önálló utánajárás (csapat, audit, likviditás-zárolás ellenőrzése) után érdemes továbbmenni.';
+            } else if (score >= 20) {
+                level = 'Közepes kockázat'; levelClass = 'text-amber-400'; barClass = 'bg-amber-400';
+                advice = 'Van néhány figyelmeztető jel — nézz utána a hiányzó részleteknek (pl. audit riport, likviditás-zárolás), mielőtt komolyabb összeget mozgatsz.';
+            } else {
+                level = 'Alacsony kockázat'; levelClass = 'text-neon-green'; barClass = 'bg-neon-green';
+                advice = 'A megadott jelek alapján nincs nyilvánvaló red flag — ez nem garancia, csak annyit jelent, hogy ebben a listában nem találtál gyanús mintázatot.';
+            }
+            const scorePct = Math.min(100, Math.max(0, score));
+
+            out.innerHTML = `
+                <div class="rounded-xl bg-dark-900/60 border border-dark-750 p-3 mb-2">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <span class="text-[10px] uppercase font-bold text-slate-400">Kockázati pontszám</span>
+                        <span class="text-sm font-extrabold font-mono text-white">${seedChecked ? '100' : scorePct}/100</span>
+                    </div>
+                    <div class="w-full h-2 rounded-full bg-dark-800 overflow-hidden">
+                        <div class="h-full ${barClass}" style="width:${seedChecked ? 100 : scorePct}%"></div>
+                    </div>
+                    <div class="text-xs font-bold mt-1.5 ${levelClass}"><i class="fa-solid fa-triangle-exclamation mr-1"></i>${level}</div>
+                </div>
+                <div class="text-[11px] text-slate-300 leading-relaxed mb-2">${escapeHtml(advice)}</div>
+                <div class="text-[10px] text-slate-500">${checkedCount} figyelmeztető jel bejelölve a 8-ból.</div>
+                <div class="text-[9.5px] text-slate-600 mt-3 pt-2 border-t border-dark-750">Súlyok (seed phrase nélkül, max 100): Hozamígéret 20% • Zárolatlan likviditás 20% • Domain-eltérés 15% • Anonim csapat 15% • Sürgetés 10% • Koordinált hype 10% • Piramis-ösztönzés 10%</div>
+            `;
+        }
+
         // ================= DRAWDOWN VISSZANYERÉSI KALKULÁTOR (OKTATÁSI) =================
         function calcDrawdownRecovery() {
             const lossEl = document.getElementById('recovery-loss');
@@ -55775,6 +55911,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     'Lecke-jegyzetek, Tudástérkép és globális kereső (Ctrl+K) — egyben kereshetsz leckék, szószedet-fogalmak és a saját jegyzeteid között.',
                     'Replay mód valós múltbeli BTC/ETH árfolyamadatokkal, és új Közösségi Kérdezz-Felelek modul moderációval.',
                     'Új eszköz: Bróker Összehasonlító Pontozó — két bróker objektív összevetése szabályozottság, költségek, végrehajtás, platform, biztonság és ügyfélszolgálat alapján.',
+                    'Új eszköz: Kripto Csalás Kockázat-Ellenőrző — phishing/rug pull/pump-and-dump figyelmeztető jelek bejelölésével kapott 0-100-as kockázati pontszám.',
                     'Több kisebb pontossági és megjelenítési javítás a kalkulátorokban (egységes szám-formázás, negatív-nulla kijelzési hiba javítása, szigorúbb input-validáció a százalékos mezőknél).'
                 ]
             },
@@ -58921,6 +59058,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             395: { tool: 'brokerscore-modal', cta: 'Értékeld ki élesben egy bróker kiberbiztonsági felkészültségét a Bróker Összehasonlító Pontozóval' },
             401: { tool: 'brokerscore-modal', cta: 'Hasonlíts össze élesben két, különböző eszközosztályra specializálódott brókert a Bróker Összehasonlító Pontozóval' },
             413: { tool: 'brokerscore-modal', cta: 'Pontozd ki élesben egy bróker regisztrációs folyamatának megbízhatóságát a Bróker Összehasonlító Pontozóval' },
+            529: { tool: 'scamcheck-modal', cta: 'Futtasd le élesben a Kripto Csalás Kockázat-Ellenőrzőn a phishing/rug pull/pump-and-dump figyelmeztető jeleket' },
             209: { tool: 'execlatency-modal', cta: 'Számold ki élesben, mennyi slippage-költség különbség adódhat egy lassabb és egy gyorsabb végrehajtási latencia között' },
             41: { tool: 'sessions-modal', cta: 'Nézd meg élesben a Piaci Szekciók Óráját, és lásd, mikor zárnak/nyitnak a fő szekciók a pre-market/after-hours idősávhoz képest' },
             488: { tool: 'fibonacci', cta: 'Húzz egy Fibonacci-t a charton, és gyakorold a rajzeszköz pontos használatát' },
@@ -59333,7 +59471,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
