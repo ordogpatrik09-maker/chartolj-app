@@ -17023,6 +17023,13 @@ Mean-reversion,2.5</textarea>
                 <span class="text-xs font-bold text-white"><i class="fa-solid fa-calculator text-amber-400 mr-2"></i>Stratégiai Kalkulátorok</span>
                 <i class="fa-solid fa-chevron-right text-slate-500 text-xs"></i>
             </button>
+            <div id="install-app-card" data-mg="settings" style="--mo:31" class="glass-card rounded-xl p-3">
+                <button type="button" onclick="installApp()" class="w-full flex items-center justify-between gap-3">
+                    <span class="text-xs font-bold text-white text-left"><i class="fa-solid fa-mobile-screen-button text-neon-cyan mr-2"></i>Alkalmazás telepítése a telefonra</span>
+                    <span class="px-3 py-1.5 rounded-lg text-[11px] font-extrabold bg-neon-cyan text-dark-950 shrink-0">Telepítés</span>
+                </button>
+                <p id="install-app-hint" class="text-[10px] text-slate-500 mt-2 leading-relaxed">Saját ikonnal, teljes képernyőn indul a kezdőképernyődről.</p>
+            </div>
             <div data-mg="settings" style="--mo:31" class="glass-card rounded-xl p-3">
                 <button onclick="toggleDailyReminder()" class="w-full flex items-center justify-between">
                     <span class="text-xs font-bold text-white text-left"><i class="fa-solid fa-clock-rotate-left text-neon-cyan mr-2"></i>Napi gyakorlás-emlékeztető</span>
@@ -50307,7 +50314,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             ['🏆', 'Havi bajnokság', 'bajnokság havi heti verseny ranglista liga', `openMonthlyLeague('monthly')`],
             ['📚', 'Stratégia-könyvtár', 'stratégia könyvtár ema rsi macd bollinger kitörés pullback orb', `openStrategyLibrary()`],
             ['🖼️', 'Avatár-keretek', 'avatár keret profilkép coin vásárlás bolt', `openAvatarFrames()`],
-            ['📲', 'Telepítés iPhone-ra', 'telepítés iphone ipad ios kezdőképernyő app', `openIosInstallGuide()`],
+            ['📲', 'Alkalmazás telepítése', 'telepítés app letöltés telefon android iphone ipad ios kezdőképernyő ikon', `installApp()`],
             ['📍', 'Grafikon-feladatok', 'grafikon feladat támasz ellenállás koppints gyakorlás', `switchMobileTab('academy'); setTimeout(startChartTasks, 60)`],
             ['🎙️', '1 perces összefoglaló', 'mikrolecke összefoglaló tanár felolvas rövid', `switchMobileTab('academy'); setTimeout(() => startMicroLesson(), 60)`],
             ['🧪', 'Stratégia backtester', 'backtest stratégia ema rsi macd bollinger teszt múlt', `switchMobileTab('trade'); setTimeout(() => { openToolModal('backtest-modal'); renderBacktestAssetLabel(); }, 60)`],
@@ -58729,6 +58736,67 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                 localStorage.setItem('chartolj_ios_guide_seen', '1'); openIosInstallGuide();
             } catch (e) {}
         }, 15000);
+
+        // ---------- App-telepítés (PWA) — Android/Chrome telepítési ajánlat ----------
+        // A böngésző "beforeinstallprompt" eseményét eddig senki nem kezelte —
+        // ezért a telefon nem ajánlotta fel látható módon a telepítést.
+        // Most elkapjuk az eseményt, és mobilon egy saját "Telepítsd az appot"
+        // sávot + profil-gombot mutatunk (iOS-en / más böngészőben útmutatót).
+        let deferredInstallPrompt = null;
+        function installBannerEl() { return document.getElementById('pwa-install-banner'); }
+        function hideInstallBanner() { const b = installBannerEl(); if (b) b.remove(); }
+        function refreshInstallCard() {
+            const c = document.getElementById('install-app-card'); if (!c) return;
+            c.classList.toggle('hidden', isStandaloneApp());
+            const t = document.getElementById('install-app-hint');
+            if (t) t.textContent = deferredInstallPrompt ? 'Egy koppintás, és saját ikonnal, teljes képernyőn indul a kezdőképernyődről.'
+                : (isIosBrowser() ? 'iPhone-on Safariból a Megosztás → Főképernyőhöz adás menüvel telepíthető — megmutatjuk, hogyan.'
+                : 'Ha a böngésző nem kínálja fel magától, a ⋮ menüben az „Alkalmazás telepítése” vagy „Hozzáadás a kezdőképernyőhöz” pont is működik.');
+        }
+        function showInstallBanner() {
+            if (installBannerEl() || isStandaloneApp() || window.innerWidth >= 1024) return;
+            try { const d = Number(localStorage.getItem('chartolj_install_dismissed') || 0); if (d && Date.now() - d < 3 * 864e5) return; } catch (e) {}
+            const b = document.createElement('div');
+            b.id = 'pwa-install-banner';
+            b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Chartolj! telepítése');
+            b.style.cssText = 'position:fixed;left:12px;right:12px;bottom:calc(80px + env(safe-area-inset-bottom));z-index:9998';
+            b.className = 'glass-card rounded-2xl p-3 flex items-center gap-3 shadow-2xl border border-neon-cyan/30';
+            b.innerHTML = '<img src="icon-192.png" alt="" class="w-11 h-11 rounded-xl shrink-0">'
+                + '<div class="flex-1 min-w-0"><div class="text-xs font-extrabold text-white">Telepítsd a Chartolj! appot</div><div class="text-[10px] text-slate-400 leading-snug">Saját ikon, teljes képernyő, gyorsabb indulás.</div></div>'
+                + '<button type="button" onclick="installApp()" class="px-3 py-2 rounded-xl text-xs font-extrabold bg-neon-cyan text-dark-950 shrink-0">Telepítés</button>'
+                + '<button type="button" onclick="dismissInstallBanner()" aria-label="Bezárás" class="w-7 h-7 rounded-lg text-slate-400 hover:text-white shrink-0"><i class="fa-solid fa-xmark"></i></button>';
+            document.body.appendChild(b);
+        }
+        function dismissInstallBanner() { try { localStorage.setItem('chartolj_install_dismissed', String(Date.now())); } catch (e) {} hideInstallBanner(); }
+        function openGenericInstallGuide() {
+            miniQuiz = null; chartTask = null; microLesson = null;
+            document.getElementById('mini-quiz-title').textContent = '📲 Telepítés a kezdőképernyőre';
+            const step = (n, t) => `<li class="flex gap-3 items-start"><span class="shrink-0 w-6 h-6 rounded-full bg-neon-cyan/15 text-neon-cyan text-[11px] font-extrabold flex items-center justify-center">${n}</span><span class="text-xs text-slate-200 leading-relaxed">${t}</span></li>`;
+            document.getElementById('mini-quiz-body').innerHTML = `<p class="text-[11px] text-slate-400 mb-3">A böngésződ most nem kínálta fel automatikusan a telepítést — kézzel így megy (Androidon Chrome-mal a legegyszerűbb):</p>
+                <ol class="space-y-3">${step(1, 'Nyisd meg ezt az oldalt a <b>Chrome</b> böngészőben.')}${step(2, 'Koppints a jobb felső <b>⋮</b> (három pont) menüre.')}${step(3, 'Válaszd: <b>Alkalmazás telepítése</b> vagy <b>Hozzáadás a kezdőképernyőhöz</b>.')}${step(4, 'Erősítsd meg a <b>Telepítés</b> gombbal — kész!')}</ol>
+                <p class="text-[10px] text-slate-500 mt-3">Samsung Internetben: menü (☰) → <b>Oldal hozzáadása</b> → Kezdőképernyő.</p>
+                <div class="flex justify-end mt-4"><button type="button" onclick="miniQuizClose()" class="px-5 py-2 rounded-xl text-xs font-extrabold bg-neon-cyan text-dark-950">Értem</button></div>`;
+            document.getElementById('mini-quiz-modal').classList.remove('hidden');
+        }
+        async function installApp() {
+            if (isStandaloneApp()) { if (typeof showNotification === 'function') showNotification('✅ Az app már telepítve van, és onnan fut.'); return; }
+            if (deferredInstallPrompt) {
+                const p = deferredInstallPrompt; deferredInstallPrompt = null;
+                try { p.prompt(); const r = await p.userChoice; if (r && r.outcome === 'accepted') hideInstallBanner(); } catch (e) {}
+                refreshInstallCard(); return;
+            }
+            hideInstallBanner();
+            if (isIosBrowser()) openIosInstallGuide(); else openGenericInstallGuide();
+        }
+        window.addEventListener('beforeinstallprompt', e => {
+            e.preventDefault(); deferredInstallPrompt = e; refreshInstallCard();
+            setTimeout(showInstallBanner, 4000);
+        });
+        window.addEventListener('appinstalled', () => {
+            deferredInstallPrompt = null; hideInstallBanner(); refreshInstallCard();
+            if (typeof showNotification === 'function') showNotification('🎉 A Chartolj! felkerült a kezdőképernyődre!');
+        });
+        window.addEventListener('load', refreshInstallCard);
 
         // ---------- Fókuszkezelés az új párbeszédablakokban ----------
         // Megnyitáskor eltesszük, honnan jött a fókusz, és Tab-bal a dialóguson
