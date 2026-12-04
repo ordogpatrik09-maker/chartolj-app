@@ -17040,8 +17040,9 @@ Mean-reversion,2.5</textarea>
             <div data-mg="settings" style="--mo:32" class="glass-card rounded-xl p-3">
                 <div class="text-xs font-bold text-slate-300 mb-2" data-i18n="profile_language"><i class="fa-solid fa-globe mr-2 text-slate-500"></i>Nyelv</div>
                 <div class="flex items-center bg-dark-900 p-1 rounded-xl border border-dark-750">
-                    <button id="lang-btn-hu" onclick="setLanguage('hu')" class="flex-1 py-1.5 rounded-lg text-xs font-bold transition">Magyar</button>
-                    <button id="lang-btn-en" onclick="setLanguage('en')" class="flex-1 py-1.5 rounded-lg text-xs font-bold transition">English (beta)</button>
+                    <button id="lang-btn-hu" onclick="setLanguage('hu')" class="flex-1 py-1.5 rounded-lg text-[11px] font-bold whitespace-nowrap transition">Magyar</button>
+                    <button id="lang-btn-en" onclick="setLanguage('en')" class="flex-1 py-1.5 rounded-lg text-[11px] font-bold whitespace-nowrap transition">English (beta)</button>
+                    <button id="lang-btn-de" onclick="setLanguage('de')" class="flex-1 py-1.5 rounded-lg text-[11px] font-bold whitespace-nowrap transition">Deutsch (Beta)</button>
                 </div>
             </div>
             <div data-mg="settings" style="--mo:33" class="glass-card rounded-xl p-3">
@@ -18522,6 +18523,37 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // 2026-12: az 'en' blokk visszaállítva — mind az 552 lecke angol
             // fordítása elkészült (lessons-en/m0–m6.js). A felület többi része
             // fokozatosan kerül át a T(key) mechanizmusra, ezért 'béta'.
+            de: {
+                nav_home: 'Start', nav_trade: 'Handel', nav_academy: 'Akademie',
+                nav_progress: 'Fortschritt', nav_profile: 'Profil',
+                home_greeting_guest: 'Willkommen!', home_greeting_user: 'Willkommen, {name}!',
+                home_subtitle: 'Bereit für die nächste Übung?',
+                home_progress_label: 'Dein Fortschritt', home_lessons_suffix: 'Lektionen',
+                home_quick_actions: 'Schnell üben', home_action_trade: 'Demo-Handel',
+                home_action_academy: 'Lernen', home_action_progress: 'Fortschritt',
+                home_market_overview: 'Beobachtungsliste', home_market_simulated: '(simulierte Daten)',
+                home_market_demo_label: 'DEMO-Daten',
+                progress_title: 'Dein Fortschritt', progress_xp: 'XP', progress_coins: 'Coins',
+                progress_lessons: 'Abgeschlossene Lektionen', progress_ranks: 'Erhaltene Ränge',
+                progress_ranks_missions: 'Ränge, Missionen & Themen', progress_badges: 'Abzeichen',
+                profile_title: 'Profil', profile_guest: 'Gast', profile_no_account: 'Nicht angemeldet',
+                profile_login: 'Anmelden', profile_login_register: 'Anmelden / Registrieren',
+                profile_logout: 'Abmelden', profile_premium: 'Chartolj Premium',
+                profile_diagnostics: 'Erweitert / Diagnose', profile_premium_active: 'Premium aktiv',
+                profile_free_plan: 'Kostenloser Tarif', profile_language: 'Sprache',
+                premium_badge: 'PREMIUM', free_badge: 'KOSTENLOS',
+                academy_tab_lessons: 'Lektionen', academy_tab_gallery: 'Chartmuster',
+                academy_tab_whatif: 'Was wäre, wenn...', academy_tab_drill: 'Chart-Drill',
+                academy_tab_replay: 'Replay-Simulator', academy_tab_mistakes: 'Fehlerbank',
+                academy_tab_ai_analyzer: 'KI-Chartanalyse', academy_tab_hungarian: 'Ungarischer Markt',
+                academy_new_badge: 'Neu',
+                greeting_night_guest: 'Gute Nacht!', greeting_night_user: 'Gute Nacht, {name}!',
+                greeting_morning_guest: 'Guten Morgen!', greeting_morning_user: 'Guten Morgen, {name}!',
+                greeting_day_guest: 'Guten Tag!', greeting_day_user: 'Guten Tag, {name}!',
+                greeting_evening_guest: 'Guten Abend!', greeting_evening_user: 'Guten Abend, {name}!'
+            },
+            // 2026-12: 'de' blokk — mind az 552 lecke német fordítása kész
+            // (lessons-de/m0–m6.js). Ugyanaz a béta-korlát, mint az angolnál.
         };
 
         // IDEIGLENESEN nem olvasunk/írunk localStorage-ba a nyelvi beállításhoz
@@ -57293,11 +57325,11 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             const deleteAccountBtn = document.getElementById('profile-delete-account-btn');
             if (deleteAccountBtn) deleteAccountBtn.classList.toggle('hidden', !currentUser || currentUser.guest);
 
-            ['hu', 'en'].forEach(k => {
+            ['hu', 'en', 'de'].forEach(k => {
                 const b = document.getElementById('lang-btn-' + k);
                 if (!b) return;
                 b.setAttribute('aria-pressed', String(currentLang === k));
-                b.className = 'flex-1 py-1.5 rounded-lg text-xs font-bold transition ' + (currentLang === k ? 'bg-dark-800 text-white' : 'text-slate-400');
+                b.className = 'flex-1 py-1.5 rounded-lg text-[11px] font-bold whitespace-nowrap transition ' + (currentLang === k ? 'bg-dark-800 text-white' : 'text-slate-400');
             });
         }
 
@@ -59062,7 +59094,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             const btn = (k, l) => `<button type="button" onclick="setLessonLang('${k}').then(openLessonLanguage)" aria-pressed="${lessonLang === k}" class="flex-1 py-2.5 rounded-xl text-xs font-bold border ${lessonLang === k ? 'border-neon-cyan text-neon-cyan bg-neon-cyan/10' : 'border-dark-750 text-slate-300'}">${l}</button>`;
             document.getElementById('mini-quiz-body').innerHTML = `<div class="flex gap-2 mb-3">${btn('hu', '🇭🇺 Magyar')}${btn('en', '🇬🇧 English (béta)')}${deMods.length ? btn('de', '🇩🇪 Deutsch (béta)') : ''}</div>
                 <p class="text-[11px] text-slate-400">Angol: mind a 7 modul leckéi és kvízjei elérhetők${lessonLang === 'en' ? ` (${lessonsLangCount('en')} lecke)` : ''}; a navigáció és a főképernyők is angolra váltanak. Egyes további felületek (kalkulátorok, szószedet) egyelőre magyarok maradnak — ezért béta. Idegen nyelvű leckénél a felolvasás az adott nyelv hangján szól.</p>
-                ${deMods.length ? `<p class="text-[11px] text-slate-400 mt-2">Német: ${deFull ? 'mind a 7 modul elkészült' : 'szakaszosan készül, elérhető modul(ok): <b class="text-white">' + escapeHtml(deMods.join(', ')) + '</b> — a többi lecke magyarul marad'}${lessonLang === 'de' ? ` (${lessonsLangCount('de')} lecke)` : ''}.</p>` : ''}`;
+                ${deMods.length ? `<p class="text-[11px] text-slate-400 mt-2">Német: ${deFull ? 'mind a 7 modul leckéi és kvízjei elérhetők; a navigáció és a főképernyők is németre váltanak (ugyanazzal a béta-korláttal, mint az angol)' : 'szakaszosan készül, elérhető modul(ok): <b class="text-white">' + escapeHtml(deMods.join(', ')) + '</b> — a többi lecke magyarul marad'}${lessonLang === 'de' ? ` (${lessonsLangCount('de')} lecke)` : ''}.</p>` : ''}`;
             document.getElementById('mini-quiz-modal').classList.remove('hidden');
         }
         if (lessonLang !== 'hu') setTimeout(() => setLessonLang(lessonLang), 0);

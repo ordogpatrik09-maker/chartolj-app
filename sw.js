@@ -27,7 +27,7 @@
 //   törli a régi verziójú cache-eket, hogy ne halmozódjon a tárhely.
 // =====================================================================
 
-const CACHE_NAME = 'chartolj-shell-v6';
+const CACHE_NAME = 'chartolj-shell-v7';
 const SHELL_ASSETS = [
     './',
     './index.html',
