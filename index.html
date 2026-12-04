@@ -8385,7 +8385,7 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
             <input type="number" inputmode="decimal" id="milestone-step-pct" value="20" step="1" min="1" max="100" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-green/50">
 
             <label class="text-[11px] font-semibold text-slate-400" for="milestone-risk-pct">Kockázati % (a tétméret a tőke hány %-a legyen)</label>
-            <input type="number" inputmode="decimal" id="milestone-risk-pct" value="1" step="0.1" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-neon-green/50">
+            <input type="number" inputmode="decimal" id="milestone-risk-pct" value="1" step="0.1" min="0.01" max="100" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-neon-green/50">
 
             <button onclick="calcMilestoneSizing()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-green text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition">
                 Kiszámolás
@@ -41005,6 +41005,20 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // kalkulátorának validációs mintájával.
             if (!Number.isFinite(startCapital) || startCapital <= 0 || !Number.isFinite(currentCapital) || currentCapital <= 0 || !Number.isFinite(stepPct) || stepPct <= 0 || !Number.isFinite(riskPct) || riskPct <= 0) {
                 out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg egy nullánál nagyobb, véges kezdő tőkét, egy nullánál nagyobb, véges jelenlegi tőkét, egy nullánál nagyobb, véges mérföldkő-lépésközt, és egy nullánál nagyobb, véges kockázati %-ot!</div>`;
+                return;
+            }
+
+            // JAVÍTÁS: a kockázati % mezőn a "max" HTML-attribútum (a többi
+            // "kockázat/trade %" kalkulátorral — ruin-riskpct, atr-riskpct,
+            // propchallenge-risk-pct, backtest-autoror-riskpct — konzisztensen)
+            // csak a spinner-nyilakra hat, billentyűzetes beírásnál nem korlátoz.
+            // Enélkül egy 100 fölötti (pl. "250") kockázati % egy olyan ajánlott
+            // tétméretet adott eredményül, ami NAGYOBB, mint az effektív tőke —
+            // ezt félrevezető, hamisan hihető szám helyett most explicit, érthető
+            // hibaüzenet jelzi, ugyanazzal a 0–100 tartomány-ellenőrzéssel, amit az
+            // app többi, azonos jelentésű mezője már alkalmaz.
+            if (riskPct > 100) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A kockázati %-nak 0 és 100 között kell lennie — nem kockáztathatsz a tőkédnél nagyobb hányadot egyetlen tételen.</div>`;
                 return;
             }
 
