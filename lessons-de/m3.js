@@ -1041,3 +1041,1191 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 2: Lektionen 85–168 ----
+Object.assign(window.LESSONS_DE, {
+ "85": {
+  "t": "Grundlagen des Hedgings im Daytrading",
+  "s": "Wenn du Risiko mit einer Gegenposition senkst",
+  "cards": [
+   {
+    "t": "Was ist Hedging?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Hedging</strong> (Absicherung) bedeutet, das Risiko einer bestehenden Position mit einer ANDEREN, gegenläufigen oder korrelierten Position zu senken — Ziel ist nicht Gewinnmaximierung, sondern Risikodämpfung.</p>"
+   },
+   {
+    "t": "Ein einfaches Daytrading-Beispiel",
+    "b": "<p>Hast du eine Long-Position in einer Tech-Aktie und befürchtest einen kurzfristigen Marktrückgang, <strong style=\"color:#FF3D5A\">kannst du eine kleinere Short-Position auf einen Tech-Index eröffnen</strong> — das gleicht dein Risiko teilweise aus, falls der Sektor fällt.</p>"
+   },
+   {
+    "t": "Warum ist Hedging nicht kostenlos?",
+    "b": "<p>Hedging <strong style=\"color:#FF3D5A\">verringert auch den möglichen Gewinn</strong>, nicht nur den Verlust — läuft deine ursprüngliche Position gut, „knabbert“ der Verlust der Absicherung an diesem Gewinn.</p>"
+   },
+   {
+    "t": "Warum ist das für die meisten Daytrader kein Hauptwerkzeug?",
+    "b": "<p>Wegen des kurzen Zeitrahmens im Daytrading <strong style=\"color:#FF3D5A\">schließen die meisten Trader ihre Position lieber einfach</strong>, wenn sie besorgt sind, statt eine komplexe Zwei-Positionen-Absicherung zu pflegen — Hedging ist im längerfristigen oder institutionellen Handel verbreiteter.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Grundprinzip des Hedgings?",
+    "o": [
+     "Die bestehende Position für höheren Ertrag zu verdoppeln",
+     "Eine Gegenposition zu eröffnen, um bestehendes Risiko zu senken",
+     "Die Position für eine größere Auszahlung zu vergrößern",
+     "Das Risiko in der Hoffnung auf höheren Gewinn bewusst deutlich zu erhöhen"
+    ],
+    "e": "Hedging bedeutet, eine Gegenposition zu eröffnen, um das Risiko des bestehenden Exposures zu senken."
+   },
+   {
+    "q": "Warum senkt Hedging auch das Potenzial für Nettogewinn?",
+    "o": [
+     "Tut es nicht, es lässt den möglichen Gewinn immer unverändert",
+     "Weil Hedging nur den Verlust erhöht und den Gewinn nicht berührt",
+     "Die Gegenposition begrenzt neben dem Verlust auch den Gewinn",
+     "Weil Hedging den Gewinn stets automatisch verdoppelt"
+    ],
+    "e": "Hedging begrenzt möglichen Verlust und möglichen Gewinn zugleich, weil es die Bewegung ausgleicht."
+   },
+   {
+    "q": "Warum ist Hedging im Daytrading komplizierter als langfristig?",
+    "o": [
+     "Weil Daytrading jeden Einsatz von Hedging ausschließt",
+     "Ist es nicht, in beiden Fällen genau gleich einfach",
+     "Wegen des kurzen Zeitrahmens bleibt weniger Zeit, die Absicherung genau einzustellen",
+     "Weil Hedging nur langfristigen Anlegern zur Verfügung steht"
+    ],
+    "e": "Wegen des kurzen Zeitrahmens im Daytrading bleibt weniger Zeit, die Absicherung genau und durchdacht einzurichten."
+   },
+   {
+    "q": "Welche einfache Form des Hedgings kann ein Daytrader nutzen?",
+    "o": [
+     "Den Einsatz in derselben Richtung bewusst deutlich zu erhöhen",
+     "Ausschließlich komplexe, mehrbeinige Optionsstrategien",
+     "Stets ausschließlich die ganze Position sofort vollständig zu schließen",
+     "Eine kleinere Position in einem korrelierten, aber gegenläufigen Instrument"
+    ],
+    "e": "Eine einfachere Form ist eine kleinere, ausgleichende Position in einem korrelierten, aber gegenläufigen Instrument."
+   },
+   {
+    "q": "Warum ersetzt Hedging keine angemessene Positionsgröße?",
+    "o": [
+     "Hedging bringt zusätzliche Komplexität und Kosten und löst nicht jedes Risiko",
+     "Doch, Hedging macht die Positionsgröße stets überflüssig",
+     "Weil Hedging in jedem Fall automatisch null Risiko garantiert",
+     "Weil die Positionsgröße bei abgesicherter Position nie relevant ist"
+    ],
+    "e": "Hedging bringt zusätzliche Komplexität und Kosten (z. B. Spread) und löst nicht jedes Risiko für sich allein."
+   }
+  ]
+ },
+ "95": {
+  "t": "Umgang mit Black-Swan-Ereignissen",
+  "s": "Wenn etwas völlig Unerwartetes und Extremes passiert",
+  "cards": [
+   {
+    "t": "Was ist ein Black-Swan-Ereignis?",
+    "b": "<p>Ein <strong style=\"color:#FF3D5A\">Schwarzer Schwan</strong> ist ein extrem seltenes, nahezu unvorhersehbares Ereignis mit extremer Wirkung — z. B. eine unerwartete globale Krise, ein nie dagewesener Marktcrash.</p>"
+   },
+   {
+    "t": "Warum kann man sich darauf nicht im klassischen Sinn „vorbereiten“?",
+    "b": "<p>Da Black-Swan-Ereignisse per Definition <strong style=\"color:#FF3D5A\">unvorhersehbar</strong> sind, lässt sich keine konkrete Strategie zu ihrer Vorhersage bauen — Vorbereitung betrifft eher den Umgang mit den FOLGEN.</p>"
+   },
+   {
+    "t": "Warum sind Stop-Loss und Risikomanagement der einzige echte Schutz?",
+    "b": "<p>Bei einem Black-Swan-Ereignis kann nur <strong style=\"color:#FF3D5A\">strenges, vorab eingestelltes Risikomanagement</strong> (kleine Positionsgröße, Stop-Loss, geringer Hebel) deinen Schaden tatsächlich begrenzen — keine Analyse sagt solche Ereignisse genau voraus.</p>"
+   },
+   {
+    "t": "Warum ist übermäßiger Hebel gerade dann gefährlich?",
+    "b": "<p>Bei einem Black-Swan-Ereignis kann sich der Markt <strong style=\"color:#FF3D5A\">extrem schnell und extrem stark</strong> bewegen — mit hohem Hebel kann das leicht zum Verlust des gesamten Kapitals und in manchen Fällen sogar zu einem negativen Kontostand führen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Black-Swan-Ereignis?",
+    "o": [
+     "Regelmäßige, gründliche Durchsicht des täglichen Wirtschaftskalenders",
+     "Tägliche Überprüfung der Risikomanagement-Regeln",
+     "Ein häufiges, gut vorhersehbares Ereignis",
+     "Ein extrem seltenes, unvorhersehbares Ereignis mit extremer Wirkung"
+    ],
+    "e": "Ein Schwarzer Schwan ist ein extrem seltenes, nahezu unvorhersehbares Ereignis mit extremer Marktwirkung."
+   },
+   {
+    "q": "Warum lässt sich keine Strategie zu ihrer Vorhersage bauen?",
+    "o": [
+     "Weil sie nur theoretische Begriffe sind",
+     "Per Definition sind sie unvorhersehbar",
+     "Doch, sie lassen sich genau vorhersagen",
+     "Weil sie nie eintreten"
+    ],
+    "e": "Black-Swan-Ereignisse sind per Definition unvorhersehbar, daher lässt sich keine Strategie auf ihre Vorhersage bauen."
+   },
+   {
+    "q": "Was ist der einzige echte Schutz gegen Black-Swan-Ereignisse?",
+    "o": [
+     "Es gibt gar keinen Schutz",
+     "Maximaler Hebel",
+     "Die Zukunft genau vorherzusagen",
+     "Strenges Risikomanagement (kleine Position, Stop-Loss)"
+    ],
+    "e": "Strenges, vorab eingestelltes Risikomanagement ist der einzige echte Schutz, da das Ereignis selbst nicht vorhersehbar ist."
+   },
+   {
+    "q": "Warum ist hoher Hebel in solchen Momenten gefährlich?",
+    "o": [
+     "Der Markt kann sich extrem bewegen, was zum Verlust des ganzen Kapitals führen kann",
+     "Der Hebel sinkt in solchen Momenten automatisch",
+     "Hebel bietet immer Schutz",
+     "Weil der Hebel in solchen Momenten automatisch auf null fällt"
+    ],
+    "e": "Bei einem Black-Swan-Ereignis kann sich der Markt extrem bewegen; mit hohem Hebel kann das katastrophal sein."
+   },
+   {
+    "q": "Was ist die wichtigste Lehre zu Black-Swan-Ereignissen?",
+    "o": [
+     "Risikomanagement zählt, auch wenn das Ereignis nicht vorhersehbar ist",
+     "Schwarze Schwäne betreffen Daytrader nie",
+     "Man muss immer mit maximalem Hebel handeln",
+     "Risikomanagement ist nie nötig"
+    ],
+    "e": "Strenges Risikomanagement ist unerlässlich, auch wenn das konkrete Ereignis nicht vorhersehbar ist."
+   }
+  ]
+ },
+ "96": {
+  "t": "Hebelstufen nach Anlageklasse",
+  "s": "Warum ein Devisenpaar und eine Aktie unterschiedlichen Maximalhebel bekommen",
+  "cards": [
+   {
+    "t": "Warum unterscheiden sich die Maximalhebel je nach Instrument?",
+    "b": "<p>Aufsichtsbehörden und Broker legen den maximal erlaubten Hebel <strong style=\"color:#FF3D5A\">anhand der historischen Volatilität</strong> fest — ein stabileres, weniger volatiles Instrument (z. B. ein Hauptwährungspaar) kann höheren Hebel bekommen als ein volatileres (z. B. eine Kryptowährung).</p>"
+   },
+   {
+    "t": "Forex hat typischerweise höheren Hebel",
+    "b": "<p><strong style=\"color:#FF3D5A\">Hauptwährungspaare</strong> (z. B. EUR/USD) bekamen wegen ihrer relativ geringen Tagesvolatilität in vielen Rechtsordnungen traditionell höheren Hebel als andere Anlageklassen.</p>"
+   },
+   {
+    "t": "Kryptowährungen haben (auf regulierten Plattformen) typischerweise geringeren erlaubten Hebel",
+    "b": "<p>Wegen der <strong style=\"color:#FF3D5A\">höheren natürlichen Volatilität</strong> von Kryptowährungen erlauben viele regulierte Plattformen dort einen geringeren Maximalhebel als bei klassischen Währungspaaren.</p>"
+   },
+   {
+    "t": "Warum sollte man das im eigenen Risikomanagement berücksichtigen?",
+    "b": "<p>Nur weil eine Plattform <strong style=\"color:#FF3D5A\">hohen Hebel erlaubt</strong>, musst du ihn nicht nutzen — entscheide über deinen tatsächlichen Hebel nach deiner eigenen Risikotoleranz, nicht nach dem Maximum der Plattform.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum kann sich der Maximalhebel je nach Anlageklasse unterscheiden?",
+    "o": [
+     "Kann er nicht, für jedes Instrument gilt genau dasselbe Maximum",
+     "Weil der Broker ihn überall zufällig und willkürlich festlegt",
+     "Aufsichtsbehörden legen die Grenze nach der Volatilität des Instruments fest",
+     "Weil Hebelgrenzen überhaupt nur am Devisenmarkt existieren"
+    ],
+    "e": "Aufsichtsbehörden legen den maximal erlaubten Hebel oft nach der typischen Volatilität des Instruments fest."
+   },
+   {
+    "q": "Warum kann Forex typischerweise höheren Hebel bekommen als Aktien?",
+    "o": [
+     "Weil Forex stets als völlig risikolose Anlageklasse gilt",
+     "Weil Aktienkurse eingefroren sind und nie schwanken",
+     "Devisenpaare bewegen sich typischerweise mit geringerer Tagesvolatilität",
+     "Weil das Gesetz die Broker in jeder Rechtsordnung gleich dazu verpflichtet"
+    ],
+    "e": "Devisenpaare bewegen sich typischerweise mit geringerer Tagesvolatilität als viele Aktien, was höheren Hebel erlauben kann."
+   },
+   {
+    "q": "Warum ist hoher Hebel bei einem volatilen Instrument riskant?",
+    "o": [
+     "Weil Volatilität nie mit dem Hebelrisiko zusammenhängt",
+     "Ist er nicht, unabhängig von der Volatilität stets sicher",
+     "Weil hoher Hebel das tatsächliche Risiko stets senkt",
+     "Ein kleiner Ausschlag eines volatilen Instruments kann einen Großteil der Margin vernichten"
+    ],
+    "e": "Mit hohem Hebel kann eine kleine Bewegung eines volatilen Instruments einen unverhältnismäßig großen Verlust gegenüber dem eingesetzten Kapital verursachen."
+   },
+   {
+    "q": "Warum lohnt es sich, in der Praxis unter dem regulierten Maximum zu bleiben?",
+    "o": [
+     "Lohnt sich nicht, man muss immer den maximal erlaubten Hebel nutzen",
+     "Weil Aufsichtsbehörden in jedem Fall eine zu niedrige Grenze setzen",
+     "Weil maximaler Hebel stets Gewinn garantiert",
+     "Das regulierte Maximum heißt nicht, dass es immer eine kluge Wahl ist"
+    ],
+    "e": "Das regulierte Maximum ist nur eine Obergrenze; sie voll auszuschöpfen, ist nicht immer klug."
+   },
+   {
+    "q": "Warum ist es wichtig, die Hebelregeln des eigenen Brokers zu prüfen?",
+    "o": [
+     "Je nach Anlageklasse und Rechtsordnung können andere Regeln gelten",
+     "Es ist egal, jeder Broker wendet genau dieselben Regeln an",
+     "Weil der Broker stets automatisch den niedrigsten Hebel anwendet",
+     "Weil der Hebel das tatsächliche Risiko in keinem Fall beeinflusst"
+    ],
+    "e": "Hebelregeln können je nach Anlageklasse und Rechtsordnung erheblich abweichen, daher lohnt sich die Prüfung."
+   }
+  ]
+ },
+ "101": {
+  "t": "Chance-Risiko in der Praxis: ein Live-Beispiel",
+  "s": "Wir gehen eine echte Situation Schritt für Schritt durch",
+  "cards": [
+   {
+    "t": "Die Ausgangslage",
+    "b": "<p>Angenommen, eine Aktie steht bei 50 $, bei 48 $ liegt eine nahe Unterstützung (dort setzt du den Stop-Loss), und bei 56 $ ein früherer Widerstand (dort peilst du den Take-Profit an). <strong style=\"color:#FF3D5A\">Rechnen wir, ob sich dieser Trade lohnt.</strong></p>"
+   },
+   {
+    "t": "Risiko und Ertrag berechnen",
+    "b": "<p>Risiko pro Einheit: 50 $ − 48 $ = <strong style=\"color:#FF3D5A\">2 $</strong>. Ertrag pro Einheit: 56 $ − 50 $ = <strong style=\"color:#FF3D5A\">6 $</strong>. Chance-Risiko-Verhältnis: 6 $ ÷ 2 $ = <strong style=\"color:#FF3D5A\">1:3</strong> — ein ausgezeichnetes Verhältnis.</p>"
+   },
+   {
+    "t": "Die Positionsgröße hinzufügen",
+    "b": "<p>Ist dein Konto 10.000 $ groß und befolgst du die 1-%-Regel, <strong style=\"color:#FF3D5A\">kannst du bei diesem Trade höchstens 100 $ riskieren</strong>. Da das Risiko pro Einheit 2 $ beträgt, heißt das 100 $ ÷ 2 $ = <strong style=\"color:#FF3D5A\">50 Einheiten</strong>.</p>"
+   },
+   {
+    "t": "Das Gesamtbild",
+    "b": "<p>Mit 50 Einheiten: Löst der Stop-Loss aus, <strong style=\"color:#FF3D5A\">verlierst du 100 $ (1 % des Kapitals)</strong>; wird der Take-Profit erreicht, <strong style=\"color:#FF3D5A\">gewinnst du 300 $ (3 % des Kapitals)</strong> — genau diese Art mathematisch fundierter Entscheidung lohnt sich vor jedem Trade.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Wie hoch ist das Risiko pro Einheit im Beispiel (Einstieg 50 $, Stop 46 $)?",
+    "o": [
+     "10 $",
+     "2 $",
+     "5 $",
+     "4 $"
+    ],
+    "e": "Das Risiko pro Einheit ist die Differenz zwischen Einstiegskurs und Stop: 50 $ − 46 $ = 4 $."
+   },
+   {
+    "q": "Wie hoch ist der Ertrag pro Einheit im Beispiel (Einstieg 50 $, Ziel 56 $)?",
+    "o": [
+     "12 $",
+     "3 $",
+     "7 $",
+     "6 $"
+    ],
+    "e": "Der Ertrag pro Einheit ist die Differenz zwischen Kursziel und Einstieg: 56 $ − 50 $ = 6 $."
+   },
+   {
+    "q": "Wie hoch ist das Chance-Risiko-Verhältnis in diesem konkreten Beispiel?",
+    "o": [
+     "1:1,5",
+     "1:4",
+     "1:8",
+     "1:1"
+    ],
+    "e": "Das Chance-Risiko-Verhältnis: 6 $ (Ertrag) ÷ 4 $ (Risiko) = 1:1,5."
+   },
+   {
+    "q": "Warum ist das Üben mit konkreten Zahlen wichtig?",
+    "o": [
+     "Konkretes Rechnen hilft, schnelle Echtzeitentscheidungen zu üben",
+     "Weil konkrete Zahlen stets etwas anderes bedeuten als die Theorie",
+     "Weil nur der Broker dieses Verhältnis genau berechnen kann",
+     "Ist es nicht, das theoretische Verständnis reicht allein"
+    ],
+    "e": "Üben mit konkreten Zahlen hilft, schnelle Echtzeitentscheidungen während des Tradings einzuüben."
+   },
+   {
+    "q": "Was tun, wenn das Verhältnis unter der eigenen Mindestschwelle liegt?",
+    "o": [
+     "Den Trade meiden oder die Niveaus anpassen",
+     "Den Stop-Loss in diesem Fall ganz weglassen",
+     "Die Positionsgröße zum Ausgleich deutlich erhöhen",
+     "Immer einsteigen, völlig unabhängig vom Verhältnis"
+    ],
+    "e": "Liegt das Verhältnis unter dem eigenen akzeptierten Minimum, lohnt es sich, den Trade zu meiden oder die Ein-/Ausstiegsniveaus anzupassen."
+   }
+  ]
+ },
+ "111": {
+  "t": "Der garantierte Stop-Loss",
+  "s": "Der Stop-Typ, der den Kurs auch unter extremen Marktbedingungen hält",
+  "cards": [
+   {
+    "t": "Was ist ein garantierter Stop-Loss?",
+    "b": "<p>Ein <strong style=\"color:#FF3D5A\">garantierter Stop-Loss (GSL)</strong> ist eine Premiumleistung mancher Broker — sie versprechen, dass der Stop genau zum festgelegten Kurs ausgeführt wird, UNABHÄNGIG von Kurslücken oder extremem Slippage.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom klassischen Stop-Loss?",
+    "b": "<p>Ein klassischer Stop-Loss <strong style=\"color:#FF3D5A\">garantiert bei extremen Marktbewegungen (Gap, plötzlicher Absturz) nicht den genauen Kurs</strong> — der GSL schützt genau davor, gegen eine Zusatzgebühr.</p>"
+   },
+   {
+    "t": "Warum kostet dieser Schutz extra?",
+    "b": "<p>Der Broker <strong style=\"color:#FF3D5A\">übernimmt hinter dem garantierten Stop selbst das Slippage-Risiko</strong> — daher kostet diese Leistung typischerweise einen Aufschlag (breiterer Spread oder separate Gebühr).</p>"
+   },
+   {
+    "t": "Wann lohnt es sich, ihn in Betracht zu ziehen?",
+    "b": "<p>Ein GSL kann besonders bei <strong style=\"color:#FF3D5A\">volatilen Instrumenten oder beim Handel um wichtige Nachrichten</strong> nützlich sein, wo das Slippage-Risiko eines klassischen Stop-Loss deutlich höher ist als sonst.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein garantierter Stop-Loss?",
+    "o": [
+     "Ein Stop-Typ, der die Ausführung zum angegebenen Kurs auch über eine Lücke hinweg garantiert",
+     "Eine Art Take-Profit-Order, die immer den besten Kurs garantiert",
+     "Ein Stop, den der Broker jederzeit entfernen kann",
+     "Ein Stop, den der Broker nach Belieben verschieben darf"
+    ],
+    "e": "Ein garantierter Stop-Loss ist ein Stop-Typ, der die Ausführung zum angegebenen Kurs auch bei einer Kurslücke garantiert."
+   },
+   {
+    "q": "Warum ist ein garantierter Stop-Loss typischerweise teurer?",
+    "o": [
+     "Weil ein garantierter Stop nie ausgeführt wird und daher keine echten Kosten hat",
+     "Der Broker kann für die Garantie eine Zusatzgebühr verlangen",
+     "Weil ein garantierter Stop für den Broker stets geringeres Risiko bedeutet",
+     "Er ist nicht teurer, er kostet immer genau so viel wie ein einfacher Stop"
+    ],
+    "e": "Ein garantierter Stop-Loss ist typischerweise teurer, weil der Broker für die Garantie eine Zusatzgebühr verlangen kann."
+   },
+   {
+    "q": "Wann kann ein garantierter Stop besonders nützlich sein?",
+    "o": [
+     "Nur wenn der Markt an dem Tag offiziell geschlossen ist",
+     "Bei extremer Volatilität oder um Nachrichten, wenn Gap-Risiko besteht",
+     "Nur bei extrem kleiner Positionsgröße, sonst nicht",
+     "Nie, er bedeutet stets nur unnötige Zusatzkosten"
+    ],
+    "e": "Ein garantierter Stop kann bei extremer Volatilität oder um wichtige Nachrichten besonders nützlich sein, wenn das Risiko einer Kurslücke besteht."
+   },
+   {
+    "q": "Worin unterscheidet er sich beim Slippage vom klassischen Stop-Loss?",
+    "o": [
+     "Der garantierte Stop beseitigt das Slippage-Risiko gegenüber dem klassischen",
+     "Der garantierte Stop trägt stets größeres Slippage-Risiko",
+     "Kein wesentlicher Unterschied, beide tragen genau dasselbe Slippage-Risiko",
+     "Der klassische Stop ist stets genauer als die garantierte Version"
+    ],
+    "e": "Ein garantierter Stop-Loss beseitigt das Slippage-Risiko, während ein klassischer Stop beim Auslösen zur Market-Order wird und Slippage ausgesetzt ist."
+   },
+   {
+    "q": "Warum ist er nicht bei jedem Broker und jedem Instrument verfügbar?",
+    "o": [
+     "Die Garantie bedeutet für den Broker zusätzliches Risiko und Kosten",
+     "Er ist überall verfügbar, jeder Broker bietet ihn für jedes Instrument",
+     "Weil ein garantierter Stop bei keinem Instrument technisch möglich ist",
+     "Weil das Gesetz diese Leistung in den meisten Rechtsordnungen verbietet"
+    ],
+    "e": "Die Garantie bedeutet für den Broker zusätzliches Risiko und Kosten, daher ist sie nicht bei jedem Instrument und Broker verfügbar."
+   }
+  ]
+ },
+ "112": {
+  "t": "Beta — Messung der Marktsensitivität",
+  "s": "Wie stark sich ein Instrument im Verhältnis zum Gesamtmarkt bewegt",
+  "cards": [
+   {
+    "t": "Was ist Beta?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Beta</strong> misst, wie empfindlich der Kurs eines Instruments auf die Bewegung des Gesamtmarkts (z. B. eines großen Index) reagiert — ein Beta von 1,0 bedeutet, dass sich das Instrument im Schnitt mit dem Markt bewegt.</p>"
+   },
+   {
+    "t": "Was bedeutet ein hohes Beta (>1)?",
+    "b": "<p>Ein <strong style=\"color:#FF3D5A\">Beta über 1</strong> bedeutet, dass sich das Instrument STÄRKER bewegt als der Markt — steigt der Markt um 1 %, kann sich ein Instrument mit Beta 2 im Schnitt um 2 % bewegen.</p>"
+   },
+   {
+    "t": "Was bedeutet ein niedriges Beta (<1)?",
+    "b": "<p>Ein <strong style=\"color:#FF3D5A\">Beta unter 1</strong> bedeutet, dass sich das Instrument WENIGER bewegt als der Markt — es reagiert weniger empfindlich auf die Bewegung des Gesamtmarkts.</p>"
+   },
+   {
+    "t": "Warum ist das für Daytrader relevant?",
+    "b": "<p>Instrumente mit hohem Beta bieten <strong style=\"color:#FF3D5A\">größeres tägliches Bewegungspotenzial</strong> (mehr Chancen, aber auch mehr Risiko), solche mit niedrigem Beta sind stabiler, bieten aber weniger kurzfristige Gelegenheiten.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was misst Beta?",
+    "o": [
+     "Die Dividendenrendite eines Instruments",
+     "Die Kursempfindlichkeit eines Instruments gegenüber der Bewegung des Gesamtmarkts",
+     "Die tägliche Kursspanne des Instruments",
+     "Das tägliche Handelsvolumen"
+    ],
+    "e": "Beta misst die Kursempfindlichkeit eines Instruments gegenüber der Bewegung des Gesamtmarkts (z. B. eines Index)."
+   },
+   {
+    "q": "Was bedeutet ein Beta größer als 1?",
+    "o": [
+     "Das Instrument ist stets weniger volatil als der Gesamtmarkt",
+     "Das Instrument bewegt sich in keinem Fall mit dem Markt",
+     "Das Instrument ist volatiler als der Gesamtmarkt",
+     "Das Instrument bewegt sich genau eins zu eins wie der Markt"
+    ],
+    "e": "Ein Beta größer als 1 bedeutet, dass das Instrument volatiler ist und sich stärker bewegt als der Gesamtmarkt."
+   },
+   {
+    "q": "Was bedeutet ein Beta kleiner als 1?",
+    "o": [
+     "Das Instrument ist weniger volatil als der Gesamtmarkt",
+     "Das Instrument bewegt sich nie und bleibt auf völlig festem Kurs",
+     "Das Instrument ist ausnahmslos immer volatiler als der Markt",
+     "Das Instrument bewegt sich stets gegen den Markt"
+    ],
+    "e": "Ein Beta kleiner als 1 bedeutet, dass das Instrument weniger volatil ist und sich schwächer bewegt als der Gesamtmarkt."
+   },
+   {
+    "q": "Warum ist das Wissen um Beta bei der Positionsgröße nützlich?",
+    "o": [
+     "Weil Beta ausschließlich zur Bestimmung der Brokerprovision dient",
+     "Es ist egal, Beta beeinflusst die Positionsgröße nie",
+     "Weil Beta stets automatisch gleiches Risiko garantiert",
+     "Es hilft, das echte Risiko zwischen Instrumenten unterschiedlicher Volatilität auszugleichen"
+    ],
+    "e": "Das Wissen um Beta hilft, das echte Risiko-Exposure zwischen Instrumenten unterschiedlicher Volatilität auszugleichen."
+   },
+   {
+    "q": "Warum ist Beta kein perfektes oder festes Maß?",
+    "o": [
+     "Es ist perfekt und fest, es ändert sich unter keinen Umständen",
+     "Weil Beta sich stets sofort, in Echtzeit, jede Minute aktualisiert",
+     "Weil Beta nur Theorie ist und praktisch nie berechnet werden kann",
+     "Es beruht auf historischen Daten, die sich ändern können, ohne Garantie für die Zukunft"
+    ],
+    "e": "Beta ist eine Schätzung auf Basis historischer Daten, die sich ändern kann und kein garantiertes Maß künftigen Verhaltens ist."
+   }
+  ]
+ },
+ "123": {
+  "t": "Das Konzept der Stop-Loss-Jagd",
+  "s": "Wenn andere genau dein Stop-Niveau ins Visier nehmen",
+  "cards": [
+   {
+    "t": "Was ist Stop-Loss-Jagd?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Stop-Loss-Jagd</strong> (Stop Hunting) ist das Phänomen bzw. die Theorie, dass größere Marktteilnehmer den Kurs bewusst zu einem Niveau bewegen, an dem bekanntermaßen viele Stop-Loss-Orders liegen, um sie auszulösen.</p>"
+   },
+   {
+    "t": "Warum ballen sich Stop-Loss-Orders an bestimmten Niveaus?",
+    "b": "<p>Viele Trader setzen ihren Stop an <strong style=\"color:#FF3D5A\">dieselben „runden“ oder technisch offensichtlichen Niveaus</strong> (z. B. knapp unter eine gut sichtbare Unterstützung) — das erzeugt eine vorhersehbare Ballung.</p>"
+   },
+   {
+    "t": "Warum ist dieses Phänomen umstritten?",
+    "b": "<p>Obwohl viele Trader an Stop-Loss-Jagd glauben, <strong style=\"color:#FF3D5A\">ist objektiv schwer zu beweisen</strong>, ob eine Bewegung eine bewusste „Jagd“ war oder nur das Ergebnis normaler Marktvolatilität.</p>"
+   },
+   {
+    "t": "Wie kann man sich schützen, egal ob man daran glaubt?",
+    "b": "<p>Ob es das Phänomen gibt oder nicht, der Schutz ist derselbe: <strong style=\"color:#FF3D5A\">Setz deinen Stop nicht auf das offensichtliche, „runde“ Niveau</strong> — platziere ihn etwas weiter entfernt, an einem weniger offensichtlichen, aber technisch begründeten Punkt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Stop-Loss-Jagd?",
+    "o": [
+     "Das Phänomen, dass Stops in Wahrheit nie auslösen",
+     "Ein Ordertyp, der stets die Ausführung garantiert",
+     "Die Berechnungsmethode der täglichen Gesamtprovision des Brokers",
+     "Die Theorie, dass große Akteure den Kurs zu Niveaus mit vielen Stops bewegen"
+    ],
+    "e": "Nach der Theorie der Stop-Loss-Jagd bewegen große Akteure den Kurs womöglich zum Niveau gebündelter Stops."
+   },
+   {
+    "q": "Warum ballen sich Stops an bestimmten Niveaus?",
+    "o": [
+     "Weil es für jedes Instrument nur ein einziges richtiges Stop-Niveau gibt",
+     "Zufällig, dahinter steckt nie eine Logik",
+     "Viele Trader setzen ihren Stop an dieselben offensichtlichen Niveaus",
+     "Weil der Broker jeden Trader dazu zwingt"
+    ],
+    "e": "Viele Trader setzen ihren Stop an ähnliche, technisch offensichtliche Niveaus, was eine Ballung erzeugt."
+   },
+   {
+    "q": "Warum ist die Stop-Loss-Jagd umstritten?",
+    "o": [
+     "Weil sie in Wirklichkeit nie vorkommt, nur ein theoretischer Begriff",
+     "Weil sie nur ein theoretischer Begriff ist, über den niemand spricht",
+     "Es ist schwer zu beweisen, ob eine Bewegung eine bewusste Jagd war",
+     "Sie ist nicht umstritten, alle sind sich einig, dass es sie gibt"
+    ],
+    "e": "Objektiv ist schwer zu beweisen, ob eine bestimmte Bewegung eine bewusste Stop-Jagd war."
+   },
+   {
+    "q": "Wie schützt man sich, egal ob man daran glaubt?",
+    "o": [
+     "Indem man bei keiner Position einen Stop-Loss nutzt",
+     "Indem man das Konzept des Stop-Loss vollständig und dauerhaft ablehnt",
+     "Indem man den Stop nicht aufs offensichtliche Niveau, sondern etwas weiter weg setzt",
+     "Indem man den Stop immer auf das höchstmögliche Niveau setzt"
+    ],
+    "e": "Der Schutz besteht in strategischer Stop-Platzierung: nicht am offensichtlichen Niveau, sondern etwas weiter entfernt."
+   },
+   {
+    "q": "Welche Niveaus sollte man nach dieser Logik meiden?",
+    "o": [
+     "Allzu offensichtliche, runde Niveaus, die viele nutzen",
+     "Alle Niveaus müssen ausnahmslos gleich gemieden werden",
+     "Es ist egal, wo genau der Stop liegt",
+     "Technisch begründete, aber versteckte, weniger offensichtliche Niveaus"
+    ],
+    "e": "Es lohnt sich, allzu offensichtliche, runde Niveaus zu meiden, die auch viele andere Trader nutzen."
+   }
+  ]
+ },
+ "124": {
+  "t": "Beständigkeit vs. „Home Run“-Mentalität",
+  "s": "Warum viele kleine Gewinne besser sind als ein riesiger, seltener Treffer",
+  "cards": [
+   {
+    "t": "Was ist die „Home Run“-Mentalität?",
+    "b": "<p>Die <strong style=\"color:#FF3D5A\">„Home Run“-Mentalität</strong> beschreibt einen Trader, der einem einzigen, riesigen, lebensverändernden Gewinn nachjagt — mit großen Einsätzen und auf seltene Gelegenheiten mit extremem Risiko wartend.</p>"
+   },
+   {
+    "t": "Warum ist dieser Ansatz verlockend und doch gefährlich?",
+    "b": "<p>Obwohl ein „Home Run“-Trade eine <strong style=\"color:#FF3D5A\">aufregende, reizvolle Vorstellung</strong> ist, führen die nötige große Einsatzgröße und das Risiko statistisch weit eher zum Kapitalverlust als zu einem großen Gewinn.</p>"
+   },
+   {
+    "t": "Warum ist Beständigkeit langfristig besser?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Beständige, kleine, aber regelmäßige Gewinne</strong> — gepaart mit gutem Risikomanagement — bauen dank Zinseszinseffekt langfristig viel verlässlicher Kapital auf als seltene, hochriskante „Schüsse“.</p>"
+   },
+   {
+    "t": "Was ist der psychologische Reiz der Home-Run-Mentalität?",
+    "b": "<p>Der Wunsch nach schnellem, großem Gewinn entspringt oft <strong style=\"color:#FF3D5A\">Ungeduld und unrealistischen Erwartungen</strong> — echter, nachhaltiger Trading-Erfolg ist typischerweise ein langsamer, schrittweiser Prozess, kein einzelner Glücksmoment.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die „Home Run“-Mentalität?",
+    "o": [
+     "Einem einzigen riesigen, lebensverändernden Gewinn mit großem Risiko nachzujagen",
+     "Das Risikomanagement in jeder Lage streng und beständig zu befolgen",
+     "Der offizielle, etablierte Fachbegriff für das tägliche Verlustlimit",
+     "Jeden Tag viele kleine, beständige Gewinne anzustreben"
+    ],
+    "e": "Die „Home Run“-Mentalität beschreibt einen Trader, der mit großen Einsätzen und extremem Risiko einem einzigen riesigen Gewinn nachjagt."
+   },
+   {
+    "q": "Warum ist die Home-Run-Mentalität statistisch gefährlich?",
+    "o": [
+     "Weil sie das Risiko jedes Mal automatisch senkt",
+     "Ist sie nicht, sie ist immer die wirksamste Strategie",
+     "Weil sie ausnahmslos jedes Mal Erfolg garantiert",
+     "Die nötige große Einsatzgröße und das Risiko führen weit eher zum Kapitalverlust"
+    ],
+    "e": "Die von der Home-Run-Mentalität verlangte große Einsatzgröße und das Risiko führen weit eher zum Kapitalverlust."
+   },
+   {
+    "q": "Warum ist der beständige Ansatz langfristig besser?",
+    "o": [
+     "Weil die Home-Run-Mentalität stets schnellere, risikolose Ergebnisse bringt",
+     "Ist er nicht, er bringt immer langsamere und schlechtere Ergebnisse",
+     "Weil Beständigkeit unter keinen Umständen zu echtem Gewinn führt",
+     "Kleine, regelmäßige Gewinne bauen durch Zinseszins verlässlicher Kapital auf"
+    ],
+    "e": "Beständige, kleine, aber regelmäßige Gewinne bauen mit gutem Risikomanagement langfristig verlässlicher Kapital auf."
+   },
+   {
+    "q": "Woraus entspringt der psychologische Reiz der Home-Run-Mentalität oft?",
+    "o": [
+     "Stets aus objektiver, datenbasierter Analyse nach sorgfältiger Abwägung",
+     "Aus Ungeduld und unrealistischen Erwartungen",
+     "Aus gründlicher, tiefer Kenntnis des Risikomanagements",
+     "Aus stets genauer Berechnung statistischer Wahrscheinlichkeiten"
+    ],
+    "e": "Der Wunsch nach schnellem, großem Gewinn entspringt oft Ungeduld und unrealistischen Erwartungen, nicht rationaler Analyse."
+   },
+   {
+    "q": "Was kennzeichnet echten, nachhaltigen Trading-Erfolg?",
+    "o": [
+     "Ein langsamer, schrittweiser Prozess mit beständigem Risikomanagement",
+     "Ein einziger Glücksmoment mit großem Gewinn, der alles für immer löst",
+     "Das Risikomanagement bei jeder Entscheidung völlig zu ignorieren",
+     "Stets sofortige, schnelle Bereicherung in jedem Fall"
+    ],
+    "e": "Echter, nachhaltiger Trading-Erfolg ist typischerweise das Ergebnis eines langsamen, schrittweisen Prozesses, kein einzelner Glücksmoment."
+   }
+  ]
+ },
+ "134": {
+  "t": "Das Konzept des Value at Risk (VaR)",
+  "s": "Eine Zahl, die deinen möglichen Verlust schätzt",
+  "cards": [
+   {
+    "t": "Was ist Value at Risk (VaR)?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Value at Risk (VaR)</strong> ist eine statistische Schätzung, WIE GROSS der maximal erwartete Verlust eines Portfolios über einen bestimmten Zeitraum bei einem bestimmten Konfidenzniveau (z. B. 95 %) ist.</p>"
+   },
+   {
+    "t": "Ein einfaches Beispiel zur Deutung von VaR",
+    "b": "<p>Beträgt dein täglicher VaR (bei 95 % Konfidenz) 500 $, heißt das: <strong style=\"color:#FF3D5A\">Mit 95 % Wahrscheinlichkeit übersteigt dein Tagesverlust 500 $ nicht</strong> — in den restlichen 5 % kann aber ein noch größerer Verlust auftreten.</p>"
+   },
+   {
+    "t": "Warum ist die Restwahrscheinlichkeit (der „Tail“) wichtig?",
+    "b": "<p>VaR <strong style=\"color:#FF3D5A\">sagt nicht, WIE VIEL größer</strong> der Verlust im seltenen Fall sein kann, in dem er das geschätzte Niveau übersteigt — das ist das „Tail-Risiko“, das VaR allein nicht abdeckt.</p>"
+   },
+   {
+    "t": "Warum ist das Konzept für Daytrader trotzdem nützlich?",
+    "b": "<p>Auch wenn du VaR nicht täglich formal berechnest, ist die <strong style=\"color:#FF3D5A\">Denkweise</strong> dahinter — „welchen Verlust sollte ich realistisch erwarten, und was, wenn etwas noch Schlimmeres passiert?“ — eine nützliche Art, über Risikomanagement nachzudenken.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Value at Risk (VaR)?",
+    "o": [
+     "Die Bezeichnung für den durchschnittlichen Tagesgewinn",
+     "Eine statistische Schätzung des maximal erwarteten Verlusts",
+     "Die Mindesteinsatzgröße des Brokers",
+     "Eine behördliche Obergrenze für die Zahl täglicher Trades"
+    ],
+    "e": "VaR ist eine statistische Schätzung, wie groß der maximal erwartete Verlust bei einem bestimmten Konfidenzniveau ist."
+   },
+   {
+    "q": "Was bedeutet ein täglicher VaR von 500 $ bei 95 %?",
+    "o": [
+     "Mit 95 % Wahrscheinlichkeit übersteigt der Verlust 500 $ nicht",
+     "Du verlierst garantiert 500 $",
+     "Du machst immer 500 $ Gewinn",
+     "Der Broker zahlt dir 500 $"
+    ],
+    "e": "Ein VaR von 500 $ bedeutet, dass der Tagesverlust mit 95 % Wahrscheinlichkeit diesen Betrag nicht übersteigt."
+   },
+   {
+    "q": "Was deckt VaR allein nicht ab?",
+    "o": [
+     "Den noch größeren Verlust, der im seltenen Fall eintritt",
+     "Das Konfidenzniveau",
+     "Die Wahrscheinlichkeit des Verlusts",
+     "Den durchschnittlichen Tagesgewinn"
+    ],
+    "e": "VaR sagt nicht, wie viel größer der Verlust im seltenen Fall sein kann, in dem er das geschätzte Niveau übersteigt."
+   },
+   {
+    "q": "Was ist Tail-Risiko?",
+    "o": [
+     "Die Zahl täglicher Trades",
+     "Das häufigste, erwartete Ergebnis",
+     "Der feste Abstand zwischen Stop-Loss und Einstiegskurs",
+     "Der den VaR übersteigende Verlust in einem seltenen, extremen Fall"
+    ],
+    "e": "Tail-Risiko ist das Risiko eines noch größeren Verlusts als VaR in einem seltenen, extremen Fall."
+   },
+   {
+    "q": "Warum ist die Denkweise hinter VaR auch ohne formale Berechnung nützlich?",
+    "o": [
+     "Weil sie nur für Institutionen nützlich ist",
+     "Sie hat keinerlei Nutzen",
+     "Weil sie die genaue Zukunft garantiert",
+     "Sie hilft, den erwarteten Verlust und schlimmere Szenarien zu durchdenken"
+    ],
+    "e": "Die Denkweise hinter VaR hilft, auch ohne formale Berechnung den erwarteten Verlust und schlimmere Szenarien zu durchdenken."
+   }
+  ]
+ },
+ "135": {
+  "t": "Notfallplan — wenn die Plattform ausfällt",
+  "s": "Was tun, wenn du in einer offenen Position bist und die Technik versagt",
+  "cards": [
+   {
+    "t": "Warum dafür einen eigenen Plan machen?",
+    "b": "<p>Technische Probleme — <strong style=\"color:#FF3D5A\">Internetausfall, Plattformabsturz, Stromausfall</strong> — können genau dann auftreten, wenn du sie am wenigsten brauchst, mit einer offenen Position.</p>"
+   },
+   {
+    "t": "Warum hilft ein ständig aktiver Stop-Loss?",
+    "b": "<p>Ist deine Stop-Loss-Order <strong style=\"color:#FF3D5A\">bereits auf dem Server des Brokers hinterlegt</strong> (nicht nur manuell auf deinem Bildschirm „beobachtet“), löst sie auch aus, wenn deine Internetverbindung abbricht.</p>"
+   },
+   {
+    "t": "Warum sollte man wissen, wie man den Broker-Support erreicht?",
+    "b": "<p>Friert die Hauptplattform ein, hilft es zu wissen, <strong style=\"color:#FF3D5A\">wie man den Broker schnell per Telefon oder anderem Kanal erreicht</strong>, um eine Position notfalls manuell schließen zu lassen.</p>"
+   },
+   {
+    "t": "Warum nicht das ganze Kapital in einer riskanten Position halten — auch wegen dieses Risikos?",
+    "b": "<p>Das <strong style=\"color:#FF3D5A\">Risiko eines technischen Notfalls</strong> ist ein weiteres Argument, nie das ganze Kapital in eine einzige hochriskante, gehebelte Position zu stecken — Notfallplan und Risikomanagement gehören zusammen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist ein Notfallplan für technische Probleme wichtig?",
+    "o": [
+     "Weil das Gesetz ihn ausnahmslos von jedem Trader verlangt",
+     "Ist er nicht, so etwas passiert auf keiner Plattform",
+     "Weil der Broker diese Probleme stets automatisch für uns löst",
+     "Ein Internetausfall kann genau bei einer offenen Position passieren"
+    ],
+    "e": "Technische Probleme können genau dann auftreten, wenn man sie am wenigsten braucht, mit einer offenen Position."
+   },
+   {
+    "q": "Warum hilft ein serverseitiger Stop-Loss im Notfall?",
+    "o": [
+     "Weil diese Funktion nur bei bestimmten Brokern existiert, nie anderswo",
+     "Er hilft nicht, er ist in jedem Fall genauso riskant wie manuelles Beobachten",
+     "Er löst aus, auch wenn deine Internetverbindung abbricht",
+     "Weil ein serverseitiger Stop stets teurer ist als andere Lösungen"
+    ],
+    "e": "Eine auf dem Server des Brokers hinterlegte Stop-Loss-Order kann auch auslösen, wenn die eigene Internetverbindung abbricht."
+   },
+   {
+    "q": "Warum sollte man die alternativen Kontaktwege des Brokers kennen?",
+    "o": [
+     "Weil der Broker von jedem Kunden täglichen Kontakt verlangt",
+     "Weil nur so eine Kontoregistrierung im System möglich ist",
+     "Es ist egal, das wird unter keinen Umständen je nötig",
+     "Um ihn auch bei eingefrorener Plattform zu erreichen und manuelles Schließen zu erbitten"
+    ],
+    "e": "Friert die Hauptplattform ein, hilft es zu wissen, wie man den Broker schnell erreicht, um eine Position manuell zu regeln."
+   },
+   {
+    "q": "Wie hängt der Notfallplan mit dem Risikomanagement zusammen?",
+    "o": [
+     "Gar nicht, es sind zwei völlig getrennte Begriffe",
+     "Das Risiko eines technischen Notfalls mahnt ebenfalls, nie alles in eine Position zu stecken",
+     "Nur theoretisch, in der Praxis gar nicht relevant",
+     "Der Notfallplan ersetzt das Risikomanagement und macht es überflüssig"
+    ],
+    "e": "Das Risiko eines technischen Notfalls ist ein weiteres Argument, nie das ganze Kapital in eine einzige Position zu stecken."
+   },
+   {
+    "q": "Was ist der wirksamste Schutz, wenn die Plattform bei offener Position einfriert?",
+    "o": [
+     "Ein vorab gesetzter, serverseitiger Stop-Loss und ein bekannter alternativer Kontaktweg",
+     "Man kann nichts tun, man muss tatenlos warten, bis es sich löst",
+     "Sofort ein neues Konto bei einem anderen Broker eröffnen, die einzige Lösung",
+     "Die Position schließt sich immer von selbst, man muss nichts tun"
+    ],
+    "e": "Der beste Schutz ist ein vorab gesetzter, serverseitiger Stop-Loss, ergänzt durch die Kenntnis alternativer Kontaktwege zum Broker."
+   }
+  ]
+ },
+ "145": {
+  "t": "Die Funding Rate — die Kosten von Perpetual Futures",
+  "s": "Die versteckte, laufende Gebühr, die viele Krypto-Trader vergessen",
+  "cards": [
+   {
+    "t": "Was ist die Funding Rate?",
+    "b": "<p>Die <strong style=\"color:#FF3D5A\">Funding Rate</strong> (Finanzierungsrate) ist eine periodische (oft alle 8 Stunden fällige) Zahlung zwischen Long- und Short-Haltern an Perpetual-Futures-Märkten, die den Kurs nahe am Spotkurs hält.</p>"
+   },
+   {
+    "t": "Wer zahlt an wen?",
+    "b": "<p>Ist die Funding Rate <strong style=\"color:#FF3D5A\">positiv</strong>, zahlen Long-Halter an Short-Halter; ist sie <strong style=\"color:#FF3D5A\">negativ</strong>, umgekehrt — das hängt von der Marktstimmung ab (welche Seite dominiert).</p>"
+   },
+   {
+    "t": "Warum ist das wichtig, wenn du nur daytradest und nicht länger hältst?",
+    "b": "<p>Ist deine Position <strong style=\"color:#FF3D5A\">genau zum Funding-Abrechnungszeitpunkt offen</strong>, zahlst/erhältst du, selbst wenn du sie erst Minuten vorher eröffnet hast — es lohnt sich zu wissen, wann die nächste Abrechnung ist.</p>"
+   },
+   {
+    "t": "Warum ist das für Swing-/Positionstrader wichtiger?",
+    "b": "<p>Die Funding Rate <strong style=\"color:#FF3D5A\">kann sich über Tage/Wochen erheblich summieren</strong> bei länger gehaltenen Positionen — für Daytrader ist sie meist ein weniger relevanter Kostenfaktor, aber man sollte wissen, dass es sie gibt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Funding Rate?",
+    "o": [
+     "Die einmalige Registrierungsgebühr des Brokers",
+     "Eine periodische Zahlung zwischen Long- und Short-Haltern an Perpetual-Märkten",
+     "Ein technischer Indikator, der das tägliche Momentum genau misst",
+     "Die genaue, zahlenmäßige Höhe der täglichen Kursänderung"
+    ],
+    "e": "Die Funding Rate ist eine periodische Zahlung zwischen Long- und Short-Haltern an Perpetual-Futures-Märkten."
+   },
+   {
+    "q": "Was passiert bei positiver Funding Rate?",
+    "o": [
+     "Niemand zahlt an jemanden, das System läuft dann neutral",
+     "Short-Halter zahlen stets an Long-Halter",
+     "Der Broker zahlt allen, völlig unabhängig von der Positionsrichtung",
+     "Long-Halter zahlen an Short-Halter"
+    ],
+    "e": "Bei positiver Funding Rate zahlen Long-Halter an Short-Halter."
+   },
+   {
+    "q": "Warum sollte man den Abrechnungszeitpunkt auch als Daytrader kennen?",
+    "o": [
+     "Es ist egal, das betrifft Daytrader in keinem Fall",
+     "Ist die Position genau zur Abrechnung offen, fällt die Zahlung trotzdem an",
+     "Weil die Funding Rate nur für Swingtrader relevant ist",
+     "Weil die Funding Rate beim Daytrading stets automatisch null bleibt"
+    ],
+    "e": "Ist die Position genau zum Funding-Abrechnungszeitpunkt offen, fällt die Zahlung/Gutschrift trotzdem an."
+   },
+   {
+    "q": "Warum ist die Funding Rate für Swingtrader wichtiger?",
+    "o": [
+     "Weil Swingtrader von dieser Frage nie betroffen sind",
+     "Weil Daytrader die Funding Rate in keinem Fall zahlen",
+     "Sie ist nicht wichtiger, für beide Stile gleich bedeutsam",
+     "Sie kann sich bei längerer Position über Tage/Wochen erheblich summieren"
+    ],
+    "e": "Die Funding Rate kann sich bei länger gehaltenen Positionen über Tage/Wochen erheblich summieren."
+   },
+   {
+    "q": "Was ist der Zweck der Funding Rate am Perpetual-Futures-Markt?",
+    "o": [
+     "Den Gewinn des Brokers in jedem Fall bewusst deutlich zu maximieren",
+     "Die Zahl der Trader am Markt bewusst zu verringern",
+     "Das Tagesvolumen künstlich und bewusst laufend zu erhöhen",
+     "Den Kurs nahe am Spotkurs zu halten"
+    ],
+    "e": "Zweck der Funding Rate ist, den Perpetual-Futures-Kurs nahe am Spotkurs des Basiswerts zu halten."
+   }
+  ]
+ },
+ "146": {
+  "t": "Liquiditätsniveaus und Marktkapitalisierung",
+  "s": "Warum sich ein hoch und ein niedrig kapitalisierter Wert unterschiedlich bewegen",
+  "cards": [
+   {
+    "t": "Was ist Marktkapitalisierung?",
+    "b": "<p>Die <strong style=\"color:#FF3D5A\">Marktkapitalisierung (Market Cap)</strong> zeigt den gesamten Marktwert eines Werts (Kurs × umlaufende Menge) — ein grobes Maß dafür, wie groß und „bedeutend“ der Wert am Markt ist.</p>"
+   },
+   {
+    "t": "Warum bewegen sich niedrig kapitalisierte Werte anders?",
+    "b": "<p>Bei einem <strong style=\"color:#FF3D5A\">Wert mit niedriger Marktkapitalisierung</strong> kann schon relativ wenig Kapital den Kurs deutlich bewegen — das kann höhere Volatilität, aber auch höheres Manipulationsrisiko bedeuten.</p>"
+   },
+   {
+    "t": "Warum sind hoch kapitalisierte Werte typischerweise stabiler?",
+    "b": "<p>Bei einem <strong style=\"color:#FF3D5A\">Wert mit hoher Marktkapitalisierung</strong> braucht es viel mehr Kapital, um den Kurs merklich zu bewegen — das führt typischerweise zu stabilerer, berechenbarerer Bewegung.</p>"
+   },
+   {
+    "t": "Wie beeinflusst das deine Strategiewahl?",
+    "b": "<p>Suchst du <strong style=\"color:#FF3D5A\">mehr Volatilität und Bewegungspotenzial</strong>, können kleiner kapitalisierte Werte attraktiver sein — doch das höhere Risiko (Manipulation, fehlende Liquidität) verlangt strengeres Risikomanagement.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Marktkapitalisierung?",
+    "o": [
+     "Das genaue, offizielle Gründungsdatum des Unternehmens",
+     "Der gesamte Marktwert eines Werts, Kurs mal Menge",
+     "Die einfache aufsummierte Menge des täglichen Handelsvolumens",
+     "Der Dollarwert des täglichen Handelsvolumens eines Werts"
+    ],
+    "e": "Die Marktkapitalisierung zeigt den gesamten Marktwert eines Werts, Kurs mal umlaufende Menge."
+   },
+   {
+    "q": "Warum bewegen sich Werte mit niedriger Marktkapitalisierung stärker?",
+    "o": [
+     "Tun sie nicht, sie sind immer viel stabiler",
+     "Weil das Gesetz ausdrücklich stärkere Bewegung verlangt",
+     "Weil ihr Volumen stets geringer ist, was Stabilität gibt",
+     "Weniger Kapital kann ihren Kurs deutlich bewegen"
+    ],
+    "e": "Bei niedriger Marktkapitalisierung kann weniger Kapital den Kurs deutlich bewegen, was höhere Volatilität verursacht."
+   },
+   {
+    "q": "Warum sind Werte mit hoher Marktkapitalisierung stabiler?",
+    "o": [
+     "Es braucht mehr Kapital, um den Kurs merklich zu bewegen",
+     "Weil sie an keinem Markt aktiv gehandelt werden",
+     "Sie sind nicht stabiler, stets genauso volatil",
+     "Weil das Gesetz ihnen hohe Volatilität ausdrücklich verbietet"
+    ],
+    "e": "Bei hoher Marktkapitalisierung braucht es mehr Kapital, um den Kurs merklich zu bewegen, was Stabilität verleiht."
+   },
+   {
+    "q": "Welches zusätzliche Risiko tragen Werte mit niedriger Marktkapitalisierung?",
+    "o": [
+     "Nur ein formales Risiko ohne jede praktische Wirkung",
+     "Höheres Manipulationsrisiko und fehlende Liquidität",
+     "Sie garantieren Anlegern stets geringere Rendite",
+     "Kein zusätzliches Risiko, sie sind stets sicherer als jeder andere Wert"
+    ],
+    "e": "Werte mit niedriger Marktkapitalisierung können höheres Manipulationsrisiko und fehlende Liquidität mit sich bringen."
+   },
+   {
+    "q": "Wie kann das die Strategiewahl beeinflussen?",
+    "o": [
+     "Man muss stets ausschließlich den höchstkapitalisierten Wert wählen",
+     "Es hat nie Einfluss auf die Strategiewahl",
+     "Das betrifft nur Langfristanleger, Daytrader nie",
+     "Wer mehr Volatilität sucht, wählt eher kleinere Marktkapitalisierungen"
+    ],
+    "e": "Trader, die mehr Volatilität suchen, finden kleiner kapitalisierte Werte womöglich attraktiver."
+   }
+  ]
+ },
+ "156": {
+  "t": "Aufbau einer Korrelationsmatrix",
+  "s": "Wie man die Zusammenhänge mehrerer Positionen auf einen Blick sieht",
+  "cards": [
+   {
+    "t": "Was ist eine Korrelationsmatrix?",
+    "b": "<p>Eine <strong style=\"color:#FF3D5A\">Korrelationsmatrix</strong> ist eine Tabelle, die PAARWEISE zeigt, wie stark die Werte in deinem Portfolio (oder auf deiner Watchlist) miteinander korrelieren — ein einfacher Weg, versteckte Risikozusammenhänge zu prüfen.</p>"
+   },
+   {
+    "t": "Wie liest man die Werte der Matrix?",
+    "b": "<p>Der Korrelationskoeffizient liegt <strong style=\"color:#FF3D5A\">zwischen −1 und +1</strong>: +1 ist perfekter Gleichlauf, −1 perfekt gegenläufige Bewegung, und 0 bedeutet keinen Zusammenhang zwischen den Bewegungen der beiden Werte.</p>"
+   },
+   {
+    "t": "Warum ist das bei der Berechnung der Portfolio Heat nützlich?",
+    "b": "<p>Siehst du bei der früher gelernten <strong style=\"color:#FF3D5A\">Portfolio-Heat</strong>-Berechnung, dass mehrere deiner Positionen stark korrelieren (hoher positiver Koeffizient), weißt du, dass dein echtes Gesamtrisiko höher ist als die bloße Summe der Einzelrisiken.</p>"
+   },
+   {
+    "t": "Welchen praktischen Schritt kann man aus der Matrix ableiten?",
+    "b": "<p>Korrelieren zwei Werte <strong style=\"color:#FF3D5A\">stark</strong>, lohnt es sich zu überlegen, nur in einem eine Position zu halten oder in beiden kleinere — um nicht unwissentlich dasselbe Risiko zu verdoppeln.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist eine Korrelationsmatrix?",
+    "o": [
+     "Eine einfache Sammelliste täglicher Kursänderungen",
+     "Eine Tabelle, die paarweise zeigt, wie stark Werte korrelieren",
+     "Eine Tabelle zu Kurs und Volumen eines Werts",
+     "Eine monatliche Sammeltabelle der Brokerprovision in Forint"
+    ],
+    "e": "Eine Korrelationsmatrix ist eine Tabelle, die paarweise zeigt, wie stark die Werte im Portfolio korrelieren."
+   },
+   {
+    "q": "In welchem Bereich bewegt sich der Korrelationskoeffizient?",
+    "o": [
+     "Nur zwischen −100 und 0, stets negativ",
+     "Zwischen −1 und +1",
+     "Nur positive Zahlen, von 0 bis unendlich",
+     "Zwischen 0 und 100, stets ausschließlich positiv"
+    ],
+    "e": "Der Korrelationskoeffizient liegt zwischen −1 und +1, wobei +1 perfekten Gleichlauf bedeutet."
+   },
+   {
+    "q": "Warum ist die Matrix bei der Berechnung der Portfolio Heat nützlich?",
+    "o": [
+     "Sie zeigt, wenn Positionen stark korrelieren, was höheres echtes Risiko signalisiert",
+     "Sie dient nur ästhetischen Zwecken, ohne praktischen Nutzen",
+     "Zwischen beiden besteht kein Zusammenhang, völlig getrennte Begriffe",
+     "Sie senkt die Portfolio Heat stets automatisch rechnerisch"
+    ],
+    "e": "Sie hilft, stark korrelierende Positionen zu erkennen, die ein höheres echtes Gesamtrisiko bedeuten."
+   },
+   {
+    "q": "Was lohnt sich, wenn zwei Werte stark korrelieren?",
+    "o": [
+     "Alle Positionen in beiden Werten sofort und dauerhaft zu schließen",
+     "Zu erwägen, nur in einem eine Position zu halten oder in beiden kleinere",
+     "In beiden gleichzeitig maximale Einsätze ohne Risiko zu eröffnen",
+     "Die Korrelation in jedem Fall völlig zu ignorieren"
+    ],
+    "e": "Bei starker Korrelation lohnt es sich, nur in einem eine Position zu halten oder in beiden kleinere Größen."
+   },
+   {
+    "q": "Was bedeutet ein Korrelationswert nahe 0?",
+    "o": [
+     "Perfekt gegenläufige Bewegung der Kurse beider Werte",
+     "Kein nennenswerter Zusammenhang zwischen den Bewegungen beider Werte",
+     "Dass ein Wert stets zu höherem Kurs gehandelt wird als der andere",
+     "Perfekter Gleichlauf der Kurse beider Werte"
+    ],
+    "e": "Ein Wert nahe 0 bedeutet, dass zwischen den Bewegungen der beiden Werte kein nennenswerter Zusammenhang besteht."
+   }
+  ]
+ },
+ "157": {
+  "t": "Ein mehrstufiges Notstopp-System",
+  "s": "Tages-, Wochen- und Monatslimits — drei Verteidigungslinien",
+  "cards": [
+   {
+    "t": "Warum reicht das Tageslimit allein nicht?",
+    "b": "<p>Das früher gelernte tägliche Verlustlimit ist wichtig, schützt dich aber <strong style=\"color:#FF3D5A\">allein nicht</strong> davor, dass sich innerhalb einer Woche oder eines Monats mehrere schlechte TAGE häufen.</p>"
+   },
+   {
+    "t": "Wie ist das dreistufige System aufgebaut?",
+    "b": "<p>Ein umfassenderer Ansatz: ein <strong style=\"color:#FF3D5A\">Tageslimit</strong> (z. B. 3 % des Kapitals), ein <strong style=\"color:#FF3D5A\">Wochenlimit</strong> (z. B. 7 % des Kapitals) und ein <strong style=\"color:#FF3D5A\">Monatslimit</strong> (z. B. 12 % des Kapitals) — wird eine Stufe erreicht, hörst du für diesen Zeitraum auf.</p>"
+   },
+   {
+    "t": "Warum zählt das Wochen-/Monatslimit, wenn du das Tageslimit immer einhältst?",
+    "b": "<p>Wenn du <strong style=\"color:#FF3D5A\">jeden Tag genau bis zum Tageslimit verlierst</strong>, über mehrere Tage, kann sich das weit über das summieren, was du pro Woche/Monat für akzeptabel hältst — das Wochen-/Monatslimit schützt vor diesem „langsamen Ausbluten“.</p>"
+   },
+   {
+    "t": "Was passiert, wenn du ein höherstufiges Limit erreichst?",
+    "b": "<p>Erreichst du dein Wochen- oder Monatslimit, lohnt es sich, <strong style=\"color:#FF3D5A\">eine längere Pause einzulegen und die Strategie objektiv zu überdenken</strong>, bevor du überhaupt wieder handelst — das ist ein ernsteres Signal als ein einfacher schlechter Tag.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum reicht das tägliche Verlustlimit allein nicht?",
+    "o": [
+     "Weil das Tageslimit in der Praxis in keinem Fall funktioniert",
+     "Es reicht, mehr braucht es nicht, es ist immer die vollständige Lösung",
+     "Weil das Tageslimit stets zu streng ist, eine unnötig einschränkende Regel",
+     "Es schützt nicht vor mehreren aufeinanderfolgenden schlechten Tagen"
+    ],
+    "e": "Das Tageslimit allein schützt nicht davor, dass sich mehrere schlechte Tage in Folge zu einem erheblichen Verlust summieren."
+   },
+   {
+    "q": "Aus welchen drei Stufen besteht das mehrstufige Notstopp-System?",
+    "o": [
+     "Nur aus einem Jahreslimit, ohne kürzeren Zeitraum",
+     "Nur aus Stunden- und Minutenlimits, ohne anderen Zeitraum",
+     "Aus Tages-, Wochen- und Monatslimit",
+     "Nur aus einer Tagesstufe, ohne jede andere Stufe"
+    ],
+    "e": "Das mehrstufige System besteht aus einem Tages-, einem Wochen- und einem Monatslimit."
+   },
+   {
+    "q": "Warum zählt das Wochen-/Monatslimit, wenn man das Tageslimit immer einhält?",
+    "o": [
+     "Mehrere Tage mit Verlust bis zum Tageslimit können sich über das akzeptable Maß summieren",
+     "Weil das Wochen-/Monatslimit stets strenger ist als das Tageslimit allein",
+     "Weil das Wochen-/Monatslimit das Tageslimit ersetzt und überflüssig macht",
+     "Es zählt nicht, wer das Tageslimit einhält, braucht nichts weiter"
+    ],
+    "e": "Verliert man jeden Tag genau bis zum Tageslimit, kann sich das über mehrere Tage über das akzeptable Wochen-/Monatsmaß summieren."
+   },
+   {
+    "q": "Was lohnt sich, wenn man das Wochen- oder Monatslimit erreicht?",
+    "o": [
+     "Eine längere Pause einlegen und die Strategie objektiv überdenken",
+     "Den Einsatz sofort verdoppeln, um den Verlust schnell zurückzuholen",
+     "Genauso weitermachen, als wäre in den letzten Tagen nichts passiert",
+     "Sofort den Broker wechseln, als ob das das Problem löste"
+    ],
+    "e": "Erreicht man das Wochen- oder Monatslimit, lohnt sich eine längere Pause und ein objektives Überdenken der Strategie."
+   },
+   {
+    "q": "Warum gilt das Erreichen des Wochen-/Monatslimits als ernsteres Signal?",
+    "o": [
+     "Es kann zeigen, dass das Problem dauerhafter und tiefer ist als ein einzelner schlechter Tag",
+     "Ist es nicht, es wiegt genau so viel wie ein einfacher schlechter Tag",
+     "Weil das Wochen-/Monatslimit in der Praxis in keinem Fall auslöst",
+     "Weil das Wochen-/Monatslimit stets zufällig und bedeutungslos auslöst"
+    ],
+    "e": "Das Erreichen des Wochen-/Monatslimits kann zeigen, dass das Problem dauerhafter und tiefer ist als ein einzelner schlechter Tag."
+   }
+  ]
+ },
+ "167": {
+  "t": "Kill Zones — optimale Handelsfenster",
+  "s": "Wann die Chance auf eine hochwertige Bewegung am größten ist",
+  "cards": [
+   {
+    "t": "Was ist eine „Kill Zone“?",
+    "b": "<p>Eine <strong style=\"color:#FF3D5A\">Kill Zone</strong> ist ein Begriff mancher Daytrading-Communities für bestimmte, kurze Zeitfenster des Tages, in denen die Chance auf eine hochwertige, handelbare Bewegung statistisch am größten ist.</p>"
+   },
+   {
+    "t": "Warum ballen sie sich typischerweise um Sitzungseröffnungen?",
+    "b": "<p>Die am häufigsten genannten Kill Zones sind <strong style=\"color:#FF3D5A\">die Stunden um die Eröffnung in London und New York</strong> — sie fallen mit den früher gelernten Sitzungsüberschneidungen und liquiditätsstarken Phasen zusammen.</p>"
+   },
+   {
+    "t": "Warum lohnt es sich, die Handelsaktivität auf diese Fenster zu konzentrieren?",
+    "b": "<p>Statt jede Minute des Tages aktiv nach Gelegenheiten zu suchen, kann es <strong style=\"color:#FF3D5A\">wirksamer sein, Energie und Aufmerksamkeit auf diese wenigen, statistisch besten Fenster zu konzentrieren</strong>, als die Aufmerksamkeit gleichmäßig über den ganzen Tag zu verteilen.</p>"
+   },
+   {
+    "t": "Warum ist das keine in Stein gemeißelte Regel für jeden Wert?",
+    "b": "<p>Die „besten“ Zeitfenster <strong style=\"color:#FF3D5A\">können sich je nach Wert und Strategie unterscheiden</strong> — es lohnt sich zu beobachten, wann bei deinen Werten und deinem Stil typischerweise die hochwertigste Bewegung stattfindet, statt eine allgemeine Regel blind zu übernehmen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist eine „Kill Zone“?",
+    "o": [
+     "Wo Handeln verboten ist",
+     "Die Zeitfenster des Tages mit der besten Chance auf eine hochwertige Bewegung",
+     "Das VIP-Kundenservice-Zeitfenster des Brokers",
+     "Der offizielle Name des täglichen Wirtschaftskalenders"
+    ],
+    "e": "Eine Kill Zone bezeichnet die kurzen Zeitfenster des Tages mit statistisch der besten Chance auf eine hochwertige Bewegung."
+   },
+   {
+    "q": "Auf welche Zeiten konzentrieren sich die häufigsten Kill Zones?",
+    "o": [
+     "Nur auf das Wochenende",
+     "Nur auf die Stunden um Mitternacht",
+     "Auf die Stunden um die Eröffnung in London und New York",
+     "Auf die Mittagsflaute"
+    ],
+    "e": "Die häufigsten Kill Zones sind die liquiditätsstarken Stunden um die Eröffnung in London und New York."
+   },
+   {
+    "q": "Warum lohnt es sich, die Aktivität auf Kill Zones zu konzentrieren?",
+    "o": [
+     "Weil der Markt außerhalb davon geschlossen ist",
+     "Weil Handeln nur dann erlaubt ist",
+     "Lohnt sich nicht, sie muss gleichmäßig verteilt werden",
+     "Aufmerksamkeit kann hier wirksamer sein als über den ganzen Tag verteilt"
+    ],
+    "e": "Auf die statistisch besten Fenster konzentrierte Aufmerksamkeit kann wirksamer sein als gleichmäßig verteilte."
+   },
+   {
+    "q": "Warum ist die Kill Zone keine einheitliche Regel für jeden Wert?",
+    "o": [
+     "Weil sich jeder Wert zur selben Zeit bewegt",
+     "Die besten Fenster können je nach Wert und Strategie abweichen",
+     "Sie ist einheitlich, für jeden Wert identisch",
+     "Weil die Kill Zone nie anwendbar ist"
+    ],
+    "e": "Die besten Zeitfenster können je nach Wert und Strategie abweichen, daher lohnt sich individuelle Beobachtung."
+   },
+   {
+    "q": "Mit welchem früheren Konzept hängt die Kill Zone zusammen?",
+    "o": [
+     "Mit dem Tageslimit",
+     "Mit Sitzungsüberschneidungen und liquiditätsstarken Phasen",
+     "Mit Fibonacci-Rücklaufniveaus",
+     "Mit dem Kelly-Kriterium"
+    ],
+    "e": "Die Kill Zone hängt eng mit den früher gelernten Sitzungsüberschneidungen und liquiditätsstarken Phasen zusammen."
+   }
+  ]
+ },
+ "168": {
+  "t": "Das Kelly-Kriterium bei mehreren gleichzeitigen Positionen",
+  "s": "Wenn du nicht einen, sondern mehrere Trades gleichzeitig dimensionieren musst",
+  "cards": [
+   {
+    "t": "Warum ist die Kelly-Berechnung bei mehreren Positionen komplizierter?",
+    "b": "<p>Das grundlegende Kelly-Kriterium wurde für <strong style=\"color:#FF3D5A\">einen einzelnen, isolierten Trade</strong> entworfen — hast du mehrere Positionen gleichzeitig, erschwert die KORRELATION zwischen ihnen (früher gelernt) die optimale Dimensionierung erheblich.</p>"
+   },
+   {
+    "t": "Warum kann man den Kelly-Einsatz nicht einfach über alle Positionen summieren?",
+    "b": "<p>Wendest du <strong style=\"color:#FF3D5A\">die Kelly-Formel auf jede Position einzeln an</strong> und die Positionen korrelieren, kann dein Gesamtrisiko am Ende höher sein, als die Kelly-Theorie für eine einzelne Position als optimal ansähe.</p>"
+   },
+   {
+    "t": "Was ist der praktische, vereinfachte Ansatz?",
+    "b": "<p>Viele Praktiker nutzen bei mehreren potenziell korrelierten Positionen eine <strong style=\"color:#FF3D5A\">konservativere „halbes Kelly“- oder noch kleinere Einsatzgröße</strong>, um die komplexere, mathematisch schwerer handhabbare Risikostruktur auszugleichen.</p>"
+   },
+   {
+    "t": "Warum ist das zusammen mit dem Portfolio-Heat-Konzept wichtig?",
+    "b": "<p>Mehrpositionen-Kelly-Denken und das früher gelernte <strong style=\"color:#FF3D5A\">Portfolio-Heat</strong>-Konzept ergeben zusammen ein vollständigeres Bild — es reicht nicht, Positionen einzeln „optimal“ zu dimensionieren; auch das korrelierte Gesamtrisiko muss berücksichtigt werden.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist die Kelly-Berechnung bei mehreren Positionen komplizierter?",
+    "o": [
+     "Weil das Kelly-Kriterium nur auf einen einzigen Wert überhaupt anwendbar ist",
+     "Ist sie nicht, sie ist stets genau wie bei einer einzelnen Position",
+     "Die Korrelation zwischen Positionen erschwert die optimale Dimensionierung erheblich",
+     "Weil die Einsatzgröße bei mehreren Positionen mit keiner Methode berechenbar ist"
+    ],
+    "e": "Das grundlegende Kelly-Kriterium wurde für einen einzelnen Trade entworfen, und Korrelation erschwert die Mehrpositionen-Dimensionierung."
+   },
+   {
+    "q": "Warum kann man den Kelly-Einsatz nicht einfach über alle Positionen summieren?",
+    "o": [
+     "Doch, kein Problem, es liefert immer ein genaues Ergebnis",
+     "Weil Korrelation das Gesamtrisiko stets automatisch senkt",
+     "Weil das Kelly-Kriterium auf korrelierte Werte in keinem Fall anwendbar ist",
+     "Bei korrelierten Positionen kann das Gesamtrisiko höher sein als berechnet"
+    ],
+    "e": "Bei korrelierten Positionen kann das Gesamtrisiko höher sein als das, was wir für eine einzelne Position als optimal berechnen würden."
+   },
+   {
+    "q": "Welchen praktischen Ansatz nutzen viele bei mehreren korrelierten Positionen?",
+    "o": [
+     "Stets die maximal mögliche Einsatzgröße, ganz ohne Risiko",
+     "Den vollen Kelly-Einsatz bei jeder Position gleichzeitig zu verdoppeln",
+     "Eine konservativere „halbes Kelly“- oder noch kleinere Einsatzgröße",
+     "Das Risikomanagement in jedem Fall bewusst völlig zu ignorieren"
+    ],
+    "e": "Viele Praktiker nutzen bei mehreren korrelierten Positionen eine konservativere „halbes Kelly“- oder noch kleinere Einsatzgröße."
+   },
+   {
+    "q": "Mit welchem früher gelernten Konzept ergibt es zusammen ein vollständigeres Bild?",
+    "o": [
+     "Mit Kerzenmustern, die ebenfalls ein eigenständiges Thema bleiben",
+     "Mit dem Portfolio-Heat-Konzept",
+     "Mit dem täglichen Wirtschaftskalender, der zu einem ganz anderen Thema gehört",
+     "Mit dem Fibonacci-Retracement, das ein eigenständiger Begriff bleibt"
+    ],
+    "e": "Mehrpositionen-Kelly-Denken und das Portfolio-Heat-Konzept ergeben zusammen ein vollständigeres Bild."
+   },
+   {
+    "q": "Was ist die Hauptlehre der Kelly-Anwendung auf mehrere Positionen?",
+    "o": [
+     "Das Kelly-Kriterium ist auf mehrere Positionen in keiner Form anwendbar",
+     "Jede Position muss ausnahmslos nach dem maximalen Kelly-Einsatz dimensioniert werden",
+     "Korrelation kann bei der Einsatzbemessung in jedem Fall ignoriert werden",
+     "Einzelne Dimensionierung reicht nicht; auch das Gesamtrisiko muss berücksichtigt werden"
+    ],
+    "e": "Die Hauptlehre: Es reicht nicht, Positionen einzeln zu dimensionieren; auch das korrelierte Gesamtrisiko muss berücksichtigt werden."
+   }
+  ]
+ }
+});
