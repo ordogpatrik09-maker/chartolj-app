@@ -4151,3 +4151,903 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 5: Lektionen 286–340 ----
+Object.assign(window.LESSONS_DE, {
+ "286": {
+  "t": "Das Regret-Minimization-Framework",
+  "s": "Jeff Bezos’ Entscheidungsrahmen, angewandt auf Trading-Entscheidungen",
+  "cards": [
+   {
+    "t": "Was ist das Regret-Minimization-Framework?",
+    "b": "<p>Das Framework der <strong style=\"color:#00FF9D\">Bedauernsminimierung</strong> fragt: <strong style=\"color:#00FF9D\">„Was werde ich in 5 Jahren mehr bereuen“</strong> — die Entscheidung oder sie nicht getroffen zu haben?</p>"
+   },
+   {
+    "t": "Wie lässt es sich im Daytrading anwenden?",
+    "b": "<p>Ein gutes, gründlich getestetes Setup auszulassen, verursacht oft <strong style=\"color:#00FF9D\">größeres langfristiges Bedauern</strong> als ein kleinerer Verlust mit kalkuliertem Risiko.</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich von einer rein kurzfristigen Gefühlsentscheidung?",
+    "b": "<p>Das Framework lenkt den Fokus auf einen <strong style=\"color:#00FF9D\">längeren Zeithorizont</strong> — entscheidend ist nicht das heutige Gefühl, sondern wie du die Entscheidung in Jahren beurteilen wirst.</p>"
+   },
+   {
+    "t": "Warum muss man es im Trading vorsichtig anwenden?",
+    "b": "<p>Man muss aufpassen, dass „Bedauern vermeiden“ nicht <strong style=\"color:#00FF9D\">übermäßiges Risiko</strong> rechtfertigt — das Framework ist eine Hilfe und darf das Risikomanagement nicht übergehen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was fragt das Regret-Minimization-Framework?",
+    "o": [
+     "Was andere von meiner Entscheidung halten werden",
+     "Welche Entscheidung nächste Woche mehr Gewinn bringt",
+     "Was ich in 5 Jahren mehr bereue: die Entscheidung oder sie nicht getroffen zu haben",
+     "Wie viel sofortigen Gewinn eine Entscheidung heute bringen kann"
+    ],
+    "e": "Das Framework fragt, was wir langfristig mehr bereuen werden: die Entscheidung oder sie nicht getroffen zu haben."
+   },
+   {
+    "q": "Wie lässt sich das Framework im Daytrading anwenden?",
+    "o": [
+     "Im schnellen, kurzfristigen Umfeld des Daytradings nie",
+     "Es ist nur für langfristige Anleger relevant, nicht für Daytrader",
+     "Ein gutes Setup auszulassen verursacht oft mehr Bedauern als ein kalkulierter Verlust",
+     "Jedes Setup muss sofort ohne Risikomanagement ausgeführt werden"
+    ],
+    "e": "Ein gutes, gründlich getestetes Setup auszulassen, verursacht oft mehr langfristiges Bedauern als ein Verlust mit kalkuliertem Risiko."
+   },
+   {
+    "q": "Worin unterscheidet es sich von einer rein kurzfristigen Gefühlsentscheidung?",
+    "o": [
+     "Eine reine Gefühlsentscheidung gibt immer eine längerfristige Sicht als dieses Framework",
+     "Es lenkt den Fokus auf einen längeren Zeithorizont statt auf das heutige Gefühl",
+     "Bedauernsminimierung hat nie mit einer Zeitperspektive zu tun",
+     "Es gibt keinen wesentlichen Unterschied, beide folgen praktisch derselben Logik"
+    ],
+    "e": "Das Framework lenkt den Fokus auf einen längeren Zeithorizont, statt die Entscheidung auf das momentane Gefühl zu stützen."
+   },
+   {
+    "q": "Warum muss man das Framework im Trading vorsichtig anwenden?",
+    "o": [
+     "Vorsicht ist unnötig, es lässt sich in jeder Lage unbegrenzt anwenden",
+     "Weil es auf keine echte Trading-Entscheidung anwendbar ist",
+     "Weil Bedauernsvermeidung das Risiko immer automatisch senkt",
+     "Damit „Bedauern vermeiden“ nicht übermäßiges Risiko rechtfertigt"
+    ],
+    "e": "Man muss aufpassen, dass der Gedanke der Bedauernsvermeidung kein übermäßiges Risiko rechtfertigt und das Risikomanagement übergeht."
+   }
+  ]
+ },
+ "289": {
+  "t": "Egozentrische Verzerrung bei der Journalauswertung",
+  "s": "Wenn wir unsere Rolle beim Erfolg über- und beim Misserfolg unterschätzen",
+  "cards": [
+   {
+    "t": "Was ist die egozentrische Verzerrung?",
+    "b": "<p>Die <strong style=\"color:#00FF9D\">egozentrische Verzerrung</strong> bedeutet, dass wir dazu neigen, beim Erfolg <strong style=\"color:#00FF9D\">unsere eigene Rolle zu überschätzen</strong> und den Einfluss von Glück oder äußeren Faktoren zu unterschätzen.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sie sich vom Self-Serving Bias?",
+    "b": "<p>Der Self-Serving Bias betrifft die <strong style=\"color:#00FF9D\">Ursachenerklärung</strong> (Erfolg = ich, Misserfolg = äußere Umstände), die egozentrische Verzerrung verzerrt eher das <strong style=\"color:#00FF9D\">Gewicht</strong> der eigenen Rolle in beiden Fällen.</p>"
+   },
+   {
+    "t": "Wie zeigt sie sich bei der Strategiebewertung?",
+    "b": "<p>War eine Strategie profitabel, neigen wir womöglich dazu, das <strong style=\"color:#00FF9D\">unserem einzigartigen Können</strong> zuzuschreiben, nicht den günstig verlaufenen Marktbedingungen.</p>"
+   },
+   {
+    "t": "Wie helfen objektive Daten dagegen?",
+    "b": "<p>Wenn du im Journal auch den <strong style=\"color:#00FF9D\">Marktkontext festhältst</strong> (gab es einen starken Trend, hohe Volatilität), kannst du realistischer beurteilen, wie viel eigene Leistung und wie viel günstige Bedingungen waren.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die egozentrische Verzerrung?",
+    "o": [
+     "Die Neigung, die eigene Rolle in jeder Lage zu unterschätzen, selbst beim Erfolg",
+     "Die Neigung, die eigene Rolle beim Erfolg zu überschätzen und den Glücksanteil zu unterschätzen",
+     "Die Neigung, Erfolg allein dem Glück zuzuschreiben",
+     "Die Neigung, sich für Misserfolge übermäßig selbst zu beschuldigen"
+    ],
+    "e": "Die egozentrische Verzerrung ist die Neigung, die eigene Rolle beim Erfolg zu überschätzen und Glück/äußere Faktoren zu unterschätzen."
+   },
+   {
+    "q": "Worin unterscheidet sich die egozentrische Verzerrung vom Self-Serving Bias?",
+    "o": [
+     "Es gibt keinen wesentlichen Unterschied, praktisch dieselbe Verzerrung",
+     "Die egozentrische Verzerrung zeigt sich nur bei Misserfolg, nie bei Erfolg",
+     "Der Self-Serving Bias hat nie mit der Beurteilung von Erfolg oder Misserfolg zu tun",
+     "Self-Serving betrifft die Ursachenerklärung, egozentrisch das Gewicht der eigenen Rolle"
+    ],
+    "e": "Der Self-Serving Bias betrifft die Ursachenerklärung, die egozentrische Verzerrung eher das Gewicht der eigenen Rolle."
+   },
+   {
+    "q": "Wie zeigt sie sich bei der Bewertung einer profitablen Strategie?",
+    "o": [
+     "Stets objektiv, unter Berücksichtigung der günstigen Marktbedingungen",
+     "Wir unterschätzen unsere eigene Rolle selbst bei einer erfolgreichen Strategie",
+     "Sie beeinflusst unsere Meinung über die Strategieleistung nie",
+     "Wir schreiben sie womöglich eigenem Können statt günstigen Marktbedingungen zu"
+    ],
+    "e": "Bei einer profitablen Strategie neigen wir dazu, sie eigenem Können statt günstigen Marktbedingungen zuzuschreiben."
+   },
+   {
+    "q": "Wie helfen objektive Journaldaten gegen die egozentrische Verzerrung?",
+    "o": [
+     "Indem wir das Journal ganz aufgeben und so jede Verzerrung vermeiden",
+     "Wenn wir auch den Marktkontext festhalten, lässt sich die eigene Leistung realistischer beurteilen",
+     "Indem wir nur das Endergebnis ohne weiteren Kontext notieren",
+     "Das Journal hilft dabei nie, weil die Verzerrung nicht objektiv erkennbar ist"
+    ],
+    "e": "Wenn das Journal auch den Marktkontext (Trend, Volatilität) festhält, lässt sich die Rolle der eigenen Leistung realistischer beurteilen."
+   }
+  ]
+ },
+ "291": {
+  "t": "Verlust-Framing vs. Gewinn-Framing",
+  "s": "Dieselbe Entscheidung, ein anderes Ergebnis wegen der Formulierung",
+  "cards": [
+   {
+    "t": "Was ist Verlust-Framing?",
+    "b": "<p><strong style=\"color:#00FF9D\">Verlust-Framing</strong> beschreibt eine Situation <strong style=\"color:#00FF9D\">in der Sprache des Verlusts</strong> („in 30 % der Fälle kannst du verlieren“), was eine stärkere emotionale Reaktion auslösen kann.</p>"
+   },
+   {
+    "t": "Was ist Gewinn-Framing?",
+    "b": "<p><strong style=\"color:#00FF9D\">Gewinn-Framing</strong> formuliert dieselbe Tatsache <strong style=\"color:#00FF9D\">in der Sprache des Gewinns</strong> („in 70 % der Fälle kannst du gewinnen“) — objektiv identische Info, andere emotionale Wirkung.</p>"
+   },
+   {
+    "t": "Warum ist das bei der Präsentation von Strategien wichtig?",
+    "b": "<p>Wer eine Strategie nur mit <strong style=\"color:#00FF9D\">Gewinn-Framing</strong> präsentiert, kann das echte Risiko leicht verbergen — es lohnt sich, nach beiden Formulierungen zu suchen.</p>"
+   },
+   {
+    "t": "Wie wendet man das bewusst auf sich selbst an?",
+    "b": "<p>Wenn ein Setup <strong style=\"color:#00FF9D\">in beiden Formulierungen</strong> attraktiv wirkt, ist das ein besseres Zeichen echter Qualität, als wenn es nur in einer gut aussieht.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Verlust-Framing?",
+    "o": [
+     "Eine Situation in der Sprache des Gewinns beschreiben, was schwächer wirkt",
+     "Eine neutrale Beschreibung mit optimistischen Worten",
+     "Eine emotionsfreie, rein zahlenmäßige Beschreibung einer Situation",
+     "Eine Situation in der Sprache des Verlusts beschreiben, was stärker emotional wirken kann"
+    ],
+    "e": "Verlust-Framing beschreibt eine Situation in der Sprache des Verlusts, was eine stärkere emotionale Reaktion auslösen kann."
+   },
+   {
+    "q": "Was ist Gewinn-Framing?",
+    "o": [
+     "Eine Situation in der Sprache des Gewinns beschreiben, mit objektiv identischer Info",
+     "Eine Situation in der Sprache des Verlusts beschreiben, mit stärkerer Reaktion",
+     "In jeder Hinsicht dasselbe wie Verlust-Framing, ohne Unterschied",
+     "Eine Situation rund um das formulieren, was schiefgehen könnte"
+    ],
+    "e": "Gewinn-Framing formuliert dieselbe Tatsache in der Sprache des Gewinns und vermittelt objektiv identische Information."
+   },
+   {
+    "q": "Warum ist Framing bei der Präsentation von Strategien wichtig?",
+    "o": [
+     "Ausschließliches Gewinn-Framing kann das echte Risiko einer Strategie verbergen",
+     "Weil Gewinn-Framing immer objektiver ist als Verlust-Framing",
+     "Weil Verlust-Framing dem Trader immer falsche, verzerrte Information vermittelt",
+     "Es ist egal, Framing beeinflusst nie die echte Qualität einer Strategie"
+    ],
+    "e": "Wer eine Strategie nur mit Gewinn-Framing präsentiert, kann das echte Risiko leicht verbergen."
+   },
+   {
+    "q": "Was ist beim Framing ein gutes Zeichen echter Setup-Qualität?",
+    "o": [
+     "Wenn es nur unter Verlust-Framing attraktiv wirkt, in keinem anderen",
+     "Wenn es nur unter Gewinn-Framing attraktiv wirkt, in keinem anderen",
+     "Wenn es in beiden Formulierungen (Gewinn und Verlust) attraktiv wirkt",
+     "Framing gibt nie ein nützliches Signal zur echten Qualität eines Setups"
+    ],
+    "e": "Wirkt ein Setup in beiden Formulierungen attraktiv, ist das ein besseres Qualitätszeichen als bei nur einer."
+   }
+  ]
+ },
+ "295": {
+  "t": "Die Falle der naiven Diversifikation",
+  "s": "Wenn „mehr Instrumente“ falsche Sicherheit vermitteln",
+  "cards": [
+   {
+    "t": "Was ist naive Diversifikation?",
+    "b": "<p><strong style=\"color:#00FF9D\">Naive Diversifikation</strong> heißt, einfach <strong style=\"color:#00FF9D\">mehr Instrumente</strong> zu halten, ohne echte Korrelationsanalyse — das erzeugt ein falsches Sicherheitsgefühl.</p>"
+   },
+   {
+    "t": "Warum ist das Sicherheitsgefühl falsch?",
+    "b": "<p>Wenn du 5 Instrumente hast, die aber alle <strong style=\"color:#00FF9D\">stark miteinander korrelieren</strong>, bist du in Wahrheit nicht besser diversifiziert, als hieltest du nur eines.</p>"
+   },
+   {
+    "t": "Wie hängt das mit der früher gelernten Korrelationsmatrix zusammen?",
+    "b": "<p>Die Korrelationsmatrix schützt genau vor dieser Falle — sie <strong style=\"color:#00FF9D\">zeigt objektiv</strong>, ob die Diversifikation echt oder nur scheinbar ist.</p>"
+   },
+   {
+    "t": "Was ist die praktische Lehre?",
+    "b": "<p>„Je mehr Instrumente, desto sicherer“ ist <strong style=\"color:#00FF9D\">für sich genommen falsch</strong> — echte Diversifikation hängt von der Korrelation ab, nicht von der bloßen Anzahl der Positionen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist naive Diversifikation?",
+    "o": [
+     "Alle Instrumente in einem Indexfonds gleich gewichtet halten",
+     "Bewusste Instrumentauswahl, stets auf Korrelationsanalyse gestützt",
+     "Einfach mehr Instrumente halten, ohne echte Korrelationsanalyse",
+     "Ein mit einer Korrelationsmatrix bewusst zusammengestelltes Portfolio"
+    ],
+    "e": "Naive Diversifikation heißt, einfach mehr Instrumente zu halten, ohne echte Korrelationsanalyse."
+   },
+   {
+    "q": "Warum ist das Sicherheitsgefühl bei naiver Diversifikation falsch?",
+    "o": [
+     "Es ist nicht falsch, es bietet immer echten, vollständigen Schutz",
+     "Weil mehr gehaltene Instrumente das Risiko automatisch erhöhen",
+     "Weil Diversifikation nie mit Korrelation zu tun hat",
+     "Korrelieren die Instrumente stark, gibt es trotz der Anzahl keine echte Streuung"
+    ],
+    "e": "Korrelieren die Instrumente stark, gibt es keine echte Diversifikation; nur die Anzahl wächst, nicht der Schutz."
+   },
+   {
+    "q": "Wie hängt naive Diversifikation mit der früher gelernten Korrelationsmatrix zusammen?",
+    "o": [
+     "Die Korrelationsmatrix zeigt objektiv, ob die Diversifikation echt ist",
+     "Die Korrelationsmatrix bestätigt immer, dass naive Diversifikation richtig ist",
+     "Die Korrelationsmatrix zeigt nur die Höhe der Renditen, nicht ihren Zusammenhang",
+     "Die Korrelationsmatrix ist nur Theorie ohne praktischen Nutzen hier"
+    ],
+    "e": "Die Korrelationsmatrix schützt genau vor dieser Falle, indem sie echte Diversifikation objektiv zeigt."
+   },
+   {
+    "q": "Was ist die praktische Lehre der naiven Diversifikation?",
+    "o": [
+     "Echte Diversifikation hängt von der Korrelation ab, nicht von der bloßen Anzahl",
+     "Das Prinzip „je mehr Instrumente, desto sicherer“ stimmt immer",
+     "Mehr als ein Instrument zu halten lohnt sich nie, um Komplexität zu meiden",
+     "Diversifikation ist bei jeder Instrumentwahl automatisch garantiert"
+    ],
+    "e": "Die Lehre ist, dass echte Diversifikation von der Korrelation abhängt, nicht von der bloßen Anzahl der Instrumente."
+   }
+  ]
+ },
+ "299": {
+  "t": "Moral Licensing im Trading",
+  "s": "Wenn eine „gute“ Entscheidung einen Freibrief für eine schlechte gibt",
+  "cards": [
+   {
+    "t": "Was ist Moral Licensing?",
+    "b": "<p><strong style=\"color:#00FF9D\">Moral Licensing</strong> (moralische Lizenzierung) bedeutet, dass wir nach einer disziplinierten, „guten“ Entscheidung dazu neigen, <strong style=\"color:#00FF9D\">uns eine</strong> weniger disziplinierte Folgeentscheidung <strong style=\"color:#00FF9D\">zu verzeihen</strong>.</p>"
+   },
+   {
+    "t": "Wie zeigt es sich im Daytrading?",
+    "b": "<p>„Ich habe heute dreimal das Tageslimit eingehalten, jetzt <strong style=\"color:#00FF9D\">darf ich mir</strong> einen größeren Einsatz erlauben“ — das ist die klassische Moral-Licensing-Falle.</p>"
+   },
+   {
+    "t": "Warum ist das für die Beständigkeit gefährlich?",
+    "b": "<p>Die Wirksamkeit des Risikomanagements hängt von <strong style=\"color:#00FF9D\">beständiger, ausnahmsloser</strong> Einhaltung ab — Moral Licensing untergräbt genau diese Beständigkeit.</p>"
+   },
+   {
+    "t": "Wie kann man sich davor schützen?",
+    "b": "<p>Es hilft, sich zu erinnern, dass <strong style=\"color:#00FF9D\">Regeln keine „Punktesammel“-Systeme sind</strong> — sie gelten bei jedem Trade gleich, unabhängig von früherer Disziplin.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Moral Licensing?",
+    "o": [
+     "Die Neigung, sich nach einer „guten“ Entscheidung eine schlechte zu verzeihen",
+     "Die Neigung, sich nach einer guten Entscheidung strenger zu beurteilen",
+     "Den Einsatz nach einer langen Gewinnserie bewusst zu verringern",
+     "Nach einem früheren Ausrutscher die Regeln noch strenger zu befolgen"
+    ],
+    "e": "Moral Licensing bedeutet, dass wir uns nach einer disziplinierten Entscheidung eine weniger disziplinierte Folgeentscheidung eher verzeihen."
+   },
+   {
+    "q": "Wie zeigt sich Moral Licensing im Daytrading?",
+    "o": [
+     "Wir halten die Regeln immer gleich streng, unabhängig von früheren Entscheidungen",
+     "Es beeinflusst unsere Risikobereitschaft in keinem Fall",
+     "Es senkt unsere Risikobereitschaft in jedem einzelnen Fall",
+     "Nach früheren disziplinierten Entscheidungen kann ein riskanterer Schritt „erlaubt“ wirken"
+    ],
+    "e": "Nach früheren disziplinierten Entscheidungen (z. B. Limit eingehalten) wirkt ein riskanterer Schritt womöglich erlaubt."
+   },
+   {
+    "q": "Warum ist Moral Licensing für die Beständigkeit gefährlich?",
+    "o": [
+     "Wirksames Risikomanagement hängt von beständiger Einhaltung ab, die es untergräbt",
+     "Weil Beständigkeit die Wirksamkeit des Risikomanagements nie beeinflusst",
+     "Weil Moral Licensing die Regeleinhaltung immer strenger macht",
+     "Es ist nicht gefährlich, es verbessert langfristige Disziplin immer"
+    ],
+    "e": "Die Wirksamkeit des Risikomanagements hängt von beständiger, ausnahmsloser Einhaltung ab, die Moral Licensing untergraben kann."
+   },
+   {
+    "q": "Was hilft gegen Moral Licensing?",
+    "o": [
+     "Die Regeln als Punktesystem zu sehen, in dem gute Entscheidungen belohnt werden",
+     "Sich zu erinnern, dass die Regeln bei jedem Trade gleich gelten",
+     "Keine Regel zu befolgen, um der Versuchung zu entgehen",
+     "Sich nach guter Leistung möglichst oft Ausnahmen zu erlauben"
+    ],
+    "e": "Es hilft, sich zu erinnern, dass Regeln keine Punktesammelsysteme sind; sie gelten bei jedem Trade gleich."
+   }
+  ]
+ },
+ "304": {
+  "t": "Entscheidungsbestätigende Verzerrung gegenüber dem Broker",
+  "s": "Wenn wir eine getroffene Wahl nachträglich rechtfertigen",
+  "cards": [
+   {
+    "t": "Was ist die entscheidungsbestätigende Verzerrung?",
+    "b": "<p>Die <strong style=\"color:#00FF9D\">entscheidungsbestätigende Verzerrung</strong> (Choice-Supportive Bias) bedeutet, dass wir nach einer Entscheidung die gewählte Option <strong style=\"color:#00FF9D\">positiver</strong> bewerten, als objektiv gerechtfertigt wäre.</p>"
+   },
+   {
+    "t": "Wie zeigt sie sich bei der Brokerwahl?",
+    "b": "<p>Nach der Registrierung bei einem Broker neigst du womöglich dazu, seine Nachteile <strong style=\"color:#00FF9D\">zu ignorieren</strong> und seine Vorteile zu überbetonen, nur weil du dich schon festgelegt hast.</p>"
+   },
+   {
+    "t": "Wie hängt sie mit der früher gelernten kognitiven Dissonanz zusammen?",
+    "b": "<p>Beide sind eine Form der <strong style=\"color:#00FF9D\">Selbstrechtfertigung</strong> — nach einer Entscheidung ist es bequemer, sie nachträglich zu rechtfertigen, als sie objektiv zu überprüfen.</p>"
+   },
+   {
+    "t": "Wie kann man sich davor schützen?",
+    "b": "<p>Es hilft, den aktuellen Broker <strong style=\"color:#00FF9D\">regelmäßig und bewusst</strong> mit anderen zu vergleichen, als würdest du zum ersten Mal ohne Bindung entscheiden.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die entscheidungsbestätigende Verzerrung?",
+    "o": [
+     "Die Neigung, eine getroffene Entscheidung negativer zu bewerten als gerechtfertigt",
+     "Die Neigung, Entscheidungen nach einer Nachricht sofort zu ändern",
+     "Mit den eigenen früheren Entscheidungen härter umzugehen, als sie verdienen",
+     "Die Neigung, eine getroffene Entscheidung positiver zu bewerten als objektiv gerechtfertigt"
+    ],
+    "e": "Die entscheidungsbestätigende Verzerrung bedeutet, dass wir die gewählte Option nach der Entscheidung positiver bewerten."
+   },
+   {
+    "q": "Wie zeigt sich das bei der Brokerwahl?",
+    "o": [
+     "Wir ignorieren womöglich die Nachteile und überbetonen die Vorteile",
+     "Es beeinflusst unsere Meinung über den Broker nie, sie bleibt völlig neutral",
+     "Nach der Registrierung werden wir immer objektiver und kritischer",
+     "Wir prüfen die Vor- und Nachteile des Brokers objektiv und laufend"
+    ],
+    "e": "Nach der Registrierung neigt man dazu, die Nachteile des Brokers zu ignorieren und seine Vorteile zu überbetonen."
+   },
+   {
+    "q": "Wie hängt die entscheidungsbestätigende Verzerrung mit kognitiver Dissonanz zusammen?",
+    "o": [
+     "Beide sind Selbstrechtfertigung, die eine getroffene Entscheidung rechtfertigt",
+     "Kognitive Dissonanz hat nie mit einer Entscheidungsverzerrung zu tun",
+     "Die eine wirkt vor der Entscheidung, Dissonanz nur als spätere Unsicherheit",
+     "Sie zeigt sich nur bei Finanzentscheidungen, nie anderswo"
+    ],
+    "e": "Beide sind eine Form der Selbstrechtfertigung, bei der wir eine getroffene Entscheidung rechtfertigen, was bequemer ist als eine Überprüfung."
+   },
+   {
+    "q": "Was hilft bei der Brokerwahl gegen diese Verzerrung?",
+    "o": [
+     "Sich ganz ohne Kritik immer stärker an den aktuellen Broker zu binden",
+     "Den aktuellen Broker regelmäßig und bewusst mit anderen zu vergleichen",
+     "Die Nachteile des Brokers bei jeder Überprüfung bewusst zu ignorieren",
+     "Nie andere Broker zu vergleichen und immer beim ersten zu bleiben"
+    ],
+    "e": "Es hilft, den aktuellen Broker regelmäßig und bewusst mit anderen zu vergleichen, als entschiede man zum ersten Mal."
+   }
+  ]
+ },
+ "310": {
+  "t": "Zeitliche Diskontierung im Trading",
+  "s": "Wenn wir eine sofortige Belohnung gegenüber einer künftigen überbewerten",
+  "cards": [
+   {
+    "t": "Was ist zeitliche Diskontierung?",
+    "b": "<p><strong style=\"color:#00FF9D\">Zeitliche Diskontierung</strong> bedeutet, dass wir eine <strong style=\"color:#00FF9D\">sofortige Belohnung</strong> unverhältnismäßig höher bewerten als eine gleich große, aber künftige.</p>"
+   },
+   {
+    "t": "Wie zeigt sie sich beim Trading-Lernen?",
+    "b": "<p>Ein <strong style=\"color:#00FF9D\">sofortiger Gewinn</strong> (kurzfristige Spekulation) kann attraktiver wirken als der Ertrag der in längeres, gründlicheres Lernen investierten Zeit.</p>"
+   },
+   {
+    "t": "Warum ist das für das Risikomanagement gefährlich?",
+    "b": "<p>Der Wunsch nach sofortigem Gewinn kann zu <strong style=\"color:#00FF9D\">übermäßigem Risiko</strong> führen — langfristiges, beständiges Wachstum wirkt weniger attraktiv als ein schneller, großer Gewinn.</p>"
+   },
+   {
+    "t": "Wie hilft Bewusstheit dagegen?",
+    "b": "<p>Wenn du bewusst in <strong style=\"color:#00FF9D\">langfristigen Zielen</strong> denkst (z. B. Kapitalwachstum über 5 Jahre), fällt es leichter, der Verlockung eines sofortigen, riskanten Gewinns zu widerstehen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist zeitliche Diskontierung?",
+    "o": [
+     "Die Neigung, eine künftige Belohnung höher zu bewerten als eine sofortige",
+     "Später eintreffende Belohnungen höher zu schätzen als sofortige",
+     "Die Neigung, eine sofortige Belohnung unverhältnismäßig höher zu bewerten als eine künftige",
+     "Die Neigung, jede Belohnung unabhängig vom Zeitpunkt gleich zu bewerten"
+    ],
+    "e": "Zeitliche Diskontierung bedeutet, eine sofortige Belohnung unverhältnismäßig höher zu bewerten als eine gleich große künftige."
+   },
+   {
+    "q": "Wie zeigt sich zeitliche Diskontierung beim Trading-Lernen?",
+    "o": [
+     "Der Wunsch nach sofortigem Gewinn kann attraktiver wirken als der Ertrag gründlichen Lernens",
+     "Sie beeinflusst unsere Haltung zum Lernprozess in keiner Weise",
+     "Wir bewerten sofortige und künftige Ergebnisse immer völlig gleich",
+     "Langfristiges Lernen wirkt immer attraktiver als ein sofortiger Gewinn"
+    ],
+    "e": "Ein sofortiger Gewinn (kurzfristige Spekulation) kann attraktiver wirken als der Ertrag längeren, gründlicheren Lernens."
+   },
+   {
+    "q": "Warum ist zeitliche Diskontierung für das Risikomanagement gefährlich?",
+    "o": [
+     "Weil langfristiges Wachstum immer attraktiver ist als ein sofortiger Gewinn",
+     "Weil zeitliche Diskontierung die Risikobereitschaft nie beeinflusst",
+     "Der Wunsch nach sofortigem Gewinn kann zu übermäßigem Risiko führen",
+     "Sie ist nicht gefährlich, sie führt immer zu geringerer Risikobereitschaft"
+    ],
+    "e": "Der Wunsch nach sofortigem Gewinn kann zu übermäßigem Risiko führen, weil ein schneller, großer Gewinn attraktiver wirkt als beständiges Wachstum."
+   },
+   {
+    "q": "Wie hilft Denken in langfristigen Zielen dagegen?",
+    "o": [
+     "Es hilft nicht, man muss sich immer ausschließlich auf sofortige Ergebnisse konzentrieren",
+     "Weil langfristiges Denken nie mit Risikomanagement zu tun hat",
+     "Man widersteht leichter der Verlockung eines sofortigen, riskanten Gewinns",
+     "Weil langfristige Ziele sofortige Risikobereitschaft immer verstärken"
+    ],
+    "e": "Wer bewusst in langfristigen Zielen denkt, widersteht leichter der Verlockung eines sofortigen, riskanten Gewinns."
+   }
+  ]
+ },
+ "314": {
+  "t": "Der Zuschauereffekt in Trader-Communities",
+  "s": "Wenn alle denken, jemand anderes wird auf den Fehler hinweisen",
+  "cards": [
+   {
+    "t": "Was ist der Zuschauereffekt?",
+    "b": "<p>Der <strong style=\"color:#00FF9D\">Zuschauereffekt</strong> (Bystander-Effekt) bedeutet, dass wir uns in einer Gruppe weniger verantwortlich fühlen, auf ein Problem hinzuweisen — <strong style=\"color:#00FF9D\">„das macht schon jemand anderes“</strong>.</p>"
+   },
+   {
+    "t": "Wie zeigt er sich in Trader-Communities?",
+    "b": "<p>Gibt jemand in einer Chatgruppe <strong style=\"color:#00FF9D\">offensichtlich schlechten</strong> Rat, schweigen viele in der Annahme, jemand anderes werde sich melden.</p>"
+   },
+   {
+    "t": "Warum ist das für gemeinsames Lernen gefährlich?",
+    "b": "<p>Wenn sich niemand meldet, <strong style=\"color:#00FF9D\">kann sich schlechter Rat folgenlos verbreiten</strong> und andere, weniger erfahrene Mitglieder in die Irre führen.</p>"
+   },
+   {
+    "t": "Was ist die Lehre für dich als einzelner Trader?",
+    "b": "<p>Wenn dir in einer Community etwas <strong style=\"color:#00FF9D\">verdächtig vorkommt</strong>, geh nicht davon aus, dass jemand anderes es hinterfragt — dein eigenes kritisches Denken ist immer gefragt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Zuschauereffekt?",
+    "o": [
+     "Geringeres Verantwortungsgefühl in der Gruppe, in der Annahme, ein anderer löst das Problem",
+     "Stärkeres Verantwortungsgefühl in der Gruppe, weil mehr Leute zusehen",
+     "In der Gruppe schneller und entschlossener auf ein Problem zu reagieren",
+     "Gruppen veranlassen stets zu schnellerem, pflichtbewussterem Eingreifen"
+    ],
+    "e": "Der Zuschauereffekt bedeutet, dass wir uns in einer Gruppe weniger verantwortlich fühlen, auf ein Problem hinzuweisen."
+   },
+   {
+    "q": "Wie zeigt sich das in Trader-Communities?",
+    "o": [
+     "Jede Falschinformation wird immer sofort gemeinsam korrigiert",
+     "Viele schweigen zu schlechtem Rat in der Annahme, ein anderer meldet sich",
+     "Alle widersprechen offensichtlich schlechtem Rat sofort und aktiv",
+     "In Trading-Gruppen kommt das in keinem Fall vor"
+    ],
+    "e": "Gibt jemand offensichtlich schlechten Rat, schweigen viele in der Annahme, jemand anderes werde darauf hinweisen."
+   },
+   {
+    "q": "Warum ist der Zuschauereffekt für gemeinsames Lernen gefährlich?",
+    "o": [
+     "Ist er nicht, schlechter Rat wird immer schnell und wirksam korrigiert",
+     "Weil Communities nie falsche oder irreführende Ratschläge enthalten",
+     "Weil der Zuschauereffekt die Qualität gemeinsamen Lernens immer verbessert",
+     "Schlechter Rat kann sich folgenlos verbreiten und andere in die Irre führen"
+    ],
+    "e": "Wenn sich niemand meldet, kann sich schlechter Rat folgenlos verbreiten und weniger erfahrene Mitglieder in die Irre führen."
+   },
+   {
+    "q": "Was ist die Lehre des Zuschauereffekts für einen einzelnen Trader?",
+    "o": [
+     "Man muss immer schweigen, weil ein anderer den schlechten Rat schon hinterfragt",
+     "Man muss jeden Rat in einer Community kritiklos annehmen",
+     "Wirkt etwas verdächtig, nicht davon ausgehen, dass ein anderer es hinterfragt",
+     "Es lohnt sich nie, an Trading-Gruppen teilzunehmen"
+    ],
+    "e": "Die Lehre: Wirkt etwas verdächtig, sollte man nicht annehmen, dass jemand anderes es hinterfragt — eigenes kritisches Denken zählt immer."
+   }
+  ]
+ },
+ "318": {
+  "t": "Framing im Trading-Journal",
+  "s": "Wie wir eigene Fehler ohne Verzerrung beschreiben",
+  "cards": [
+   {
+    "t": "Warum ist die Wortwahl im Journal wichtig?",
+    "b": "<p>Wie wir eine Fehlentscheidung <strong style=\"color:#00FF9D\">beschreiben</strong>, beeinflusst, wie wir uns daran erinnern und ob wir wirklich daraus lernen.</p>"
+   },
+   {
+    "t": "Was ist der Unterschied zwischen „Ich habe einen Fehler gemacht“ und „Der Markt hat sich gegen mich gewendet“?",
+    "b": "<p>Das Erste <strong style=\"color:#00FF9D\">übernimmt Verantwortung</strong> und schafft eine Lerngelegenheit; das Zweite schiebt die Verantwortung nach außen und umgeht die eigentliche Lehre.</p>"
+   },
+   {
+    "t": "Wie hängt das mit dem früher gelernten Self-Serving Bias zusammen?",
+    "b": "<p>Die im Journal verwendete <strong style=\"color:#00FF9D\">Sprache</strong> spiegelt (oder verbirgt) oft die Wirkung des Self-Serving Bias — darauf lohnt es sich bewusst zu achten.</p>"
+   },
+   {
+    "t": "Ein praktischer Tipp für neutrales, objektives Journalschreiben?",
+    "b": "<p>Schreib die <strong style=\"color:#00FF9D\">konkreten, beobachtbaren Fakten</strong> auf (was du getan hast, was passiert ist), keine defensiven oder selbstgeißelnden Deutungen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist die Wortwahl im Trading-Journal wichtig?",
+    "o": [
+     "Sie beeinflusst, wie wir uns an eine Entscheidung erinnern und ob wir daraus lernen",
+     "Sie ist egal, die Wortwahl beeinflusst den Nutzen des Journals nie",
+     "Weil die Wortwahl eine rein ästhetische Frage ohne praktischen Nutzen ist",
+     "Weil der Broker die Journalformulierungen jedes Kunden prüft"
+    ],
+    "e": "Wie wir eine Entscheidung beschreiben, beeinflusst, wie wir uns daran erinnern und ob wir wirklich daraus lernen."
+   },
+   {
+    "q": "Was unterscheidet „Ich habe einen Fehler gemacht“ von „Der Markt hat sich gegen mich gewendet“?",
+    "o": [
+     "Kein wesentlicher Unterschied, beide liefern genau dieselbe Lehre",
+     "Das Erste übernimmt Verantwortung und ermöglicht Lernen, das Zweite schiebt sie nach außen",
+     "„Ich habe einen Fehler gemacht“ schiebt die Verantwortung immer nach außen",
+     "Beide Formulierungen behindern echtes Lernen gleichermaßen"
+    ],
+    "e": "Das Erste übernimmt Verantwortung und schafft eine Lerngelegenheit; das Zweite schiebt sie nach außen und umgeht die Lehre."
+   },
+   {
+    "q": "Wie hängt die Journalsprache mit dem früher gelernten Self-Serving Bias zusammen?",
+    "o": [
+     "Die Journalsprache beseitigt die Wirkung des Self-Serving Bias immer",
+     "Die Journalsprache spiegelt oder verbirgt oft die Wirkung des Self-Serving Bias",
+     "Der Self-Serving Bias zeigt sich in keiner Weise in der Journalformulierung",
+     "Die Journalformulierung verrät nichts über unsere Verzerrungen"
+    ],
+    "e": "Die im Journal verwendete Sprache spiegelt (oder verbirgt) oft die Wirkung des Self-Serving Bias, daher lohnt es sich, darauf zu achten."
+   },
+   {
+    "q": "Was ist ein praktischer Tipp für neutrales, objektives Journalschreiben?",
+    "o": [
+     "In jedem Fall selbstgeißelnde, übermäßig kritische Beschreibungen verwenden",
+     "Immer defensive, selbstrechtfertigende Deutungen bevorzugen",
+     "Konkrete, beobachtbare Fakten aufschreiben, keine Deutungen",
+     "Eigene Fehler nie notieren, nur erfolgreiche Trades festhalten"
+    ],
+    "e": "Es lohnt sich, konkrete, beobachtbare Fakten aufzuschreiben (was du getan hast, was passiert ist), keine defensiven oder selbstgeißelnden Deutungen."
+   }
+  ]
+ },
+ "322": {
+  "t": "Zeitarmut und die Qualität von Trading-Entscheidungen",
+  "s": "Wenn ein chronisches Gefühl von Zeitmangel die Strategie verschlechtert",
+  "cards": [
+   {
+    "t": "Was ist Zeitarmut?",
+    "b": "<p><strong style=\"color:#00FF9D\">Zeitarmut</strong> bedeutet ein chronisches, ständiges <strong style=\"color:#00FF9D\">Gefühl von Zeitmangel</strong>, das Stress und Hektik verursachen kann.</p>"
+   },
+   {
+    "t": "Wie zeigt sie sich im Daytrading?",
+    "b": "<p>Wenn du das Gefühl hast, <strong style=\"color:#00FF9D\">nie genug Zeit</strong> für eine gründliche Setup-Analyse zu haben, neigst du womöglich zu hastigen, oberflächlichen Entscheidungen.</p>"
+   },
+   {
+    "t": "Warum ist das für die Tagesroutine besonders gefährlich?",
+    "b": "<p>Wegen der Zeitarmut <strong style=\"color:#00FF9D\">lassen viele die Vorbörsen-Routine</strong> oder das Journal aus — genau die Schritte, die helfen würden.</p>"
+   },
+   {
+    "t": "Wie hilft bewusstes Zeitmanagement dagegen?",
+    "b": "<p>Wenn du jeden Schritt deiner Trading-Routine <strong style=\"color:#00FF9D\">im Voraus konkret</strong> einplanst, hast du weniger das Gefühl, „keine Zeit“ dafür zu haben — Struktur senkt das subjektive Gefühl des Zeitmangels.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Zeitarmut?",
+    "o": [
+     "Das chronische, ständige subjektive Gefühl von Zeitmangel",
+     "Das genaue Protokollieren der mit Trading verbrachten Zeit",
+     "Ein Kapitalmangel, der Trading unmöglich macht",
+     "Ein völliges, objektiv gemessenes Fehlen echter Freizeit"
+    ],
+    "e": "Zeitarmut bedeutet ein chronisches, ständiges subjektives Gefühl von Zeitmangel, das Stress und Hektik verursachen kann."
+   },
+   {
+    "q": "Wie zeigt sich Zeitarmut im Daytrading?",
+    "o": [
+     "Sie beeinflusst die Qualität der Setup-Analyse in keinem Fall",
+     "Sie geht unabhängig vom Zeitdruck immer mit gründlicher, ruhiger Analyse einher",
+     "Sie kann zu hastigen, oberflächlichen Entscheidungen führen, wenn die Zeit knapp scheint",
+     "Sie verbessert immer Tempo und Qualität der Entscheidungen"
+    ],
+    "e": "Wenn wir meinen, nie genug Zeit für eine gründliche Analyse zu haben, neigen wir zu hastigen, oberflächlichen Entscheidungen."
+   },
+   {
+    "q": "Warum ist Zeitarmut für die Tagesroutine gefährlich?",
+    "o": [
+     "Weil Zeitarmut die Einhaltung der Routine immer automatisch verbessert",
+     "Ist sie nicht, sie verbessert immer die Effizienz der Routine",
+     "Weil Zeitarmut nur langfristige Anleger betrifft",
+     "Wegen ihr lassen viele die Vorbörsen-Routine oder das Journal aus"
+    ],
+    "e": "Wegen der Zeitarmut lassen viele die Vorbörsen-Routine oder das Journal aus — genau die Schritte, die helfen würden."
+   },
+   {
+    "q": "Wie hilft bewusstes Zeitmanagement gegen Zeitarmut?",
+    "o": [
+     "Es hilft nicht, das subjektive Gefühl von Zeitmangel ist nie bewusst beeinflussbar",
+     "Weil bewusstes Zeitmanagement das Gefühl des Zeitmangels immer verstärkt",
+     "Plant man die Routineschritte im Voraus konkret ein, kann das Gefühl des Zeitmangels sinken",
+     "Weil Zeitmanagement nie mit dem Phänomen der Zeitarmut zu tun hat"
+    ],
+    "e": "Wer jeden Schritt der Trading-Routine im Voraus konkret einplant, hat weniger das Gefühl, „keine Zeit“ dafür zu haben."
+   }
+  ]
+ },
+ "326": {
+  "t": "Der Fresh-Start-Effekt im Trading",
+  "s": "Warum es sich lohnt, Montage oder den Monatsersten bewusst zu nutzen",
+  "cards": [
+   {
+    "t": "Was ist der Fresh-Start-Effekt?",
+    "b": "<p>Der <strong style=\"color:#00FF9D\">Fresh-Start-Effekt</strong> beschreibt, wie symbolische <strong style=\"color:#00FF9D\">zeitliche Wendepunkte</strong> (Montag, Monatsanfang, neues Jahr) psychologisch den Beginn neuer Gewohnheiten erleichtern.</p>"
+   },
+   {
+    "t": "Wie lässt er sich im Trading bewusst nutzen?",
+    "b": "<p>Wenn du eine <strong style=\"color:#00FF9D\">neue Regel</strong> einführen willst (z. B. ein strengeres Tageslimit), kann Montag oder der Monatsanfang ein psychologisch leichterer Startpunkt sein.</p>"
+   },
+   {
+    "t": "Warum ist das nur ein Werkzeug, keine Lösung?",
+    "b": "<p>Der Fresh-Start-Effekt kann beim <strong style=\"color:#00FF9D\">Anfangen</strong> helfen, doch langfristige Durchhaltbarkeit hängt von echter, beständiger Disziplin ab, nicht vom symbolischen Startpunkt.</p>"
+   },
+   {
+    "t": "Was ist das Risiko, sich nur auf den „Neuanfang“ zu verlassen?",
+    "b": "<p>Wenn du jeden Montag „neu anfängst“, aber zur Wochenmitte aufgibst, kann das zu einem <strong style=\"color:#00FF9D\">sich wiederholenden Kreislauf</strong> ohne echte, dauerhafte Veränderung werden — gestützt nur auf das Symbol.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Fresh-Start-Effekt?",
+    "o": [
+     "Die Neigung, bei jedem Neuanfang an alten Gewohnheiten festzuhalten",
+     "Das Phänomen, dass eine neue Gewohnheit an jedem Tag gleich schwer beginnt",
+     "Symbolische zeitliche Wendepunkte erleichtern den Beginn neuer Gewohnheiten",
+     "Die Neigung, Pläne nach Neuanfängen sofort aufzugeben"
+    ],
+    "e": "Der Fresh-Start-Effekt beschreibt, wie symbolische zeitliche Wendepunkte (Montag, Monatsanfang) den Beginn neuer Gewohnheiten psychologisch erleichtern."
+   },
+   {
+    "q": "Wie lässt sich der Effekt im Trading bewusst nutzen?",
+    "o": [
+     "Eine neue Regel lohnt sich nur am Freitagnachmittag einzuführen, an keinem anderen Tag",
+     "Montag oder Monatsanfang können ein psychologisch leichterer Startpunkt für eine neue Regel sein",
+     "Eine neue Regel lohnt sich an keinem zeitlichen Wendepunkt",
+     "Zeitliche Wendepunkte beeinflussen den Erfolg einer Regeleinführung nie"
+    ],
+    "e": "Will man eine neue Regel einführen, können Montag oder Monatsanfang ein psychologisch leichterer Startpunkt sein."
+   },
+   {
+    "q": "Warum ist der Fresh-Start-Effekt allein nur ein Werkzeug, keine Lösung?",
+    "o": [
+     "Weil er allein immer reicht, um langfristigen Erfolg zu sichern",
+     "Weil symbolische Startpunkte den Bedarf an echter Disziplin immer aufheben",
+     "Weil der Fresh-Start-Effekt nie beim Beginn einer Gewohnheit hilft",
+     "Langfristige Durchhaltbarkeit hängt von echter Disziplin ab, nicht vom symbolischen Start"
+    ],
+    "e": "Der Fresh-Start-Effekt kann beim Anfangen helfen, doch langfristige Durchhaltbarkeit hängt von echter, beständiger Disziplin ab."
+   },
+   {
+    "q": "Was ist das Risiko, sich nur auf den „Neuanfang“ zu verlassen?",
+    "o": [
+     "Gibt man zur Wochenmitte auf, entsteht womöglich ein Kreislauf ohne echte, dauerhafte Veränderung",
+     "Es gibt kein Risiko, er garantiert immer echte, langfristige Veränderung",
+     "Weil ein Neuanfang Disziplinprobleme immer sofort und für immer löst",
+     "Weil ein Montagsneustart das Trading-Verhalten nie beeinflusst"
+    ],
+    "e": "Wer jeden Montag neu anfängt, aber zur Wochenmitte aufgibt, gerät womöglich in einen Kreislauf ohne echte, dauerhafte Veränderung."
+   }
+  ]
+ },
+ "329": {
+  "t": "Overconfidence-Effekt vs. Dunning-Kruger",
+  "s": "Zwei verwandte, aber nicht identische Verzerrungen genau unterscheiden",
+  "cards": [
+   {
+    "t": "Was ist der Overconfidence-Effekt?",
+    "b": "<p>Der <strong style=\"color:#00FF9D\">Overconfidence-Effekt</strong> bedeutet allgemein, dass unsere subjektive Sicherheit unsere tatsächliche Treffsicherheit <strong style=\"color:#00FF9D\">übersteigt</strong> — unabhängig vom Kompetenzniveau.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom früher gelernten Dunning-Kruger-Effekt?",
+    "b": "<p>Dunning-Kruger beschreibt <strong style=\"color:#00FF9D\">speziell</strong> die Selbstüberschätzung von Menschen mit geringer Kompetenz — der Overconfidence-Effekt ist breiter und kann auf jedem Niveau auftreten.</p>"
+   },
+   {
+    "t": "Wie zeigt er sich auch bei erfahrenen Tradern?",
+    "b": "<p>Auch ein <strong style=\"color:#00FF9D\">wirklich kompetenter</strong> Trader kann die Treffsicherheit einer bestimmten Prognose überschätzen — das ist dann kein Dunning-Kruger mehr, sondern allgemeine Selbstüberschätzung.</p>"
+   },
+   {
+    "t": "Warum ist diese Unterscheidung praktisch wichtig?",
+    "b": "<p>Der Schutz ist ähnlich (auf objektive Daten setzen), doch das <strong style=\"color:#00FF9D\">Maß an Wachsamkeit</strong> unterscheidet sich — auch Erfahrene müssen darauf achten, nicht nur Anfänger.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Overconfidence-Effekt?",
+    "o": [
+     "Unterschätzen des tatsächlichen Wissens, übertriebene Vorsicht",
+     "Die Neigung, das eigene Wissen in jeder Lage zu unterschätzen, unabhängig von Kompetenz",
+     "Subjektive Sicherheit übersteigt die tatsächliche Treffsicherheit, unabhängig von Kompetenz",
+     "Eine genaue Selbsteinschätzung der echten Kompetenz"
+    ],
+    "e": "Der Overconfidence-Effekt bedeutet, dass die subjektive Sicherheit die tatsächliche Treffsicherheit übersteigt, unabhängig vom Kompetenzniveau."
+   },
+   {
+    "q": "Worin unterscheidet sich der Overconfidence-Effekt vom Dunning-Kruger-Effekt?",
+    "o": [
+     "Dunning-Kruger hat in keiner Weise mit dem Kompetenzniveau zu tun",
+     "Dunning-Kruger beschreibt speziell die Selbstüberschätzung bei geringer Kompetenz",
+     "Der Overconfidence-Effekt zeigt sich nur bei Anfängern, nie bei Erfahrenen",
+     "Dunning-Kruger beschreibt die Selbstüberschätzung hochkompetenter Menschen"
+    ],
+    "e": "Dunning-Kruger beschreibt speziell die Selbstüberschätzung bei geringer Kompetenz, der Overconfidence-Effekt ist breiter und tritt auf jedem Niveau auf."
+   },
+   {
+    "q": "Wie zeigt sich der Overconfidence-Effekt auch bei erfahrenen Tradern?",
+    "o": [
+     "Er schwächt die Leistung erfahrener Trader in jedem Fall erheblich",
+     "Er kommt nur bei Anfängern vor, bei Erfahrenen ist er völlig ausgeschlossen",
+     "Auch ein wirklich kompetenter Trader kann die Treffsicherheit einer Prognose überschätzen",
+     "Er zeigt sich nie, Erfahrung beseitigt diese Verzerrung automatisch"
+    ],
+    "e": "Auch ein wirklich kompetenter Trader kann die Treffsicherheit einer Prognose überschätzen; das ist kein Dunning-Kruger mehr, sondern allgemeine Selbstüberschätzung."
+   },
+   {
+    "q": "Warum ist die genaue Unterscheidung beider Verzerrungen praktisch wichtig?",
+    "o": [
+     "Weil der Overconfidence-Effekt rein theoretisch ist, ohne praktische Bedeutung",
+     "Sie hat keine praktische Bedeutung, der Schutz ist gleich und die Unterscheidung sinnlos",
+     "Das Maß an Wachsamkeit unterscheidet sich: auch Erfahrene müssen aufpassen, nicht nur Anfänger",
+     "Weil Dunning-Kruger Trading-Entscheidungen in keiner Weise beeinflusst"
+    ],
+    "e": "Obwohl der Schutz ähnlich ist, unterscheidet sich das Maß an Wachsamkeit: auch Erfahrene müssen aufpassen, nicht nur Anfänger."
+   }
+  ]
+ },
+ "335": {
+  "t": "Der Fehlschluss der versunkenen Zeit bei offener Position",
+  "s": "Wenn nicht nur das Geld, sondern auch die verbrachte Zeit die Entscheidung verzerrt",
+  "cards": [
+   {
+    "t": "Was ist der Fehlschluss der versunkenen Zeit bei offener Position?",
+    "b": "<p>Ähnlich dem finanziellen Sunk-Cost-Fehlschluss erschwert hier die <strong style=\"color:#00FF9D\">in der Position verbrachte Zeit</strong> die Entscheidung zum Schließen, selbst wenn sich das Marktbild geändert hat.</p>"
+   },
+   {
+    "t": "Wie zeigt er sich in der Praxis?",
+    "b": "<p>„Ich beobachte diese Position seit <strong style=\"color:#00FF9D\">zwei Stunden</strong>, jetzt kann ich sie nicht schließen“ — dabei ist die Zeit allein kein relevanter Entscheidungsfaktor.</p>"
+   },
+   {
+    "t": "Warum ist dieses Denken irrational?",
+    "b": "<p>Die in der Position verbrachte Zeit <strong style=\"color:#00FF9D\">beeinflusst nicht</strong>, was künftig mit dem Kurs passiert — nur die aktuellen und künftigen Aussichten zählen.</p>"
+   },
+   {
+    "t": "Wie kann man sich davor schützen?",
+    "b": "<p>Frag dich: <strong style=\"color:#00FF9D\">„Würde ich diese Position jetzt</strong> anhand der aktuellen Informationen eröffnen?“ — unabhängig davon, wie lange sie schon offen ist.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Fehlschluss der versunkenen Zeit bei offener Position?",
+    "o": [
+     "Die Position nur zu schließen, weil sie zu kurz offen war",
+     "Die Position nach einer voreingestellten Zeit automatisch zu schließen",
+     "Das investierte Geld erschwert das Schließen, wie beim klassischen Sunk Cost",
+     "Die in der Position verbrachte Zeit erschwert das Schließen, selbst wenn sich das Bild geändert hat"
+    ],
+    "e": "Der Fehlschluss der versunkenen Zeit bedeutet, dass die in der Position verbrachte Zeit das Schließen erschwert, selbst wenn sich das Marktbild geändert hat."
+   },
+   {
+    "q": "Wie zeigt sich das in der Praxis bei einer offenen Position?",
+    "o": [
+     "Mit einem Gedanken wie „Ich beobachte sie seit zwei Stunden, jetzt kann ich nicht schließen“",
+     "Die verstrichene Zeit beeinflusst unsere Positionsführung nie",
+     "Wir entscheiden über die Position immer objektiv und ignorieren die Zeit",
+     "Wir schließen die Position immer sofort, egal wie lange sie offen ist"
+    ],
+    "e": "Er zeigt sich typisch als „Ich beobachte sie seit zwei Stunden, jetzt kann ich nicht schließen“, obwohl Zeit allein nicht relevant ist."
+   },
+   {
+    "q": "Warum ist dieses Denken irrational?",
+    "o": [
+     "Die in der Position verbrachte Zeit beeinflusst nicht, was künftig mit dem Kurs passiert",
+     "Weil die Zeit immer bestimmt, wie sich der Kurs weiterentwickelt",
+     "Es ist nicht irrational, Zeit beeinflusst die künftige Kursbewegung immer",
+     "Weil künftige Aussichten bei der Beurteilung einer offenen Position nie relevant sind"
+    ],
+    "e": "Die in der Position verbrachte Zeit beeinflusst nicht die künftige Kursentwicklung; nur aktuelle und künftige Aussichten zählen."
+   },
+   {
+    "q": "Welche Frage hilft gegen den Fehlschluss der versunkenen Zeit?",
+    "o": [
+     "„Wie viel Geld habe ich bisher in diese Position gesteckt?“",
+     "„Wer hält noch eine ähnliche Position im selben Instrument?“",
+     "„Wie lange genau ist diese Position schon offen?“",
+     "„Würde ich sie jetzt anhand der aktuellen Informationen eröffnen?“"
+    ],
+    "e": "Es hilft zu fragen, ob man die Position jetzt anhand der aktuellen Informationen eröffnen würde, unabhängig von der verstrichenen Zeit."
+   }
+  ]
+ },
+ "340": {
+  "t": "Gegenwartsverzerrung und tägliche Trading-Entscheidungen",
+  "s": "Den gegenwärtigen Moment gegenüber künftigen Folgen übergewichten",
+  "cards": [
+   {
+    "t": "Was ist die Gegenwartsverzerrung?",
+    "b": "<p>Die <strong style=\"color:#00FF9D\">Gegenwartsverzerrung</strong> (Present Bias) bedeutet, dass wir den Gefühlen und Wünschen des <strong style=\"color:#00FF9D\">gegenwärtigen Moments</strong> unverhältnismäßig großes Gewicht gegenüber künftigen Folgen geben.</p>"
+   },
+   {
+    "t": "Wie hängt sie mit der früher gelernten zeitlichen Diskontierung zusammen, und worin unterscheidet sie sich?",
+    "b": "<p>Zeitliche Diskontierung betrifft die zeitabhängige Bewertung von <strong style=\"color:#00FF9D\">Belohnungen</strong>; die Gegenwartsverzerrung ist breiter — jeder gegenwärtige Wunsch (z. B. „ich will jetzt handeln“) kann den Zukunftsplan übergehen.</p>"
+   },
+   {
+    "t": "Wie zeigt sie sich bei der Einhaltung des Trading-Plans?",
+    "b": "<p>Einen gut geschriebenen Plan macht man leicht <strong style=\"color:#00FF9D\">in einem ruhigen Moment</strong> — doch wegen der Gegenwartsverzerrung kann im Live-Markt der momentane Impuls ihn übergehen.</p>"
+   },
+   {
+    "t": "Was hilft als Gegengewicht zur Gegenwartsverzerrung?",
+    "b": "<p>Vorher festgelegte, <strong style=\"color:#00FF9D\">mechanische Regeln</strong> (keine emotionalen Echtzeitentscheidungen) helfen, den übermäßigen Einfluss des gegenwärtigen Moments auszuschalten.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Gegenwartsverzerrung?",
+    "o": [
+     "Die Neigung, künftige Ziele vor gegenwärtigen Komfort zu stellen",
+     "Künftige Folgen gegenüber dem gegenwärtigen Moment unverhältnismäßig zu überschätzen",
+     "Die Gefühle des gegenwärtigen Moments gegenüber künftigen Folgen unverhältnismäßig zu gewichten",
+     "Morgige Ergebnisse schwerer wiegen zu lassen als das heutige Befinden"
+    ],
+    "e": "Die Gegenwartsverzerrung bedeutet, den Gefühlen des gegenwärtigen Moments unverhältnismäßig großes Gewicht gegenüber künftigen Folgen zu geben."
+   },
+   {
+    "q": "Worin unterscheidet sich die Gegenwartsverzerrung von der früher gelernten zeitlichen Diskontierung?",
+    "o": [
+     "Diskontierung betrifft Belohnungen, die Gegenwartsverzerrung ist breiter und gilt für jeden Wunsch",
+     "Zeitliche Diskontierung hat nie mit der Gewichtung des gegenwärtigen Moments zu tun",
+     "Die Gegenwartsverzerrung zeigt sich nur bei Finanzentscheidungen, nie anderswo",
+     "Kein wesentlicher Unterschied, praktisch dasselbe Phänomen"
+    ],
+    "e": "Zeitliche Diskontierung betrifft die zeitabhängige Bewertung von Belohnungen; die Gegenwartsverzerrung ist breiter, jeder gegenwärtige Wunsch kann den Plan übergehen."
+   },
+   {
+    "q": "Wie zeigt sie sich bei der Einhaltung des Trading-Plans?",
+    "o": [
+     "Der Plan setzt sich unabhängig vom momentanen Impuls immer automatisch durch",
+     "Sie beeinflusst die Planeinhaltung nie und bleibt ein völlig neutraler Faktor",
+     "Die Gegenwartsverzerrung erhöht immer die Wahrscheinlichkeit der Planeinhaltung",
+     "Ein in Ruhe geschriebener Plan kann im Live-Markt vom momentanen Impuls übergangen werden"
+    ],
+    "e": "Ein guter Plan entsteht leicht in einem ruhigen Moment, doch im Live-Markt kann der momentane Impuls ihn übergehen."
+   },
+   {
+    "q": "Was hilft als Gegengewicht zur Gegenwartsverzerrung?",
+    "o": [
+     "In jeder Lage emotionale Echtzeitentscheidungen zu bevorzugen",
+     "Vorher festgelegte, mechanische Regeln, die den Einfluss des Moments ausschalten",
+     "Dem momentanen Impuls zu folgen und den langfristigen Plan zu ignorieren",
+     "Nie etwas im Voraus zu planen und auf jede Lage spontan zu reagieren"
+    ],
+    "e": "Vorher festgelegte, mechanische Regeln helfen, den übermäßigen Einfluss des gegenwärtigen Moments auf Entscheidungen auszuschalten."
+   }
+  ]
+ }
+});
