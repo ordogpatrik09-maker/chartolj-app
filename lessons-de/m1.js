@@ -11711,3 +11711,1287 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 11: Lektionen 448–517 ----
+Object.assign(window.LESSONS_DE, {
+ "448": {
+  "t": "Guppy Multiple Moving Average (GMMA)",
+  "s": "Zwei Gruppen gleitender Durchschnitte zeigen das Verhalten kurz- und langfristiger Trader zugleich",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des GMMA?",
+    "b": "<p>Daryl Guppy zeichnet <strong style=\"color:#CC66FF\">zwei Gruppen</strong> gleitender Durchschnitte gleichzeitig: eine kurzfristige Gruppe (aktive Trader) und eine langfristige Gruppe (Investoren).</p>"
+   },
+   {
+    "t": "Was signalisiert es, wenn sich die beiden Gruppen trennen?",
+    "b": "<p>Trennen sich <strong style=\"color:#CC66FF\">die beiden Gruppen deutlich</strong> und laufen in dieselbe Richtung, kann das starke, breite Einigkeit über den Trend signalisieren.</p>"
+   },
+   {
+    "t": "Was signalisiert es, wenn sich die Gruppen verflechten?",
+    "b": "<p><strong style=\"color:#CC66FF\">Verflechtung</strong> (kurz- und langfristige Gruppe vermischen sich) kann Unsicherheit oder einen Trendwechsel signalisieren.</p>"
+   },
+   {
+    "t": "Warum ist er zur Analyse der Marktteilnehmertypen nützlich?",
+    "b": "<p>Der GMMA zeigt optisch, ob sich die Gemeinschaften kurz- und langfristiger Trader über die Richtung <strong style=\"color:#CC66FF\">einig</strong> sind, was stärkere Bestätigung geben kann.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des GMMA?",
+    "o": [
+     "Ein einzelner, alleinstehender gleitender Durchschnitt ohne weitere Gruppe im System",
+     "Zwei Gruppen gleitender Durchschnitte zugleich: kurz- und langfristige Trader",
+     "Ein schneller und ein langsamer EMA",
+     "Ein einzelner schneller und ein einzelner langsamer gleitender Durchschnitt"
+    ],
+    "e": "Der GMMA zeichnet zwei Gruppen gleitender Durchschnitte zugleich: eine kurzfristige (aktive Trader) und eine langfristige (Investoren)."
+   },
+   {
+    "q": "Was signalisiert es, wenn sich die beiden GMMA-Gruppen deutlich trennen?",
+    "o": [
+     "Unsicherheit oder einen Trendwechsel, im Widerspruch zur Bedeutung der Trennung",
+     "Völlige Unsicherheit unter den Tradern",
+     "Starke, breite Einigkeit über den Trend, wenn sie in dieselbe Richtung laufen",
+     "Nichts, das Trennen der Gruppen hat am Markt nie echte Bedeutung"
+    ],
+    "e": "Trennen sich die beiden Gruppen deutlich und laufen in dieselbe Richtung, kann das starke, breite Trendeinigkeit signalisieren."
+   },
+   {
+    "q": "Was signalisiert es, wenn sich die GMMA-Gruppen verflechten?",
+    "o": [
+     "Unsicherheit oder einen Trendwechsel",
+     "Nichts, Verflechtung hat am Markt nie echte Bedeutung",
+     "Starke, klare Trendeinigkeit, im Widerspruch zur Bedeutung der Verflechtung",
+     "Einen starken, weiterlaufenden Trend"
+    ],
+    "e": "Verflechtung (kurz- und langfristige Gruppe vermischen sich) kann Unsicherheit oder einen Trendwechsel signalisieren."
+   },
+   {
+    "q": "Warum ist der GMMA zur Analyse der Marktteilnehmertypen nützlich?",
+    "o": [
+     "Weil der GMMA nie kurz- von langfristigen Tradern unterscheidet",
+     "Er zeigt optisch, ob kurz- und langfristige Trader über die Richtung einig sind",
+     "Weil der GMMA allein zur Berechnung der Brokerprovision taugt",
+     "Ist er nicht; der GMMA hängt nie mit dem Verhalten der Marktteilnehmer zusammen"
+    ],
+    "e": "Der GMMA zeigt optisch, ob kurz- und langfristige Trader über die Richtung einig sind, was stärkere Bestätigung geben kann."
+   }
+  ]
+ },
+ "449": {
+  "t": "Das Three-Outside-Down-Muster",
+  "s": "Die bestätigte Drei-Kerzen-Version des bärischen Engulfing",
+  "cards": [
+   {
+    "t": "Was ist das Three-Outside-Down-Muster?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">bärisches Engulfing</strong>, gefolgt von einer dritten, <strong style=\"color:#CC66FF\">weiter fallenden</strong> roten Kerze, die die Umkehr bestätigt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"80.5\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"22.5\" width=\"16\" height=\"52.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"17.3\" x2=\"150.0\" y2=\"101.6\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"22.5\" width=\"16\" height=\"68.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"85.8\" x2=\"182.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"91.1\" width=\"16\" height=\"26.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Three Outside Down: eine grüne Kerze, eine umschließende rote, dann ein bestätigender Fall</p>"
+   },
+   {
+    "t": "Warum ist es stärker als das bärische Engulfing allein?",
+    "b": "<p>Wie beim früher gelernten <strong style=\"color:#CC66FF\">Three-Outside-Up</strong>-Muster liefert die dritte Kerze konkrete Bestätigung.</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich von Three Inside Down?",
+    "b": "<p>Three Inside Down beruht auf dem <strong style=\"color:#CC66FF\">Harami</strong>, Three Outside Down auf dem <strong style=\"color:#CC66FF\">Engulfing</strong> — ein anderes Ausgangsmuster.</p>"
+   },
+   {
+    "t": "Warum zählt auch bei diesem Muster das Volumen?",
+    "b": "<p>Wie bei jedem Kerzenmuster erhöht <strong style=\"color:#CC66FF\">hohes Volumen</strong> bei jeder Kerze die Verlässlichkeit des Signals.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Three-Outside-Down-Muster?",
+    "o": [
+     "Ein bullisches Engulfing, gefolgt von einer grünen Kerze",
+     "Ein bullisches Harami, auf das nie eine bestätigende Kerze folgt",
+     "Ein bullisches Harami, gefolgt von einer grünen Kerze",
+     "Ein bärisches Engulfing, gefolgt von einer dritten, weiter fallenden roten Kerze"
+    ],
+    "e": "Three Outside Down ist ein bärisches Engulfing, gefolgt von einer dritten, weiter fallenden roten Kerze, die die Umkehr bestätigt."
+   },
+   {
+    "q": "Warum ist Three Outside Down ein stärkeres Signal als das bärische Engulfing allein?",
+    "o": [
+     "Weil das Engulfing stets Fehlsignale gibt, Three Outside Down nie",
+     "Wie bei Three Outside Up liefert die dritte Kerze konkrete Bestätigung",
+     "Weil die dritte Kerze stets grün ist",
+     "Weil die dritte Kerze stets ein Doji ist"
+    ],
+    "e": "Wie beim früher gelernten Three Outside Up liefert die dritte Kerze dem Signal konkrete Bestätigung."
+   },
+   {
+    "q": "Worin unterscheidet sich Three Outside Down von Three Inside Down?",
+    "o": [
+     "Beide beruhen auf dem Harami-Muster",
+     "Three Outside Down ist stets kleiner als jedes Three Inside Down",
+     "Three Inside Down beruht auf dem Harami, Three Outside Down auf dem Engulfing",
+     "Three Inside Down kommt in der echten Marktpraxis nie vor"
+    ],
+    "e": "Three Inside Down beruht auf dem Harami (kleinere zweite Kerze), Three Outside Down auf dem Engulfing (größere, umschließende zweite Kerze)."
+   },
+   {
+    "q": "Warum zählt auch bei Three Outside Down das Volumen?",
+    "o": [
+     "Weil stets nur das Volumen der umschließenden Kerze geprüft wird",
+     "Tut es nicht; Volumen hat mit diesem Muster nie zu tun",
+     "Weil hohes Volumen die Gültigkeit des Signals stets schwächt",
+     "Hohes Volumen bei jeder Kerze erhöht die Verlässlichkeit des Signals"
+    ],
+    "e": "Wie bei jedem Kerzenmuster erhöht hohes Volumen bei jeder Kerze die Verlässlichkeit von Three Outside Down."
+   }
+  ]
+ },
+ "453": {
+  "t": "Der McClellan-Oszillator",
+  "s": "Ein Maß der Marktbreite, berechnet aus Advance-Decline-Daten",
+  "cards": [
+   {
+    "t": "Worauf beruht der McClellan-Oszillator?",
+    "b": "<p>Er wird aus <strong style=\"color:#CC66FF\">Advance-Decline</strong>-Daten berechnet (wie viele Aktien stiegen bzw. fielen) und misst die Marktbreite statt des Kurses eines einzelnen Werts.</p>"
+   },
+   {
+    "t": "Was ist das Konzept der Marktbreite?",
+    "b": "<p>Die Marktbreite misst, <strong style=\"color:#CC66FF\">wie viele Werte</strong> an einem Trend teilnehmen, nicht nur die bloße Kursänderung des Index.</p>"
+   },
+   {
+    "t": "Warum zählt es, wenn ein Index nur wegen weniger großer Aktien steigt?",
+    "b": "<p>Wird der Anstieg eines Index <strong style=\"color:#CC66FF\">nur von wenigen Schwergewichten</strong> getragen, während die meisten anderen fallen, kann das einen schwachen, riskanten Trend signalisieren.</p>"
+   },
+   {
+    "t": "Warum ist das auch für Daytrader relevant?",
+    "b": "<p>Die Marktbreite hilft zu verstehen, wie <strong style=\"color:#CC66FF\">breit abgestützt</strong> eine Marktbewegung ist, was auch beeinflussen kann, wie verlässlich sich einzelne Werte verhalten.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Worauf beruht der McClellan-Oszillator?",
+    "o": [
+     "Auf der täglichen Kursänderung einer einzelnen Aktie",
+     "Auf Advance-Decline-Daten: wie viele Aktien stiegen bzw. fielen",
+     "Allein auf der Kursänderung eines einzelnen Werts, ohne andere Daten",
+     "Auf der täglichen Kursänderung eines einzelnen Index"
+    ],
+    "e": "Der McClellan-Oszillator wird aus Advance-Decline-Daten berechnet (wie viele Aktien stiegen bzw. fielen) und misst die Breite."
+   },
+   {
+    "q": "Was ist das Konzept der Marktbreite?",
+    "o": [
+     "Wie viele Werte an einem Trend teilnehmen, nicht nur die bloße Kursänderung des Index",
+     "Wie stark der Kurs eines einzelnen Index tagsüber schwankt, sonst nichts",
+     "Die tägliche prozentuale Änderung des Index",
+     "Die prozentuale Änderung des täglichen Indexschlusses"
+    ],
+    "e": "Die Marktbreite misst, wie viele Werte an einem Trend teilnehmen, nicht nur die bloße Kursänderung des Index."
+   },
+   {
+    "q": "Warum zählt es, wenn der Anstieg eines Index nur von wenigen großen Aktien getragen wird?",
+    "o": [
+     "Es kann einen schwachen, riskanten Trend signalisieren, wenn wenige Schwergewichte steigen und die meisten fallen",
+     "Weil es dann stets ausnahmslos einen starken, breiten Trend signalisiert",
+     "Weil die Marktbreite die echte Stärke eines Trends nie beeinflusst",
+     "Tut es nicht; jeder Indexanstieg ist unabhängig von der Breite gleich stark"
+    ],
+    "e": "Tragen wenige Schwergewichte den Anstieg, während die meisten anderen fallen, kann das einen schwachen, riskanten Trend signalisieren."
+   },
+   {
+    "q": "Warum ist die Marktbreite auch für Daytrader relevant?",
+    "o": [
+     "Ist sie nicht; dieses Maß zählt nur für langfristige Investoren",
+     "Sie zeigt, wie breit abgestützt eine Bewegung ist, was das Verhalten einzelner Werte beeinflussen kann",
+     "Weil die Marktbreite allein zur Berechnung der Brokerprovision dient",
+     "Weil Daytrader von keinem Maß der Marktbreite je betroffen sind"
+    ],
+    "e": "Die Marktbreite zeigt, wie breit abgestützt eine Bewegung ist, was auch die Verlässlichkeit einzelner Werte beeinflussen kann."
+   }
+  ]
+ },
+ "456": {
+  "t": "Das Two-Crows-Muster",
+  "s": "Zwei rote Kerzen am Hoch eines Aufwärtstrends, die in die erste hineinreichen",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Two-Crows-Muster?",
+    "b": "<p>Auf eine starke grüne Kerze folgen <strong style=\"color:#CC66FF\">zwei rote Kerzen</strong>, wobei die zweite nach einer Lücke <strong style=\"color:#CC66FF\">in den Körper der ersten hineinreicht</strong>.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"29.8\" width=\"16\" height=\"89.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"119.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"29.8\" width=\"16\" height=\"80.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Vereinfachte Darstellung: zwei rote Kerzen auf fast gleichem Niveau</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich vom früher gelernten Upside Gap Two Crows?",
+    "b": "<p>Upside Gap Two Crows beginnt auch mit einer <strong style=\"color:#CC66FF\">Lücke</strong> zwischen den beiden roten Kerzen — das einfache Two Crows ist eine einfachere Variante ohne diese Lücke.</p>"
+   },
+   {
+    "t": "Was signalisiert das Two-Crows-Muster?",
+    "b": "<p><strong style=\"color:#CC66FF\">Zwei rote Kerzen</strong> am Ende eines Aufwärtstrends können nachlassendes Kaufmomentum und eine mögliche Umkehr signalisieren.</p>"
+   },
+   {
+    "t": "Warum zählt auch hier der Kontext (Trendende)?",
+    "b": "<p>Dieselben zwei Kerzen <strong style=\"color:#CC66FF\">in einem Seitwärtsmarkt</strong> sind weniger bedeutsam — erst am Ende eines Trends werden sie zu einem wirklich relevanten Signal.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Two-Crows-Muster?",
+    "o": [
+     "Drei grüne Kerzen nach einer starken roten Kerze",
+     "Zwei grüne Kerzen nach einer starken roten Kerze",
+     "Eine starke rote Kerze, gefolgt von zwei grünen, im Widerspruch zum Namen",
+     "Eine starke grüne Kerze, gefolgt von zwei roten, wobei die zweite in die erste hineinreicht"
+    ],
+    "e": "Bei Two Crows folgen auf eine starke grüne Kerze zwei rote, wobei die zweite nach einer Lücke in den Körper der ersten hineinreicht."
+   },
+   {
+    "q": "Worin unterscheidet sich Two Crows vom früher gelernten Upside Gap Two Crows?",
+    "o": [
+     "Upside Gap Two Crows kommt in der echten Marktpraxis nie vor",
+     "Upside Gap Two Crows hat zusätzlich eine Lücke zwischen den roten Kerzen; das einfache Two Crows ist einfacher",
+     "Two Crows beginnt stets mit einer Lücke zwischen den beiden roten Kerzen",
+     "Two Crows ist stets größer als jedes Upside Gap Two Crows"
+    ],
+    "e": "Upside Gap Two Crows hat auch eine Lücke zwischen den beiden roten Kerzen, während das einfache Two Crows eine einfachere Variante ohne sie ist."
+   },
+   {
+    "q": "Was signalisiert das Two-Crows-Muster?",
+    "o": [
+     "Eine Beschleunigung des Anstiegs mit neuen Hochs",
+     "Nachlassendes Kaufmomentum und eine mögliche Umkehr am Ende eines Aufwärtstrends",
+     "Sich verstärkendes Kaufmomentum am Ende eines Abwärtstrends",
+     "Eine Beschleunigung des Anstiegs mit wachsendem Kaufdruck"
+    ],
+    "e": "Zwei rote Kerzen am Ende eines Aufwärtstrends können nachlassendes Kaufmomentum und eine mögliche Umkehr signalisieren."
+   },
+   {
+    "q": "Warum zählt auch bei Two Crows der Kontext (Trendende)?",
+    "o": [
+     "Weil der Kontext die Bedeutung dieses Musters nie beeinflusst",
+     "Tut er nicht; jedes Two Crows ist stets ein gleich starkes Signal",
+     "Weil Two Crows nie mit einem Trendkontext zusammenhängt",
+     "Dieselben zwei Kerzen zählen im Seitwärtsmarkt weniger; am Trendende werden sie relevant"
+    ],
+    "e": "Dieselben zwei Kerzen sind im Seitwärtsmarkt weniger bedeutsam; am Ende eines Trends werden sie wirklich relevant."
+   }
+  ]
+ },
+ "458": {
+  "t": "Volumengewichteter MACD",
+  "s": "Der klassische MACD, aber unter Berücksichtigung des Volumens",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des volumengewichteten MACD?",
+    "b": "<p>Der klassische MACD wird statt mit einfachen mit <strong style=\"color:#CC66FF\">volumengewichteten</strong> gleitenden Durchschnitten berechnet, was Tagen mit hohem Volumen zusätzliches Gewicht gibt.</p>"
+   },
+   {
+    "t": "Warum kann er genauer sein als der klassische MACD?",
+    "b": "<p>Ein Tag mit hohem Volumen spiegelt <strong style=\"color:#CC66FF\">größeren echten Marktkonsens</strong> als eine ähnliche Kursänderung an einem Tag mit niedrigem Volumen.</p>"
+   },
+   {
+    "t": "Wie hängt er mit dem früher gelernten VWMA-Konzept zusammen?",
+    "b": "<p>Er funktioniert nach einem ähnlichen Prinzip wie der früher gelernte <strong style=\"color:#CC66FF\">VWMA</strong> — die Idee der Volumengewichtung, angewandt auf den MACD statt auf einen einfachen gleitenden Durchschnitt.</p>"
+   },
+   {
+    "t": "Warum ist er weniger verbreitet als der klassische MACD?",
+    "b": "<p>Er erfordert eine komplexere <strong style=\"color:#CC66FF\">Berechnung</strong>, und nicht jede Plattform bietet ihn als Standardfunktion an, was seine Verbreitung begrenzt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des volumengewichteten MACD?",
+    "o": [
+     "Der klassische MACD, mit volumengewichteten Durchschnitten berechnet, die Tagen mit hohem Volumen mehr Gewicht geben",
+     "Ein MACD, bei dem das Volumen die Signallinie ersetzt",
+     "Genau dasselbe wie der klassische MACD, ohne Unterschied in der Berechnung",
+     "Ein MACD, der statt der Signallinie das Volumen abbildet"
+    ],
+    "e": "Der volumengewichtete MACD berechnet den klassischen MACD mit volumengewichteten Durchschnitten und gibt Tagen mit hohem Volumen mehr Gewicht."
+   },
+   {
+    "q": "Warum kann der volumengewichtete MACD genauer sein als der klassische MACD?",
+    "o": [
+     "Weil der volumengewichtete MACD entgegen seinem Namen nie das Volumen berücksichtigt",
+     "Weil der klassische MACD stets genauer ist als die volumengewichtete Version",
+     "Ist er nicht; er liefert stets genau so verlässliche Ergebnisse wie die klassische Version",
+     "Ein Tag mit hohem Volumen spiegelt größeren echten Marktkonsens als ein Tag mit niedrigem Volumen"
+    ],
+    "e": "Ein Tag mit hohem Volumen spiegelt größeren echten Marktkonsens als eine ähnliche Änderung an einem Tag mit niedrigem Volumen."
+   },
+   {
+    "q": "Wie hängt der volumengewichtete MACD mit dem früher gelernten VWMA-Konzept zusammen?",
+    "o": [
+     "Der volumengewichtete MACD widerspricht stets dem VWMA-Konzept",
+     "Er funktioniert wie der VWMA und wendet Volumengewichtung auf den MACD an",
+     "Der VWMA hängt nie mit einem MACD-basierten Indikator zusammen",
+     "VWMA und volumengewichteter MACD nutzen entgegengesetzte Gewichtung"
+    ],
+    "e": "Er funktioniert nach ähnlichem Prinzip wie der VWMA und wendet Volumengewichtung auf den MACD statt auf einen einfachen Durchschnitt an."
+   },
+   {
+    "q": "Warum ist der volumengewichtete MACD weniger verbreitet als der klassische MACD?",
+    "o": [
+     "Weil er sich nur im Wochenchart berechnen lässt",
+     "Weil sich der volumengewichtete MACD praktisch auf keinen Wert anwenden lässt",
+     "Weil der klassische MACD stets einfacher und genauer ist, was Volumengewichtung sinnlos macht",
+     "Er erfordert eine komplexere Berechnung, und nicht jede Plattform bietet ihn standardmäßig an"
+    ],
+    "e": "Der volumengewichtete MACD erfordert eine komplexere Berechnung und ist nicht auf jeder Plattform Standard, was die Verbreitung begrenzt."
+   }
+  ]
+ },
+ "462": {
+  "t": "Donchian Width",
+  "s": "Die Breite des Donchian-Kanals als eigenständiges Volatilitätsmaß",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee von Donchian Width?",
+    "b": "<p>Der Abstand zwischen oberem und unterem Band des früher gelernten <strong style=\"color:#CC66FF\">Donchian-Kanals</strong> wird als eigenständiger Indikator gemessen und signalisiert Volatilität.</p>"
+   },
+   {
+    "t": "Warum ist sie zum Erkennen eines Squeeze nützlich?",
+    "b": "<p>Wie beim früher gelernten Konzept der <strong style=\"color:#CC66FF\">Bollinger Band Width</strong> kann eine sich verengende Donchian Width niedrige Volatilität signalisieren, womöglich einen bevorstehenden Ausbruch.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sie sich von Bollinger Band Width?",
+    "b": "<p>Donchian beruht auf der <strong style=\"color:#CC66FF\">rohen, extremen</strong> Kursspanne, Bollinger auf der Standardabweichung — ein ähnliches Konzept auf anderer mathematischer Grundlage.</p>"
+   },
+   {
+    "t": "Wofür nutzt man sie praktisch?",
+    "b": "<p>Wie bei anderen breitenbasierten Maßen macht der <strong style=\"color:#CC66FF\">objektive, numerische</strong> Wert es leichter, einen sich verengenden, komprimierten Marktzustand zu erkennen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee von Donchian Width?",
+    "o": [
+     "Die Steigung der Kanalmittellinie",
+     "Die Steigung der Mittellinie des Donchian-Kanals",
+     "Die tägliche Änderung der Kanalmittellinie",
+     "Sie misst den Abstand zwischen den Bändern des Donchian-Kanals und signalisiert Volatilität"
+    ],
+    "e": "Donchian Width misst den Abstand zwischen oberem und unterem Band des Donchian-Kanals als eigenständigen Volatilitätsindikator."
+   },
+   {
+    "q": "Warum ist Donchian Width zum Erkennen eines Squeeze nützlich?",
+    "o": [
+     "Weil Donchian Width stets das entgegengesetzte Ergebnis liefert wie Bollinger Band Width",
+     "Weil Donchian Width nie eine Verengung zeigen kann, nur eine Ausweitung",
+     "Wie bei Bollinger Band Width kann ein sich verengender Wert niedrige Volatilität signalisieren",
+     "Ist sie nicht; das Erkennen eines Squeeze hängt nie mit einem Breitenmaß zusammen"
+    ],
+    "e": "Wie die früher gelernte Bollinger Band Width kann eine sich verengende Donchian Width niedrige Volatilität signalisieren, womöglich einen bevorstehenden Ausbruch."
+   },
+   {
+    "q": "Worin unterscheidet sich Donchian Width von Bollinger Band Width?",
+    "o": [
+     "Donchian Width liefert stets denselben Wert wie Bollinger Band Width",
+     "Donchian beruht auf der Standardabweichung, Bollinger auf der rohen Kursspanne",
+     "Bollinger Band Width hängt nie mit einer Volatilitätsmessung zusammen",
+     "Donchian beruht auf der rohen, extremen Spanne; Bollinger auf der Standardabweichung"
+    ],
+    "e": "Donchian beruht auf der rohen, extremen Kursspanne, Bollinger auf der Standardabweichung — ein ähnliches Konzept auf anderer Grundlage."
+   },
+   {
+    "q": "Wofür wird Donchian Width praktisch genutzt?",
+    "o": [
+     "Zur genauen Prognose der Trendrichtung",
+     "Zur Bestimmung der Trendrichtung",
+     "Zur genauen Prognose der Ausbruchsrichtung",
+     "Sie erleichtert das Erkennen eines sich verengenden, komprimierten Marktzustands"
+    ],
+    "e": "Wie bei anderen Breitenmaßen erleichtert der objektive Zahlenwert das Erkennen eines sich verengenden, komprimierten Marktzustands."
+   }
+  ]
+ },
+ "464": {
+  "t": "Das Ladder-Top-Muster",
+  "s": "Das bärische Spiegelbild des Ladder Bottom, das einen schrittweisen Anstieg beendet",
+  "cards": [
+   {
+    "t": "Was ist das Ladder-Top-Muster?",
+    "b": "<p>Vier aufeinanderfolgende <strong style=\"color:#CC66FF\">grüne Kerzen</strong>, jede mit höherem Schluss (wie eine „Leiter“), gefolgt von einer <strong style=\"color:#CC66FF\">kräftig nach unten drehenden</strong> roten Kerze.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"102.0\" y1=\"89.3\" x2=\"102.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"94.9\" width=\"16\" height=\"5.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"50.7\" x2=\"134.0\" y2=\"100.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"56.2\" width=\"16\" height=\"38.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"61.7\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"17.5\" width=\"16\" height=\"38.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"12.0\" x2=\"198.0\" y2=\"72.8\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"17.5\" width=\"16\" height=\"44.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Ladder Top: ein schrittweise steigender Anstieg, dann eine kräftige Umkehr</p>"
+   },
+   {
+    "t": "Wie hängt es mit dem früher gelernten Ladder Bottom zusammen?",
+    "b": "<p>Das Ladder Top ist das Spiegelbild des früher gelernten <strong style=\"color:#CC66FF\">Ladder Bottom</strong> — dieselbe Logik, nur am Ende eines Aufwärtstrends, mit bärischem Signal.</p>"
+   },
+   {
+    "t": "Was signalisiert das Ladder Top?",
+    "b": "<p>Eine kräftige Umkehr nach dem schrittweisen, stufigen Anstieg kann eine <strong style=\"color:#CC66FF\">bärische Umkehr</strong> signalisieren und zeigt, dass die Kaufkraft erschöpft ist.</p>"
+   },
+   {
+    "t": "Warum zählt auch hier die Größe der vierten Kerze?",
+    "b": "<p>Je <strong style=\"color:#CC66FF\">größer und kräftiger</strong> die abschließende, nach unten drehende Kerze, desto überzeugender das Umkehrsignal.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Ladder-Top-Muster?",
+    "o": [
+     "Vier gleich große Kerzen derselben Richtung in Folge, ohne Änderung",
+     "Vier aufeinanderfolgende rote Kerzen, dann eine grüne",
+     "Vier aufeinanderfolgende grüne Kerzen, dann eine kräftig nach unten drehende rote",
+     "Vier rote Kerzen, dann eine kräftige grüne Kerze"
+    ],
+    "e": "Das Ladder Top sind vier aufeinanderfolgende grüne Kerzen mit immer höherem Schluss, gefolgt von einer kräftig nach unten drehenden roten Kerze."
+   },
+   {
+    "q": "Wie hängt das Ladder Top mit dem früher gelernten Ladder Bottom zusammen?",
+    "o": [
+     "Kein Zusammenhang; sie bleiben völlig unabhängige Muster",
+     "Das Ladder Top ist stets viel stärker als das Ladder Bottom",
+     "Das Ladder Top spiegelt das Ladder Bottom: dieselbe Logik, am Ende eines Aufwärtstrends",
+     "Das Ladder Bottom kommt in der echten Marktpraxis nie vor"
+    ],
+    "e": "Das Ladder Top spiegelt das früher gelernte Ladder Bottom: dieselbe Logik, am Ende eines Aufwärtstrends, mit bärischem Signal."
+   },
+   {
+    "q": "Was signalisiert das Ladder-Top-Muster?",
+    "o": [
+     "Eine bärische Umkehr, die erschöpfte Kaufkraft zeigt",
+     "Bullische Fortsetzung bei wachsender Kaufkraft",
+     "Bullische Fortsetzung",
+     "Bullische Fortsetzung nach der vierten Kerze"
+    ],
+    "e": "Die kräftige Umkehr nach dem schrittweisen, stufigen Anstieg kann eine bärische Umkehr signalisieren, da die Kaufkraft erschöpft ist."
+   },
+   {
+    "q": "Warum zählt auch beim Ladder Top die Größe der vierten Kerze?",
+    "o": [
+     "Weil nur die Größe der ersten drei Kerzen zählt",
+     "Weil eine kleinere vierte Kerze ein stärkeres Signal ist",
+     "Weil der letzte Balken stets der kleinste der fünf sein muss",
+     "Je größer die nach unten drehende vierte Kerze, desto überzeugender das Signal"
+    ],
+    "e": "Je größer und kräftiger die abschließende, nach unten drehende vierte Kerze, desto überzeugender das Umkehrsignal."
+   }
+  ]
+ },
+ "467": {
+  "t": "Der Chop-Zone-Indikator",
+  "s": "Ein einfaches, farbcodiertes Maß, das hilft, Seitwärtsmärkte zu meiden",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Chop-Zone-Indikators?",
+    "b": "<p>Er verbindet <strong style=\"color:#CC66FF\">ADX-ähnliche</strong> Trendstärkemessung mit einer einfachen, farbcodierten Darstellung, sodass ein Seitwärtsmarkt leicht zu erkennen ist.</p>"
+   },
+   {
+    "t": "Warum ist er gerade zum Meiden von „Chop“ nützlich?",
+    "b": "<p>Der früher gelernte <strong style=\"color:#CC66FF\">unruhige Seitwärtsmarkt</strong> (Chop) ist für die meisten Trendfolgestrategien eine Herausforderung — dieser Indikator warnt gezielt davor.</p>"
+   },
+   {
+    "t": "Welche Farbcodierung nutzt er typischerweise?",
+    "b": "<p>Typischerweise <strong style=\"color:#CC66FF\">Rot/Orange</strong> für einen Seitwärtsmarkt und Grün/Blau für einen starken Trend, was den Zustand optisch klar macht.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn praktisch?",
+    "b": "<p>Er hilft zu entscheiden, <strong style=\"color:#CC66FF\">wann sich eine Trendfolge</strong>-Strategie lohnt und wann ein Mean-Reversion- oder Abwarte-Ansatz besser ist.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des Chop-Zone-Indikators?",
+    "o": [
+     "Er verbindet Trendstärkemessung mit Farbcodierung, sodass Seitwärtsmärkte erkennbar werden",
+     "Er markiert Volumenspitzen mit Farben",
+     "Er hebt Volumensprünge im Chart farbig hervor",
+     "Er färbt das Tagesvolumen ein, unabhängig vom Trend"
+    ],
+    "e": "Chop Zone verbindet ADX-ähnliche Trendstärkemessung mit einfacher Farbcodierung, sodass ein Seitwärtsmarkt leicht zu erkennen ist."
+   },
+   {
+    "q": "Warum ist Chop Zone zum Meiden von „Chop“ nützlich?",
+    "o": [
+     "Weil sich der ADX nie zum Erkennen eines Seitwärtsmarkts anwenden lässt",
+     "Weil Chop Zone stets dem echten Marktzustand widerspricht",
+     "Ein unruhiger Seitwärtsmarkt fordert die meisten Trendfolgestrategien heraus, und er warnt davor",
+     "Ist er nicht; ein Seitwärtsmarkt fordert keine Strategie je heraus"
+    ],
+    "e": "Der früher gelernte unruhige Seitwärtsmarkt fordert die meisten Trendfolgestrategien heraus, und dieser Indikator warnt gezielt davor."
+   },
+   {
+    "q": "Welche Farbcodierung nutzt Chop Zone typischerweise?",
+    "o": [
+     "Nur eine Schwarz-Weiß-Skala, nie eine andere Farbe",
+     "Stets Grautöne, alle anderen Farben ignorierend",
+     "Nur Gold, nie einen anderen Farbton",
+     "Rot/Orange für einen Seitwärtsmarkt, Grün/Blau für einen starken Trend"
+    ],
+    "e": "Typischerweise Rot/Orange für einen Seitwärtsmarkt und Grün/Blau für einen starken Trend, was den Zustand optisch klar macht."
+   },
+   {
+    "q": "Wofür lässt sich Chop Zone praktisch nutzen?",
+    "o": [
+     "Zur Prognose, wann das Tagesvolumen seinen Höhepunkt erreicht",
+     "Als Entscheidungshilfe, wann Trendfolge- und wann Mean-Reversion-Strategie",
+     "Zur Ermittlung des genauen Ausführungskurses eines Einstiegs",
+     "Zum Setzen des genauen Stop-Loss-Niveaus"
+    ],
+    "e": "Er hilft zu entscheiden, wann sich eine Trendfolgestrategie lohnt und wann ein Mean-Reversion- oder Abwarte-Ansatz besser ist."
+   }
+  ]
+ },
+ "470": {
+  "t": "Das Breakaway-Muster",
+  "s": "Ein Fünf-Kerzen-Fortsetzungsmuster, das mit einer Lücke beginnt",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Breakaway-Muster?",
+    "b": "<p>Eine lange <strong style=\"color:#CC66FF\">Kerze</strong>, dann eine <strong style=\"color:#CC66FF\">Lücke</strong> mit folgenden kleineren Kerzen und schließlich eine kräftige Kerze, die die Lücke „füllt“ und dabei die ursprüngliche Richtung fortsetzt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"102.0\" y1=\"12.0\" x2=\"102.0\" y2=\"41.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"19.2\" width=\"16\" height=\"18.1\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"41.0\" x2=\"134.0\" y2=\"70.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"44.6\" width=\"16\" height=\"21.8\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"48.2\" x2=\"166.0\" y2=\"80.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"55.5\" width=\"16\" height=\"21.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"84.5\" x2=\"198.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"99.0\" width=\"16\" height=\"21.8\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Vereinfachte Darstellung: Start mit Lücke, dann fortgesetzter Rückgang</p>"
+   },
+   {
+    "t": "Warum ist es ein Fünf-Kerzen-Muster?",
+    "b": "<p>Das klassische Breakaway verlangt <strong style=\"color:#CC66FF\">fünf Kerzen</strong> — eines der längeren, komplexeren klassischen Muster.</p>"
+   },
+   {
+    "t": "Was signalisiert das Breakaway-Muster?",
+    "b": "<p>Trotz seines Namens (der ein „Ausbrechen“ nahelegt) ist es eigentlich ein <strong style=\"color:#CC66FF\">Fortsetzungsmuster</strong> — es bestätigt, dass der ursprüngliche Trend weiterläuft.</p>"
+   },
+   {
+    "t": "Warum ist es in der echten Marktpraxis selten?",
+    "b": "<p>Die genaue Fünf-Kerzen-<strong style=\"color:#CC66FF\">Bedingungskette</strong> ist selten perfekt erfüllt — wie bei anderen komplexen, mehrkerzigen klassischen Mustern.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Breakaway-Muster?",
+    "o": [
+     "Eine lange Kerze, eine Lücke, kleinere Kerzen, dann eine fortsetzende Kerze, die die Lücke füllt",
+     "Eine einsame Kerze für sich",
+     "Eine einzelne lange Kerze ohne Lücke",
+     "Zwei identische Kerzen ohne Lücke"
+    ],
+    "e": "Das Breakaway ist eine lange Kerze, eine Lücke, kleinere Kerzen, dann eine kräftige Kerze, die die Lücke füllt und die Richtung fortsetzt."
+   },
+   {
+    "q": "Aus wie vielen Kerzen besteht das klassische Breakaway-Muster?",
+    "o": [
+     "Aus acht Kerzen, weit mehr als das tatsächliche Muster",
+     "Nur aus drei, weniger als die echte, klassische Definition",
+     "Nur aus zwei, im Widerspruch zur Beschreibung eines komplexen Musters",
+     "Aus fünf Kerzen"
+    ],
+    "e": "Das klassische Breakaway verlangt fünf Kerzen — eines der längeren, komplexeren klassischen Muster."
+   },
+   {
+    "q": "Was signalisiert das Breakaway-Muster eigentlich?",
+    "o": [
+     "Eine Trendumkehr, wie die wörtliche Bedeutung von „Ausbrechen“ nahelegt",
+     "Eine sofortige Trendumkehr",
+     "Eine sofortige, scharfe Wende",
+     "Ein Fortsetzungsmuster, das bestätigt, dass der ursprüngliche Trend weiterläuft"
+    ],
+    "e": "Trotz seines Namens, der ein „Ausbrechen“ nahelegt, ist es eigentlich ein Fortsetzungsmuster, das den ursprünglichen Trend bestätigt."
+   },
+   {
+    "q": "Warum ist das Breakaway-Muster in der echten Marktpraxis selten?",
+    "o": [
+     "Weil das Breakaway nur theoretisch ist und praktisch nie genutzt wird",
+     "Weil es sich nur im Wochenchart zeichnen lässt",
+     "Seine genaue Fünf-Kerzen-Bedingungskette ist selten perfekt erfüllt",
+     "Weil es nur bei Kryptowährungen vorkommt"
+    ],
+    "e": "Die genaue Fünf-Kerzen-Bedingungskette ist selten perfekt erfüllt, wie bei anderen komplexen, mehrkerzigen klassischen Mustern."
+   }
+  ]
+ },
+ "473": {
+  "t": "Historische Volatilität vs. ATR",
+  "s": "Zwei ähnliche Begriffe mit unterschiedlicher Berechnungsmethode",
+  "cards": [
+   {
+    "t": "Was ist historische Volatilität?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">historische Volatilität</strong> misst die Standardabweichung der Renditen über einen bestimmten Zeitraum, statistisch berechnet.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sie sich von der früher gelernten ATR?",
+    "b": "<p>Die ATR misst die <strong style=\"color:#CC66FF\">Tagesspanne</strong> (Hoch–Tief), die historische Volatilität die <strong style=\"color:#CC66FF\">Standardabweichung schlusskursbasierter Renditen</strong> — ein anderer mathematischer Ansatz.</p>"
+   },
+   {
+    "t": "Was eignet sich besser zur Optionsbewertung?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">historische Volatilität</strong> (und die implizite Volatilität) ist das Standardwerkzeug der Optionsbewertung, nicht die ATR.</p>"
+   },
+   {
+    "t": "Was eignet sich besser zur Bemessung täglicher Stop-Losses?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">ATR</strong> ist für Daytrading-Stop-Losses und Positionsgrößen praktischer und verbreiteter, dank ihrer einfacheren Deutung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist historische Volatilität?",
+    "o": [
+     "Die Standardabweichung der Renditen über einen Zeitraum, statistisch berechnet",
+     "Ein Maß der täglichen Kursspanne, des Abstands zwischen Hoch und Tief",
+     "Aus Optionspreisen abgeleitete, vorausschauende Schwankung",
+     "Aus Optionsprämien abgeleitete erwartete künftige Ausschläge"
+    ],
+    "e": "Die historische Volatilität misst die Standardabweichung der Renditen über einen bestimmten Zeitraum, statistisch berechnet."
+   },
+   {
+    "q": "Worin unterscheidet sich die historische Volatilität von der früher gelernten ATR?",
+    "o": [
+     "Die ATR misst die Tagesspanne; die historische Volatilität die Abweichung schlusskursbasierter Renditen",
+     "Die historische Volatilität liefert stets dasselbe Ergebnis wie die ATR",
+     "Die ATR misst entgegen ihrem Namen nie ein Volatilitätsmerkmal",
+     "Beide messen die tägliche Kursspanne auf dieselbe Weise"
+    ],
+    "e": "Die ATR misst die Tagesspanne (Hoch–Tief), die historische Volatilität die Standardabweichung schlusskursbasierter Renditen — ein anderer Ansatz."
+   },
+   {
+    "q": "Was eignet sich besser zur Optionsbewertung?",
+    "o": [
+     "Beide sind in jedem Fall gleich ungeeignet zur Optionsbewertung",
+     "Nur die ATR; kein anderes Maß wird je zur Optionsbewertung genutzt",
+     "Die historische Volatilität (und die implizite) ist das Standardwerkzeug der Optionsbewertung",
+     "Keines; die Optionsbewertung nutzt andere, völlig fremde Maße"
+    ],
+    "e": "Die historische Volatilität (und die implizite Volatilität) ist das Standardwerkzeug der Optionsbewertung, nicht die ATR."
+   },
+   {
+    "q": "Was eignet sich besser zur Bemessung täglicher Stop-Losses?",
+    "o": [
+     "Die historische Volatilität, die im Daytrading weit verbreiteter ist als die ATR",
+     "Die ATR, die für Daytrading-Stop-Losses praktischer und verbreiteter ist",
+     "Beide sind in jedem Fall gleich ungeeignet zur Bemessung von Stop-Losses",
+     "Keines; Volatilitätsmaße werden nie zur Bemessung von Stop-Losses genutzt"
+    ],
+    "e": "Die ATR ist für Daytrading-Stop-Losses und Positionsgrößen praktischer und verbreiteter, dank ihrer einfacheren Deutung."
+   }
+  ]
+ },
+ "477": {
+  "t": "Elders Autoenvelope",
+  "s": "Sich selbst skalierende Hüllkurvenbänder, die sich der Volatilität anpassen",
+  "cards": [
+   {
+    "t": "Was ist die Kernidee des Autoenvelope?",
+    "b": "<p>Eine weiterentwickelte Version des früher gelernten <strong style=\"color:#CC66FF\">Envelope-Kanals</strong> — die Bandbreite passt sich automatisch der historischen Schwankung des Kurses an.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom einfachen Envelope-Kanal?",
+    "b": "<p>Der einfache Envelope nutzt einen <strong style=\"color:#CC66FF\">festen Prozentsatz</strong>, während der Autoenvelope das Band algorithmisch so skaliert, dass der Kurs es nur in einem kleinen Teil der Zeit überschreitet.</p>"
+   },
+   {
+    "t": "Warum ist er bei volatilen Marktbedingungen besser?",
+    "b": "<p>Weil er sich der Marktvolatilität <strong style=\"color:#CC66FF\">anpasst</strong>, veraltet der Autoenvelope nach einem plötzlichen Volatilitätswechsel weniger schnell als ein fester Envelope.</p>"
+   },
+   {
+    "t": "Warum ist auch er keine perfekte Lösung?",
+    "b": "<p>Auch <strong style=\"color:#CC66FF\">Anpassung</strong> braucht Zeit — nach einer plötzlichen, extremen Volatilitätsänderung reagiert selbst er nur allmählich, nicht sofort.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Kernidee des Autoenvelope?",
+    "o": [
+     "Genau dasselbe wie der einfache Envelope-Kanal, ganz ohne Unterschied",
+     "Die Bandbreite passt sich automatisch der historischen Schwankung des Kurses an",
+     "Die Bandbreite ist ein fester, voreingestellter Prozentsatz",
+     "Eine feste, voreingestellte prozentuale Bandbreite"
+    ],
+    "e": "Der Autoenvelope ist eine weiterentwickelte Version des Envelope-Kanals, bei der sich die Bandbreite automatisch der historischen Kursschwankung anpasst."
+   },
+   {
+    "q": "Worin unterscheidet sich der Autoenvelope vom einfachen Envelope-Kanal?",
+    "o": [
+     "Der einfache Envelope passt sich überhaupt keiner Marktbedingung an",
+     "Der Autoenvelope nutzt einen festen Prozentsatz, der einfache Envelope ein dynamisches Band",
+     "Der Autoenvelope nutzt stets ein festes, unveränderliches Band wie der einfache Envelope",
+     "Der einfache Envelope nutzt einen festen Prozentsatz, der Autoenvelope skaliert das Band algorithmisch"
+    ],
+    "e": "Der einfache Envelope nutzt einen festen Prozentsatz, während der Autoenvelope das Band algorithmisch skaliert, sodass der Kurs es nur selten überschreitet."
+   },
+   {
+    "q": "Warum ist der Autoenvelope bei volatilen Marktbedingungen besser?",
+    "o": [
+     "Er passt sich der Volatilität an und veraltet daher nach einem plötzlichen Volatilitätswechsel weniger schnell",
+     "Weil sich der Autoenvelope entgegen seinem Namen nie der Volatilität anpasst",
+     "Weil sich der feste Envelope stets schneller anpasst als der Autoenvelope",
+     "Ist er nicht; er ist in jedem Fall stets genau so wirksam wie der einfache Envelope"
+    ],
+    "e": "Weil er sich der Marktvolatilität anpasst, veraltet der Autoenvelope nach einem plötzlichen Volatilitätswechsel weniger schnell als ein fester Envelope."
+   },
+   {
+    "q": "Warum ist auch der Autoenvelope keine perfekte Lösung?",
+    "o": [
+     "Er ist perfekt; er passt sich dem Markt stets sofort und fehlerlos an",
+     "Weil sich der Autoenvelope in keiner Weise der Marktvolatilität anpasst",
+     "Auch Anpassung braucht Zeit; nach plötzlichem, extremem Volatilitätswechsel reagiert er nicht sofort",
+     "Weil der Autoenvelope stets schlechtere Ergebnisse liefert als der einfache Envelope"
+    ],
+    "e": "Auch Anpassung braucht Zeit; nach einem plötzlichen, extremen Volatilitätswechsel reagiert selbst er nur allmählich."
+   }
+  ]
+ },
+ "478": {
+  "t": "Das Upside-Tasuki-Gap-Muster",
+  "s": "Eine dritte Kerze, die in der Lücke schließt, ohne sie zu füllen",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Upside-Tasuki-Gap-Muster?",
+    "b": "<p>Nach einer steigenden <strong style=\"color:#CC66FF\">Lücke</strong> zwei grüne Kerzen, dann eine rote Kerze, die <strong style=\"color:#CC66FF\">innerhalb der Lücke</strong> schließt, sie aber nicht vollständig füllt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"60.8\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"66.9\" width=\"16\" height=\"54.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"79.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"18.1\" width=\"16\" height=\"54.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"24.2\" x2=\"182.0\" y2=\"60.8\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"30.3\" width=\"16\" height=\"24.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Upside Tasuki Gap: Lücke, dann grüne Kerzen, dann ein teilweiser Rücksetzer</p>"
+   },
+   {
+    "t": "Warum zählt, dass die Lücke nicht vollständig gefüllt wird?",
+    "b": "<p>Erreicht die rote Kerze den unteren Rand der Lücke <strong style=\"color:#CC66FF\">nicht</strong>, zeigt das, dass die zugrunde liegende bullische Stärke noch vorhanden ist.</p>"
+   },
+   {
+    "t": "Was signalisiert das Tasuki Gap?",
+    "b": "<p>Es ist ein Lücken-Fortsetzungs<strong style=\"color:#CC66FF\">muster</strong> — es bestätigt, dass der ursprüngliche Trend weiterläuft; die dritte Kerze ist nur ein vorübergehender Rücksetzer.</p>"
+   },
+   {
+    "t": "Warum ist der Unterschied zu einer vollständig gefüllten Lücke wichtig?",
+    "b": "<p>Würde die Lücke <strong style=\"color:#CC66FF\">vollständig gefüllt</strong>, stellte das die Gültigkeit des Trends infrage — ein teilweiser Rücksetzer hält das bullische Signal intakt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Upside-Tasuki-Gap-Muster?",
+    "o": [
+     "Drei rote Kerzen nach einer fallenden Lücke, im Widerspruch zum bullischen Namen",
+     "Eine rote Kerze nach einer steigenden Lücke, die die Lücke füllt",
+     "Nach einer steigenden Lücke zwei grüne Kerzen, dann eine rote, die in der Lücke schließt, ohne sie zu füllen",
+     "Drei rote Kerzen nach einer fallenden Lücke"
+    ],
+    "e": "Das Upside Tasuki Gap besteht aus zwei grünen Kerzen nach einer steigenden Lücke, gefolgt von einer roten, die in der Lücke schließt, sie aber nicht ganz füllt."
+   },
+   {
+    "q": "Warum zählt beim Tasuki-Gap-Muster, dass die Lücke nicht vollständig gefüllt wird?",
+    "o": [
+     "Es ist egal; das Füllen der Lücke beeinflusst die Bedeutung des Musters nie",
+     "Erreicht die rote Kerze den unteren Lückenrand nicht, zeigt das, dass bullische Stärke noch da ist",
+     "Weil das Tasuki-Gap-Muster nichts mit dem Begriff der Lücke zu tun hat",
+     "Weil vollständiges Füllen der Lücke stets ein stärkeres bullisches Signal gäbe"
+    ],
+    "e": "Erreicht die rote Kerze den unteren Lückenrand nicht, zeigt das, dass die zugrunde liegende bullische Stärke noch vorhanden ist."
+   },
+   {
+    "q": "Was signalisiert das Tasuki-Gap-Muster?",
+    "o": [
+     "Das Füllen der Lücke und eine Trendumkehr",
+     "Eine Trendumkehr, die den sofortigen Beginn einer bärischen Bewegung signalisiert",
+     "Ein Lücken-Fortsetzungsmuster, das bestätigt, dass der ursprüngliche Trend weiterläuft",
+     "Das Ende des Aufwärtstrends und eine Umkehr"
+    ],
+    "e": "Das Tasuki Gap ist ein Fortsetzungsmuster, das den ursprünglichen Trend bestätigt; die dritte Kerze ist nur ein vorübergehender Rücksetzer."
+   },
+   {
+    "q": "Warum ist der Unterschied zu einer vollständig gefüllten Lücke wichtig?",
+    "o": [
+     "Weil vollständiges Füllen stets ein stärkeres, klareres bullisches Signal gibt",
+     "Weil das Tasuki-Gap-Muster nichts damit zu tun hat, wie viel der Lücke gefüllt wird",
+     "Ist er nicht; es ist egal, ob die Lücke ganz gefüllt wird oder nicht",
+     "Eine vollständig gefüllte Lücke stellte die Gültigkeit des Trends infrage; der teilweise Rücksetzer hält das bullische Signal"
+    ],
+    "e": "Würde die Lücke vollständig gefüllt, stellte das die Gültigkeit des Trends infrage; der teilweise Rücksetzer hält das bullische Signal intakt."
+   }
+  ]
+ },
+ "481": {
+  "t": "Center of Gravity Oscillator",
+  "s": "John Ehlers’ verzögerungsarmer Oszillator",
+  "cards": [
+   {
+    "t": "Was ist die Idee hinter dem Center of Gravity Oscillator?",
+    "b": "<p>John Ehlers entwarf einen <strong style=\"color:#CC66FF\">verzögerungsarmen</strong> Oszillator, der den „Schwerpunkt“ (gewichteten Mittelpunkt) der Kurse über einen bestimmten Zeitraum berechnet.</p>"
+   },
+   {
+    "t": "Warum zählt geringe Verzögerung?",
+    "b": "<p>Die meisten traditionellen Indikatoren reagieren mit <strong style=\"color:#CC66FF\">deutlicher Verzögerung</strong> — geringe Verzögerung kann schnellere, zeitnähere Signale liefern.</p>"
+   },
+   {
+    "t": "Wie erreicht er geringe Verzögerung?",
+    "b": "<p>Die Art, wie der <strong style=\"color:#CC66FF\">gewichtete Mittelpunkt</strong> mathematisch berechnet wird, erzeugt weniger Verzögerung als traditionelle gleitende Durchschnitte.</p>"
+   },
+   {
+    "t": "Warum lohnt es sich, Ehlers’ Arbeit in der technischen Analyse zu kennen?",
+    "b": "<p>John Ehlers brachte viele <strong style=\"color:#CC66FF\">Signalverarbeitungstechniken</strong> aus dem Ingenieurwesen in die Analyse der Finanzmärkte.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Idee hinter dem Center of Gravity Oscillator?",
+    "o": [
+     "Ein einfacher Durchschnitt der Kurse mit hoher Verzögerung",
+     "Ein einfacher, langsamer gleitender Durchschnitt der Kurse",
+     "Er berechnet den „Schwerpunkt“ (gewichteten Mittelpunkt) der Kurse eines Zeitraums, mit geringer Verzögerung",
+     "Ein einfaches arithmetisches Mittel der Kurse mit starker Verzögerung"
+    ],
+    "e": "John Ehlers entwarf einen verzögerungsarmen Oszillator, der den „Schwerpunkt“ (gewichteten Mittelpunkt) der Kurse eines Zeitraums berechnet."
+   },
+   {
+    "q": "Warum zählt bei einem Indikator geringe Verzögerung?",
+    "o": [
+     "Weil hohe Verzögerung stets genauer ist als geringe",
+     "Weil Verzögerung die praktische Nützlichkeit eines Indikators nie beeinflusst",
+     "Die meisten traditionellen Indikatoren reagieren deutlich verzögert; geringe Verzögerung kann schnellere Signale liefern",
+     "Es ist egal; jeder Indikator ist unabhängig von der Verzögerung gleich nützlich"
+    ],
+    "e": "Die meisten traditionellen Indikatoren reagieren mit deutlicher Verzögerung; geringe Verzögerung kann schnellere, zeitnähere Signale liefern."
+   },
+   {
+    "q": "Wie erreicht der Center of Gravity Oscillator geringe Verzögerung?",
+    "o": [
+     "Seine Berechnung des gewichteten Mittelpunkts erzeugt mathematisch weniger Verzögerung als traditionelle Durchschnitte",
+     "Weil traditionelle gleitende Durchschnitte stets schneller sind als jede gewichtete Berechnung",
+     "Weil der Indikator nie eine mathematische Berechnung nutzt",
+     "Gar nicht; er reagiert stets so langsam wie jeder andere Indikator"
+    ],
+    "e": "Die Berechnung des gewichteten Mittelpunkts erzeugt mathematisch weniger Verzögerung als traditionelle gleitende Durchschnitte."
+   },
+   {
+    "q": "Warum lohnt es sich, John Ehlers’ Arbeit in der technischen Analyse zu kennen?",
+    "o": [
+     "Lohnt sich nicht; Ehlers schuf nie einen für die Finanzanalyse relevanten Indikator",
+     "Weil sich Ehlers nur mit der Berechnung von Brokerprovisionen befasste",
+     "Weil Ehlers’ Arbeit rein theoretisch blieb, ohne praktische Anwendung",
+     "Er brachte viele Signalverarbeitungstechniken aus dem Ingenieurwesen in die Finanzmarktanalyse"
+    ],
+    "e": "John Ehlers brachte viele Signalverarbeitungstechniken aus dem Ingenieurwesen in die Analyse der Finanzmärkte."
+   }
+  ]
+ },
+ "484": {
+  "t": "Das Downside-Tasuki-Gap-Muster",
+  "s": "Das bärische Spiegelbild des Upside Tasuki Gap",
+  "cards": [
+   {
+    "t": "Was ist das Downside-Tasuki-Gap-Muster?",
+    "b": "<p>Das Spiegelbild des früher gelernten <strong style=\"color:#CC66FF\">Upside Tasuki Gap</strong>: nach einer fallenden Lücke zwei rote Kerzen, dann eine grüne Kerze, die innerhalb der Lücke schließt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"70.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"26.5\" width=\"16\" height=\"36.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"70.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"77.2\" width=\"16\" height=\"43.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"91.8\" x2=\"182.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"99.0\" width=\"16\" height=\"21.8\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Downside Tasuki Gap: fallende Lücke, dann ein teilweiser Rücksetzer</p>"
+   },
+   {
+    "t": "Was signalisiert das Downside Tasuki Gap?",
+    "b": "<p>Wie die Aufwärtsversion ist es ein <strong style=\"color:#CC66FF\">Fortsetzungsmuster</strong> — es bestätigt, dass der ursprüngliche Abwärtstrend weiterläuft.</p>"
+   },
+   {
+    "t": "Warum zählt auch hier, dass die Lücke nicht vollständig gefüllt wird?",
+    "b": "<p>Erreicht die grüne Kerze den oberen Rand der Lücke <strong style=\"color:#CC66FF\">nicht</strong>, zeigt das, dass die zugrunde liegende bärische Stärke noch vorhanden ist.</p>"
+   },
+   {
+    "t": "Warum diese Musterpaare symmetrisch lernen?",
+    "b": "<p>Wer die <strong style=\"color:#CC66FF\">bullische und bärische Version</strong> als Spiegelbilder versteht, erkennt Muster in beiden Trendrichtungen schneller.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Downside-Tasuki-Gap-Muster?",
+    "o": [
+     "Nach einer fallenden Lücke zwei rote Kerzen, dann eine grüne, die in der Lücke schließt",
+     "Nach einer fallenden Lücke eine grüne Kerze, die die Lücke vollständig füllt",
+     "Zwei grüne Kerzen nach einer steigenden Lücke, im Widerspruch zum bärischen Namen",
+     "Zwei grüne Kerzen nach einer steigenden Lücke"
+    ],
+    "e": "Das Downside Tasuki Gap spiegelt das Upside Tasuki Gap: nach einer fallenden Lücke zwei rote Kerzen, dann eine grüne, die in der Lücke schließt."
+   },
+   {
+    "q": "Was signalisiert das Downside-Tasuki-Gap-Muster?",
+    "o": [
+     "Das Ende des Rückgangs und eine sofortige bullische Wende",
+     "Eine Trendumkehr, die den sofortigen Beginn einer bullischen Bewegung signalisiert",
+     "Das Ende des Abwärtstrends und eine bullische Umkehr",
+     "Ein Fortsetzungsmuster, das bestätigt, dass der ursprüngliche Abwärtstrend weiterläuft"
+    ],
+    "e": "Wie die Aufwärtsversion ist es ein Fortsetzungsmuster, das den ursprünglichen Abwärtstrend bestätigt."
+   },
+   {
+    "q": "Warum zählt beim Downside Tasuki Gap, dass die Lücke nicht vollständig gefüllt wird?",
+    "o": [
+     "Erreicht die grüne Kerze den oberen Lückenrand nicht, zeigt das, dass bärische Stärke noch da ist",
+     "Weil das Downside Tasuki Gap nichts mit dem Begriff der Lücke zu tun hat",
+     "Weil vollständiges Füllen die Trendfortsetzung verstärkt",
+     "Weil vollständiges Füllen der Lücke stets ein stärkeres bärisches Signal gäbe"
+    ],
+    "e": "Erreicht die grüne Kerze den oberen Lückenrand nicht, zeigt das, dass die zugrunde liegende bärische Stärke noch vorhanden ist."
+   },
+   {
+    "q": "Warum bullische und bärische Musterpaare symmetrisch lernen?",
+    "o": [
+     "Wer sie als Spiegelbilder versteht, erkennt Muster in beiden Trendrichtungen schneller",
+     "Ist nicht wichtig; eine Version zu kennen reicht, die andere ist unnötig",
+     "Weil bullische und bärische Muster nie in irgendeiner Weise zusammenhängen",
+     "Weil symmetrisches Lernen die Mustererkennung stets verlangsamt"
+    ],
+    "e": "Wer bullische und bärische Versionen als Spiegelbilder versteht, erkennt Muster in beiden Trendrichtungen schneller."
+   }
+  ]
+ },
+ "486": {
+  "t": "Verkürzte Daytrading-Variante der Coppock-Kurve",
+  "s": "Wie sich ein langfristiger Indikator auf kürzeren Zeitrahmen anwenden lässt",
+  "cards": [
+   {
+    "t": "Was war die ursprüngliche Einschränkung der früher gelernten Coppock-Kurve?",
+    "b": "<p>Die ursprüngliche Coppock-Kurve wurde für den <strong style=\"color:#CC66FF\">Monatszeitrahmen</strong> entworfen, was für den Intraday-Handel zu langsam ist.</p>"
+   },
+   {
+    "t": "Wie wenden manche Trader sie auf kürzere Zeitrahmen an?",
+    "b": "<p>Manche Trader <strong style=\"color:#CC66FF\">verkürzen die Perioden</strong> und wenden sie auf Stunden- oder Intraday-Charts an, in der Hoffnung auf schnellere Signale.</p>"
+   },
+   {
+    "t": "Warum ist dieser Ansatz riskant?",
+    "b": "<p>Die ursprüngliche Coppock wurde <strong style=\"color:#CC66FF\">gezielt</strong> auf langfristige Parameter kalibriert — sie einfach zu verkürzen garantiert nicht, dass sie ebenso gut funktioniert.</p>"
+   },
+   {
+    "t": "Was ist die praktische Lehre?",
+    "b": "<p>Bevor du einen <strong style=\"color:#CC66FF\">für die lange Frist entworfenen</strong> Indikator auf einen kürzeren Zeitrahmen anwendest, teste ihn stets an eigenen Daten; geh nicht davon aus, dass er sich automatisch überträgt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was war die ursprüngliche Einschränkung der früher gelernten Coppock-Kurve?",
+    "o": [
+     "Sie wurde für den Monatszeitrahmen entworfen, was für den Intraday-Handel zu langsam ist",
+     "Sie hatte nie eine Einschränkung und funktionierte auf jedem Zeitrahmen gleich gut",
+     "Sie ließ sich nur für Aktienindizes berechnen",
+     "Sie war zu schnell und funktionierte daher nur auf Minutencharts"
+    ],
+    "e": "Die ursprüngliche Coppock-Kurve wurde für den Monatszeitrahmen entworfen, was für den Intraday-Handel zu langsam ist."
+   },
+   {
+    "q": "Wie wenden manche Trader die Coppock-Kurve auf kürzere Zeitrahmen an?",
+    "o": [
+     "Stets mit denselben Monatsparametern, ganz ohne Änderung",
+     "Durch Verkürzen der Perioden für Stunden- oder Intraday-Charts, in der Hoffnung auf schnellere Signale",
+     "Sie nutzen sie nur zur Berechnung von Brokerprovisionen, für nichts anderes",
+     "Sie wenden sie nie auf andere Zeitrahmen an; sie wird nur im Monatschart genutzt"
+    ],
+    "e": "Manche Trader verkürzen die Perioden und wenden sie auf Stunden- oder Intraday-Charts an, in der Hoffnung auf schnellere Signale."
+   },
+   {
+    "q": "Warum ist das Übertragen der Coppock-Kurve auf einen kürzeren Zeitrahmen riskant?",
+    "o": [
+     "Weil sich die Coppock-Kurve nie auf einen anderen Zeitrahmen als den Monat anwenden lässt",
+     "Weil ein kürzerer Zeitrahmen die Genauigkeit des Indikators stets automatisch verbessert",
+     "Ist es nicht; sie funktioniert auf jedem Zeitrahmen ausnahmslos gleich gut",
+     "Das Original wurde auf langfristige Parameter kalibriert; Verkürzen garantiert keine ähnliche Wirksamkeit"
+    ],
+    "e": "Die ursprüngliche Coppock wurde gezielt auf langfristige Parameter kalibriert; einfaches Verkürzen garantiert nicht, dass sie ebenso gut funktioniert."
+   },
+   {
+    "q": "Was ist die praktische Lehre aus dem Übertragen der Coppock-Kurve auf einen anderen Zeitrahmen?",
+    "o": [
+     "Nie mit anderen Zeitrahmen experimentieren; nur die Originalparameter sind erlaubt",
+     "Man kann stets annehmen, dass ein langfristiger Indikator automatisch auch kurzfristig gut funktioniert",
+     "Testen ist nie nötig; Faustregeln reichen",
+     "Stets an eigenen Daten testen; nicht annehmen, dass er sich automatisch überträgt"
+    ],
+    "e": "Bevor man einen langfristigen Indikator auf einen kürzeren Zeitrahmen anwendet, stets an eigenen Daten testen und nicht annehmen, dass er sich automatisch überträgt."
+   }
+  ]
+ },
+ "490": {
+  "t": "Schaff Trend Cycle",
+  "s": "Eine Mischung aus MACD und Stochastik für schnellere Signale",
+  "cards": [
+   {
+    "t": "Was ist die Idee hinter dem Schaff Trend Cycle?",
+    "b": "<p>Doug Schaff entwickelte eine <strong style=\"color:#CC66FF\">Stochastik-artige Berechnung, angewandt auf den früher gelernten MACD</strong>, die schnellere, weniger nachlaufende Signale verspricht.</p>"
+   },
+   {
+    "t": "Warum verspricht er schnellere Signale als ein einfacher MACD?",
+    "b": "<p>Die Stochastik-artige <strong style=\"color:#CC66FF\">Neuskalierung</strong> macht den Indikator empfindlicher für kurzfristige Momentumänderungen.</p>"
+   },
+   {
+    "t": "In welchem Bereich bewegt sich der Schaff Trend Cycle?",
+    "b": "<p>Wie der <strong style=\"color:#CC66FF\">Stochastik</strong> bewegt er sich auf einer Skala von 0–100 mit Überkauft-/Überverkauft-Zonen.</p>"
+   },
+   {
+    "t": "Warum zählt auch hier das Risiko von Fehlsignalen?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Preis</strong> schnellerer Reaktion sind oft mehr Fehlsignale, besonders in volatilen oder seitwärts laufenden Märkten — das früher gelernte Abwägungsprinzip gilt auch hier.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Idee hinter dem Schaff Trend Cycle?",
+    "o": [
+     "Eine Stochastik-artige Berechnung, angewandt auf den MACD, für schnellere Signale",
+     "Das Produkt aus RSI und Volumen",
+     "Eine einfache, geglättete Version des RSI",
+     "Das einfache Produkt aus RSI und Volumen"
+    ],
+    "e": "Doug Schaff entwickelte eine Stochastik-artige Berechnung, angewandt auf den MACD, die schnellere, weniger nachlaufende Signale verspricht."
+   },
+   {
+    "q": "Warum verspricht der Schaff Trend Cycle schnellere Signale als ein einfacher MACD?",
+    "o": [
+     "Weil der MACD stets schneller ist als jeder Stochastik-basierte Indikator",
+     "Er ist nicht schneller; er reagiert stets langsamer als der traditionelle MACD",
+     "Die Stochastik-artige Neuskalierung macht ihn empfindlicher für kurzfristige Momentumänderungen",
+     "Weil der Schaff Trend Cycle nichts mit dem MACD zu tun hat; er ist völlig unabhängig"
+    ],
+    "e": "Die Stochastik-artige Neuskalierung macht den Indikator empfindlicher für kurzfristige Momentumänderungen."
+   },
+   {
+    "q": "Auf welcher Skala bewegt sich der Schaff Trend Cycle?",
+    "o": [
+     "Zwischen −1 und +1, wie eine Korrelation",
+     "Zwischen −1 und 0, nur negative Werte",
+     "Zwischen 0 und 100, wie der Stochastik",
+     "Zwischen −1 und +1, wie der BOP"
+    ],
+    "e": "Wie der Stochastik bewegt er sich auf einer Skala von 0–100 mit Überkauft-/Überverkauft-Zonen."
+   },
+   {
+    "q": "Warum zählt auch beim Schaff Trend Cycle das Risiko von Fehlsignalen?",
+    "o": [
+     "Tut es nicht; dieser Indikator gibt unter keinen Marktbedingungen ein Fehlsignal",
+     "Weil schnellere Indikatoren stets genauer sind als langsamere",
+     "Weil das Fehlsignalrisiko nie mit der Signalgeschwindigkeit zusammenhängt",
+     "Der Preis schnellerer Reaktion sind oft mehr Fehlsignale, besonders in volatilen oder Seitwärtsmärkten"
+    ],
+    "e": "Der Preis schnellerer Reaktion sind oft mehr Fehlsignale, besonders in volatilen oder Seitwärtsmärkten; das Abwägungsprinzip gilt auch hier."
+   }
+  ]
+ },
+ "492": {
+  "t": "Upside Side-by-Side White Lines",
+  "s": "Zwei ähnlich große, parallele grüne Kerzen nach einer Lücke",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Upside-Side-by-Side-White-Lines-Muster?",
+    "b": "<p>Nach einer steigenden <strong style=\"color:#CC66FF\">Lücke</strong> zwei ähnlich große, ungefähr <strong style=\"color:#CC66FF\">parallele grüne Kerzen</strong> — beide bestätigen die bullische Richtung.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"96.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"33.1\" width=\"16\" height=\"52.7\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"117.5\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"33.1\" width=\"16\" height=\"73.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"22.5\" x2=\"182.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"43.6\" width=\"16\" height=\"73.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Side-by-Side: zwei ähnlich große grüne Kerzen nebeneinander nach einer Lücke</p>"
+   },
+   {
+    "t": "Warum zählt, dass die beiden Kerzen ähnlich groß sind?",
+    "b": "<p>Ähnliche Größe und ähnlicher <strong style=\"color:#CC66FF\">Eröffnungskurs</strong> zeigen, dass der Kaufdruck nach der Lücke stabil und gleichbleibend blieb, statt nachzulassen.</p>"
+   },
+   {
+    "t": "Was signalisiert dieses Muster?",
+    "b": "<p>Es ist ein <strong style=\"color:#CC66FF\">Fortsetzungsmuster</strong> — es bestätigt, dass die Lücke echt ist und der bullische Trend weiterlaufen kann.</p>"
+   },
+   {
+    "t": "Warum ist es an echten Märkten selten?",
+    "b": "<p>Die Bedingung eines genauen, ähnlich großen <strong style=\"color:#CC66FF\">Kerzenpaars</strong> ist seltener perfekt erfüllt als bei einfacheren Mustern mit weniger Bedingungen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Upside-Side-by-Side-White-Lines-Muster?",
+    "o": [
+     "Zwei verschiedenfarbige Kerzen nach einer steigenden Lücke",
+     "Zwei rote Kerzen nach einer fallenden Lücke, im Widerspruch zum bullischen Namen",
+     "Zwei ähnlich große, parallele grüne Kerzen nach einer steigenden Lücke",
+     "Zwei verschieden große rote Kerzen nach einer fallenden Lücke"
+    ],
+    "e": "Upside Side-by-Side White Lines besteht aus zwei ähnlich großen, ungefähr parallelen grünen Kerzen nach einer steigenden Lücke."
+   },
+   {
+    "q": "Warum zählt bei diesem Muster, dass die beiden Kerzen ähnlich groß sind?",
+    "o": [
+     "Weil ähnliche Größe stets nachlassenden, nicht stabilen Kaufdruck signalisiert",
+     "Es ist egal; die Kerzengröße beeinflusst die Bedeutung des Musters nie",
+     "Weil nur die Größe einer Kerze relevant ist; die andere ist irrelevant",
+     "Ähnliche Größe zeigt, dass der Kaufdruck nach der Lücke stabil und gleichbleibend blieb"
+    ],
+    "e": "Ähnliche Größe und ähnlicher Eröffnungskurs zeigen, dass der Kaufdruck nach der Lücke stabil und gleichbleibend blieb, statt nachzulassen."
+   },
+   {
+    "q": "Was signalisiert das Upside-Side-by-Side-White-Lines-Muster?",
+    "o": [
+     "Ein Fortsetzungsmuster, das bestätigt, dass die Lücke echt ist und der Trend weiterlaufen kann",
+     "Eine bevorstehende Umkehr nach unten",
+     "Eine Umkehr in einen fallenden Trend, die sofort eine bärische Phase einleitet",
+     "Dass die Lücke falsch ist und der Trend umkehrt"
+    ],
+    "e": "Es ist ein Fortsetzungsmuster, das bestätigt, dass die Lücke echt ist und der bullische Trend weiterlaufen kann."
+   },
+   {
+    "q": "Warum ist dieses Muster an echten Märkten selten?",
+    "o": [
+     "Weil Kerzengrößen nie ähnlich sind",
+     "Weil sich das Muster nur am Wochenende bilden kann",
+     "Weil Lücken nie vorkommen",
+     "Die Bedingung eines genauen, ähnlich großen Kerzenpaars ist seltener perfekt erfüllt"
+    ],
+    "e": "Die Bedingung eines genauen, ähnlich großen Kerzenpaars ist seltener perfekt erfüllt als bei einfacheren Mustern mit weniger Bedingungen."
+   }
+  ]
+ },
+ "495": {
+  "t": "Der Volatility-Ratio-Indikator",
+  "s": "Ein einfaches Verhältnis der aktuellen Spanne zu einer Referenzspanne",
+  "cards": [
+   {
+    "t": "Was ist die Idee hinter der Volatility Ratio?",
+    "b": "<p>Ein einfaches Maß, das die <strong style=\"color:#CC66FF\">Spanne der aktuellen Periode</strong> mit einer früheren Referenzspanne als Verhältnis vergleicht.</p>"
+   },
+   {
+    "t": "Was bedeutet eine Volatility Ratio über 1?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Wert über 1</strong> bedeutet, dass die aktuelle Volatilität höher ist als in der Referenzperiode.</p>"
+   },
+   {
+    "t": "Inwiefern ist sie einfacher als die ATR?",
+    "b": "<p>Die Volatility Ratio liefert ein <strong style=\"color:#CC66FF\">rohes, leicht lesbares</strong> Verhältnis, während die ATR ein geglätteter, absoluter Wert ist, der für Vergleiche weniger intuitiv ist.</p>"
+   },
+   {
+    "t": "Wofür ist sie praktisch nützlich?",
+    "b": "<p>Sie eignet sich für eine schnelle, <strong style=\"color:#CC66FF\">optische Prüfung</strong>, wie stark die aktuelle Marktbewegung vom „Normalen“ abweicht.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Idee hinter der Volatility Ratio?",
+    "o": [
+     "Die Änderung des täglichen Handelsvolumens",
+     "Sie vergleicht die Spanne der aktuellen Periode mit einer früheren Referenzspanne, als Verhältnis",
+     "Die einfache Differenz zwischen heutigem und gestrigem Schluss",
+     "Die einfache Differenz zwischen dem heutigen und dem gestrigen Schlusskurs"
+    ],
+    "e": "Die Volatility Ratio ist ein einfaches Maß, das die Spanne der aktuellen Periode als Verhältnis mit einer früheren Referenzspanne vergleicht."
+   },
+   {
+    "q": "Was bedeutet eine Volatility Ratio über 1?",
+    "o": [
+     "Dass die aktuelle Volatilität höher ist als in der Referenzperiode",
+     "Dass die aktuelle Volatilität niedriger ist als die Referenz",
+     "Nichts; ein Wert über 1 hat bei diesem Maß nie echte Bedeutung",
+     "Dass die aktuelle Volatilität niedriger ist als in der Referenzperiode"
+    ],
+    "e": "Ein Wert über 1 bedeutet, dass die aktuelle Volatilität höher ist als in der Referenzperiode."
+   },
+   {
+    "q": "Inwiefern ist die Volatility Ratio einfacher als die ATR?",
+    "o": [
+     "Sie liefert ein rohes, leicht lesbares Verhältnis, während die ATR ein geglätteter, absoluter Wert ist",
+     "Die Volatility Ratio ist stets komplizierter als die ATR",
+     "Sie ist glatter als die ATR und läuft daher stärker nach",
+     "Die ATR ist einfacher, weil sie ein rohes Verhältnis liefert"
+    ],
+    "e": "Die Volatility Ratio liefert ein rohes, leicht lesbares Verhältnis, während die ATR ein geglätteter, absoluter Wert ist, der für Vergleiche weniger intuitiv ist."
+   },
+   {
+    "q": "Wofür ist die Volatility Ratio praktisch nützlich?",
+    "o": [
+     "Um vorherzusagen, wohin der Trend in Monaten läuft",
+     "Zur Berechnung des Kursziels",
+     "Zur Vorhersage des Endes eines langfristigen Trends",
+     "Für eine schnelle, optische Prüfung, wie stark die aktuelle Bewegung vom „Normalen“ abweicht"
+    ],
+    "e": "Sie eignet sich für eine schnelle, optische Prüfung, wie stark die aktuelle Marktbewegung vom „Normalen“ abweicht."
+   }
+  ]
+ },
+ "498": {
+  "t": "Trend Exhaustion Index",
+  "s": "Ein einfaches Maß, das Trendlänge und -tempo verbindet",
+  "cards": [
+   {
+    "t": "Was ist die Idee hinter dem Trend Exhaustion Index?",
+    "b": "<p>Ein einfaches Konzept, das <strong style=\"color:#CC66FF\">Dauer und Tempo eines Trends</strong> verbindet und signalisiert, wann einer Bewegung statistisch „die Puste ausgehen“ könnte.</p>"
+   },
+   {
+    "t": "Warum die Länge eines Trends berücksichtigen?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">ungewöhnlich langer</strong> Trend nähert sich statistisch eher seinem Ende als eine frische, gerade erst begonnene Bewegung.</p>"
+   },
+   {
+    "t": "Wie hängt das mit den früher gelernten Mustern Advance Block und Deliberation zusammen?",
+    "b": "<p>Dasselbe Prinzip, nur <strong style=\"color:#CC66FF\">quantifiziert</strong> — die Kerzenmuster erfassen Erschöpfungszeichen optisch, dieser Index versucht sie zahlenmäßig zu erfassen.</p>"
+   },
+   {
+    "t": "Warum ist er nur ein Hilfswerkzeug, kein eigenständiges Signal?",
+    "b": "<p>Die Trendlänge allein <strong style=\"color:#CC66FF\">garantiert keine</strong> Umkehr — ein starker Trend kann lange weiterlaufen, daher nutzt man ihn am besten zusammen mit anderen Signalen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Idee hinter dem Trend Exhaustion Index?",
+    "o": [
+     "Er zeigt die Trendrichtung und ignoriert die Dauer",
+     "Er verbindet Dauer und Tempo eines Trends und signalisiert, wann einer Bewegung statistisch die Puste ausgehen könnte",
+     "Er zeigt nur die Richtung des Trends, nicht seine Dauer",
+     "Er markiert tägliche Volumenspitzen, unabhängig vom Trend"
+    ],
+    "e": "Der Trend Exhaustion Index verbindet Dauer und Tempo eines Trends und signalisiert, wann einer Bewegung statistisch „die Puste ausgehen“ könnte."
+   },
+   {
+    "q": "Warum ist es wichtig, die Länge eines Trends zu berücksichtigen?",
+    "o": [
+     "Ist es nicht; die Länge eines Trends beeinflusst die Umkehrwahrscheinlichkeit nie",
+     "Weil lange Trends stets schwächer sind als kurze, frische Bewegungen",
+     "Ein ungewöhnlich langer Trend nähert sich statistisch eher seinem Ende",
+     "Weil die Trendlänge nur für die Berechnung von Brokerprovisionen relevant ist"
+    ],
+    "e": "Ein ungewöhnlich langer Trend nähert sich statistisch eher seinem Ende als eine frische, gerade begonnene Bewegung."
+   },
+   {
+    "q": "Wie hängt der Trend Exhaustion Index mit den früher gelernten Mustern Advance Block und Deliberation zusammen?",
+    "o": [
+     "Der Index misst das Gegenteil dieser Muster: Trendbeschleunigung",
+     "Dasselbe Prinzip, quantifiziert: Die Kerzenmuster zeigen Erschöpfung optisch, dieser Index zahlenmäßig",
+     "Der Trend Exhaustion Index widerspricht stets der Logik dieser Muster",
+     "Advance Block und Deliberation hängen nie mit Trenderschöpfung zusammen"
+    ],
+    "e": "Dasselbe Prinzip, nur quantifiziert — die Kerzenmuster erfassen Erschöpfung optisch, dieser Index versucht sie zahlenmäßig zu erfassen."
+   },
+   {
+    "q": "Warum ist der Trend Exhaustion Index nur ein Hilfswerkzeug, kein eigenständiges Signal?",
+    "o": [
+     "Weil er nur ein theoretisches Konzept ist, praktisch nie anwendbar",
+     "Die Trendlänge allein garantiert keine Umkehr; ein starker Trend kann lange weiterlaufen",
+     "Weil er für sich stets ein ausreichendes, perfektes Signal gibt und nichts sonst nötig ist",
+     "Weil der Trend Exhaustion Index nie nützliche, praktische Information liefert"
+    ],
+    "e": "Die Trendlänge allein garantiert keine Umkehr; ein starker Trend kann lange weiterlaufen, daher zusammen mit anderen Signalen nutzen."
+   }
+  ]
+ },
+ "517": {
+  "t": "Trendfolge- vs. Mean-Reversion-Strategien",
+  "s": "Zwei gegensätzliche Philosophien — welche funktioniert wann?",
+  "cards": [
+   {
+    "t": "Zwei grundlegend gegensätzliche Philosophien",
+    "b": "<p>Eine <strong style=\"color:#CC66FF\">Trendfolge</strong>-Strategie geht davon aus, dass „ein Kurs in Bewegung sich weiter in diese Richtung bewegt“ — sie wählt die Richtung und geht mit (z. B. eine EMA-Kreuzung). Eine <strong style=\"color:#CC66FF\">Mean-Reversion</strong>-Strategie geht vom Gegenteil aus: Nach einer extremen Bewegung kehrt der Kurs zu seinem Durchschnitt zurück (z. B. RSI-Überverkauft-/Überkauft-Niveaus).</p>"
+   },
+   {
+    "t": "Wann funktioniert Trendfolge gut?",
+    "b": "<p>In stark trendenden Märkten (z. B. einer sauberen Bullenmarktphase) schneiden Trendfolgestrategien gut ab, weil sie lange, gerichtete Bewegungen mitnehmen. In seitwärts laufenden (Range-)Märkten ohne Richtung geraten sie dagegen oft in „Whipsaw“: eine Serie von Fehlsignalen und kleinen Verlusten.</p>"
+   },
+   {
+    "t": "Wann funktioniert Mean Reversion gut?",
+    "b": "<p>In einem Seitwärtsmarkt, der sich in einer Spanne bewegt, schneidet Mean Reversion gut ab: Sie prallt an den Extremen ab. In einem starken, anhaltenden Trend ist sie jedoch gefährlich — sie „greift ins fallende Messer“ (kauft den Rücksetzer kurz vor einer echten Trendumkehr), weil sie eine Rückkehr erwartet, während der Markt weiter in eine Richtung läuft.</p>"
+   },
+   {
+    "t": "Die praktische Lehre",
+    "b": "<p>Es gibt keine Strategie, die „immer besser“ ist — der ZUSTAND des Marktes (trendend oder seitwärts) entscheidet, welche Philosophie besser passt. Deshalb lohnt es sich, beide Strategien im Backtester am selben Wert und Zeitraum auszuprobieren und zu beobachten: Welche schnitt besser ab, und trendete der Markt damals oder lief er seitwärts?</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Wovon geht eine Trendfolgestrategie aus?",
+    "o": [
+     "Der Kurs bewegt sich nie in Trends",
+     "Der Kurs kehrt stets zu seinem Durchschnitt zurück",
+     "Ein Kurs in Bewegung bewegt sich wahrscheinlich weiter in dieselbe Richtung",
+     "Volumen zählt stets mehr als die Richtung"
+    ],
+    "e": "Eine Trendfolgestrategie setzt auf die Fortsetzung der Richtung — deshalb geht sie mit dem Markt in eine Richtung."
+   },
+   {
+    "q": "Wovon geht eine Mean-Reversion-Strategie aus?",
+    "o": [
+     "Nach einer extremen Bewegung kehrt der Kurs zu seinem Durchschnitt zurück",
+     "Volumen ist irrelevant",
+     "Ein Trend hält stets ewig an",
+     "Der Kurs hört nie auf zu trenden"
+    ],
+    "e": "Mean Reversion setzt auf einen Rückprall: Nach einer übertriebenen Bewegung erwartet sie eine Korrektur zum Durchschnitt."
+   },
+   {
+    "q": "In welchem Marktumfeld leidet eine Trendfolgestrategie typischerweise?",
+    "o": [
+     "Sie leidet nur bei Kryptowährungen",
+     "Sie leidet in keinem Umfeld je",
+     "In seitwärts laufenden, richtungslosen (Range-)Märkten — wegen Fehlsignalen (Whipsaw)",
+     "In stark, anhaltend trendenden Märkten"
+    ],
+    "e": "In Seitwärtsmärkten sind Trendfolgesignale oft falsch (Whipsaw), weil es keine dauerhafte Richtung gibt, der man folgen könnte."
+   },
+   {
+    "q": "Was ist die Gefahr einer Mean-Reversion-Strategie VOR einer echten, dauerhaften Trendumkehr?",
+    "o": [
+     "Sie ist nur bei einem Hebel von 1× gefährlich",
+     "Sie ist nur bei Aktien gefährlich, nicht bei Krypto",
+     "Sie kann „ins fallende Messer greifen“ — sie erwartet einen Rückprall, während der Markt tatsächlich weiter in eine Richtung läuft",
+     "Sie hat überhaupt keine Gefahr; sie ist stets sicher"
+    ],
+    "e": "Befindet sich der Markt tatsächlich in einer dauerhaften Trendumkehr, kann eine auf den „Rückprall“ wartende Mean-Reversion-Strategie in eine Verlustserie laufen, weil der Kurs weiter in diese Richtung geht."
+   }
+  ]
+ }
+});
