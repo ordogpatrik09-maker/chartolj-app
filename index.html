@@ -3375,6 +3375,13 @@
                                 <div class="text-[10px] text-slate-400">Phishing/rug pull/pump-and-dump red flag-ek 0-100 pontszámra</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('seedsecurity-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-neon-green/10 text-neon-green border border-neon-green/30 flex items-center justify-center text-sm"><i class="fa-solid fa-key"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Seed Phrase Önőrzés-Ellenőrző</div>
+                                <div class="text-[10px] text-slate-400">Saját biztonsági gyakorlatok 0-100 pontszámra, kompromittálódás-jelzővel</div>
+                            </div>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -9846,6 +9853,70 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
 
             <div id="scamcheck-result" role="status" aria-live="polite" class="mt-4"></div>
             <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Ez az ellenőrzőlista oktatási célú MINTAFELISMERÉS, nem jogi vagy pénzügyi tanácsadás, és nem helyettesíti egy projekt szerződésének, auditjának és csapatának önálló, alapos utánajárását. Egyetlen bejelölt jel sem bizonyít önmagában csalást, de minél TÖBB jel igaz egyszerre, annál indokoltabb az óvatosság — és a seed phrase soha nem adható meg, senkinek, semmilyen ürüggyel.</p>
+        </div>
+    </div>
+
+    <!-- ================= SEED PHRASE / ÖNŐRZÉS BIZTONSÁGI ELLENŐRZŐ (OKTATÁSI) =================
+         Az 528. lecke ("Kriptó Tárcák és a Seed Phrase: Az Önőrzés Alapjai") konkrét,
+         számszerűsíthető biztonsági gyakorlatokat sorol fel (offline/papír tárolás,
+         soha be nem gépelni, nem fényképezni felhő-szinkronizált eszközzel, hardver
+         tárca nagyobb összeghez, stb.) — eddig ehhez nem volt eszköz, csak a Kripto
+         Csalás Kockázat-Ellenőrző (ami a MÁSIK oldalról, a csaló mintázatait nézi).
+         Ez a kalkulátor a SAJÁT önőrzési higiéniát pontozza: a bejelölt JÓ gyakorlatok
+         pontot ADNAK (max 100), a "kompromittálódott" jelölőnégyzet pedig — a
+         scamcheck-modal seed-mezőjéhez hasonlóan — a pontszámtól FÜGGETLENÜL azonnal
+         "Kritikus" besorolást ad, mert ha a seed phrase valaha kiszivárgott, egyetlen
+         további jó gyakorlat sem teszi biztonságossá a már megosztott kulcsokat. -->
+    <div id="seedsecurity-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="seedsecurity-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="seedsecurity-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-key text-neon-green"></i> Seed Phrase Önőrzés-Ellenőrző
+                </h3>
+                <button onclick="closeToolModal('seedsecurity-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-3 leading-relaxed">Pipáld be, mely biztonsági gyakorlatokat követed A SAJÁT seed phrase-eddel/privát kulcsaiddal kapcsolatban — a kalkulátor egy 0-100-as önőrzési biztonsági pontszámot ad. Ha a seed phrase valaha kiszivárgott (megadtad, lefotóztad felhőben szinkronizált eszközön, vagy elküldted), az a pontszámtól FÜGGETLENÜL azonnal "Kritikus" besorolást jelent.</p>
+
+            <div class="space-y-2 mb-3">
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="seedsecurity-cb-offline" class="accent-neon-green mt-0.5 shrink-0">
+                    <span>Papíron vagy fémlapon, OFFLINE tárolom — nem digitálisan, nem fotóban, nem jegyzet-appban vagy felhőben</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="seedsecurity-cb-nevertyped" class="accent-neon-green mt-0.5 shrink-0">
+                    <span>Soha nem gépeltem be egyetlen weboldalba vagy appba sem — csak a tárca saját, hivatalos visszaállítási képernyőjén, ha szükséges</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="seedsecurity-cb-multicopy" class="accent-neon-green mt-0.5 shrink-0">
+                    <span>Legalább két, egymástól független, biztonságos helyen van róla másolat (pl. otthoni széf + másik helyszín)</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="seedsecurity-cb-hardware" class="accent-neon-green mt-0.5 shrink-0">
+                    <span>Nagyobb összeghez hardver tárcát (hardware wallet) használok, nem csak szoftveres/mobil tárcát</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="seedsecurity-cb-knownoask" class="accent-neon-green mt-0.5 shrink-0">
+                    <span>Tudom, hogy semmilyen legitim support, tőzsde vagy "ellenőrzés" SOHA nem kéri el a seed phrase-emet</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="seedsecurity-cb-noshare" class="accent-neon-green mt-0.5 shrink-0">
+                    <span>Soha senkivel nem osztottam meg — sem baráttal, sem családtaggal, sem egy előre egyeztetett öröklési terv részeként</span>
+                </label>
+            </div>
+
+            <div class="mb-3 pt-2 border-t border-dark-750">
+                <label class="flex items-start gap-2 text-[11px] text-neon-red">
+                    <input type="checkbox" id="seedsecurity-cb-compromised" class="accent-neon-red mt-0.5 shrink-0">
+                    <span>Valaha megadtam, felhőben szinkronizált eszközön lefotóztam, vagy elküldtem valakinek/egy weboldalnak a seed phrase-emet</span>
+                </label>
+            </div>
+
+            <button onclick="calcSeedSecurity()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-green text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition mt-2">
+                Pontszám kiszámítása
+            </button>
+
+            <div id="seedsecurity-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Ez az ellenőrzőlista oktatási célú ÖNÉRTÉKELÉS, nem biztonsági audit — a pontszám csak a felsorolt gyakorlatokat tükrözi, nem garantálja a teljes biztonságot (pl. fizikai lopás, végrendelet nélküli öröklés elvesztése). "Not your keys, not your coins": a seed phrase az egyetlen dolog, amiből minden visszaállítható — aki ismeri, ugyanolyan hozzáféréssel bír, mint te.</p>
         </div>
     </div>
 
@@ -16522,6 +16593,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Kripto Csalás Kockázat-Ellenőrző</div>
                             <div class="text-[10px] text-slate-400">Phishing/rug pull/pump-and-dump red flag-ek 0-100 pontszámra</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('seedsecurity-modal')" data-tool-title="seed phrase önőrzés ellenőrző wallet biztonság kulcs" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-key"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Seed Phrase Önőrzés-Ellenőrző</div>
+                            <div class="text-[10px] text-slate-400">Saját biztonsági gyakorlatok 0-100 pontszámra, kompromittálódás-jelzővel</div>
                         </div>
                     </button>
                 </div>
@@ -46758,6 +46836,65 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
+        // ================= SEED PHRASE / ÖNŐRZÉS BIZTONSÁGI ELLENŐRZŐ (OKTATÁSI) =================
+        const SEEDSECURITY_ITEMS = [
+            { id: 'seedsecurity-cb-offline', points: 25, label: 'Offline (papír/fém) tárolás' },
+            { id: 'seedsecurity-cb-nevertyped', points: 20, label: 'Soha be nem gépelve weboldalba/appba' },
+            { id: 'seedsecurity-cb-multicopy', points: 15, label: 'Legalább 2 független biztonsági másolat' },
+            { id: 'seedsecurity-cb-hardware', points: 15, label: 'Hardver tárca nagyobb összeghez' },
+            { id: 'seedsecurity-cb-knownoask', points: 15, label: 'Tudja: legitim fél soha nem kéri el' },
+            { id: 'seedsecurity-cb-noshare', points: 10, label: 'Soha senkivel meg nem osztva' },
+        ];
+        function calcSeedSecurity() {
+            const out = document.getElementById('seedsecurity-result');
+            if (!out) return;
+
+            const compromisedEl = document.getElementById('seedsecurity-cb-compromised');
+            const compromised = !!(compromisedEl && compromisedEl.checked);
+
+            let score = 0;
+            let checkedCount = 0;
+            SEEDSECURITY_ITEMS.forEach(item => {
+                const el = document.getElementById(item.id);
+                if (el && el.checked) { score += item.points; checkedCount++; }
+            });
+            const scorePct = Math.min(100, Math.max(0, score));
+
+            let level, levelClass, barClass, advice;
+            if (compromised) {
+                level = 'Kritikus — feltételezd kompromittáltnak'; levelClass = 'text-neon-red'; barClass = 'bg-neon-red';
+                advice = 'A seed phrase valaha kiszivárgott (megadtad, felhőben szinkronizált eszközön lefotóztad, vagy elküldted) — ettől kezdve bárki, aki hozzáférhetett, ugyanolyan jogosultsággal bír a vagyonod felett, mint te. Ez VISSZAFORDÍTHATATLAN: egyetlen további jó gyakorlat sem teszi biztonságossá a már megosztott kulcsokat. A teendő: hozz létre egy ÚJ tárcát, ÚJ, offline generált seed phrase-szel, és utald át az eszközöket oda, amint tudod — a régi seed-et tekintsd véglegesen "elégetettnek".';
+            } else if (scorePct >= 90) {
+                level = 'Kiváló önőrzési higiénia'; levelClass = 'text-neon-green'; barClass = 'bg-neon-green';
+                advice = 'A felsorolt jó gyakorlatok szinte mindegyikét követed — ez nem garancia minden kockázatra (pl. fizikai lopás, tűzkár, örökösödés), de a tipikus, elkerülhető hibák (digitális tárolás, megosztás, phishing) ellen jól védett vagy.';
+            } else if (scorePct >= 65) {
+                level = 'Jó, de van mit javítani'; levelClass = 'text-neon-cyan'; barClass = 'bg-neon-cyan';
+                advice = 'A legfontosabb gyakorlatok megvannak, de maradt néhány rés — nézd át a bejelöletlen pontokat, különösen ha ezek az offline tárolást vagy a többszörös biztonsági másolatot érintik.';
+            } else if (scorePct >= 35) {
+                level = 'Közepes — komoly rések vannak'; levelClass = 'text-amber-400'; barClass = 'bg-amber-400';
+                advice = 'Több alapvető biztonsági gyakorlat is hiányzik — minél nagyobb összeget tartasz non-custodial tárcában, annál sürgetőbb ezek pótlása (elsősorban az offline tárolás és a soha be nem gépelés szabálya).';
+            } else {
+                level = 'Gyenge — magas kockázatnak vagy kitéve'; levelClass = 'text-neon-red'; barClass = 'bg-neon-red';
+                advice = 'Szinte egyik alapvető biztonsági gyakorlatot sem követed — ha jelentős összeget tartasz így, az egyetlen rossz kattintás vagy elveszett/ellopott eszköz is a teljes vagyonod elvesztéséhez vezethet. Kezdd az offline (papír/fém) tárolással és azzal, hogy soha ne gépeld be sehová.';
+            }
+
+            out.innerHTML = `
+                <div class="rounded-xl bg-dark-900/60 border border-dark-750 p-3 mb-2">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <span class="text-[10px] uppercase font-bold text-slate-400">Önőrzési biztonsági pontszám</span>
+                        <span class="text-sm font-extrabold font-mono text-white">${compromised ? '0' : scorePct}/100</span>
+                    </div>
+                    <div class="w-full h-2 rounded-full bg-dark-800 overflow-hidden">
+                        <div class="h-full ${barClass}" style="width:${compromised ? 100 : scorePct}%"></div>
+                    </div>
+                    <div class="text-xs font-bold mt-1.5 ${levelClass}"><i class="fa-solid ${compromised ? 'fa-triangle-exclamation' : 'fa-shield-halved'} mr-1"></i>${level}</div>
+                </div>
+                <div class="text-[11px] text-slate-300 leading-relaxed mb-2">${escapeHtml(advice)}</div>
+                <div class="text-[10px] text-slate-500">${checkedCount} jó gyakorlat bejelölve a 6-ból.</div>
+                <div class="text-[9.5px] text-slate-600 mt-3 pt-2 border-t border-dark-750">Súlyok (max 100): Offline tárolás 25% • Soha be nem gépelve 20% • 2+ független másolat 15% • Hardver tárca 15% • Tudja, hogy nem kérik el 15% • Soha meg nem osztva 10%</div>
+            `;
+        }
+
         // ================= DRAWDOWN VISSZANYERÉSI KALKULÁTOR (OKTATÁSI) =================
         function calcDrawdownRecovery() {
             const lossEl = document.getElementById('recovery-loss');
@@ -55912,6 +56049,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     'Replay mód valós múltbeli BTC/ETH árfolyamadatokkal, és új Közösségi Kérdezz-Felelek modul moderációval.',
                     'Új eszköz: Bróker Összehasonlító Pontozó — két bróker objektív összevetése szabályozottság, költségek, végrehajtás, platform, biztonság és ügyfélszolgálat alapján.',
                     'Új eszköz: Kripto Csalás Kockázat-Ellenőrző — phishing/rug pull/pump-and-dump figyelmeztető jelek bejelölésével kapott 0-100-as kockázati pontszám.',
+                    'Új eszköz: Seed Phrase Önőrzés-Ellenőrző — a saját tárca-biztonsági szokásaid (offline tárolás, biztonsági másolatok, hardver tárca) 0-100-as pontszámra, azonnali "kritikus" jelzéssel, ha a seed phrase valaha kiszivárgott.',
                     'Több kisebb pontossági és megjelenítési javítás a kalkulátorokban (egységes szám-formázás, negatív-nulla kijelzési hiba javítása, szigorúbb input-validáció a százalékos mezőknél).'
                 ]
             },
@@ -59058,6 +59196,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             395: { tool: 'brokerscore-modal', cta: 'Értékeld ki élesben egy bróker kiberbiztonsági felkészültségét a Bróker Összehasonlító Pontozóval' },
             401: { tool: 'brokerscore-modal', cta: 'Hasonlíts össze élesben két, különböző eszközosztályra specializálódott brókert a Bróker Összehasonlító Pontozóval' },
             413: { tool: 'brokerscore-modal', cta: 'Pontozd ki élesben egy bróker regisztrációs folyamatának megbízhatóságát a Bróker Összehasonlító Pontozóval' },
+            528: { tool: 'seedsecurity-modal', cta: 'Pontozd ki élesben a saját seed phrase-tárolási szokásaidat a Seed Phrase Önőrzés-Ellenőrzővel' },
             529: { tool: 'scamcheck-modal', cta: 'Futtasd le élesben a Kripto Csalás Kockázat-Ellenőrzőn a phishing/rug pull/pump-and-dump figyelmeztető jeleket' },
             209: { tool: 'execlatency-modal', cta: 'Számold ki élesben, mennyi slippage-költség különbség adódhat egy lassabb és egy gyorsabb végrehajtási latencia között' },
             41: { tool: 'sessions-modal', cta: 'Nézd meg élesben a Piaci Szekciók Óráját, és lásd, mikor zárnak/nyitnak a fő szekciók a pre-market/after-hours idősávhoz képest' },
@@ -59471,7 +59610,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
