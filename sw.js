@@ -27,7 +27,7 @@
 //   törli a régi verziójú cache-eket, hogy ne halmozódjon a tárhely.
 // =====================================================================
 
-const CACHE_NAME = 'chartolj-shell-v4';
+const CACHE_NAME = 'chartolj-shell-v5';
 const SHELL_ASSETS = [
     './',
     './index.html',
@@ -36,6 +36,8 @@ const SHELL_ASSETS = [
     './icon-192.png',
     './icon-512.png',
     './icon-maskable-512.png',
+    './apple-touch-icon.png',
+    './favicon-64.png',
     './assets/tutor-head.jpg',
     './assets/logo.png',
 ];
