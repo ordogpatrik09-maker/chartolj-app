@@ -7622,3 +7622,1001 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 7: Lektionen 444–538 ----
+Object.assign(window.LESSONS_DE, {
+ "444": {
+  "t": "Fallstudie: zwei Strategien vollständig mit der Omega Ratio vergleichen",
+  "s": "Wenn eine Verteilungsanalyse ein differenzierteres Bild als Sharpe gibt",
+  "cards": [
+   {
+    "t": "Die Lage: Dóras zwei Strategien mit gleicher Sharpe Ratio",
+    "b": "<p>Dóras zwei Strategien haben die <strong style=\"color:#FF3D5A\">gleiche Sharpe Ratio</strong>, doch sie vermutet, dass sich ihre echten Risikoprofile unterscheiden.</p>"
+   },
+   {
+    "t": "Was entdeckt Dóra nach der Berechnung der Omega Ratio?",
+    "b": "<p>Eine Strategie hat eine <strong style=\"color:#FF3D5A\">höhere Omega Ratio</strong>, was zeigt, dass ihre gesamte Renditeverteilung günstiger ist, obwohl die Sharpe gleich ist.</p>"
+   },
+   {
+    "t": "Warum können sich die beiden Kennzahlen unterscheiden?",
+    "b": "<p>Sharpe betrachtet nur <strong style=\"color:#FF3D5A\">Mittelwert und Standardabweichung</strong>, Omega die ganze Verteilung — die beiden Strategien hatten unterschiedliche Schiefe-/Kurtosis-Eigenschaften.</p>"
+   },
+   {
+    "t": "Die Lehre bekräftigt",
+    "b": "<p>Dieser Fall zeigt konkret, warum <strong style=\"color:#FF3D5A\">eine einzige Kennzahl nicht reicht</strong> — eine vollständigere, verteilungsbasierte Analyse kann ein differenzierteres, genaueres Bild geben.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche Kennzahl teilen Dóras zwei Strategien?",
+    "o": [
+     "Den maximalen Drawdown",
+     "Die Trefferquote",
+     "Die Omega Ratio, die sich später als verschieden herausstellt",
+     "Die risikobereinigte Rendite (die Sharpe Ratio)"
+    ],
+    "e": "Dóras zwei Strategien haben die gleiche Sharpe Ratio, doch sie vermutet unterschiedliche echte Risikoprofile."
+   },
+   {
+    "q": "Was entdeckt Dóra nach der Berechnung der Omega Ratio?",
+    "o": [
+     "Dass beide Strategien auch genau dieselbe Omega Ratio haben",
+     "Dass keine Strategie in der Praxis echtes Risiko trägt",
+     "Dass die Omega Ratio nie von der Sharpe Ratio abweichen kann",
+     "Eine Strategie hat eine höhere Omega Ratio, was eine bessere Gesamtverteilung signalisiert"
+    ],
+    "e": "Eine Strategie hat eine höhere Omega Ratio, was zeigt, dass ihre gesamte Renditeverteilung günstiger ist."
+   },
+   {
+    "q": "Warum können Sharpe und Omega Ratio für die beiden Strategien abweichen?",
+    "o": [
+     "Weil die Sharpe Ratio nie zum Vergleich echter Strategien nutzbar ist",
+     "Sharpe sieht nur Mittelwert und Abweichung, Omega die ganze Verteilung, bei anderer Schiefe/Kurtosis",
+     "Weil die Omega Ratio stets dasselbe misst wie Sharpe, nur anders benannt",
+     "Sie können nicht abweichen, beide liefern stets genau dasselbe Ergebnis"
+    ],
+    "e": "Sharpe betrachtet nur Mittelwert und Abweichung, Omega die ganze Verteilung; die Strategien unterschieden sich in Schiefe/Kurtosis."
+   },
+   {
+    "q": "Was zeigt dieser Fall über den Einsatz von Leistungskennzahlen?",
+    "o": [
+     "Eine Kennzahl reicht nicht; eine verteilungsbasierte Analyse gibt ein differenzierteres Bild",
+     "Dass die Sharpe Ratio allein stets ausreicht",
+     "Dass die Sharpe Ratio stets genauer ist als die Omega Ratio",
+     "Dass die Omega Ratio nie zum Vergleich echter Strategien nutzbar ist"
+    ],
+    "e": "Eine einzige Kennzahl reicht nicht; eine vollständigere, verteilungsbasierte Analyse gibt ein differenzierteres, genaueres Bild."
+   }
+  ]
+ },
+ "451": {
+  "t": "Stresstest einer Trading-Strategie",
+  "s": "Extreme, simulierte Szenarien testen, um die Fragilität einer Strategie einzuschätzen",
+  "cards": [
+   {
+    "t": "Was ist ein Stresstest im Trading?",
+    "b": "<p>Ein <strong style=\"color:#FF3D5A\">Stresstest</strong> lässt extreme, simulierte Marktszenarien (plötzlicher Crash, extreme Volatilität) gegen eine Strategie laufen, um ihre Fragilität einzuschätzen.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom früher gelernten Backtest?",
+    "b": "<p>Ein Backtest nutzt <strong style=\"color:#FF3D5A\">echte, historische</strong> Daten; ein Stresstest <strong style=\"color:#FF3D5A\">künstlich simulierte</strong>, extreme Szenarien, die vielleicht nie vorkamen.</p>"
+   },
+   {
+    "t": "Warum ist er im Licht des früher gelernten Tail-Risikos nützlich?",
+    "b": "<p>Ein Stresstest hilft, dich auf seltene, extreme Ereignisse <strong style=\"color:#FF3D5A\">vorzubereiten</strong>, die ein normaler Backtest auf historischen Daten womöglich nicht abdeckt.</p>"
+   },
+   {
+    "t": "Welches einfache Stresstest-Szenario lohnt sich?",
+    "b": "<p>Frag dich: <strong style=\"color:#FF3D5A\">„Was würde passieren“</strong> mit meiner Strategie, wenn der Kurs an einem einzigen Tag plötzlich um 20 % fiele/stiege?</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Stresstest im Trading?",
+    "o": [
+     "Die tägliche Handelszeit zu maximieren, um die Ermüdung zu testen",
+     "Die Strategie nur an ruhigen, durchschnittlichen Markttagen zu testen",
+     "Nur echte historische Marktdaten zu testen, ohne anderes Szenario",
+     "Extreme, simulierte Marktszenarien laufen zu lassen, um die Fragilität einzuschätzen"
+    ],
+    "e": "Ein Stresstest lässt extreme, simulierte Marktszenarien gegen eine Strategie laufen, um ihre Fragilität einzuschätzen."
+   },
+   {
+    "q": "Worin unterscheidet sich ein Stresstest vom früher gelernten Backtest?",
+    "o": [
+     "Ein Stresstest ist in der echten Trading-Praxis nie anwendbar",
+     "Ein Backtest ist stets simuliert, ein Stresstest nutzt stets echte Daten",
+     "Ein Stresstest nutzt echte Daten, ein Backtest simulierte",
+     "Ein Backtest nutzt echte historische Daten, ein Stresstest künstlich simulierte Szenarien"
+    ],
+    "e": "Ein Backtest nutzt echte historische Daten; ein Stresstest künstlich simulierte, extreme Szenarien, die vielleicht nie vorkamen."
+   },
+   {
+    "q": "Warum ist ein Stresstest im Licht des früher gelernten Tail-Risikos nützlich?",
+    "o": [
+     "Weil ein Stresstest stets dasselbe Ergebnis liefert wie Tail-Absicherung",
+     "Er hilft, sich auf seltene Extremereignisse vorzubereiten, die ein Backtest nicht abdeckt",
+     "Weil ein Backtest stets jedes mögliche Extremereignis vollständig abdeckt",
+     "Er ist nutzlos, Tail-Risiko hat nie mit dem Stresstest zu tun"
+    ],
+    "e": "Ein Stresstest hilft, sich auf seltene, extreme Ereignisse vorzubereiten, die ein historischer Backtest nicht abdecken könnte."
+   },
+   {
+    "q": "Welches einfache Stresstest-Szenario lohnt sich?",
+    "o": [
+     "„Was, wenn der Kurs an einem Tag plötzlich um 20 % fiele/stiege?“",
+     "„Was, wenn sich die Brokerprovision nie änderte?“",
+     "„Was, wenn der Markt für immer geschlossen bliebe?“",
+     "„Was, wenn der Kurs stets völlig flach bliebe?“"
+    ],
+    "e": "Frag, was mit der Strategie passieren würde, wenn der Kurs an einem einzigen Tag plötzlich um 20 % fiele oder stiege."
+   }
+  ]
+ },
+ "455": {
+  "t": "Das Sicherheitsäquivalent zur Messung der Risikobereitschaft",
+  "s": "Ein theoretisches Werkzeug, das beziffert, wie stark du Risiko meidest",
+  "cards": [
+   {
+    "t": "Was ist ein Sicherheitsäquivalent?",
+    "b": "<p>Ein <strong style=\"color:#FF3D5A\">Sicherheitsäquivalent</strong> ist der garantierte Betrag, den jemand einem unsicheren Ergebnis mit höherem Erwartungswert als gleichwertig ansieht.</p>"
+   },
+   {
+    "t": "Wie misst es die Risikobereitschaft?",
+    "b": "<p>Nimmt jemand lieber garantierte 80 $ als eine <strong style=\"color:#FF3D5A\">50-%-Chance auf 200 $ und 50 % auf 0 $</strong>, zeigt das das Maß seiner Risikoscheu.</p>"
+   },
+   {
+    "t": "Warum ist es nützlich, um die eigene Risikotoleranz zu verstehen?",
+    "b": "<p>Kennst du deinen eigenen <strong style=\"color:#FF3D5A\">Sicherheitsäquivalent</strong>-Punkt, kannst du deine Positionsgröße realistischer, passend zu deiner Komfortzone, planen.</p>"
+   },
+   {
+    "t": "Wie hängt es mit dem früher gelernten Kelly-Bruchteil zusammen?",
+    "b": "<p>Das Sicherheitsäquivalent gibt einen <strong style=\"color:#FF3D5A\">theoretischen Rahmen</strong> dafür, warum viele einen konservativeren Einsatz als das mathematische Optimum wählen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Sicherheitsäquivalent?",
+    "o": [
+     "Der schlechtestmögliche Wert eines unsicheren Ergebnisses",
+     "Das Doppelte des Erwartungswerts eines unsicheren Ergebnisses",
+     "Der garantierte Betrag, den jemand einem unsicheren Ergebnis mit höherem EV gleichsetzt",
+     "Die mathematische Berechnung des Erwartungswerts eines unsicheren Ergebnisses"
+    ],
+    "e": "Ein Sicherheitsäquivalent ist der garantierte Betrag, den jemand einem unsicheren Ergebnis mit höherem Erwartungswert gleichsetzt."
+   },
+   {
+    "q": "Wie misst das Sicherheitsäquivalent die Risikobereitschaft?",
+    "o": [
+     "Weil das Sicherheitsäquivalent nie mit Risikobereitschaft zusammenhängt",
+     "Weil jeder unabhängig von Vorlieben genau dasselbe Sicherheitsäquivalent wählt",
+     "Rein durch mathematische Berechnung, ohne jede subjektive Vorliebe",
+     "Wer eine geringere garantierte Summe einem unsicheren Ergebnis vorzieht, zeigt das Maß seiner Risikoscheu"
+    ],
+    "e": "Wer eine geringere garantierte Summe einem unsicheren Ergebnis mit höherem EV vorzieht, zeigt das Maß seiner Risikoscheu."
+   },
+   {
+    "q": "Warum ist das Wissen um das Sicherheitsäquivalent für die eigene Risikotoleranz nützlich?",
+    "o": [
+     "Kennt man den eigenen Punkt, plant man die Positionsgröße realistischer für die Komfortzone",
+     "Weil das Sicherheitsäquivalent die Positionsgröße stets automatisch optimiert",
+     "Es ist nutzlos, ein unnötiger theoretischer Begriff für jeden Praktiker",
+     "Weil das Sicherheitsäquivalent nie mit praktischem Risikomanagement zu tun hat"
+    ],
+    "e": "Wer sein Sicherheitsäquivalent kennt, kann die Positionsgröße realistischer, passend zur Komfortzone, planen."
+   },
+   {
+    "q": "Wie hängt das Sicherheitsäquivalent mit dem früher gelernten Kelly-Bruchteil zusammen?",
+    "o": [
+     "Das Sicherheitsäquivalent widerspricht stets dem Kelly-Bruchteil-Konzept",
+     "Der Kelly-Bruchteil hat nie mit der Theorie der Risikobereitschaft zu tun",
+     "Es gibt einen Rahmen dafür, warum viele einen konservativeren Einsatz als das Optimum wählen",
+     "Nach dem Sicherheitsäquivalent muss stets der maximale Kelly-Einsatz gewählt werden"
+    ],
+    "e": "Es gibt einen theoretischen Rahmen dafür, warum viele einen konservativeren Einsatz als das mathematische Optimum wählen."
+   }
+  ]
+ },
+ "460": {
+  "t": "Jensens Alpha — risikobereinigte Überrendite",
+  "s": "Wie viel besser du abschneidest, als dein Risiko rechtfertigen würde",
+  "cards": [
+   {
+    "t": "Was ist Jensens Alpha?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Jensens Alpha</strong> misst, wie viel besser (oder schlechter) eine Strategie abschneidet, als ihr Risiko (Beta) erwarten ließe.</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich vom bloßen Blick auf den Gewinn?",
+    "b": "<p>Alpha <strong style=\"color:#FF3D5A\">bereinigt die Leistung um das Risiko</strong> — eine risikoreichere Strategie sollte von vornherein einen größeren Gewinn liefern.</p>"
+   },
+   {
+    "t": "Was bedeutet ein positives Alpha?",
+    "b": "<p>Ein positives Alpha zeigt, dass die Strategie <strong style=\"color:#FF3D5A\">besser abgeschnitten</strong> hat, als ihr Risiko (das früher gelernte Beta) rechtfertigen würde.</p>"
+   },
+   {
+    "t": "Warum ist das für die objektive Bewertung der eigenen Strategie relevant?",
+    "b": "<p>Zeigt deine Strategie ein <strong style=\"color:#FF3D5A\">negatives Alpha</strong>, kann das bedeuten, dass sie im Verhältnis zum eingegangenen Risiko schlecht abschneidet, ohne echten Mehrwert.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Jensens Alpha?",
+    "o": [
+     "Die Gesamtrendite einer Strategie, unabhängig vom Risiko",
+     "Die Gesamtrendite der Strategie ohne Risikokorrektur",
+     "Wie viel besser oder schlechter eine Strategie abschneidet, als ihr Risiko erwarten ließe",
+     "Die volle Rendite einer Strategie, unabhängig vom eingegangenen Risiko"
+    ],
+    "e": "Jensens Alpha misst, wie viel besser oder schlechter eine Strategie abschneidet, als ihr Risiko (Beta) erwarten ließe."
+   },
+   {
+    "q": "Worin unterscheidet sich Jensens Alpha vom bloßen Blick auf den Gewinn?",
+    "o": [
+     "Alpha berücksichtigt das Risikoniveau in keiner Weise",
+     "Es bereinigt um das Risiko: eine risikoreichere Strategie sollte von vornherein mehr verdienen",
+     "Der rohe Gewinn ist stets genauer als jede risikobereinigte Kennzahl",
+     "Kein wesentlicher Unterschied, beide messen praktisch dasselbe"
+    ],
+    "e": "Alpha bereinigt die Leistung um das Risiko; eine risikoreichere Strategie sollte von vornherein mehr Gewinn liefern."
+   },
+   {
+    "q": "Was bedeutet ein positives Alpha?",
+    "o": [
+     "Die Strategie schnitt genau so ab, wie ihr Risiko rechtfertigt, nicht mehr, nicht weniger",
+     "Die Strategie schnitt völlig zufällig ab, unabhängig vom Risiko",
+     "Die Strategie schnitt besser ab, als ihr Risiko (Beta) rechtfertigen würde",
+     "Die Strategie schnitt schlechter ab, als ihr Risiko rechtfertigen würde"
+    ],
+    "e": "Ein positives Alpha zeigt, dass die Strategie besser abschnitt, als ihr Risiko (das früher gelernte Beta) rechtfertigen würde."
+   },
+   {
+    "q": "Warum ist ein negatives Alpha bei der Bewertung der eigenen Strategie relevant?",
+    "o": [
+     "Es kann bedeuten, dass die Strategie für das eingegangene Risiko schwach abschneidet, ohne echten Mehrwert",
+     "Weil ein negatives Alpha in jedem Fall automatisch die beste Leistung anzeigt",
+     "Es ist egal, ein negatives Alpha weist nie auf ein Problem hin",
+     "Weil ein negatives Alpha stets bedeutet, dass die Strategie garantiert verliert"
+    ],
+    "e": "Ein negatives Alpha kann bedeuten, dass die Strategie im Verhältnis zum Risiko schwach abschneidet, ohne echten Mehrwert."
+   }
+  ]
+ },
+ "465": {
+  "t": "Die Sterling Ratio — eine modifizierte risikobereinigte Kennzahl",
+  "s": "Eine Verwandte der Calmar Ratio, die den Drawdown etwas anders behandelt",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee der Sterling Ratio?",
+    "b": "<p>Wie die Calmar Ratio setzt sie die <strong style=\"color:#FF3D5A\">Rendite ins Verhältnis zum maximalen Drawdown</strong>, nutzt aber eine modifizierte Formel zur Drawdown-Berechnung.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sie sich vom rohen maximalen Drawdown?",
+    "b": "<p>Die Sterling Ratio nutzt oft den <strong style=\"color:#FF3D5A\">durchschnittlichen statt den schlimmsten</strong> Drawdown und reagiert daher weniger empfindlich auf einen einzelnen extremen Ausreißer.</p>"
+   },
+   {
+    "t": "Warum ist das in der Praxis nützlich?",
+    "b": "<p>Ein durch ein einziges <strong style=\"color:#FF3D5A\">außergewöhnliches Ereignis</strong> verursachter Drawdown kann eine rein auf dem maximalen Drawdown beruhende Kennzahl verzerren — die Sterling Ratio kann das abmildern.</p>"
+   },
+   {
+    "t": "Was ist die praktische Lehre aus so vielen ähnlichen Kennzahlen?",
+    "b": "<p>Es gibt keine <strong style=\"color:#FF3D5A\">einzige „perfekte“</strong> risikobereinigte Kennzahl — jede hat Stärken und Grenzen, daher lohnt sich der Blick auf mehrere.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee der Sterling Ratio?",
+    "o": [
+     "Sie setzt die Rendite ins Verhältnis zum maximalen Drawdown, mit modifizierter Drawdown-Berechnung",
+     "Sie setzt die Rendite ins Verhältnis zum durchschnittlichen Tagesvolumen",
+     "Sie setzt die Rendite ins Verhältnis zum Tagesvolumen und ignoriert alle anderen Faktoren",
+     "Sie setzt die Rendite ins Verhältnis zum Handelsvolumen des Tages"
+    ],
+    "e": "Wie die Calmar Ratio setzt die Sterling Ratio die Rendite ins Verhältnis zum maximalen Drawdown, mit modifizierter Formel."
+   },
+   {
+    "q": "Worin unterscheidet sich die Sterling Ratio vom rohen maximalen Drawdown?",
+    "o": [
+     "Kein Unterschied, beide Kennzahlen sind im Grunde identisch",
+     "Sie nutzt oft den durchschnittlichen statt des schlimmsten Drawdowns, ein Extremereignis wiegt weniger",
+     "Die Sterling Ratio liefert stets dasselbe Ergebnis wie der maximale Drawdown",
+     "Der maximale Drawdown beeinflusst die Sterling-Berechnung in keiner Weise"
+    ],
+    "e": "Die Sterling Ratio nutzt oft den durchschnittlichen statt des schlimmsten Drawdowns und reagiert weniger auf einen extremen Ausreißer."
+   },
+   {
+    "q": "Warum ist der Ansatz der Sterling Ratio in der Praxis nützlich?",
+    "o": [
+     "Weil die Sterling Ratio nie mit der Drawdown-Größe zusammenhängt",
+     "Ein Drawdown aus einem außergewöhnlichen Ereignis kann eine reine Max-Drawdown-Kennzahl verzerren",
+     "Sie ist nutzlos, der rohe maximale Drawdown ist stets genauer",
+     "Weil außergewöhnliche Ereignisse die Genauigkeit des maximalen Drawdowns stets verbessern"
+    ],
+    "e": "Ein durch ein außergewöhnliches Ereignis verursachter Drawdown kann eine reine Max-Drawdown-Kennzahl verzerren; die Sterling Ratio mildert das."
+   },
+   {
+    "q": "Was ist die praktische Lehre aus so vielen ähnlichen Risikokennzahlen?",
+    "o": [
+     "Es gibt eine perfekte Kennzahl, die in jeder Lage stets die genaueste ist",
+     "Die Zahl der Kennzahlen beeinflusst die echte Verlässlichkeit einer Strategie nie",
+     "Keine Kennzahl ist perfekt; jede hat Stärken und Grenzen, also mehrere prüfen",
+     "Es lohnt sich nie, eine Risikokennzahl zu nutzen, weil alle ungenau sind"
+    ],
+    "e": "Es gibt keine einzige „perfekte“ risikobereinigte Kennzahl; jede hat Stärken und Grenzen, daher lohnt sich der Blick auf mehrere."
+   }
+  ]
+ },
+ "471": {
+  "t": "Die Treynor Ratio — Beta-basierte risikobereinigte Rendite",
+  "s": "Eine Verwandte der Sharpe Ratio mit systematischem Risiko im Nenner",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee der Treynor Ratio?",
+    "b": "<p>Wie die <strong style=\"color:#FF3D5A\">Sharpe Ratio</strong> setzt sie die Rendite ins Verhältnis zum Risiko, nutzt im Nenner aber das <strong style=\"color:#FF3D5A\">Beta</strong> (systematisches Risiko) statt der gesamten Standardabweichung.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sie sich von der Sharpe Ratio?",
+    "b": "<p>Sharpe berücksichtigt das <strong style=\"color:#FF3D5A\">Gesamtrisiko</strong> (diversifizierbar + nicht diversifizierbar), Treynor nur den <strong style=\"color:#FF3D5A\">nicht diversifizierbaren</strong> Teil.</p>"
+   },
+   {
+    "t": "Wann ist die Treynor Ratio relevanter als Sharpe?",
+    "b": "<p>Bei einem gut diversifizierten <strong style=\"color:#FF3D5A\">Portfolio</strong>, in dem das diversifizierbare Risiko bereits minimiert ist, kann Treynor ein genaueres Bild geben.</p>"
+   },
+   {
+    "t": "Wie hängt das mit dem früher gelernten diversifizierbaren/nicht diversifizierbaren Risiko zusammen?",
+    "b": "<p>Die Treynor Ratio wendet die Idee an, dass wir nur für <strong style=\"color:#FF3D5A\">nicht diversifizierbares</strong> Risiko mit Rendite „bezahlt“ werden sollten, nicht für diversifizierbares.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee der Treynor Ratio?",
+    "o": [
+     "Sie setzt die Rendite ins Verhältnis zum Tagesvolumen und ignoriert alles andere",
+     "Sie setzt die Rendite ins Verhältnis zum maximalen Drawdown",
+     "Sie setzt Rendite und Risiko ins Verhältnis, mit Beta statt Gesamtabweichung im Nenner",
+     "Sie setzt die Rendite ins Verhältnis zur gesamten Standardabweichung"
+    ],
+    "e": "Wie Sharpe setzt die Treynor Ratio Rendite und Risiko ins Verhältnis, nutzt aber Beta (systematisches Risiko) statt der Gesamtabweichung."
+   },
+   {
+    "q": "Worin unterscheidet sich die Treynor Ratio von der Sharpe Ratio?",
+    "o": [
+     "Treynor betrachtet das Gesamtrisiko, Sharpe nur das Beta",
+     "Sharpe berücksichtigt das Gesamtrisiko, Treynor nur den nicht diversifizierbaren Teil",
+     "Sharpe berücksichtigt, anders als Treynor, nie das Risiko",
+     "Treynor liefert in jedem Fall dasselbe Ergebnis wie Sharpe"
+    ],
+    "e": "Sharpe berücksichtigt das Gesamtrisiko (diversifizierbar + nicht diversifizierbar), Treynor nur den nicht diversifizierbaren Teil."
+   },
+   {
+    "q": "Wann ist die Treynor Ratio relevanter als Sharpe?",
+    "o": [
+     "Nur wenn das Portfolio gar nicht diversifiziert ist",
+     "Nie, Sharpe ist unabhängig von der Diversifikation stets genauer",
+     "Nur bei einem Portfolio aus einem einzigen Wert, sonst nie",
+     "Bei einem gut diversifizierten Portfolio, in dem das diversifizierbare Risiko schon minimiert ist"
+    ],
+    "e": "Bei einem gut diversifizierten Portfolio, in dem das diversifizierbare Risiko bereits minimiert ist, kann Treynor genauer sein."
+   },
+   {
+    "q": "Wie hängt die Treynor Ratio mit dem früher gelernten diversifizierbaren/nicht diversifizierbaren Risiko zusammen?",
+    "o": [
+     "Diversifizierbares Risiko hat nie mit einer Leistungskennzahl zu tun",
+     "Sie wendet die Idee an, dass nur nicht diversifizierbares Risiko mit Rendite belohnt werden sollte",
+     "Die Treynor Ratio belohnt diversifizierbares Risiko",
+     "Die Treynor Ratio widerspricht diesem Konzept stets"
+    ],
+    "e": "Die Treynor Ratio wendet die Idee an, dass wir nur für nicht diversifizierbares Risiko mit Rendite „bezahlt“ werden."
+   }
+  ]
+ },
+ "476": {
+  "t": "Abwärtsabweichung — die Berechnung hinter Sortino",
+  "s": "Wie man das Abwärtsrisiko genau berechnet",
+  "cards": [
+   {
+    "t": "Was ist die Abwärtsabweichung?",
+    "b": "<p>Die <strong style=\"color:#FF3D5A\">Abwärtsabweichung</strong> (Downside Deviation) berechnet die Abweichung nur der Renditen unter einer Schwelle (z. B. null oder MAR) und ignoriert positive Renditen.</p>"
+   },
+   {
+    "t": "Warum gibt es neben der gesamten Standardabweichung eine eigene Kennzahl?",
+    "b": "<p>Die gesamte Standardabweichung <strong style=\"color:#FF3D5A\">bestraft</strong> positive und negative Schwankungen <strong style=\"color:#FF3D5A\">gleich</strong> — die Abwärtsabweichung konzentriert sich nur auf die wirklich unerwünschten Abwärtsbewegungen.</p>"
+   },
+   {
+    "t": "Wie hängt das mit der früher gelernten Sortino Ratio zusammen?",
+    "b": "<p>Die Abwärtsabweichung ist genau der <strong style=\"color:#FF3D5A\">Nenner der Sortino Ratio</strong> — der mathematische Grund, warum Sortino sich von Sharpe unterscheidet.</p>"
+   },
+   {
+    "t": "Warum ist sie für viele Trader intuitiver?",
+    "b": "<p>Die meisten Trader <strong style=\"color:#FF3D5A\">stört</strong> Aufwärtsvolatilität (große Gewinne) <strong style=\"color:#FF3D5A\">nicht</strong> — sie betrachten nur Abwärtsbewegungen als echtes Risiko.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Abwärtsabweichung?",
+    "o": [
+     "Die Abweichung aller Renditen, einschließlich der positiven",
+     "Die Streuung jeder Rendite, Gewinne eingeschlossen",
+     "Die Abweichung der ganzen Renditeverteilung, positiv wie negativ",
+     "Die Abweichung nur der Renditen unter einer Schwelle, positive Renditen ignorierend"
+    ],
+    "e": "Die Abwärtsabweichung berechnet die Abweichung nur der Renditen unter einer Schwelle (z. B. null oder MAR) und ignoriert positive."
+   },
+   {
+    "q": "Warum gibt es neben der gesamten Standardabweichung eine eigene Kennzahl?",
+    "o": [
+     "Weil Abwärts- und Gesamtabweichung stets dasselbe Ergebnis liefern",
+     "Weil die gesamte Standardabweichung nie Abwärtsrisiko misst",
+     "Unnötig, die Gesamtabweichung ist stets genauer als die Abwärtsabweichung",
+     "Die Gesamtabweichung bestraft Auf- und Abschwünge gleich; die Abwärtsabweichung nur Abwärtsbewegungen"
+    ],
+    "e": "Die Gesamtabweichung bestraft positive und negative Schwankungen gleich; die Abwärtsabweichung nur unerwünschte Abwärtsbewegungen."
+   },
+   {
+    "q": "Wie hängt die Abwärtsabweichung mit der früher gelernten Sortino Ratio zusammen?",
+    "o": [
+     "Die Abwärtsabweichung widerspricht stets dem Sortino-Konzept",
+     "Die Abwärtsabweichung ist genau der Nenner der Sortino Ratio, die mathematische Grundlage des Unterschieds",
+     "Die Sortino Ratio nutzt nie die Berechnung der Abwärtsabweichung",
+     "Die Abwärtsabweichung ist der Nenner der Sharpe Ratio"
+    ],
+    "e": "Die Abwärtsabweichung ist genau der Nenner der Sortino Ratio — der mathematische Grund für den Unterschied zu Sharpe."
+   },
+   {
+    "q": "Warum ist die Abwärtsabweichung für viele Trader intuitiver?",
+    "o": [
+     "Weil die Abwärtsabweichung nie mit dem echten Risikoempfinden zusammenhängt",
+     "Die meisten Trader stört Aufwärtsvolatilität nicht; sie sehen nur Abwärtsbewegungen als Risiko",
+     "Weil Auf- und Abwärtsvolatilität stets dasselbe Risiko darstellen",
+     "Ist sie nicht, sie ist stets schwerer zu verstehen als die gesamte Standardabweichung"
+    ],
+    "e": "Die meisten Trader stört Aufwärtsvolatilität (große Gewinne) nicht; nur Abwärtsbewegungen gelten als echtes Risiko."
+   }
+  ]
+ },
+ "482": {
+  "t": "Fallstudie: Abwärtsabweichung bei zwei ähnlichen Strategien",
+  "s": "Wenn das Abwärtsrisiko den echten Unterschied offenlegt",
+  "cards": [
+   {
+    "t": "Die Lage: Leventes zwei Strategien mit ähnlicher Volatilität",
+    "b": "<p>Leventes zwei Strategien haben die <strong style=\"color:#FF3D5A\">gleiche gesamte Standardabweichung</strong>, doch er vermutet, dass sich ihr echtes Abwärtsrisiko unterscheidet.</p>"
+   },
+   {
+    "t": "Was entdeckt Levente nach der Berechnung der Abwärtsabweichung?",
+    "b": "<p>Bei einer Strategie ist die Volatilität <strong style=\"color:#FF3D5A\">vorwiegend aufwärts</strong> (große Gewinne), bei der anderen vorwiegend abwärts (große Verluste) — die Gesamtabweichung hatte das verborgen.</p>"
+   },
+   {
+    "t": "Warum zeigte die gesamte Standardabweichung das nicht allein?",
+    "b": "<p>Die gesamte Standardabweichung <strong style=\"color:#FF3D5A\">behandelt</strong> Auf- und Abwärtsbewegungen <strong style=\"color:#FF3D5A\">gleich</strong> und verbirgt so, aus welcher Richtung die Volatilität kommt.</p>"
+   },
+   {
+    "t": "Die Lehre bekräftigt",
+    "b": "<p>Dieser Fall zeigt konkret, warum die früher gelernte <strong style=\"color:#FF3D5A\">Abwärtsabweichung</strong> und die Sortino Ratio wichtig sind — die rohe Abweichung kann irreführen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche Kennzahl teilen Leventes zwei Strategien?",
+    "o": [
+     "Die Sortino Ratio",
+     "Die gesamte Standardabweichung",
+     "Die Abwärtsabweichung, die sich später als verschieden herausstellt",
+     "Die Zahl der Gewinntrades"
+    ],
+    "e": "Leventes zwei Strategien haben die gleiche gesamte Standardabweichung, doch er vermutet unterschiedliches Abwärtsrisiko."
+   },
+   {
+    "q": "Was entdeckt Levente nach der Berechnung der Abwärtsabweichung?",
+    "o": [
+     "Dass die Abwärtsabweichung nie von der gesamten Standardabweichung abweichen kann",
+     "Dass beide Strategien auch genau dieselbe Abwärtsabweichung haben",
+     "Dass die Volatilität beider Strategien in dieselbe Richtung zeigt",
+     "Die Volatilität der einen ist vorwiegend aufwärts, die der anderen vorwiegend abwärts"
+    ],
+    "e": "Die Volatilität der einen Strategie ist vorwiegend aufwärts, die der anderen vorwiegend abwärts — die Gesamtabweichung hatte das verborgen."
+   },
+   {
+    "q": "Warum zeigte die gesamte Standardabweichung diesen Unterschied nicht allein?",
+    "o": [
+     "Sie zeigte ihn — die Gesamtabweichung signalisiert stets genau dasselbe wie die Abwärtsabweichung",
+     "Weil die gesamte Standardabweichung nie eine Risikoeigenschaft misst",
+     "Weil Auf- und Abwärtsbewegungen bei keiner Strategie verschieden sein können",
+     "Sie behandelt Auf- und Abwärtsbewegungen gleich und verbirgt die Richtung der Volatilität"
+    ],
+    "e": "Die Gesamtabweichung behandelt Auf- und Abwärtsbewegungen gleich und verbirgt, aus welcher Richtung die Volatilität kommt."
+   },
+   {
+    "q": "Was zeigt dieser Fall über die Bedeutung von Abwärtsabweichung und Sortino?",
+    "o": [
+     "Dass die Gesamtabweichung für jeden Strategievergleich reicht",
+     "Dass die rohe Abweichung irreführen kann, daher sind Abwärtsabweichung und Sortino wichtig",
+     "Dass die Abwärtsabweichung der Gesamtabweichung nie nützliche Information hinzufügt",
+     "Dass die Sortino Ratio stets dasselbe Ergebnis liefert wie die Sharpe Ratio"
+    ],
+    "e": "Er zeigt, warum Abwärtsabweichung und Sortino Ratio wichtig sind: die rohe Abweichung kann irreführen."
+   }
+  ]
+ },
+ "487": {
+  "t": "Der Ulcer Index — eine Kennzahl, die auch die Drawdown-Dauer bestraft",
+  "s": "Ein Maß, das Tiefe und Dauer zugleich bestraft",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Ulcer Index?",
+    "b": "<p>Der <strong style=\"color:#FF3D5A\">Ulcer Index</strong> bestraft Tiefe und Dauer von Drawdowns zugleich und vereint die beiden früher gelernten, getrennten Aspekte.</p>"
+   },
+   {
+    "t": "Warum heißt er „Ulcer“ (Geschwür)-Index?",
+    "b": "<p>Der Name spielt darauf an, wie viel <strong style=\"color:#FF3D5A\">Stress ein langgezogener, tiefer Drawdown</strong> dem Trader bereitet — bildhaft, aber treffend.</p>"
+   },
+   {
+    "t": "Wie hängt das mit dem früher gelernten Konzept der Drawdown-Dauer zusammen?",
+    "b": "<p>Der Ulcer Index <strong style=\"color:#FF3D5A\">verbindet mathematisch</strong> Drawdown-Dauer und maximale Drawdown-Tiefe zu einer einzigen Kennzahl.</p>"
+   },
+   {
+    "t": "Wofür ist er in der Praxis nützlich?",
+    "b": "<p>Er ist nützlich, wenn du bei der Strategiebewertung nicht nur die <strong style=\"color:#FF3D5A\">Tiefe</strong>, sondern auch die psychische Last langer, zäher Verlustphasen berücksichtigen willst.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des Ulcer Index?",
+    "o": [
+     "Er misst nur die Drawdown-Tiefe, nicht ihre Dauer",
+     "Er bestraft Tiefe und Dauer von Drawdowns zugleich",
+     "Er misst nur, wie tief ein Drawdown reicht, und ignoriert, wie lange er dauert",
+     "Er misst nur die Größe der Tagesvolatilität"
+    ],
+    "e": "Der Ulcer Index bestraft Tiefe und Dauer von Drawdowns zugleich und vereint die beiden früher gelernten Aspekte."
+   },
+   {
+    "q": "Warum heißt diese Kennzahl „Ulcer“-Index?",
+    "o": [
+     "Weil der Name vom offiziellen Produktnamen des Brokers stammt",
+     "Weil ihr Erfinder zufällig Ulcer hieß",
+     "Weil der Ulcer Index nur für Märkte des Gesundheitssektors gilt",
+     "Der Name spielt auf den Stress an, den ein langer, tiefer Drawdown dem Trader bereitet"
+    ],
+    "e": "Der Name spielt darauf an, wie viel Stress ein langgezogener, tiefer Drawdown dem Trader bereitet — bildhaft, aber treffend."
+   },
+   {
+    "q": "Wie hängt der Ulcer Index mit dem früher gelernten Konzept der Drawdown-Dauer zusammen?",
+    "o": [
+     "Die Drawdown-Dauer hat nie mit einer tiefenbasierten Kennzahl zu tun",
+     "Der Ulcer Index widerspricht stets dem Konzept der Drawdown-Dauer",
+     "Er verbindet Drawdown-Dauer und maximale Drawdown-Tiefe mathematisch",
+     "Der Ulcer Index betrachtet nur die Drawdown-Dauer, nicht die Tiefe"
+    ],
+    "e": "Der Ulcer Index verbindet Drawdown-Dauer und maximale Drawdown-Tiefe mathematisch zu einer Kennzahl."
+   },
+   {
+    "q": "Wofür ist der Ulcer Index in der Praxis nützlich?",
+    "o": [
+     "Um Schwankungen des Tagesvolumens zu messen",
+     "Wenn uns nur die Tagesvolatilität interessiert",
+     "Um neben der Tiefe auch die psychische Last langer Verlustphasen zu berücksichtigen",
+     "Um ausschließlich Tagesrenditen zu messen"
+    ],
+    "e": "Er ist nützlich, um neben der Tiefe auch die psychische Last langer, zäher Verlustphasen zu berücksichtigen."
+   }
+  ]
+ },
+ "491": {
+  "t": "Modigliani-risikobereinigte Leistung (M2)",
+  "s": "Eine prozentbasierte, intuitivere Neuformulierung der Sharpe Ratio",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee von M2?",
+    "b": "<p><strong style=\"color:#FF3D5A\">M2</strong> drückt die Information der früher gelernten Sharpe Ratio als <strong style=\"color:#FF3D5A\">konkrete prozentuale Rendite</strong> aus und macht sie so leichter deutbar.</p>"
+   },
+   {
+    "t": "Warum ist das intuitiver als die bloße Sharpe Ratio?",
+    "b": "<p>Ein <strong style=\"color:#FF3D5A\">Sharpe-Wert</strong> (z. B. 1,2) ist eine abstrakte Zahl — M2 wandelt ihn in einen konkreten Wert um: „um wie viel bessere/schlechtere Jahresrendite“.</p>"
+   },
+   {
+    "t": "Wie wird er grob berechnet?",
+    "b": "<p>Das <strong style=\"color:#FF3D5A\">Risiko</strong> (die Volatilität) der Strategie wird auf das Niveau der Markt-Benchmark skaliert, dann werden die Renditen auf dieser gemeinsamen Basis verglichen.</p>"
+   },
+   {
+    "t": "Was ist der praktische Vorteil dieses Ansatzes?",
+    "b": "<p>Die Leistung lässt sich <strong style=\"color:#FF3D5A\">Laien oder einem weniger technischen</strong> Publikum leichter erklären als mit einer abstrakten Sharpe-Zahl.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee von M2 (Modigliani-risikobereinigte Leistung)?",
+    "o": [
+     "Schlicht die quadrierte Sharpe Ratio",
+     "Sie drückt die Information der Sharpe Ratio als konkrete prozentuale Rendite aus",
+     "Der Prozentwert des maximalen Drawdowns",
+     "Das Quadrat der Sharpe Ratio"
+    ],
+    "e": "M2 drückt die Information der Sharpe Ratio als konkrete prozentuale Rendite aus und macht sie leichter deutbar."
+   },
+   {
+    "q": "Warum ist M2 intuitiver als die bloße Sharpe Ratio?",
+    "o": [
+     "Weil die Sharpe Ratio stets leichter verständlich ist als jede andere Kennzahl",
+     "Ist sie nicht, sie ist stets schwerer zu verstehen als die bloße Sharpe-Zahl",
+     "Weil M2 in keiner Weise mit der Sharpe-Berechnung zusammenhängt",
+     "Sharpe ist abstrakt; M2 übersetzt sie in „um wie viel bessere/schlechtere Rendite“"
+    ],
+    "e": "Ein Sharpe-Wert (z. B. 1,2) ist abstrakt; M2 wandelt ihn in „um wie viel bessere/schlechtere Jahresrendite“ um."
+   },
+   {
+    "q": "Wie wird M2 grob berechnet?",
+    "o": [
+     "Die tägliche Brokerprovision wird durch die Zahl täglicher Trades geteilt",
+     "Das Risiko der Strategie wird auf Benchmark-Niveau skaliert, dann werden die Renditen verglichen",
+     "Die Öffnungszeiten werden mit der durchschnittlichen Tagesvolatilität multipliziert",
+     "Das Tagesvolumen wird schlicht mit der Provision multipliziert, ohne weiteren Schritt"
+    ],
+    "e": "Das Risiko (die Volatilität) der Strategie wird auf das Niveau der Markt-Benchmark skaliert, dann werden die Renditen verglichen."
+   },
+   {
+    "q": "Was ist der praktische Vorteil des M2-Ansatzes?",
+    "o": [
+     "Weil M2 nur für technische Experten verständlich ist, nie für Laien",
+     "Kein praktischer Vorteil, er ist stets komplizierter als die bloße Sharpe Ratio",
+     "Die Leistung lässt sich Laien oder einem weniger technischen Publikum leichter erklären",
+     "Weil M2 nie nützliche, praktische Information zur Leistung liefert"
+    ],
+    "e": "Die Leistung lässt sich Laien oder einem weniger technischen Publikum leichter erklären als mit einer abstrakten Sharpe-Zahl."
+   }
+  ]
+ },
+ "496": {
+  "t": "Fallstudie: die Surrogation-Falle erkennen",
+  "s": "Wenn ein Trader rechtzeitig merkt, dass er der Kennzahl statt dem echten Ziel nachjagt",
+  "cards": [
+   {
+    "t": "Die Lage: Nóra jagt einer hohen Trefferquote nach",
+    "b": "<p>Seit Monaten erreicht Nóra eine <strong style=\"color:#FF3D5A\">Trefferquote von 85 %</strong>, doch ihr Gesamtkapital stagniert oder schrumpft.</p>"
+   },
+   {
+    "t": "Was entdeckt Nóra bei genauerer Durchsicht ihres Journals?",
+    "b": "<p>Sie erkennt, dass sie <strong style=\"color:#FF3D5A\">winzige Gewinne</strong> schnell mitnimmt (um die Trefferquote hoch zu halten), ihre seltenen Verluste aber groß werden lässt.</p>"
+   },
+   {
+    "t": "Wie hängt das mit dem früher gelernten Phänomen der Surrogation zusammen?",
+    "b": "<p>Nóra ist genau in die <strong style=\"color:#FF3D5A\">Surrogation-Falle</strong> getappt — sie optimierte die Kennzahl Trefferquote statt des echten Ziels (Profitabilität).</p>"
+   },
+   {
+    "t": "Die Lehre bekräftigt",
+    "b": "<p>Sobald Nóra neben der Trefferquote auch <strong style=\"color:#FF3D5A\">CRV und Erwartungswert</strong> verfolgt, passt sie ihre Strategie bewusst an, und ihre Profitabilität beginnt sich zu verbessern.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche Trefferquote erreicht Nóra seit Monaten?",
+    "o": [
+     "85 %",
+     "50 %, was eher durchschnittlich als besonders hoch wäre",
+     "100 %, für jede echte Strategie unrealistisch hoch",
+     "Nur 30 %, was für diesen konkreten Fall niedrig wäre"
+    ],
+    "e": "Nóra erreicht seit Monaten 85 % Trefferquote, doch ihr Gesamtkapital stagniert oder schrumpft."
+   },
+   {
+    "q": "Was entdeckt Nóra bei genauerer Durchsicht ihres Journals?",
+    "o": [
+     "Dass das Journal völlig nutzlos war, sie fand nichts Hilfreiches",
+     "Dass jeder ihrer Trades ausnahmslos gleich profitabel ist",
+     "Dass die ganze Zeit allein die Brokerprovision das Problem war",
+     "Sie nimmt winzige Gewinne schnell mit, lässt ihre seltenen Verluste aber groß werden"
+    ],
+    "e": "Sie nimmt winzige Gewinne schnell mit (für eine hohe Trefferquote), lässt ihre seltenen Verluste aber groß werden."
+   },
+   {
+    "q": "Wie hängt Nóras Fall mit dem früher gelernten Phänomen der Surrogation zusammen?",
+    "o": [
+     "Nóra optimierte korrekt das echte Ziel, nicht die Kennzahl",
+     "Nóra tappte in die Surrogation-Falle und optimierte die Trefferquote statt des echten Ziels",
+     "Surrogation hat in keiner Weise mit der Optimierung der Trefferquote zu tun",
+     "Nóras Fall widerspricht der Surrogation stets, statt sie zu veranschaulichen"
+    ],
+    "e": "Nóra tappte in die Surrogation-Falle: Sie optimierte die Kennzahl Trefferquote statt des echten Ziels (Profitabilität)."
+   },
+   {
+    "q": "Was passiert, als Nóra auch CRV und Erwartungswert verfolgt?",
+    "o": [
+     "Sie gibt das Trading sofort auf, weil ihr der neue Ansatz zu kompliziert ist",
+     "Sie passt ihre Strategie bewusst an, und ihre Profitabilität beginnt sich zu verbessern",
+     "Keine Änderung, ihre Profitabilität stagniert weiter oder verschlechtert sich",
+     "Sie konzentriert sich wieder nur auf die Trefferquote, weil es einfacher ist"
+    ],
+    "e": "Mit CRV und Erwartungswert neben der Trefferquote passt sie ihre Strategie an, und die Profitabilität verbessert sich."
+   }
+  ]
+ },
+ "499": {
+  "t": "Abschlusslektion: die Lernreise zusammengefasst",
+  "s": "Nach 500 Lektionen — die wichtigste Erkenntnis für das, was kommt",
+  "cards": [
+   {
+    "t": "Was hast du in dieser Akademie gelernt?",
+    "b": "<p>In den vergangenen <strong style=\"color:#FF3D5A\">500 Lektionen</strong> hast du technische Analyse, Trading-Psychologie und Risikomanagement gelernt — die drei Säulen erfolgreichen Tradings.</p>"
+   },
+   {
+    "t": "Welche Säule ist eigentlich am wichtigsten?",
+    "b": "<p>Alle drei zählen, doch das <strong style=\"color:#FF3D5A\">Risikomanagement</strong> entscheidet langfristig, ob du lange genug am Markt überlebst, damit die anderen beiden überhaupt zählen.</p>"
+   },
+   {
+    "t": "Warum endet das Lernen hier nicht?",
+    "b": "<p>Der Markt <strong style=\"color:#FF3D5A\">verändert sich</strong> ständig — echter Fortschritt entsteht durch laufendes Journalführen, Selbstreflexion und Anpassung, nicht durch einmaliges Aneignen theoretischen Wissens.</p>"
+   },
+   {
+    "t": "Was ist der wichtigste nächste Schritt?",
+    "b": "<p>Hol den früher erstellten <strong style=\"color:#FF3D5A\">Risikomanagement-Plan</strong> hervor und wende ihn bei jedem einzelnen Trade bewusst und diszipliniert an — das macht den echten Unterschied.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche drei Säulen behandelt diese Akademie?",
+    "o": [
+     "Nur die technische Analyse, kein anderer Bereich",
+     "Lediglich die genaue Dauer der offiziellen Öffnungs- und Schlusszeiten",
+     "Allein die genaue tägliche Brokerprovision in Forint",
+     "Technische Analyse, Trading-Psychologie und Risikomanagement"
+    ],
+    "e": "In 500 Lektionen hast du technische Analyse, Trading-Psychologie und Risikomanagement gelernt, die drei Säulen erfolgreichen Tradings."
+   },
+   {
+    "q": "Welche Säule ist langfristig am wichtigsten?",
+    "o": [
+     "Keine überragt die anderen, alle drei sind in jeder Lage völlig gleichwertig",
+     "Die Psychologie, weil sie der einzige wirklich zählende Faktor ist",
+     "Das Risikomanagement, weil es entscheidet, ob man lange genug für die anderen überlebt",
+     "Die technische Analyse, weil sie die genauesten Einstiegssignale liefert"
+    ],
+    "e": "Alle drei zählen, doch das Risikomanagement entscheidet, ob man lange genug am Markt überlebt, damit die anderen zählen."
+   },
+   {
+    "q": "Warum endet das Lernen selbst nach so vielen Lektionen nicht?",
+    "o": [
+     "Der Markt verändert sich ständig; Fortschritt kommt aus laufendem Journal und Anpassung",
+     "Weil das Ziel der Akademie allein die Weitergabe theoretischen Wissens war",
+     "Es endet, es gibt nie wieder etwas zu lernen",
+     "Weil theoretisches Wissen allein stets für den Erfolg reicht"
+    ],
+    "e": "Der Markt verändert sich ständig; echter Fortschritt entsteht durch laufendes Journal, Selbstreflexion und Anpassung."
+   },
+   {
+    "q": "Was ist der wichtigste nächste Schritt nach dem Lernen?",
+    "o": [
+     "Sofort mit den größten Einsätzen handeln, um das neue Wissen auszunutzen",
+     "Nur noch mehr Theorie lesen, ohne praktische Anwendung",
+     "Den Risikoplan hervorholen und bei jedem Trade diszipliniert anwenden",
+     "Sofort alles Gelernte vergessen und nach Instinkt handeln"
+    ],
+    "e": "Der entscheidende Schritt: den Risikomanagement-Plan hervorholen und bei jedem Trade bewusst und diszipliniert anwenden."
+   }
+  ]
+ },
+ "516": {
+  "t": "ATR und volatilitätsbasiertes Risikomanagement",
+  "s": "Warum ein Stop mit festen Punkten in keiner Marktlage eine gute Idee ist",
+  "cards": [
+   {
+    "t": "Was ist der ATR?",
+    "b": "<p>Der <strong style=\"color:#00D1FF\">ATR (Average True Range)</strong> ist ein Indikator, der zeigt, wie stark sich ein Wert in einem bestimmten Zeitraum (z. B. einem Tag oder einer Kerze) im Schnitt bewegt. Ein Wert/Zeitraum mit hohem ATR ist volatiler, einer mit niedrigem ATR ruhiger.</p>"
+   },
+   {
+    "t": "Das Problem eines Stops mit festen Punkten",
+    "b": "<p>Nutzt du stets dieselbe Punkt-/Dollarzahl als Stop-Loss, kann er an einem volatilen Tag <strong style=\"color:#00D1FF\">zu eng</strong> sein (normales Marktrauschen wirft dich raus) und an einem ruhigen Tag <strong style=\"color:#00D1FF\">unnötig weit</strong> (du gehst ungerechtfertigt großes Risiko ein).</p>"
+   },
+   {
+    "t": "Die Lösung: Stop = ATR × Multiplikator",
+    "b": "<p>Ein ATR-basierter Stop passt sich der aktuellen Volatilität an: <code>Stop-Abstand = ATR × Multiplikator</code> (der Multiplikator liegt typischerweise bei 1,5–3). Wird der Markt aktiver, weitet sich der Stop automatisch — so passt er stets zum „normalen Rauschen“ des Marktes, nicht zu einer willkürlich gewählten Zahl.</p>"
+   },
+   {
+    "t": "Auch die Positionsgröße passt sich an",
+    "b": "<p>Weil sich der Stop-Abstand ändert, muss auch die <strong style=\"color:#00D1FF\">Positionsgröße</strong> angepasst werden, damit der riskierte $-Betrag konstant bleibt: <code>Einheiten = riskierter Betrag / Stop-Abstand</code>. In einem volatileren Markt ergibt das automatisch eine kleinere Position, in einem ruhigeren eine größere — bei gleichem Dollarrisiko.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was misst der ATR-Indikator?",
+    "o": [
+     "Die Zahl der Trader am Markt",
+     "Den aktuellen Kurs des Werts",
+     "Den langfristigen Trend des Werts",
+     "Die durchschnittliche Volatilität (Bewegungsmenge) des Werts in einem Zeitraum"
+    ],
+    "e": "Der ATR misst die durchschnittliche Kursspanne (Volatilität) in einem Zeitraum, nicht die Richtung oder die Zahl der Trader."
+   },
+   {
+    "q": "Was ist das Problem eines Stop-Loss mit stets fester Punktzahl?",
+    "o": [
+     "Er kann an volatilen Tagen zu eng und an ruhigen zu weit sein, gemessen an der aktuellen Bewegung",
+     "Kein Problem, das ist der beste Ansatz",
+     "Er gibt stets genau den richtigen Abstand",
+     "Er verursacht nur bei Aktien Probleme, nicht bei Krypto"
+    ],
+    "e": "Ein Stop mit festen Punkten passt sich nicht an die aktuelle Volatilität an und ist daher mal zu eng, mal zu weit."
+   },
+   {
+    "q": "Wie berechnet man einen ATR-basierten Stop-Abstand?",
+    "o": [
+     "Stop = ATR geteilt durch den Hebel",
+     "Stop = der Schlusskurs des Vortags",
+     "Stop = ATR × Multiplikator (typischerweise 1,5–3)",
+     "Stop = stets 2 % des Kapitals, unabhängig vom ATR"
+    ],
+    "e": "Der ATR-basierte Stop-Abstand ist das Produkt aus ATR-Wert und einem gewählten Multiplikator (typischerweise 1,5–3)."
+   },
+   {
+    "q": "Steigt der ATR (Volatilität), was sollte mit der Positionsgröße passieren, wenn der riskierte $-Betrag konstant bleiben soll?",
+    "o": [
+     "Sie sollte erhöht werden",
+     "Sie sollte verkleinert werden, weil auch der Stop-Abstand größer wird",
+     "Alle Positionen sollten ganz geschlossen werden",
+     "Sie muss sich nicht ändern"
+    ],
+    "e": "Steigt der ATR, steigt auch der Stop-Abstand — damit das $-Risiko konstant bleibt, muss die Positionsgröße proportional schrumpfen."
+   }
+  ]
+ },
+ "519": {
+  "t": "Die Verlust-Gewinn-Asymmetrie: Warum große Verluste mehr kosten",
+  "s": "Nach 50 % Rückgang brauchst du 100 % Gewinn, nicht 50 %, um zurückzukommen",
+  "cards": [
+   {
+    "t": "Das Grundproblem",
+    "b": "<p>Verliert ein 10.000-$-Konto <strong style=\"color:#FF3B5C\">50 %</strong>, bleiben 5.000 $. Viele würden intuitiv meinen, weitere 50 % Gewinn stellten den Ausgangspunkt wieder her — doch das <strong style=\"color:#FF3B5C\">stimmt nicht</strong>: 5.000 $ + 50 % = 7.500 $, noch weit von 10.000 $ entfernt.</p>"
+   },
+   {
+    "t": "Wie viel braucht man wirklich?",
+    "b": "<p>Die genaue Formel: nötiger Gewinn-% = Verlust-% ÷ (1 − Verlust-%). Nach 50 % Verlust brauchst du <strong style=\"color:#FF3B5C\">100 % Gewinn</strong> (eine VERDOPPLUNG des Kapitals), um auszugleichen. Nach 20 % Verlust „nur“ 25 % — der Zusammenhang ist nicht linear und verschlechtert sich bei größeren Verlusten dramatisch.</p>"
+   },
+   {
+    "t": "Warum verzerrt sich das bei extremen Verlusten?",
+    "b": "<p>Nach 90 % Verlust brauchst du <strong style=\"color:#FF3B5C\">900 %</strong> Gewinn (eine VERZEHNFACHUNG des Kapitals), um dich zu erholen. Diese Asymmetrie verschlechtert sich exponentiell — deshalb sagen Profi-Trader, dass eine realistische Erholung von 90 % Drawdown statistisch fast unmöglich ist, während eine Rückkehr von 10–20 % relativ leicht fällt.</p>"
+   },
+   {
+    "t": "Die praktische Lehre",
+    "b": "<p>Diese Asymmetrie ist der wichtigste mathematische Grund, warum Profi-Trader das <strong style=\"color:#FF3B5C\">Vermeiden großer Verluste</strong> an erste Stelle setzen — nicht weil Gewinn unwichtig wäre, sondern weil ein gut kontrolliertes Risiko-% pro Trade und ein strenger Stop-Loss verhindern, dass das Konto je in diese sich exponentiell verschlechternde Zone gerät.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Verliert ein Konto 50 %, welcher Gewinn ist nötig, um auf Breakeven zurückzukommen?",
+    "o": [
+     "25 %, weil die Hälfte des Verlusts reicht",
+     "Keiner, der Markt korrigiert automatisch",
+     "100 %, weil man von der kleineren Kapitalbasis verdoppeln muss",
+     "50 %, weil was fiel, um denselben Betrag zurücksteigt"
+    ],
+    "e": "Nach 50 % Verlust ist das Kapital halbiert — 100 % (Verdopplung) Gewinn sind nötig, denn nötiger Gewinn-% = Verlust-% ÷ (1 − Verlust-%)."
+   },
+   {
+    "q": "Warum verschlechtert sich der zur Erholung nötige Gewinn überproportional mit wachsendem Verlust?",
+    "o": [
+     "Weil der Broker nach größeren Verlusten die Gebühren erhöht",
+     "Weil sich der Markt an das frühere Kursniveau erinnert und dich dorthin zurückbringt",
+     "Tut er nicht, der Zusammenhang ist stets linear",
+     "Weil von einer immer kleineren Kapitalbasis ein immer größerer %-Gewinn nötig ist"
+    ],
+    "e": "Je größer der Verlust, desto kleiner die verbleibende Kapitalbasis, von der ein immer größerer %-Gewinn nötig ist — eine nichtlineare Asymmetrie."
+   },
+   {
+    "q": "Was ist die wichtigste praktische Lehre dieser Asymmetrie für das Risikomanagement?",
+    "o": [
+     "Jeder Verlust sollte sofort mit verdoppeltem Einsatz zurückgeholt werden",
+     "Große Verluste zu vermeiden (Stop-Loss, kleines Risiko pro Trade) ist entscheidend, weil die Erholung exponentiell schwerer wird",
+     "Gewinnmaximierung ist stets wichtiger als Verlustbegrenzung",
+     "Die Asymmetrie ist nur theoretisch und spielt praktisch keine Rolle"
+    ],
+    "e": "Weil man sich von großen Verlusten überproportional schwer erholt, zählt strenges Risikomanagement langfristig mehr als die Jagd nach großen Gewinnen."
+   }
+  ]
+ },
+ "534": {
+  "t": "Margin Call und Liquidation: die versteckte Gefahr des Hebels",
+  "s": "Was passiert, wenn sich eine gehebelte Position gegen dich wendet?",
+  "cards": [
+   {
+    "t": "Was ist ein Margin Call?",
+    "b": "Handelst du mit Hebel, leiht dir der Broker zusätzlich zu deinem eigenen Kapital (Margin) Geld. Gerät die Position in den Verlust und fällt dein Eigenkapital unter das geforderte Minimum (Erhaltungsmargin), stellt der Broker einen „Margin Call“: Du musst sofort Geld nachschießen oder die Position schließen."
+   },
+   {
+    "t": "Liquidation: wenn es keine Wahl mehr gibt",
+    "b": "Reagierst du nicht rechtzeitig auf den Margin Call (oder bewegt sich der Markt so schnell, dass keine Zeit bleibt), schließt („liquidiert“) der Broker deine Position automatisch und zwangsweise — oft im schlechtesten Moment, ohne deine Zustimmung. Bei Krypto kann das bei extremer Volatilität binnen Sekunden passieren."
+   },
+   {
+    "t": "Warum passiert die Liquidation im schlechtesten Moment?",
+    "b": "Der Liquidationskurs ist eine mathematische Schwelle, nicht deine Entscheidung. Je höher der Hebel (z. B. 50x oder 100x bei Krypto-Derivaten), desto näher liegt der Liquidationskurs am Einstiegskurs — eine winzige Bewegung von wenigen Prozent kann die ganze Position auslöschen."
+   },
+   {
+    "t": "Wie schützt man sich?",
+    "b": "Nutze geringeren Hebel, halte genug freie Margin und setze einen Stop-Loss VOR dem Liquidationskurs (nicht danach) — so schließt du, nicht der Broker. Nutze nie mehr Hebel, als du sofort mit zusätzlichen Mitteln decken kannst."
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was bedeutet ein Margin Call deines Brokers?",
+    "o": [
+     "Der regelmäßige Kontoauszug, den der Broker verschickt",
+     "Automatische Gewinnmitnahme der Position",
+     "Eine Aufforderung, Sicherheiten nachzuschießen, weil dein Eigenkapital unter das Minimum fiel",
+     "Ein Angebot des Brokers für einen zusätzlichen Kredit"
+    ],
+    "e": "Ein Margin Call ist eine Warnung: Dein Eigenkapital ist unter das geforderte Niveau gefallen, du musst nachschießen, sonst wird die Position geschlossen."
+   },
+   {
+    "q": "Was passiert bei einer Liquidation?",
+    "o": [
+     "Die Position wird automatisch und zwangsweise geschlossen, ohne Zustimmung des Traders",
+     "Der Broker verdoppelt die Position",
+     "Das Trading-Konto wird gelöscht",
+     "Der Hebel wird automatisch gesenkt"
+    ],
+    "e": "Bei einer Liquidation schließt der Broker (bei Krypto die Börse) die Position automatisch, weil die Sicherheiten aufgebraucht sind — oft zum schlechtesten Kurs."
+   },
+   {
+    "q": "Wie lässt sich das Liquidationsrisiko senken?",
+    "o": [
+     "Indem man die Positionsgröße verbirgt",
+     "Durch höheren Hebel",
+     "Mit geringerem Hebel und einem frühen Stop-Loss",
+     "Indem man den Margin Call ignoriert"
+    ],
+    "e": "Geringerer Hebel lässt mehr Abstand zum Liquidationskurs, und der eigene Stop-Loss lässt dich selbst schließen, statt dass der Broker es erzwingt."
+   }
+  ]
+ },
+ "538": {
+  "t": "Das Kelly-Kriterium: mathematisch fundierte Positionsgröße",
+  "s": "Es gibt eine Formel, die die optimale Einsatzgröße berechnet — kennst du sie?",
+  "cards": [
+   {
+    "t": "Was ist das Kelly-Kriterium?",
+    "b": "Die Kelly-Formel ist eine mathematische Formel, die angibt, welchen Prozentsatz deines Kapitals du auf eine bestimmte günstige Wette/einen Trade (mit positivem Erwartungswert) setzen solltest, um die langfristige Wachstumsrate deines Kapitals zu maximieren. Formel: f = (bp − q) / b, wobei b = Gewinn-/Verlustverhältnis, p = Gewinnwahrscheinlichkeit, q = Verlustwahrscheinlichkeit (1 − p)."
+   },
+   {
+    "t": "Ein konkretes Zahlenbeispiel",
+    "b": "Gewinnt deine Strategie in 50 % der Fälle und ist der Gewinn doppelt so groß wie der durchschnittliche Verlust (b = 2), dann gilt: f = (2 × 0,5 − 0,5) / 2 = 0,25, also schlägt die Kelly-Formel 25 % des Kapitals für einen einzelnen Trade vor. Das ist VIEL mehr, als die meisten erfahrenen Trader tatsächlich nutzen — und das ist kein Zufall."
+   },
+   {
+    "t": "Die praktische Regel „halbes Kelly“",
+    "b": "Der volle Kelly-Einsatz ist extrem aggressiv und stark volatil — eine einzige falsche Schätzung (falsche Trefferquote oder falsches CRV) kann zu katastrophaler Überdimensionierung führen. In der Praxis nutzen die meisten Profis „halbes Kelly“ (f/2) oder einen noch kleineren Bruchteil, was die Volatilität stark senkt und den Großteil der Wachstumsrate erhält."
+   },
+   {
+    "t": "Warum reicht es allein nicht?",
+    "b": "Die Kelly-Formel braucht genaue Werte für Trefferquote und CRV — in Wirklichkeit sind das aber Schätzungen, keine bekannten Konstanten. Bei überschätzter Trefferquote schlägt Kelly eine zu große Position vor, die das Konto schnell sprengen kann (Ruin). Deshalb behandelt man Kelly besser als Obergrenze, nicht als genaue Vorgabe, mit konservativem Sicherheitsabstand."
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche Frage beantwortet die Formel des Kelly-Kriteriums?",
+    "o": [
+     "Den optimalen Kapitalanteil, den man bei einem günstigen Trade riskieren sollte",
+     "Die beste Anlageklasse",
+     "Die künftige Richtung des Marktes",
+     "Den besten Einstiegszeitpunkt"
+    ],
+    "e": "Die Kelly-Formel berechnet den Kapitalanteil, der bei gegebener Trefferquote und gegebenem Gewinn-/Verlustverhältnis das langfristige Kapitalwachstum maximiert."
+   },
+   {
+    "q": "Warum nutzen viele statt des vollen Kelly einen „halbes Kelly“-Einsatz?",
+    "o": [
+     "Weil die Formel nur erlaubt, mit der Hälfte des Kapitals zu handeln",
+     "Weil volles Kelly extrem aggressiv und volatil ist und bei falscher Schätzung katastrophal sein kann",
+     "Weil halbes Kelly stets höhere Renditen bringt",
+     "Weil volles Kelly bei den meisten Brokern verboten ist"
+    ],
+    "e": "Der volle Kelly-Einsatz reagiert sehr empfindlich auf die Genauigkeit der Eingaben und ist stark volatil — halbes Kelly senkt das Risiko deutlich und erhält den Großteil des Wachstumspotenzials."
+   },
+   {
+    "q": "Was ist das praktische Hauptproblem bei der Anwendung des Kelly-Kriteriums?",
+    "o": [
+     "Es ist ohne Taschenrechner zu kompliziert zu berechnen",
+     "Es berücksichtigt keine Handelsgebühren",
+     "Trefferquote und CRV sind reale Schätzungen, keine bekannten Konstanten, und ihre Überschätzung führt zu übergroßen Positionen",
+     "Es gilt nur für Aktien"
+    ],
+    "e": "Die Formel setzt genaue Eingaben voraus, die in Wirklichkeit aber Schätzungen sind — eine überschätzte Trefferquote kann eine gefährlich große Positionsempfehlung ergeben."
+   }
+  ]
+ }
+});
