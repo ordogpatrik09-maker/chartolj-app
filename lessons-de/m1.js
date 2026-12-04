@@ -5941,3 +5941,1171 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 6: Lektionen 191–229 ----
+Object.assign(window.LESSONS_DE, {
+ "191": {
+  "t": "Das Rechteck-Muster",
+  "s": "Die klassische Konsolidierung zwischen zwei waagerechten Linien",
+  "cards": [
+   {
+    "t": "Was ist das Rechteck-Muster?",
+    "b": "<p>Das <strong style=\"color:#CC66FF\">Rechteck</strong> (Rectangle) ist ein Konsolidierungsmuster, bei dem der Kurs zwischen zwei PARALLELEN, WAAGERECHTEN Linien (oberer Widerstand und untere Unterstützung) hin- und herpendelt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"70.0\" y1=\"12.0\" x2=\"70.0\" y2=\"110.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"62.0\" y=\"38.8\" width=\"16\" height=\"62.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"102.0\" y1=\"12.0\" x2=\"102.0\" y2=\"110.2\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"94.0\" y=\"38.8\" width=\"16\" height=\"53.5\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"134.0\" y1=\"20.9\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"56.6\" width=\"16\" height=\"35.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"110.2\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"56.6\" width=\"16\" height=\"26.8\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"198.0\" y1=\"20.9\" x2=\"198.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"190.0\" y=\"65.5\" width=\"16\" height=\"17.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"230.0\" y1=\"12.0\" x2=\"230.0\" y2=\"110.2\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"222.0\" y=\"65.5\" width=\"16\" height=\"8.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Rechteck: Seitwärtsbewegung zwischen waagerechtem oberem Widerstand und unterer Unterstützung</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich vom früher gelernten Kanal?",
+    "b": "<p>Während ein klassischer <strong style=\"color:#CC66FF\">Kanal</strong> auch geneigt sein kann (auf-/abwärts), besteht das Rechteck ausdrücklich aus WAAGERECHTEN Linien — also einer rein seitwärts gerichteten, richtungslosen Konsolidierung.</p>"
+   },
+   {
+    "t": "Wie handeln Trader innerhalb eines Rechtecks?",
+    "b": "<p>Wie beim Kanalhandel <strong style=\"color:#CC66FF\">kaufen viele an der unteren Linie und verkaufen/shorten an der oberen</strong> — solange das Rechteck gültig bleibt, ergibt das ein berechenbares, wiederkehrendes Muster.</p>"
+   },
+   {
+    "t": "Was kann ein Ausbruch aus dem Rechteck signalisieren?",
+    "b": "<p>Ein überzeugender <strong style=\"color:#CC66FF\">Ausbruch (in beide Richtungen)</strong> aus einem Rechteck kann oft den Beginn einer bedeutenden, anhaltenden Bewegung signalisieren — je länger die Konsolidierung dauerte, desto größer kann die Bewegung danach sein.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Rechteck-Muster?",
+    "o": [
+     "Zwei geneigte, sich schneidende Linien, die nie parallel bleiben",
+     "Nur eine waagerechte Linie, ohne weiteres Element im Muster",
+     "Ein ununterbrochen steigender Trend, der nirgends pausiert",
+     "Seitwärtsbewegung zwischen zwei parallelen, waagerechten Linien"
+    ],
+    "e": "Das Rechteck ist ein Konsolidierungsmuster, bei dem sich der Kurs zwischen zwei parallelen, waagerechten Linien bewegt."
+   },
+   {
+    "q": "Worin unterscheidet sich das Rechteck von einem klassischen Kanal?",
+    "o": [
+     "Kein wesentlicher Unterschied, beide sind genau gleich",
+     "Ein Rechteck ist stets größer als ein Kanal",
+     "Ein Kanal enthält in keinem Fall waagerechte Linien",
+     "Ein Kanal kann geneigt sein; ein Rechteck besteht ausdrücklich aus waagerechten Linien"
+    ],
+    "e": "Ein Kanal kann auch geneigt sein, während ein Rechteck ausdrücklich aus waagerechten Linien besteht."
+   },
+   {
+    "q": "Wie handeln Trader typischerweise innerhalb eines Rechtecks?",
+    "o": [
+     "Sie warten stets auf den Ausbruch und handeln nie darin",
+     "Unten in der Box kaufen, oben verkaufen oder shorten",
+     "Innerhalb eines Rechtecks wird nie gehandelt, nur der Ausbruch abgewartet",
+     "Sie steigen stets nur in der Mitte des Rechtecks ein, nie anderswo"
+    ],
+    "e": "Viele Trader kaufen an der unteren Linie und verkaufen oder shorten an der oberen."
+   },
+   {
+    "q": "Was kann ein Ausbruch nach einem lang andauernden Rechteck signalisieren?",
+    "o": [
+     "Eine bedeutende, anhaltende Bewegung — je länger die Konsolidierung, desto größer",
+     "Nichts, ein Ausbruch sagt nie etwas über künftige Bewegung",
+     "In jedem Fall stets eine schwache, unbedeutende Bewegung",
+     "Stets eine sofortige Rückkehr ins Rechteck, ausnahmslos"
+    ],
+    "e": "Ein Ausbruch nach einem langen Rechteck kann eine bedeutende, anhaltende Bewegung signalisieren."
+   }
+  ]
+ },
+ "192": {
+  "t": "Die ATR-Trailing-Stop-Technik",
+  "s": "Ein praktischer, volatilitätsangepasster dynamischer Stop",
+  "cards": [
+   {
+    "t": "Wie verbindet sich die ATR mit dem Trailing-Stop-Konzept?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">ATR-Trailing-Stop</strong> ist eine praktische Technik, bei der der Stop-Loss-Abstand nicht als fester Dollarbetrag oder Prozentsatz, sondern als <strong style=\"color:#CC66FF\">Vielfaches der ATR (Average True Range)</strong> festgelegt wird (z. B. 2× ATR).</p>"
+   },
+   {
+    "t": "Warum ist er besser als ein Trailing Stop mit festem Abstand?",
+    "b": "<p>Ein Trailing Stop mit festem Abstand <strong style=\"color:#CC66FF\">passt sich den Marktbedingungen nicht an</strong> — im volatilen Markt ist er vielleicht zu eng (früh ausgestoppt), im ruhigen zu weit (zu viel Gewinn zurückgegeben). Der ATR-basierte Stop passt sich automatisch an.</p>"
+   },
+   {
+    "t": "Wie bewegt sich der ATR-Trailing-Stop in der Praxis?",
+    "b": "<p>Bewegt sich der Kurs <strong style=\"color:#CC66FF\">zu deinen Gunsten</strong>, folgt der Stop und bleibt stets ein ATR-Vielfaches vom aktuellen Kurs entfernt — steigt die Volatilität inzwischen, rückt der Stop automatisch weiter weg.</p>"
+   },
+   {
+    "t": "Welchen ATR-Multiplikator sollte man wählen?",
+    "b": "<p>Es gibt keinen einzig „richtigen“ Multiplikator — <strong style=\"color:#CC66FF\">2–3× ATR</strong> ist ein gängiger Ausgangspunkt, aber stimme ihn per Backtesting auf deine Strategie, deinen Wert und deine Risikotoleranz ab.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Kern des ATR-Trailing-Stops?",
+    "o": [
+     "Der Stop bewegt sich nie, wie auch immer sich der Kurs entwickelt",
+     "Der Stop-Abstand wird als Vielfaches der ATR festgelegt",
+     "Der Stop schließt stets sofort, im Moment der Eröffnung",
+     "Der Stop-Abstand wird stets als fester Dollarbetrag festgelegt"
+    ],
+    "e": "Der ATR-Trailing-Stop legt den Stop-Loss-Abstand als Vielfaches der ATR (Volatilität) fest."
+   },
+   {
+    "q": "Warum ist ein ATR-basierter Trailing Stop besser als einer mit festem Abstand?",
+    "o": [
+     "Ist er nicht, ein fester Abstand ist stets genauso wirksam",
+     "Er passt sich automatisch der Marktvolatilität an",
+     "Weil ein Stop mit festem Abstand in keiner Marktlage funktioniert",
+     "Weil ein ATR-basierter Stop stets billiger ist als ein fester Abstand"
+    ],
+    "e": "Der ATR-basierte Stop passt sich automatisch der Marktvolatilität an."
+   },
+   {
+    "q": "Wie bewegt sich der ATR-Trailing-Stop in der Praxis?",
+    "o": [
+     "Er kehrt jeden Tag stets zum Anfangsniveau zurück, unabhängig vom Markt",
+     "Er bewegt sich nie; einmal gesetzt bleibt er den ganzen Trade fest",
+     "Er ändert sich nur zufällig, ohne Muster oder Logik",
+     "Er bewegt sich mit dem Kurs und bleibt stets das aktuelle ATR-Vielfache entfernt"
+    ],
+    "e": "Der ATR-Trailing-Stop bewegt sich mit dem Kurs und bleibt das aktuelle ATR-Vielfache entfernt."
+   },
+   {
+    "q": "Welcher ATR-Multiplikator ist ein gängiger Ausgangspunkt?",
+    "o": [
+     "0,1× ATR, was einen extrem engen Stop-Abstand ergibt",
+     "2–3× ATR",
+     "100× ATR, was praktisch einen extrem weiten Abstand ergibt",
+     "Kein Multiplikator, nur der rohe ATR-Wert ohne Anpassung"
+    ],
+    "e": "2–3× ATR ist ein gängiger Ausgangspunkt für einen ATR-Trailing-Stop."
+   },
+   {
+    "q": "Wie findest du den zu deiner Strategie passenden ATR-Multiplikator?",
+    "o": [
+     "Zufällig eine Zahl wählen, ganz ohne Analyse",
+     "Per Backtesting, abgestimmt auf deinen Wert und deine Risikotoleranz",
+     "Stets den höchstmöglichen Multiplikator wählen, ohne Risiko",
+     "Der Standardmultiplikator darf in keinem Fall geändert werden"
+    ],
+    "e": "Den passenden Multiplikator per Backtesting finden, abgestimmt auf deinen Wert."
+   }
+  ]
+ },
+ "193": {
+  "t": "Value Area und Point of Control im Detail",
+  "s": "Die zwei wichtigsten Bezugspunkte des Volumenprofils",
+  "cards": [
+   {
+    "t": "Was ist die Value Area?",
+    "b": "<p>Innerhalb des früher gelernten Volumenprofils ist die <strong style=\"color:#CC66FF\">Value Area</strong> die Zone, in der sich etwa 70 % des Handelsvolumens konzentrierten — der „akzeptierte“, am aktivsten gehandelte Bereich des Kurses.</p>"
+   },
+   {
+    "t": "Value Area High (VAH) und Value Area Low (VAL)",
+    "b": "<p>Die Obergrenze der Value Area ist das <strong style=\"color:#CC66FF\">VAH (Value Area High)</strong>, die Untergrenze das <strong style=\"color:#CC66FF\">VAL (Value Area Low)</strong> — sie wirken oft als wichtige Intraday-Unterstützungs-/Widerstandsniveaus.</p>"
+   },
+   {
+    "t": "Wie nutzt man VAH/VAL-Niveaus zum Handeln?",
+    "b": "<p>Eröffnet der Kurs ÜBER der Value Area, beobachten viele, ob er <strong style=\"color:#CC66FF\">zum VAH zurückkommt</strong> (als Unterstützung) — eröffnet er DARUNTER, achten sie auf eine Rückkehr zum VAL (als Widerstand).</p>"
+   },
+   {
+    "t": "Warum zählt daneben der POC (Point of Control)?",
+    "b": "<p>Der früher gelernte <strong style=\"color:#CC66FF\">POC</strong> (das einzelne Kursniveau mit dem höchsten Volumen) liegt in oder nahe der „Mitte“ der Value Area — eine Rückkehr Richtung POC ist intraday einer der stärksten, meistbeachteten Magneteffekte.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Value Area?",
+    "o": [
+     "Der Durchschnitt aus Tageshoch und -tief, ohne weitere Daten",
+     "Das vom Broker festgelegte offizielle Handelsband, das stets fest ist",
+     "Die Zone, in der sich etwa 70 % des Volumens konzentrierten",
+     "Eine feste, für jeden Wert gültige Bandbreite, unveränderlich groß"
+    ],
+    "e": "Die Value Area ist die Zone im Volumenprofil, in der sich etwa 70 % des Volumens konzentrierten."
+   },
+   {
+    "q": "Was markiert das VAH (Value Area High)?",
+    "o": [
+     "Die Untergrenze der Value Area, ohne andere Funktion",
+     "Die häufigste Tradegröße, die zu einer anderen Kennzahl gehört",
+     "Die Obergrenze der Value Area",
+     "Den täglichen Eröffnungskurs, andere Daten markiert es nicht"
+    ],
+    "e": "Das VAH markiert die Obergrenze der Value Area, die oft als wichtiger Intraday-Widerstand wirkt."
+   },
+   {
+    "q": "Was markiert das VAL (Value Area Low)?",
+    "o": [
+     "Die Mindesteinsatzgröße des Brokers, die zu einem anderen Thema gehört",
+     "Den Tagesschluss, andere Daten markiert diese Kennzahl nicht",
+     "Die Untergrenze der Value Area",
+     "Die Obergrenze der Value Area, was eigentlich die Rolle des VAH ist"
+    ],
+    "e": "Das VAL markiert die Untergrenze der Value Area, die oft als wichtige Intraday-Unterstützung wirkt."
+   },
+   {
+    "q": "Worauf achten viele, wenn der Kurs über der Value Area eröffnet?",
+    "o": [
+     "Auf die Provisionsänderung des Brokers an dem Tag, ein fremdes Thema",
+     "Nur auf den Schluss; sonst ist in dieser Lage nichts beachtenswert",
+     "Ob er zum VAL zurückkehrt, was mit der Obergrenze weniger zu tun hat",
+     "Ob er zum VAH zurückkehrt, als Unterstützung"
+    ],
+    "e": "Eröffnet der Kurs über der Value Area, achten viele darauf, ob er zum VAH zurückkehrt, das dann als Unterstützung wirken kann."
+   },
+   {
+    "q": "Wo liegt der POC typischerweise innerhalb der Value Area?",
+    "o": [
+     "Stets ganz am Rand der Value Area, außerhalb, nie anderswo",
+     "Nur am tiefsten Kurs des Tages, nie in anderer Lage",
+     "In der vorbörslichen Sitzung, die zu einem anderen Zeitraum gehört",
+     "In oder nahe der Mitte der Value Area"
+    ],
+    "e": "Der POC liegt typischerweise in oder nahe der Mitte der Value Area."
+   }
+  ]
+ },
+ "194": {
+  "t": "Das Bump-and-Run-Muster",
+  "s": "Ein weniger bekanntes, aber beachtenswertes Umkehrmuster",
+  "cards": [
+   {
+    "t": "Was ist das Bump-and-Run-Reversal?",
+    "b": "<p>Das <strong style=\"color:#CC66FF\">Bump-and-Run-Reversal</strong> ist ein dreiphasiges Muster: eine „Anlaufphase“ (normaler Trend), eine „Bump-Phase“ (übermäßig beschleunigter, spekulativer Anstieg/Fall), dann eine „Run-Phase“ (scharfe Umkehr und schneller Fall/Anstieg).</p>"
+   },
+   {
+    "t": "Warum ist es gefährlich, die „Bump“-Phase nicht zu erkennen?",
+    "b": "<p>In der Bump-Phase bewegt sich der Kurs mit <strong style=\"color:#CC66FF\">nicht haltbarem Tempo</strong> — hältst du sie für einen „starken Trend“ und setzt auf weiteres Momentum, gerätst du leicht nahe dem Hoch/Tief in die Falle, bevor die Run-Phase beginnt.</p>"
+   },
+   {
+    "t": "Wie erkennt man die Bump-Phase?",
+    "b": "<p>Die Bump-Phase zeigt sich typischerweise durch <strong style=\"color:#CC66FF\">einen immer größeren Abstand zur normalen Trendlinie</strong> — die Steigung des Kurses wird gegenüber dem früheren, „normalen“ Trend sichtbar, auffällig steiler.</p>"
+   },
+   {
+    "t": "Warum ähnelt sie den früher gelernten parabolischen Bewegungen?",
+    "b": "<p>Das Konzept der Bump-Phase ist <strong style=\"color:#CC66FF\">eng verwandt</strong> mit den früher gelernten parabolischen, FOMO-getriebenen Bewegungen — beide beschreiben das Muster einer nicht haltbaren Beschleunigung, gefolgt von einer scharfen Korrektur.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Woraus besteht das Bump-and-Run-Reversal-Muster?",
+    "o": [
+     "Aus nur einer Phase, ohne getrennte Abschnitte im Muster",
+     "Aus einer Anlaufphase, einer „Bump“-Phase, dann einer „Run“-Phase",
+     "Aus fünf gleich langen Abschnitten, alle gleich wichtig",
+     "Aus zwei identischen Phasen, beide gleich lang"
+    ],
+    "e": "Das Bump-and-Run-Reversal hat drei Phasen: Anlauf, Bump, dann Run."
+   },
+   {
+    "q": "Warum ist es gefährlich, die „Bump“-Phase für einen starken Trend zu halten?",
+    "o": [
+     "Ist es nicht, in solch einer Lage ist es stets sicher, dem Trend zu folgen",
+     "Weil die Bump-Phase stets für immer ohne Halt weiterläuft",
+     "Man gerät leicht nahe dem Hoch/Tief in die Falle, bevor die Run-Phase beginnt",
+     "Weil die Bump-Phase in der echten Marktpraxis nie vorkommt"
+    ],
+    "e": "Hältst du die Bump-Phase für einen starken Trend, gerätst du leicht nahe dem Hoch in die Falle."
+   },
+   {
+    "q": "Wie erkennt man die Bump-Phase typischerweise?",
+    "o": [
+     "Nur an fallendem Volumen; an keinem anderen Zeichen ist das Muster erkennbar",
+     "An einem immer größeren Abstand zur normalen Trendlinie, mit auffälliger Steigung",
+     "An einer sich stets verlangsamenden, abflachenden Bewegung, die einen schwächelnden Trend signalisiert",
+     "Sie lässt sich nie vorab erkennen; sie kommt stets völlig unerwartet"
+    ],
+    "e": "Die Bump-Phase zeigt sich typischerweise durch einen immer größeren Abstand zur normalen Trendlinie."
+   },
+   {
+    "q": "Mit welchem früher gelernten Phänomen ist die Bump-Phase eng verwandt?",
+    "o": [
+     "Mit der langsamen Akkumulationsphase",
+     "Mit dem Ausführungsmodell des Brokers, das ein ganz anderes Thema betrifft",
+     "Mit parabolischen, FOMO-getriebenen Bewegungen",
+     "Mit der langsamen, schrittweisen Phase stiller Akkumulation"
+    ],
+    "e": "Die Bump-Phase ist eng mit den früher gelernten parabolischen, FOMO-getriebenen Bewegungen verwandt."
+   },
+   {
+    "q": "Was kennzeichnet die „Run“-Phase im Bump-and-Run-Reversal?",
+    "o": [
+     "Eine langsame, schrittweise Fortsetzung in die ursprüngliche Richtung, ohne Halt",
+     "Das vollständige Ende des Trends ohne Bewegung, also Stillstand",
+     "Eine scharfe, schnelle Umkehr und ein Fall/Anstieg",
+     "Ein schrittweiser, langsamer Volumenrückgang, der ein anderes Phänomen betrifft"
+    ],
+    "e": "Die Run-Phase bedeutet eine scharfe, schnelle Umkehr und einen Fall nach der nicht haltbaren Bump-Phase."
+   }
+  ]
+ },
+ "201": {
+  "t": "Doji-Varianten",
+  "s": "Long-Legged, Dragonfly und Gravestone — nicht jeder Doji ist gleich",
+  "cards": [
+   {
+    "t": "Was ist ein Long-Legged Doji?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Long-Legged Doji</strong> ist ein Doji mit EXTREM LANGEN Dochten in beide Richtungen — er signalisiert extreme Unentschlossenheit und Volatilität: Käufer und Verkäufer drückten beide stark, aber keiner gewann einen dauerhaften Vorteil.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"66.8\" width=\"16\" height=\"3.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Long-Legged Doji: extrem lange Dochte in beide Richtungen</p>"
+   },
+   {
+    "t": "Was ist ein Dragonfly Doji?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Dragonfly Doji</strong> (Libellen-Doji) hat einen langen UNTEREN Docht, aber praktisch keinen oberen — der Kurs fiel tief und erholte sich dann kräftig bis nahe Eröffnung/Schluss, am Ende eines Abwärtstrends als bullisches Signal lesbar.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"17.5\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Dragonfly Doji: langer unterer Docht, kein oberer Docht</p>"
+   },
+   {
+    "t": "Was ist ein Gravestone Doji?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Gravestone Doji</strong> (Grabstein-Doji) ist sein Spiegelbild: ein langer OBERER Docht ohne unteren — der Kurs stieg hoch und fiel dann bis nahe Eröffnung/Schluss zurück, am Ende eines Aufwärtstrends ein bärisches Signal.</p>"
+   },
+   {
+    "t": "Warum sollte man sie vom einfachen Doji unterscheiden?",
+    "b": "<p>Während ein „einfacher“ Doji <strong style=\"color:#CC66FF\">symmetrische Unentschlossenheit</strong> signalisiert, geben die Varianten Dragonfly und Gravestone ein spezifischeres, RICHTUNGSWEISENDES Signal — es lohnt sich, sie an der Lage des Dochts unterscheiden zu lernen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet einen Long-Legged Doji?",
+    "o": [
+     "Er hat gar keine Dochte, nur der Körper ist sichtbar",
+     "Nur einen oberen Docht, keinen unteren, was eine asymmetrische Form ergibt",
+     "Extrem lange Dochte in beide Richtungen",
+     "Nur einen unteren Docht, keinen oberen, ebenfalls eine asymmetrische Form"
+    ],
+    "e": "Ein Long-Legged Doji hat extrem lange Dochte in beide Richtungen und signalisiert extreme Unentschlossenheit."
+   },
+   {
+    "q": "Was signalisiert ein Dragonfly Doji am Ende eines Abwärtstrends?",
+    "o": [
+     "Stets einen sofortigen, extremen Fall, der die Trendfortsetzung garantiert",
+     "Die Fortsetzung des Falls mit neuen Tiefs nach dem Doji",
+     "Eine bullische Umkehr, da der Kurs tief fiel und sich dann kräftig erholte",
+     "Bärische Fortsetzung, die Abwärtsbewegung läuft also weiter"
+    ],
+    "e": "Ein Dragonfly Doji am Ende eines Abwärtstrends kann eine bullische Umkehr signalisieren, da sich der Kurs kräftig erholte."
+   },
+   {
+    "q": "Was kennzeichnet einen Gravestone Doji?",
+    "o": [
+     "Einen langen unteren Docht ohne oberen, ähnlich dem Dragonfly",
+     "Er hat weder Körper noch Docht, nur einen Punkt im Chart",
+     "Einen langen oberen Docht ohne unteren Docht",
+     "Gleich lange Dochte auf beiden Seiten, eine symmetrische Form"
+    ],
+    "e": "Ein Gravestone Doji hat einen langen oberen Docht und keinen unteren, als bärisches Signal."
+   },
+   {
+    "q": "Warum Dragonfly/Gravestone Doji vom einfachen Doji unterscheiden?",
+    "o": [
+     "Dragonfly/Gravestone geben ein spezifischeres, richtungsweisendes Signal",
+     "Weil im Trading nur Dragonfly und Gravestone wirklich existieren",
+     "Weil der einfache Doji in der echten Marktpraxis nie vorkommt",
+     "Es ist egal, sie bedeuten in jedem Fall alle dasselbe"
+    ],
+    "e": "Dragonfly/Gravestone geben ein spezifischeres, richtungsweisendes Signal als der symmetrische einfache Doji."
+   },
+   {
+    "q": "Sieh dir diese Kerze an: langer unterer Docht, kein oberer — welches Muster ist es?",
+    "o": [
+     "Long-Legged Doji, der auf beiden Seiten lange Dochte hat",
+     "Dragonfly Doji",
+     "Kein Doji-Muster, sondern eine völlig andere Kerzenformation",
+     "Gravestone Doji, bei dem es vor allem um den oberen Docht geht"
+    ],
+    "e": "Ein langer unterer Docht ohne oberen ist das Kennzeichen des Dragonfly Doji, eines bullischen Signals."
+   }
+  ]
+ },
+ "202": {
+  "t": "Der Fibonacci-Fächer",
+  "s": "Geneigte Linien auf Basis von Fibonacci-Verhältnissen",
+  "cards": [
+   {
+    "t": "Was ist der Fibonacci-Fächer?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Fibonacci-Fächer</strong> (Fibonacci Fan) ist ein weniger bekanntes Fibonacci-Werkzeug, das auf Basis eines bedeutenden Hochs/Tiefs und einer Trendlinie GENEIGTE Linien nach Fibonacci-Verhältnissen zeichnet und so eine Fächerform bildet.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom klassischen Retracement?",
+    "b": "<p>Während das klassische Fibonacci-Retracement <strong style=\"color:#CC66FF\">waagerechte Niveaus</strong> liefert, zeichnet der Fibonacci-Fächer GENEIGTE Linien in Trendrichtung — was theoretisch besser zu einem schrägen Trend passen kann.</p>"
+   },
+   {
+    "t": "Warum ist dieses Werkzeug weniger beliebt?",
+    "b": "<p>Der Fibonacci-Fächer ist <strong style=\"color:#CC66FF\">weniger verbreitet und weniger getestet</strong> als das klassische Retracement oder die Extension — viele Trader sind bei seiner Wirksamkeit skeptisch, teils weil er weniger bekannt ist.</p>"
+   },
+   {
+    "t": "Warum lohnt es sich trotzdem, ihn zu kennen?",
+    "b": "<p>Wie bei den Fibonacci-Zeitzonen ist es nützlich <strong style=\"color:#CC66FF\">zu wissen, dass es ihn gibt</strong> — begegnet er dir in einer Analyse, verstehst du ihn; im eigenen Trading solltest du ihn aber gründlich testen, bevor du ihm vertraust.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Fibonacci-Fächer?",
+    "o": [
+     "Ein technischer Indikator zur Volumenmessung, ohne andere Funktion",
+     "Ein Fibonacci-Werkzeug, das aus Hoch/Tief und Trendlinie geneigte Linien zeichnet",
+     "Die Bezeichnung der Brokerprovision, die zu einem anderen Thema gehört",
+     "Ein Kühlgerät im Server, das den Plattformbetrieb unterstützt"
+    ],
+    "e": "Der Fibonacci-Fächer zeichnet geneigte Linien auf Basis eines Hochs/Tiefs und einer Trendlinie."
+   },
+   {
+    "q": "Worin unterscheidet sich der Fibonacci-Fächer vom klassischen Retracement?",
+    "o": [
+     "Der Fächer ist in jedem Fall stets genauer als das Retracement",
+     "Das Retracement funktioniert nur bei Kryptowährungen, nie bei anderen Werten",
+     "Kein nennenswerter Unterschied, beide Werkzeuge sind praktisch identisch",
+     "Das Retracement zeichnet waagerechte Niveaus, der Fächer geneigte Linien"
+    ],
+    "e": "Das Retracement zeichnet waagerechte Niveaus, der Fächer geneigte, trendfolgende Linien."
+   },
+   {
+    "q": "Warum ist der Fibonacci-Fächer weniger beliebt als andere Fibonacci-Werkzeuge?",
+    "o": [
+     "Er ist für jeden Trader beliebter als jedes andere Fibonacci-Werkzeug",
+     "Weil das Gesetz seine Nutzung in jeder Rechtsordnung gleich beschränkt",
+     "Weil er nur auf kostenpflichtigen Plattformen verfügbar ist, nirgends sonst",
+     "Er ist weniger verbreitet und getestet, und viele Trader sind skeptisch"
+    ],
+    "e": "Der Fibonacci-Fächer ist weniger verbreitet und getestet, daher sind viele Trader skeptisch."
+   },
+   {
+    "q": "Warum lohnt es sich, das Konzept des Fibonacci-Fächers zu kennen, auch wenn man ihn nicht aktiv nutzt?",
+    "o": [
+     "Weil jeder Trader ausnahmslos verpflichtet ist, ihn aktiv zu nutzen",
+     "Es ist nützlich zu wissen, dass es ihn gibt, wenn er in fremden Analysen auftaucht",
+     "Weil er das einzige funktionierende Fibonacci-Werkzeug ist; andere Methoden sind unverlässlich",
+     "Es lohnt sich nicht, ihn zu kennen, für jeden Trader völlig überflüssig"
+    ],
+    "e": "Es ist nützlich, das Konzept zu kennen, um es zu verstehen, wenn es in fremden Analysen auftaucht."
+   },
+   {
+    "q": "Aus welchen Grundeingaben wird der Fibonacci-Fächer gezeichnet?",
+    "o": [
+     "Aus einer Kombination eines bedeutenden Hochs/Tiefs und einer Trendlinie",
+     "Nur aus den Marktöffnungszeiten, kein anderer Faktor ist beachtenswert",
+     "Aus dem Kreuzungspunkt zweier beliebiger gleitender Durchschnitte",
+     "Nur aus dem Tagesvolumen; die Methode berücksichtigt keine anderen Daten"
+    ],
+    "e": "Der Fibonacci-Fächer zeichnet seine geneigten Linien aus einem bedeutenden Hoch/Tief und einer Trendlinie."
+   }
+  ]
+ },
+ "203": {
+  "t": "Das Moving-Average-Band (Ribbon)",
+  "s": "Viele gleitende Durchschnitte zusammen als optische Trendkarte",
+  "cards": [
+   {
+    "t": "Was ist ein Moving-Average-Ribbon?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Moving-Average-Ribbon</strong> zeigt mehrere (oft 5–10) gleitende Durchschnitte verschiedener Perioden gleichzeitig im Chart — sie bilden ein optisches „Band“.</p>"
+   },
+   {
+    "t": "Wie liest man die „Breite“ des Bandes?",
+    "b": "<p>Laufen die gleitenden Durchschnitte des Bandes <strong style=\"color:#CC66FF\">eng beieinander</strong> (schmales Band), kann das Konsolidierung/einen schwachen Trend signalisieren; FÄCHERN sie sich AUF (breites Band), signalisiert das einen starken, klaren Trend.</p>"
+   },
+   {
+    "t": "Wie liest man die „Ordnung“ des Bandes?",
+    "b": "<p>Liegen die gleitenden Durchschnitte <strong style=\"color:#CC66FF\">sauber geordnet</strong> (vom schnellsten zum langsamsten, ohne sich zu kreuzen), signalisiert das einen sauberen, starken Trend; verheddern sie sich, signalisiert das Unentschlossenheit.</p>"
+   },
+   {
+    "t": "Warum ist es für einen schnellen optischen Überblick nützlich?",
+    "b": "<p>Das Ribbon gibt <strong style=\"color:#CC66FF\">auf einen Blick</strong> ein umfassendes Bild von Trendstärke und -ordnung, ohne jede einzelne Kreuzung gleitender Durchschnitte deuten zu müssen — das spart Zeit bei schnellen Daytrading-Entscheidungen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Moving-Average-Ribbon?",
+    "o": [
+     "Eine einzige Gesamtkennzahl des durchschnittlichen Tagesvolumens",
+     "Ein einzelner gleitender Durchschnitt, hervorgehoben und allein gezeigt",
+     "Mehrere gleitende Durchschnitte verschiedener Perioden zusammen dargestellt",
+     "Ein gleitender Durchschnitt, als dicke Linie gezeichnet"
+    ],
+    "e": "Das Ribbon zeigt mehrere gleitende Durchschnitte verschiedener Perioden zusammen als optisches Band."
+   },
+   {
+    "q": "Was signalisiert es, wenn die gleitenden Durchschnitte eng beieinander laufen?",
+    "o": [
+     "Konsolidierung oder einen schwachen Trend",
+     "Den offiziellen, vorab angekündigten Tagesschluss des Marktes",
+     "Stets einen sofortigen, scharfen Ausbruch in der nächsten Minute",
+     "Einen starken, klaren, langfristigen Trend am Markt"
+    ],
+    "e": "Eng beieinander laufende gleitende Durchschnitte können Konsolidierung oder einen schwachen Trend signalisieren."
+   },
+   {
+    "q": "Was signalisiert ein sich verbreiterndes Band?",
+    "o": [
+     "Einen sofortigen, verpflichtenden Handelsstopp überall",
+     "Einen plötzlichen, deutlichen Anstieg der Brokerprovision",
+     "Konsolidierung und sinkende Volatilität am Markt",
+     "Einen starken, klaren Trend"
+    ],
+    "e": "Ein sich verbreiterndes Band (auseinanderlaufende Durchschnitte) signalisiert einen starken, klaren Trend."
+   },
+   {
+    "q": "Was signalisiert eine geordnete Anordnung ohne Kreuzungen?",
+    "o": [
+     "Einen sauberen, starken Trend",
+     "Dass der Tagesschluss unmittelbar bevorsteht",
+     "Sie signalisiert stets klar einen richtungslosen Seitwärtsmarkt",
+     "Stets Unentschlossenheit und einen wirren, unberechenbaren Trend"
+    ],
+    "e": "Eine geordnete Anordnung ohne Kreuzungen signalisiert einen sauberen, starken Trend."
+   },
+   {
+    "q": "Warum ist es für einen schnellen optischen Überblick nützlich?",
+    "o": [
+     "Es zeigt Trendstärke und -ordnung auf einen Blick",
+     "Ist es nicht, es verkompliziert den Analyseprozess",
+     "Weil es sich nur auf dem Monatszeitrahmen darstellen lässt",
+     "Weil es jeden anderen Indikator vollständig überflüssig macht"
+    ],
+    "e": "Das Ribbon gibt auf einen Blick ein umfassendes Bild von Trendstärke und -ordnung."
+   }
+  ]
+ },
+ "204": {
+  "t": "Chikou Span — die nachlaufende Linie des Ichimoku",
+  "s": "Der in die Vergangenheit versetzte Schlusskurs, der Bestätigung geben kann",
+  "cards": [
+   {
+    "t": "Was ist die Chikou Span?",
+    "b": "<p>Die <strong style=\"color:#CC66FF\">Chikou Span (nachlaufende Linie)</strong> ist eine Komponente des Ichimoku-Systems — sie versetzt den aktuellen Schlusskurs ZURÜCK in die Vergangenheit (typischerweise 26 Perioden) und vergleicht ihn mit dem damaligen Kurs.</p>"
+   },
+   {
+    "t": "Wie nutzen wir sie als Bestätigungswerkzeug?",
+    "b": "<p>Liegt die Chikou Span <strong style=\"color:#CC66FF\">ÜBER dem vergangenen Kurs</strong>, gilt das als bullische Bestätigung; liegt sie DARUNTER, als bärische — eine zusätzliche „Stimme“ neben den anderen Ichimoku-Komponenten.</p>"
+   },
+   {
+    "t": "Warum ist dieser „zurückversetzte“ Ansatz einzigartig?",
+    "b": "<p>Anders als die meisten Indikatoren, die sich auf Zukunft oder Gegenwart konzentrieren, <strong style=\"color:#CC66FF\">vergleicht die Chikou Span bewusst die Gegenwart mit der Vergangenheit</strong> — ein ungewöhnlicher Blickwinkel, der aber zur Philosophie des Ichimoku passt.</p>"
+   },
+   {
+    "t": "Warum ist sie nur ein ergänzendes Werkzeug, kein eigenständiges Signal?",
+    "b": "<p>Für sich ist die Chikou Span <strong style=\"color:#CC66FF\">selten primäre Entscheidungsgrundlage</strong> — man nutzt sie eher zusammen mit den anderen Ichimoku-Komponenten (Wolke, Tenkan/Kijun) als bestätigende „Endkontrolle“.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Chikou Span?",
+    "o": [
+     "Der in die Vergangenheit versetzte Schlusskurs, verglichen mit dem früheren Kurs",
+     "Der gewichtete Gesamtdurchschnitt des Tagesvolumens",
+     "Eine genaue mathematische Prognose des künftigen Kurses",
+     "Einer der kostenpflichtigen Premiumdienste des Brokers"
+    ],
+    "e": "Die Chikou Span versetzt den aktuellen Schlusskurs in die Vergangenheit und vergleicht ihn mit dem früheren Kurs."
+   },
+   {
+    "q": "Was bedeutet es, wenn sie über dem vergangenen Kurs liegt?",
+    "o": [
+     "Sie gibt im System eine bärische, negative Bestätigung",
+     "Sie signalisiert stets eine sofortige, scharfe Trendumkehr",
+     "Nichts, sie hat nie eine echte, praktische Bedeutung",
+     "Bullische Bestätigung"
+    ],
+    "e": "Liegt die Chikou Span über dem vergangenen Kurs, gilt das als bullische Bestätigung."
+   },
+   {
+    "q": "Warum ist dieser Ansatz gegenüber anderen Indikatoren einzigartig?",
+    "o": [
+     "Er vergleicht bewusst die Gegenwart mit der Vergangenheit",
+     "Weil er nur künftige Kurse analysiert",
+     "Weil er nur die Zukunft projiziert und nie auf die Vergangenheit schaut",
+     "Er ist nicht einzigartig, jeder Indikator funktioniert genau so"
+    ],
+    "e": "Anders als die meisten Indikatoren vergleicht die Chikou Span bewusst die Gegenwart mit der Vergangenheit."
+   },
+   {
+    "q": "Warum ist sie nur ein ergänzendes Werkzeug?",
+    "o": [
+     "Sie dient stets als eigenständige, primäre Entscheidungsgrundlage",
+     "Weil sie nur theoretisch ist und praktisch kaum irgendwo genutzt wird",
+     "Weil sie dem Trader nie nützliche, relevante Information gibt",
+     "Sie ist als Bestätigung zusammen mit anderen Ichimoku-Komponenten nützlich"
+    ],
+    "e": "Die Chikou Span ist selten primäre Entscheidungsgrundlage; sie ist zusammen mit den anderen Komponenten nützlich."
+   },
+   {
+    "q": "Um wie viele Perioden versetzt sie den Schlusskurs typischerweise zurück?",
+    "o": [
+     "100 Perioden, über den ganzen Zeitrahmen",
+     "Nur 1 Periode, die der jüngsten Kerze",
+     "Sie versetzt nie etwas zurück, sie blickt stets nach vorn",
+     "26 Perioden"
+    ],
+    "e": "Die Chikou Span versetzt den Schlusskurs typischerweise um 26 Perioden zurück."
+   }
+  ]
+ },
+ "211": {
+  "t": "Die Spinning-Top-Kerze",
+  "s": "Kleiner Körper, zwei längere Dochte — das klassische Zeichen der Unentschlossenheit",
+  "cards": [
+   {
+    "t": "Was ist ein Spinning Top?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Spinning Top</strong> (Kreisel) ist eine Kerze mit kleinem Körper und ÄHNLICH LANGEN Dochten auf beiden Seiten — anders als beim Doji gibt es einen kleinen, aber sichtbaren Körper, nicht nur einen dünnen Strich.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"54.2\" width=\"16\" height=\"21.1\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Spinning Top: kleiner Körper, ähnlich lange Dochte auf beiden Seiten</p>"
+   },
+   {
+    "t": "Was signalisiert ein Spinning Top?",
+    "b": "<p>Wie der Doji signalisiert der Spinning Top <strong style=\"color:#CC66FF\">Unentschlossenheit und einen ausgeglichenen Kampf</strong> zwischen Käufern und Verkäufern — keine Seite gewann in der Periode einen deutlichen Vorteil.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom Doji?",
+    "b": "<p>Ein Spinning Top <strong style=\"color:#CC66FF\">hat einen kleinen, aber sichtbaren Körper</strong> (es gibt etwas Unterschied zwischen Eröffnung und Schluss), beim Doji ist dieser Unterschied praktisch null — der Spinning Top ist ein „milderes“ Zeichen der Unentschlossenheit.</p>"
+   },
+   {
+    "t": "Wann ist dieses Muster am bedeutsamsten?",
+    "b": "<p>Wie andere Unentschlossenheitssignale ist der Spinning Top <strong style=\"color:#CC66FF\">am Ende eines Trends an einem wichtigen Niveau</strong> am bedeutsamsten — mitten in einem starken Trend, ohne Kontext, ist er weniger aussagekräftig.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet einen Spinning Top?",
+    "o": [
+     "Eine Kerze mit kleinem Körper und ähnlich langen Dochten auf beiden Seiten",
+     "Eine großkörperige Kerze mit minimalen, kaum sichtbaren Dochten",
+     "Nur ein langer gerader Strich ohne Docht",
+     "Eine großkörperige Kerze ganz ohne Dochte"
+    ],
+    "e": "Ein Spinning Top ist eine Kerze mit kleinem Körper und ähnlich langen Dochten auf beiden Seiten."
+   },
+   {
+    "q": "Was signalisiert ein Spinning Top?",
+    "o": [
+     "Klare, einseitige Käuferdominanz",
+     "Eine starke, klare, garantierte Trendfortsetzung",
+     "Unentschlossenheit und einen ausgeglichenen Kampf zwischen Käufern und Verkäufern",
+     "Stets eine sofortige, scharfe Umkehr in der nächsten Minute"
+    ],
+    "e": "Ein Spinning Top signalisiert Unentschlossenheit, da weder Käufer noch Verkäufer einen Vorteil gewannen."
+   },
+   {
+    "q": "Worin unterscheidet er sich vom Doji?",
+    "o": [
+     "Ein Spinning Top ist stets viel größer als jeder Doji",
+     "Er hat einen kleinen, aber sichtbaren Körper; beim Doji ist dieser Unterschied null",
+     "Es gibt zwischen ihnen nie einen wesentlichen, praktischen Unterschied",
+     "Der Doji kommt an echten Märkten nie vor"
+    ],
+    "e": "Ein Spinning Top hat einen kleinen, aber sichtbaren Körper, beim Doji ist er praktisch null."
+   },
+   {
+    "q": "Wann ist dieses Muster am bedeutsamsten?",
+    "o": [
+     "Es ist stets völlig unbedeutend und nie beachtenswert",
+     "Am Ende eines Trends an einem wichtigen Niveau",
+     "Mitten in einem starken Trend, unabhängig von jedem Niveau",
+     "Nur samstags und sonntags, wenn ohnehin nicht gehandelt wird"
+    ],
+    "e": "Ein Spinning Top ist am Ende eines Trends an einem wichtigen Niveau am bedeutsamsten; ohne Kontext ist er weniger aussagekräftig."
+   },
+   {
+    "q": "Sieh hin: kleiner Körper, ähnliche Dochte auf beiden Seiten — was ist das?",
+    "o": [
+     "Eine Art Engulfing-Muster, das das vorige verschluckt",
+     "Ein Marubozu, eine starke Kerze ohne Dochte",
+     "Eine Piercing Line, die tief in den vorigen Körper eindringt",
+     "Spinning Top"
+    ],
+    "e": "Ein kleiner Körper mit ähnlich langen Dochten auf beiden Seiten deutet auf einen klassischen Spinning Top."
+   }
+  ]
+ },
+ "212": {
+  "t": "Das Belt-Hold-Muster",
+  "s": "Eine starke Eröffnung, die die Richtung sofort zeigt",
+  "cards": [
+   {
+    "t": "Was ist ein bullischer Belt Hold?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">bullischer Belt Hold</strong> ist eine Kerze, die am TIEFSTEN Punkt der Periode eröffnet (kein unterer Docht) und dann kräftig höher schließt, mit langem Körper — sie signalisiert sofortige, starke Käuferkontrolle ab der Eröffnung.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"21.3\" width=\"16\" height=\"106.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bullischer Belt Hold: eröffnet am Tief, schließt kräftig höher, kein unterer Docht</p>"
+   },
+   {
+    "t": "Was ist ein bärischer Belt Hold?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">bärischer Belt Hold</strong> ist sein Spiegelbild: Er eröffnet am HÖCHSTEN Punkt der Periode (kein oberer Docht) und schließt dann kräftig tiefer — er signalisiert sofortige, starke Verkäuferkontrolle.</p>"
+   },
+   {
+    "t": "Warum zählt, dass er sofortige Kontrolle ab der Eröffnung zeigt?",
+    "b": "<p>Während viele Muster das am ENDE der Periode entstandene Gleichgewicht zeigen, zeigt der Belt Hold, dass <strong style=\"color:#CC66FF\">vom Moment der Eröffnung an</strong> klar war, welche Seite (Käufer/Verkäufer) dominierte — ohne anfängliche Unentschlossenheit oder „Schlacht“.</p>"
+   },
+   {
+    "t": "Warum zählt auch hier die Bestätigung?",
+    "b": "<p>Wie jedes Kerzenmuster ist der Belt Hold <strong style=\"color:#CC66FF\">bei hohem Volumen verlässlicher</strong> und mit Bestätigung durch die nächste Kerze — allein und isoliert ist er ein schwächeres Signal als mit Kontext und Bestätigung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das bullische Belt-Hold-Muster?",
+    "o": [
+     "Es eröffnet am Tief der Periode und schließt kräftig höher",
+     "Es besteht aus zwei gleich großen Kerzen, was der Definition widerspricht",
+     "Nur eine winzige, unbedeutende Kerze ohne weiteres Merkmal",
+     "Es eröffnet am Hoch der Periode und schließt tiefer, ein bärisches Muster"
+    ],
+    "e": "Ein bullischer Belt Hold eröffnet am tiefsten Punkt der Periode und schließt dann kräftig höher."
+   },
+   {
+    "q": "Was kennzeichnet das bärische Belt-Hold-Muster?",
+    "o": [
+     "Es eröffnet am Hoch und schließt kräftig tiefer",
+     "Es besteht stets aus zwei Kerzen, ebenfalls gegen die Ein-Kerzen-Definition",
+     "Es besteht nur aus langen Dochten ohne Körper, gegen die Belt-Hold-Definition",
+     "Es eröffnet am Tief und schließt höher, was die bullische Variante beschreibt"
+    ],
+    "e": "Ein bärischer Belt Hold eröffnet am höchsten Punkt der Periode und schließt dann kräftig tiefer."
+   },
+   {
+    "q": "Warum ist der Belt Hold beim Anzeigen sofortiger Kontrolle besonders?",
+    "o": [
+     "Schon ab der Eröffnung war klar, welche Seite die Periode dominierte",
+     "Weil er sich stets mitten in der Periode bildet, nicht bei der Eröffnung",
+     "Ist er nicht, er ist wie jedes andere Kerzenmuster am Markt",
+     "Weil er nur am Wochenende vorkommt, nie an Werktagen"
+    ],
+    "e": "Der Belt Hold zeigt, dass vom Moment der Eröffnung an klar war, welche Seite dominierte."
+   },
+   {
+    "q": "Warum zählt auch beim Belt Hold die Bestätigung?",
+    "o": [
+     "Tut sie nicht, allein ist er in jedem Fall ein ausreichendes Signal",
+     "Weil der Belt Hold dem Trader nie ein nützliches Signal gibt",
+     "Er ist bei hohem Volumen und Bestätigung durch die nächste Kerze verlässlicher",
+     "Weil die Bestätigung das ursprüngliche Signal stets übersteuert und entwertet"
+    ],
+    "e": "Wie jedes Kerzenmuster ist der Belt Hold bei hohem Volumen und mit Bestätigung verlässlicher."
+   }
+  ]
+ },
+ "213": {
+  "t": "Runde Zahlen als psychologische Niveaus",
+  "s": "Warum der Kurs oft bei 100 $ oder 50.000 $ „hängen bleibt“",
+  "cards": [
+   {
+    "t": "Warum wirken runde Zahlen als Unterstützung/Widerstand?",
+    "b": "<p>Runde Kurszahlen (z. B. 100 $, 50 $, 50.000 $ bei Bitcoin) wirken oft als <strong style=\"color:#CC66FF\">psychologische Niveaus</strong> — viele Trader platzieren (bewusst oder nicht) Orders an diesen „runden“ Niveaus, was eine echte, handelbare Bündelung erzeugt.</p>"
+   },
+   {
+    "t": "Warum ist dieses Niveau eher psychologisch als „technisch“?",
+    "b": "<p>Anders als ein früheres Hoch/Tief <strong style=\"color:#CC66FF\">stammt eine runde Zahl nicht aus dem vergangenen Marktverhalten</strong>, sondern schlicht aus der Neigung des menschlichen Gehirns, in runden, leicht merkbaren Zahlen zu denken.</p>"
+   },
+   {
+    "t": "Wie kann man das praktisch nutzen?",
+    "b": "<p>Liegt das Ziel oder der Stop-Loss eines Trades <strong style=\"color:#CC66FF\">direkt bei einer runden Zahl</strong>, rechne dort mit stärkerem Widerstand/stärkerer Unterstützung als bei einem „zufälligen“ Kurs — es lohnt sich, deine Niveaus etwas daneben zu setzen, nicht genau auf die runde Zahl.</p>"
+   },
+   {
+    "t": "Warum sind manche runden Zahlen stärker als andere?",
+    "b": "<p><strong style=\"color:#CC66FF\">„Rundere“ Zahlen</strong> (z. B. 100.000 $ gegenüber 99.850 $) haben typischerweise eine stärkere psychologische Wirkung — je runder und einprägsamer eine Zahl, desto wahrscheinlicher beobachten sie viele Trader.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum können runde Zahlen als Unterstützung/Widerstand wirken?",
+    "o": [
+     "Viele Trader platzieren Orders an diesen Niveaus, was eine Bündelung erzeugt",
+     "Weil das Gesetz in jedem Fall den Handel an runden Zahlen vorschreibt",
+     "Weil die Börse sie offiziell festlegt; das ist amtliche Praxis",
+     "Weil runde Zahlen stets automatisch höheres Volumen bedeuten"
+    ],
+    "e": "Viele Trader platzieren Orders an runden, leicht merkbaren Zahlen, was eine echte Bündelung erzeugt."
+   },
+   {
+    "q": "Warum ist ein Niveau an einer runden Zahl eher psychologisch als technisch?",
+    "o": [
+     "Weil es zwischen beiden keinen echten Unterschied gibt; praktisch dasselbe",
+     "Es stammt nicht aus vergangenem Marktverhalten, sondern aus dem Denken in runden Zahlen",
+     "Weil es technisch ist und wie ein Hoch oder Tief aus dem vergangenen Kurs stammt",
+     "Weil runde Zahlen sich stets zufällig bilden, ohne jede Logik"
+    ],
+    "e": "Ein Niveau an einer runden Zahl stammt nicht aus vergangenem Marktverhalten, sondern aus dem Denken in runden Zahlen."
+   },
+   {
+    "q": "Was solltest du tun, wenn das Ziel eines Trades direkt bei einer runden Zahl liegt?",
+    "o": [
+     "Das Niveau etwas daneben setzen, mit Rücksicht auf stärkeren Widerstand/stärkere Unterstützung",
+     "Es genau auf die runde Zahl setzen, weil das stets optimal ist",
+     "Stets jeden Handel nahe runden Zahlen meiden, risikolos",
+     "Die Existenz runder Zahlen in jedem Fall völlig ignorieren"
+    ],
+    "e": "Das Niveau etwas daneben setzen, mit Rücksicht auf stärkeren Widerstand/stärkere Unterstützung dort."
+   },
+   {
+    "q": "Warum sind manche runden Zahlen stärker als andere?",
+    "o": [
+     "Jede runde Zahl ist stets genau gleich stark, ausnahmslos",
+     "„Rundere“, einprägsamere Zahlen haben eine stärkere psychologische Wirkung",
+     "Weil die Stärke runder Zahlen zufällig ist, ohne Muster dahinter",
+     "Weil kleinere Zahlen stets stärker sind als größere runde Zahlen"
+    ],
+    "e": "„Rundere“ und einprägsamere Zahlen haben typischerweise eine stärkere psychologische Wirkung."
+   },
+   {
+    "q": "Mit welchen früher gelernten Konzepten hängt das Phänomen runder Zahlen zusammen?",
+    "o": [
+     "Mit der Theorie der Kerzenmuster",
+     "Mit den Begriffen Hebel und Margin",
+     "Nur mit dem Ausführungsmodell des Brokers, mit keinem anderen Konzept",
+     "Mit Unterstützung/Widerstand und dem Konfluenzprinzip"
+    ],
+    "e": "Das Phänomen runder Zahlen ist eng mit Unterstützung/Widerstand und dem Konfluenzprinzip verbunden."
+   }
+  ]
+ },
+ "220": {
+  "t": "Das Konzept des Volume Delta",
+  "s": "Die Differenz zwischen Kauf- und Verkaufsdruck messen",
+  "cards": [
+   {
+    "t": "Was ist Volume Delta?",
+    "b": "<p><strong style=\"color:#CC66FF\">Volume Delta</strong> ist die DIFFERENZ zwischen dem Volumen marktbezogener (aggressiver) Kauf- und Verkaufsorders — ein positives Delta signalisiert mehr Kaufaggression, ein negatives mehr Verkaufsaggression.</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich vom klassischen Gesamtvolumen?",
+    "b": "<p>Das klassische Volumen zeigt nur, <strong style=\"color:#CC66FF\">WIE VIEL gehandelt</strong> wurde — das Delta zeigt auch, wie viel davon aggressives Kaufen und wie viel aggressives Verkaufen war, und gibt so feineren Einblick.</p>"
+   },
+   {
+    "t": "Warum ist Delta-Divergenz nützlich?",
+    "b": "<p>Steigt der Kurs, <strong style=\"color:#CC66FF\">aber das Volume Delta wird negativ</strong> (mehr aggressives Verkaufen als Kaufen), kann das eine Divergenz signalisieren — schwächer werdende Kaufkraft dahinter, obwohl der Kurs noch steigt.</p>"
+   },
+   {
+    "t": "Warum ist es für die meisten Anfänger ein fortgeschritteneres Werkzeug?",
+    "b": "<p>Volume Delta erfordert <strong style=\"color:#CC66FF\">Echtzeitdaten auf Tick-Ebene</strong>, die nicht auf jeder Plattform verfügbar sind, und seine Deutung braucht mehr Erfahrung als die klassische Volumenanalyse.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Volume Delta?",
+    "o": [
+     "Die vom Broker berechnete durchschnittliche Tagesprovision",
+     "Die Differenz zwischen dem Volumen von Markt-Kauf- und -Verkaufsorders",
+     "Die tägliche Änderung der Marktkapitalisierung eines Unternehmens",
+     "Die Differenz zwischen heutigem und gestrigem Volumen"
+    ],
+    "e": "Volume Delta ist die Differenz zwischen dem Volumen von Markt-Kauf- und -Verkaufsorders."
+   },
+   {
+    "q": "Worin unterscheidet es sich vom klassischen Volumen?",
+    "o": [
+     "Es zeigt, wie viel aggressives Kaufen bzw. Verkaufen war",
+     "Das klassische Volumen liefert stets genauere Daten",
+     "Volume Delta hat nie etwas mit dem Handel zu tun",
+     "Kein Unterschied, beide sind genau gleich"
+    ],
+    "e": "Das klassische Volumen zeigt nur die Menge; das Delta auch den Anteil aggressiven Kaufens gegenüber Verkaufens."
+   },
+   {
+    "q": "Was kann ein negatives Delta bei steigendem Kurs signalisieren?",
+    "o": [
+     "Nichts, diese Lage kann tatsächlich nie eintreten",
+     "Divergenz, schwächer werdende Kaufkraft dahinter",
+     "Stets einen sofortigen, weiteren, garantierten Kursanstieg",
+     "Wachsenden, gesunden Kaufdruck am Markt"
+    ],
+    "e": "Ein negatives Delta bei steigendem Kurs kann Divergenz signalisieren, schwächer werdende Kaufkraft."
+   },
+   {
+    "q": "Warum ist es für Anfänger ein fortgeschritteneres Werkzeug?",
+    "o": [
+     "Ist es nicht, es ist für jeden sofort leicht zu verstehen",
+     "Es braucht Echtzeitdaten auf Tick-Ebene, die selten verfügbar sind",
+     "Weil Aufsichtsbehörden Privatanlegern Delta-Daten verwehren",
+     "Weil es sich überhaupt nur im Forex berechnen lässt"
+    ],
+    "e": "Volume Delta erfordert Echtzeitdaten auf Tick-Ebene, die nicht auf jeder Plattform verfügbar sind."
+   },
+   {
+    "q": "Was bedeutet ein positives Volume Delta?",
+    "o": [
+     "Es fand mehr aggressives Kaufen als Verkaufen statt",
+     "Es fand mehr aggressives Verkaufen als Kaufen statt",
+     "Den offiziellen, vollständigen Handelsstopp des Marktes für den Tag",
+     "Ein Tagesvolumen von genau null"
+    ],
+    "e": "Ein positives Delta bedeutet, dass mehr aggressives Kaufen als Verkaufen stattfand."
+   }
+  ]
+ },
+ "221": {
+  "t": "Das Absorptionsphänomen",
+  "s": "Wenn selbst schweres Volumen den Kurs nicht weiterbewegen kann",
+  "cards": [
+   {
+    "t": "Was ist Absorption?",
+    "b": "<p><strong style=\"color:#CC66FF\">Absorption</strong> liegt vor, wenn an einem Kursniveau SCHWERES VOLUMEN gehandelt wird, der Kurs sich aber nicht nennenswert weiterbewegt — als würde jemand den Druck „aufsaugen“, ohne den Kurs ziehen zu lassen.</p>"
+   },
+   {
+    "t": "Was nimmt dieses Phänomen an?",
+    "b": "<p>Die Theorie besagt, dass hinter dem Niveau <strong style=\"color:#CC66FF\">eine große Gegenorder</strong> steht (z. B. ein institutioneller Käufer), die bereit ist, jeden Verkauf zu „absorbieren“, ohne den Kurs fallen zu lassen — was auf starke Unterstützung/starken Widerstand hindeuten kann.</p>"
+   },
+   {
+    "t": "Warum ist sie in Echtzeit schwer verlässlich zu erkennen?",
+    "b": "<p>Absorption lässt sich sicher nur <strong style=\"color:#CC66FF\">im Nachhinein erkennen, indem man hohes Volumen und geringe Kursbewegung zusammen beobachtet</strong> — in Echtzeit ist sie schwer von einer einfachen, vorübergehenden Pause zu unterscheiden.</p>"
+   },
+   {
+    "t": "Wie hängt sie mit dem früher gelernten Volumenprofil zusammen?",
+    "b": "<p>Absorption erzeugt im Volumenprofil oft <strong style=\"color:#CC66FF\">High Volume Nodes (HVN)</strong> — diese Niveaus, an denen „Absorption“ stattfand, können später als wichtige Unterstützung/Widerstand wirken.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Absorption?",
+    "o": [
+     "Schweres Volumen, und doch bewegt sich der Kurs nicht weiter",
+     "Die monatliche Gesamtstatistik des Trading-Journals",
+     "Schnelle Bewegung bei niedrigem Volumen",
+     "Eine feste, verpflichtende Regel für das Stop-Loss/Take-Profit-Verhältnis"
+    ],
+    "e": "Absorption liegt vor, wenn sich der Kurs trotz schweren Volumens nicht nennenswert weiterbewegt."
+   },
+   {
+    "q": "Was nimmt dieses Phänomen an?",
+    "o": [
+     "Volumen beeinflusst den Kurs nie",
+     "Der Markt bewegt sich zufällig",
+     "Eine große Gegenorder saugt den Druck auf",
+     "Der Broker manipuliert den Kurs"
+    ],
+    "e": "Eine große Gegenorder kann den Druck aufsaugen, ohne den Kurs ziehen zu lassen."
+   },
+   {
+    "q": "Warum ist sie in Echtzeit schwer zu erkennen?",
+    "o": [
+     "Weil Absorption überhaupt nie stattfindet",
+     "Nur im Nachhinein, durch gemeinsame Betrachtung von Volumen und Kursbewegung",
+     "Ist sie nicht, sie ist sofort sichtbar",
+     "Sie kommt nur im Devisenhandel vor"
+    ],
+    "e": "Absorption lässt sich nur im Nachhinein erkennen, indem man hohes Volumen und geringe Kursbewegung zusammen beobachtet."
+   },
+   {
+    "q": "Mit welchem Konzept hängt sie zusammen?",
+    "o": [
+     "Mit den Fibonacci-Zeitzonen",
+     "Mit den High Volume Nodes des Volumenprofils",
+     "Mit dem Tageskalender",
+     "Mit dem Modell des Brokers"
+    ],
+    "e": "Absorption erzeugt im Volumenprofil oft High Volume Nodes (HVN)."
+   },
+   {
+    "q": "Was kann Absorption an einem Niveau signalisieren?",
+    "o": [
+     "Ein schwaches, unbedeutendes Niveau",
+     "Starke Unterstützung/starken Widerstand",
+     "Eine sofortige, scharfe Bewegung",
+     "Einen vollständigen Marktstillstand"
+    ],
+    "e": "Absorption kann starke Unterstützung/starken Widerstand signalisieren, weil dort jemand große Mengen aufzunehmen bereit ist."
+   }
+  ]
+ },
+ "222": {
+  "t": "RSI über mehrere Zeitrahmen schichten",
+  "s": "Wenn du kurz- und langfristiges Momentum gleichzeitig beobachtest",
+  "cards": [
+   {
+    "t": "Was ist das Konzept der RSI-Schichtung über Zeitrahmen?",
+    "b": "<p>Statt den RSI nur auf EINEM Zeitrahmen (z. B. 5 Minuten) zu betrachten, untersucht die <strong style=\"color:#CC66FF\">Mehrzeitrahmen-Schichtung</strong> den RSI zugleich auf kürzeren (z. B. 5 Minuten) UND längeren (z. B. Stunde, Tag) Zeitrahmen.</p>"
+   },
+   {
+    "t": "Warum ist es ein stärkeres Signal, wenn der RSI mehrerer Zeitrahmen übereinstimmt?",
+    "b": "<p>Zeigen der <strong style=\"color:#CC66FF\">kurz- UND langfristige RSI</strong> in dieselbe Richtung (z. B. beide überverkauft oder beide mit steigendem Momentum), ist das ein weit verlässlicheres Signal als der Blick auf einen einzelnen Zeitrahmen.</p>"
+   },
+   {
+    "t": "Was, wenn sich der RSI verschiedener Zeitrahmen widerspricht?",
+    "b": "<p>Ist der kurzfristige RSI <strong style=\"color:#CC66FF\">überkauft, der langfristige aber weit davon entfernt</strong>, kann das nahelegen, dass nur eine kurzfristige Korrektur innerhalb des längeren Trends wahrscheinlich ist, keine volle Umkehr.</p>"
+   },
+   {
+    "t": "Warum hängt das mit der früher gelernten Mehrzeitrahmenanalyse zusammen?",
+    "b": "<p>Diese Technik ist eine konkrete, RSI-spezifische Anwendung der früher gelernten <strong style=\"color:#CC66FF\">Mehrzeitrahmenanalyse</strong> — dasselbe Prinzip (kleines und großes Bild zusammen betrachten), auf einen bestimmten Indikator angewandt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Konzept der RSI-Schichtung über Zeitrahmen?",
+    "o": [
+     "Nur den Tages-RSI betrachten, andere Zeitrahmen nie untersuchen",
+     "Den RSI ganz weglassen und stets einen anderen Indikator nutzen",
+     "Den RSI stets auf einem einzigen Zeitrahmen betrachten, andere ignorieren",
+     "Den RSI zugleich auf kürzeren und längeren Zeitrahmen untersuchen"
+    ],
+    "e": "RSI-Schichtung über Zeitrahmen bedeutet, den RSI zugleich auf kürzeren und längeren Zeitrahmen zu untersuchen."
+   },
+   {
+    "q": "Warum ist es ein stärkeres Signal, wenn der RSI mehrerer Zeitrahmen übereinstimmt?",
+    "o": [
+     "Ist es nicht, es ist stets so verlässlich wie ein einzelner Zeitrahmen",
+     "Zeigt der RSI mehrerer Zeitrahmen in dieselbe Richtung, ist das Signal weit verlässlicher",
+     "Weil sich der RSI nie auf mehreren Zeitrahmen nutzen lässt, nur auf einem",
+     "Weil sich mehrere Zeitrahmen in der Praxis stets widersprechen"
+    ],
+    "e": "Zeigt der RSI mehrerer Zeitrahmen in dieselbe Richtung, ist das Signal weit verlässlicher als bei einem einzelnen Zeitrahmen."
+   },
+   {
+    "q": "Was kann es signalisieren, wenn der kurzfristige RSI überkauft, der langfristige aber weit davon entfernt ist?",
+    "o": [
+     "Dass nur eine kurzfristige Korrektur innerhalb des längeren Trends wahrscheinlich ist",
+     "Dass der RSI defekt ist, ein technischer Fehler in der Berechnung",
+     "Dass jede Position sofort zu schließen ist, unabhängig von den Bedingungen",
+     "Stets eine volle Trendumkehr, der langfristige Trend ändert sich also"
+    ],
+    "e": "Ist der kurzfristige RSI überkauft, der langfristige aber nicht, kann das nur eine kurzfristige Korrektur signalisieren."
+   },
+   {
+    "q": "Mit welchem früher gelernten Konzept hängt diese Technik zusammen?",
+    "o": [
+     "Mit dem Lesen des Orderbuchs",
+     "Mit der Theorie der Short Squeezes",
+     "Mit dem Timing von Positionseinstiegen",
+     "Mit der Mehrzeitrahmenanalyse"
+    ],
+    "e": "Diese Technik ist eine konkrete, RSI-spezifische Anwendung der früher gelernten Mehrzeitrahmenanalyse."
+   },
+   {
+    "q": "Welches Prinzip teilen Mehrzeitrahmenanalyse und RSI-Schichtung?",
+    "o": [
+     "Nur der kürzeste Zeitrahmen zählt wirklich; die anderen ignorieren",
+     "Der lange Zeitrahmen übersteuert den kurzen stets automatisch",
+     "Sie teilen kein Prinzip; es bleiben völlig unabhängige Konzepte",
+     "Kleines und großes Bild zusammen zu betrachten führt zu stärkeren Entscheidungen"
+    ],
+    "e": "Das gemeinsame Prinzip: Kleines und großes Bild zusammen zu betrachten führt zu stärkeren, verlässlicheren Entscheidungen."
+   }
+  ]
+ },
+ "228": {
+  "t": "Harmonische Muster — der Gartley",
+  "s": "Geometrische Muster auf Basis exakter Fibonacci-Verhältnisse",
+  "cards": [
+   {
+    "t": "Was ist das Konzept harmonischer Muster?",
+    "b": "<p><strong style=\"color:#CC66FF\">Harmonische Muster</strong> (Gartley, Butterfly, Bat und andere) sind geometrisch genau definierte Muster auf Basis aufeinanderfolgender, exakter Fibonacci-Verhältnisse, die mögliche Wendepunkte signalisieren.</p>"
+   },
+   {
+    "t": "Wie ist der Gartley grundlegend aufgebaut?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Gartley</strong> hat fünf Punkte (X, A, B, C, D), wobei jeder Schenkel (XA, AB, BC, CD) in einem festgelegten Fibonacci-Verhältnis zum vorigen steht — Punkt „D“ ist die mögliche Einstiegs-/Umkehrzone.</p>"
+   },
+   {
+    "t": "Warum verlangen diese Muster hohe Präzision?",
+    "b": "<p>Harmonische Muster verlangen <strong style=\"color:#CC66FF\">strenge, mathematisch exakte Verhältnisse</strong> — liegen die Verhältnisse nicht nah genug an den Fibonacci-Zielen, gilt das Muster als ungültig, anders als viele lockerer definierte Chartmuster.</p>"
+   },
+   {
+    "t": "Warum als fortgeschrittenes Werkzeug mit viel Übungsbedarf behandeln?",
+    "b": "<p>Harmonische Muster genau zu erkennen und zu vermessen erfordert <strong style=\"color:#CC66FF\">viel Übung und spezielle Softwareunterstützung</strong> — ein Werkzeug für fortgeschrittenere, darauf spezialisierte Trader, keine Anfängertechnik.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Konzept harmonischer Muster?",
+    "o": [
+     "Zufällige, musterlose Chartformen ohne Logik oder System",
+     "Formen, die nur über das Volumen definiert sind und andere Faktoren ignorieren",
+     "Geometrisch genaue Muster auf Basis exakter Fibonacci-Verhältnisse",
+     "Ein Maß des Tagesdurchschnittskurses, das zu einem anderen Thema gehört"
+    ],
+    "e": "Harmonische Muster sind geometrisch genau definierte Muster auf Basis exakter Fibonacci-Verhältnisse."
+   },
+   {
+    "q": "Aus wie vielen Punkten besteht der Grundaufbau des Gartley?",
+    "o": [
+     "5 Punkte (X, A, B, C, D)",
+     "Nur 2 Punkte, zu wenig, um ein komplexes Muster zu beschreiben",
+     "Nur 1 Punkt, der im Chart keine echte Struktur bilden würde",
+     "10 Punkte, zu viele für ein klassisches harmonisches Muster"
+    ],
+    "e": "Der Gartley hat fünf Punkte (X, A, B, C, D) mit festgelegten Fibonacci-Verhältnissen."
+   },
+   {
+    "q": "Welcher Punkt ist die mögliche Einstiegs-/Umkehrzone des Gartley?",
+    "o": [
+     "Punkt D",
+     "Punkt X, der Ausgangsbezugspunkt des Musters",
+     "Es gibt keinen bestimmten Einstiegspunkt; das Muster gibt kein solches Signal",
+     "Punkt A, nur das erste Zwischenelement des Musters"
+    ],
+    "e": "Punkt „D“ ist die mögliche Einstiegs-/Umkehrzone des Gartley, an der sich das Muster vollendet."
+   },
+   {
+    "q": "Warum verlangen harmonische Muster hohe Präzision?",
+    "o": [
+     "Weil sie nur theoretisch sind und im echten Trading nicht existieren",
+     "Weil sich harmonische Muster nie auf echte Märkte anwenden lassen",
+     "Sie verlangen strenge Fibonacci-Verhältnisse, sonst ist das Muster ungültig",
+     "Tun sie nicht, jedes ungefähre Verhältnis bleibt akzeptabel"
+    ],
+    "e": "Harmonische Muster verlangen strenge, mathematisch exakte Verhältnisse."
+   },
+   {
+    "q": "Warum gilt die Analyse harmonischer Muster als fortgeschrittene Technik?",
+    "o": [
+     "Weil harmonische Muster stets einfacher sind als klassische Chartmuster",
+     "Weil jeder sie sofort beherrscht, ohne Übung oder Vorwissen",
+     "Weil sie nur Anfängern empfohlen wird und erfahrenen Tradern nichts nützt",
+     "Genaues Erkennen braucht viel Übung und spezielle Software"
+    ],
+    "e": "Das Erkennen harmonischer Muster erfordert viel Übung und spezielle Softwareunterstützung."
+   }
+  ]
+ },
+ "229": {
+  "t": "Das AB=CD-Muster",
+  "s": "Das einfachste harmonische Muster, ein guter Ausgangspunkt",
+  "cards": [
+   {
+    "t": "Was ist das AB=CD-Muster?",
+    "b": "<p><strong style=\"color:#CC66FF\">AB=CD</strong> ist die einfachste Form harmonischer Muster — zwei aufeinanderfolgende Kursschenkel (AB und CD), wobei LÄNGE und meist auch DAUER des CD-Schenkels ungefähr dem AB-Schenkel entsprechen.</p>"
+   },
+   {
+    "t": "Warum ist es gegenüber dem komplexeren Gartley ein guter Ausgangspunkt?",
+    "b": "<p>AB=CD hat <strong style=\"color:#CC66FF\">weniger Punkte und einfachere Regeln</strong> als ein vollständiger Gartley oder Butterfly — ein gutes Übungsfeld, bevor man die komplexeren 5-Punkte-Muster versucht.</p>"
+   },
+   {
+    "t": "Welches Fibonacci-Verhältnis kennzeichnet das BC-Retracement?",
+    "b": "<p>Das Retracement zwischen den Punkten B und C beträgt typischerweise <strong style=\"color:#CC66FF\">61,8 % oder 78,6 %</strong> des AB-Schenkels — das hilft zu bestätigen, dass es ein echtes AB=CD-Muster ist.</p>"
+   },
+   {
+    "t": "Warum zählt auch hier die Bestätigung?",
+    "b": "<p>Wie jedes harmonische Muster ist AB=CD <strong style=\"color:#CC66FF\">nur ein Wahrscheinlichkeitssignal</strong> — ist Punkt „D“ erreicht, lohnt es sich, auf eine bestätigende Kerze oder ein Volumensignal zu warten, bevor man sich voll auf die Position festlegt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das AB=CD-Muster?",
+    "o": [
+     "Das komplexeste harmonische Muster überhaupt",
+     "Einer der kostenpflichtigen Abo-Dienste des Brokers",
+     "Eine Art Indikator, der das Volumen genau misst",
+     "Die einfachste Form harmonischer Muster, mit zwei ähnlichen Schenkeln"
+    ],
+    "e": "AB=CD ist das einfachste harmonische Muster, mit zwei aufeinanderfolgenden, ähnlich langen Schenkeln."
+   },
+   {
+    "q": "Warum ist es ein guter Ausgangspunkt für komplexere Muster?",
+    "o": [
+     "Ist es nicht, man sollte stets mit dem Gartley zu lernen beginnen",
+     "Weil das AB=CD-Muster an echten Märkten nie vorkommt",
+     "Es hat weniger Punkte und einfachere Regeln",
+     "Weil AB=CD stets viel weniger verlässlich ist als der Gartley"
+    ],
+    "e": "Es hat weniger Punkte und einfachere Regeln, ein gutes Übungsfeld vor komplexeren Mustern."
+   },
+   {
+    "q": "Welches Verhältnis kennzeichnet das BC-Retracement?",
+    "o": [
+     "Stets genau 50 %, ausnahmslos",
+     "61,8 % oder 78,6 %",
+     "Stets genau 100 %, nie weniger",
+     "Für diesen Schenkel gibt es nie ein festgelegtes Verhältnis"
+    ],
+    "e": "Das BC-Retracement beträgt typischerweise 61,8 % oder 78,6 % des AB-Schenkels."
+   },
+   {
+    "q": "Warum zählt auch an Punkt „D“ die Bestätigung?",
+    "o": [
+     "Weil das AB=CD-Muster stets ein Fehlsignal gibt",
+     "Weil Punkt „D“ stets genau am Hoch liegt",
+     "Tut sie nicht, das Muster allein ist stets ausreichende Garantie",
+     "Es ist nur ein Wahrscheinlichkeitssignal, daher lohnt sich das Warten auf Kerze oder Volumen"
+    ],
+    "e": "AB=CD ist nur ein Wahrscheinlichkeitssignal, daher lohnt sich das Warten auf Bestätigung an Punkt „D“."
+   },
+   {
+    "q": "Worin ähnelt AB=CD dem Gartley?",
+    "o": [
+     "Beide sind geometrische Muster auf Basis von Fibonacci-Verhältnissen",
+     "Sie ähneln einander nicht im Geringsten",
+     "Der Gartley enthält an keiner Stelle Fibonacci-Verhältnisse",
+     "AB=CD ist stets größer als das Gartley-Muster"
+    ],
+    "e": "Beide gehören zur Familie harmonischer Muster, auf Basis von Fibonacci-Verhältnissen."
+   }
+  ]
+ }
+});
