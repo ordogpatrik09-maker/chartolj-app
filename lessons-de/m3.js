@@ -2229,3 +2229,1191 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 3: Lektionen 177–240 ----
+Object.assign(window.LESSONS_DE, {
+ "177": {
+  "t": "Ein Erholungsplan nach einem Drawdown",
+  "s": "Konkrete Schritte, nachdem eine schlechte Serie dein Konto zerzaust hat",
+  "cards": [
+   {
+    "t": "Warum für diese Lage einen eigenen Plan machen?",
+    "b": "<p>Nach einem erheblichen <strong style=\"color:#FF3D5A\">Drawdown</strong> ist der Trader psychologisch besonders verletzlich — genau dann ist das Risiko am höchsten, die Lage mit hastigen, emotionalen Entscheidungen „schnell“ reparieren zu wollen.</p>"
+   },
+   {
+    "t": "Schritt eins: vorübergehende Einsatzreduzierung",
+    "b": "<p>Auch gemäß den früher gelernten Kelly-Prinzipien lohnt es sich nach einem erheblichen Drawdown, <strong style=\"color:#FF3D5A\">die Positionsgröße vorübergehend zu senken</strong> — das verringert das Risiko weiterer Verluste, während du Selbstvertrauen und Stabilität zurückgewinnst.</p>"
+   },
+   {
+    "t": "Schritt zwei: objektive Prüfung statt emotionaler Reaktion",
+    "b": "<p>Statt die Strategie sofort emotional zu ändern, <strong style=\"color:#FF3D5A\">geh dein Journal objektiv durch</strong> — war der Drawdown ein Fehler der Strategie oder nur eine Strecke einer statistisch erwartbaren Verlustserie?</p>"
+   },
+   {
+    "t": "Schritt drei: schrittweiser Wiederaufbau",
+    "b": "<p>Statt sofort wieder mit voller Größe zu handeln, <strong style=\"color:#FF3D5A\">erhöhe die Positionsgröße schrittweise, in kleinen Stufen</strong>, während Selbstvertrauen und beständige Leistung zurückkehren.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist ein Trader nach einem erheblichen Drawdown psychologisch verletzlich?",
+    "o": [
+     "Wegen des Drangs, es schnell zu reparieren, ist das Risiko hastiger, emotionaler Entscheidungen höher",
+     "Weil Drawdowns in der Trading-Praxis in Wahrheit nie vorkommen",
+     "Ist er nicht, er bleibt in jeder Lage gleich rational",
+     "Weil ein Drawdown die Entscheidungsfindung in jedem Fall verbessert"
+    ],
+    "e": "Nach einem erheblichen Drawdown ist das Risiko hastiger, emotionaler Entscheidungen höher."
+   },
+   {
+    "q": "Was ist der erste empfohlene Schritt nach einem erheblichen Drawdown?",
+    "o": [
+     "Die Positionsgröße vorübergehend zu senken",
+     "Das Trading vollständig und für immer zu beenden, als endgültige Entscheidung",
+     "Die Einsatzgröße sofort zu verdoppeln, um den Verlust schnell zurückzuholen",
+     "Sofort einen neuen Broker zu suchen, als ob das die eigentliche Ursache löste"
+    ],
+    "e": "Der erste empfohlene Schritt ist eine vorübergehende Senkung der Einsatzgröße."
+   },
+   {
+    "q": "Was bedeutet eine objektive Prüfung nach einem Drawdown?",
+    "o": [
+     "Nur auf die Meinung anderer zu hören, ohne eigene Analyse",
+     "Ein sofortiger, gefühlsbasierter Strategiewechsel ohne Zögern",
+     "Das Journal objektiv durchzugehen, um die Ursache des Drawdowns festzustellen",
+     "Das Journal in jedem Fall völlig zu ignorieren"
+    ],
+    "e": "Eine objektive Prüfung analysiert die Ursache des Drawdowns emotionslos anhand des Journals."
+   },
+   {
+    "q": "Wie sollte man die Positionsgröße nach einem Drawdown wieder aufbauen?",
+    "o": [
+     "Schrittweise, in kleinen Stufen, während das Selbstvertrauen zurückkehrt",
+     "Sofort ohne Zögern auf die volle, ursprüngliche Größe zurück",
+     "Nie wieder aufbauen, für immer bei reduzierter Größe bleiben",
+     "Zufällig, ganz ohne Muster oder Logik bei der Entscheidung"
+    ],
+    "e": "Es lohnt sich, die Positionsgröße schrittweise, in kleinen Stufen wieder aufzubauen."
+   },
+   {
+    "q": "Warum ist schrittweiser Wiederaufbau statt sofortiger voller Rückkehr wichtig?",
+    "o": [
+     "Weil schrittweiser Aufbau stets langsamer und daher schlechter ist",
+     "Ist er nicht, man muss immer sofort zur vollen Größe zurück",
+     "Er senkt das Risiko, in noch nicht stabilisiertem Zustand zu viel zu riskieren",
+     "Weil das Gesetz jedem Trader ausnahmslos schrittweisen Aufbau vorschreibt"
+    ],
+    "e": "Schrittweiser Wiederaufbau senkt das Risiko, in noch nicht stabilisiertem Zustand zu viel zu riskieren."
+   }
+  ]
+ },
+ "178": {
+  "t": "Beta-ausgeglichene Positionsgröße",
+  "s": "Wie man die Einsatzgröße an die Volatilität eines Werts anpasst",
+  "cards": [
+   {
+    "t": "Warum ist derselbe Dollareinsatz bei jedem Wert nicht ideal?",
+    "b": "<p>Steckst du denselben Dollarbetrag in einen Wert mit <strong style=\"color:#FF3D5A\">niedrigem Beta</strong> (stabil) und einen mit <strong style=\"color:#FF3D5A\">hohem Beta</strong> (volatil), unterscheidet sich dein tatsächliches Risiko deutlich, obwohl der Dollarbetrag gleich ist.</p>"
+   },
+   {
+    "t": "Wie passt man die Positionsgröße nach Beta an?",
+    "b": "<p>Ein einfacher Ansatz: Mit <strong style=\"color:#FF3D5A\">größerer Dollarposition bei Werten mit niedrigerem Beta und kleinerer bei Werten mit höherem Beta</strong> kannst du versuchen, das tatsächliche Risiko-Exposure zwischen verschiedenen Werten auszugleichen.</p>"
+   },
+   {
+    "t": "Der Zusammenhang mit ATR-basierter Positionsgröße",
+    "b": "<p>Dieser Ansatz folgt einer ähnlichen Logik wie die früher gelernte <strong style=\"color:#FF3D5A\">ATR-basierte Positionsgröße</strong> — beide zielen darauf, das ECHTE Risiko-Exposure zwischen Werten auszugleichen, nicht nur den nominalen Dollarbetrag.</p>"
+   },
+   {
+    "t": "Warum ist das wichtig, wenn du mehrere Werte gleichzeitig handelst?",
+    "b": "<p>Berücksichtigst du Beta-Unterschiede nicht, kannst du leicht <strong style=\"color:#FF3D5A\">unbewusst unverhältnismäßig größeres Risiko</strong> bei den volatileren Werten eingehen, selbst wenn deine Dollareinsätze gleich aussehen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist derselbe Dollareinsatz bei jedem Wert nicht ideal?",
+    "o": [
+     "Weil jeder Wert ausnahmslos dasselbe Beta hat",
+     "Weil Beta das Risiko unter keinen Umständen beeinflusst",
+     "Er ist immer ideal, der Dollarbetrag ist in jedem Fall das wichtigste Maß",
+     "Das tatsächliche Risiko kann sich trotz gleichem Dollarbetrag deutlich unterscheiden"
+    ],
+    "e": "Bei gleichem Dollarbetrag kann sich das tatsächliche Risiko zwischen Werten mit unterschiedlichem Beta deutlich unterscheiden."
+   },
+   {
+    "q": "Wie würdest du die Positionsgröße bei einem Wert mit hohem Beta anpassen?",
+    "o": [
+     "Mit einer größeren Dollarposition als bei einem Wert mit niedrigem Beta",
+     "Mit einer kleineren Dollarposition als bei einem Wert mit niedrigem Beta",
+     "Immer gleich groß, in jedem Fall unabhängig vom Beta",
+     "Indem man Beta ignoriert, weil es kein relevanter Faktor ist"
+    ],
+    "e": "Bei einem Wert mit hohem Beta lohnt sich eine kleinere Dollarposition, um das Risiko-Exposure auszugleichen."
+   },
+   {
+    "q": "Welchem früher gelernten Konzept ähnelt die Beta-basierte Positionsgröße?",
+    "o": [
+     "Nur dem Kelly-Kriterium, mit keinem anderen Konzept verwandt",
+     "Der Fixed-Fractional-Methode",
+     "Der Martingale-Strategie",
+     "Der ATR-basierten Positionsgröße"
+    ],
+    "e": "Die Beta-basierte Positionsgröße folgt einer ähnlichen Logik wie die ATR-basierte Positionsgröße."
+   },
+   {
+    "q": "Was ist das gemeinsame Ziel ATR- und Beta-basierter Positionsgröße?",
+    "o": [
+     "Das Risikomanagement bei jeder einzelnen Entscheidung völlig zu ignorieren",
+     "Nur die volatilsten Werte zu wählen und andere auszuschließen",
+     "Das echte Risiko-Exposure auszugleichen, nicht nur den nominalen Betrag",
+     "Den nominalen Dollarbetrag bei jedem Wert ausnahmslos zu maximieren"
+    ],
+    "e": "Beide Ansätze zielen darauf, das echte Risiko-Exposure zwischen Werten auszugleichen."
+   },
+   {
+    "q": "Was kann passieren, wenn man beim Handel mehrerer Werte Beta-Unterschiede ignoriert?",
+    "o": [
+     "Beta zu ignorieren senkt das Risiko stets automatisch",
+     "Das Risiko gleicht sich in jedem Fall von selbst aus",
+     "Man geht womöglich unbewusst unverhältnismäßig größeres Risiko bei volatileren Werten ein",
+     "Keine Folgen, es ist egal, wie man Positionen dimensioniert"
+    ],
+    "e": "Wer Beta-Unterschiede ignoriert, kann unbewusst unverhältnismäßig größeres Risiko eingehen."
+   }
+  ]
+ },
+ "187": {
+  "t": "Grundlagen der Risikoparität",
+  "s": "Wenn du Risiko statt Kapital gleich verteilst",
+  "cards": [
+   {
+    "t": "Was ist das Konzept der Risikoparität?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Risikoparität</strong> (Risk Parity) bedeutet, zwischen Strategien/Werten nicht einen gleichen DOLLARBETRAG, sondern einen gleichen RISIKOBEITRAG zu verteilen — unter Berücksichtigung der früher gelernten Volatilität und des Beta.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sie sich von einfacher, gleicher Kapitalverteilung?",
+    "b": "<p>Steckst du einen gleichen DOLLARBETRAG in eine <strong style=\"color:#FF3D5A\">Strategie mit niedriger und eine mit hoher Volatilität</strong>, dominiert die hochvolatile Strategie das Risiko des ganzen Portfolios — Risikoparität versucht, das auszugleichen.</p>"
+   },
+   {
+    "t": "Wie lässt sich das auf mehrere Daytrading-Strategien anwenden?",
+    "b": "<p>Fährst du gleichzeitig <strong style=\"color:#FF3D5A\">mehrere Strategien mit unterschiedlicher Volatilität</strong> (z. B. eine stabile Range-Strategie und eine volatile Momentum-Strategie), würdest du nach dem Risikoparitätsprinzip der volatileren Strategie weniger Kapital/Einsatz zuteilen.</p>"
+   },
+   {
+    "t": "Warum ist auch das kein perfektes Werkzeug?",
+    "b": "<p>Risikoparität erfordert <strong style=\"color:#FF3D5A\">genaue Volatilitätsschätzungen</strong>, die in der Realität nie perfekt sind — vergangene Volatilität garantiert keine künftige, wie du beim Backtesting gelernt hast.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Konzept der Risikoparität?",
+    "o": [
+     "Gleiche Risikobeiträge unter Berücksichtigung der Volatilität zu verteilen",
+     "Alles nur in die riskanteste Strategie zu stecken und andere auszuschließen",
+     "Das Risikomanagement bei jeder Strategie völlig zu ignorieren",
+     "Ausnahmslos gleiche Dollarbeträge auf jede Strategie zu verteilen"
+    ],
+    "e": "Risikoparität verteilt gleiche Risikobeiträge unter Berücksichtigung der Volatilität."
+   },
+   {
+    "q": "Worin unterscheidet sich Risikoparität von gleicher Dollarverteilung?",
+    "o": [
+     "Gleiche Dollarverteilung ist in jeder Lage besser als Risikoparität",
+     "Risikoparität bedeutet in jedem Fall geringeres Gesamtrisiko",
+     "Bei gleicher Dollarverteilung dominiert das volatilere Element das Risiko",
+     "Kein wesentlicher Unterschied, praktisch dasselbe"
+    ],
+    "e": "Bei gleicher Dollarverteilung dominiert das volatilere Element das Gesamtrisiko."
+   },
+   {
+    "q": "Wie lässt sich Risikoparität auf mehrere Daytrading-Strategien anwenden?",
+    "o": [
+     "Der volatileren Strategie weniger und der stabileren mehr Kapital zuzuteilen",
+     "Jeder Strategie ausnahmslos immer gleichen Dollareinsatz zuzuteilen",
+     "Nur die volatilste Strategie zu wählen und andere zu verwerfen",
+     "Bei der Zuteilung jede Risikoregel außer Acht zu lassen"
+    ],
+    "e": "Nach dem Risikoparitätsprinzip teilen wir volatileren Strategien weniger und stabileren mehr Kapital zu."
+   },
+   {
+    "q": "Warum ist auch Risikoparität kein perfektes Werkzeug?",
+    "o": [
+     "Sie braucht genaue Volatilitätsschätzungen, doch vergangene Daten garantieren nicht die Zukunft",
+     "Weil Risikoparität in der Praxis in keinem Fall anwendbar ist",
+     "Sie ist immer perfekt, dieser Ansatz hat keinerlei Schwächen",
+     "Weil das Gesetz ihren Einsatz in jeder Rechtsordnung gleich verbietet"
+    ],
+    "e": "Risikoparität braucht genaue Volatilitätsschätzungen, doch vergangene Daten garantieren kein künftiges Verhalten."
+   },
+   {
+    "q": "Auf welchen früher gelernten Konzepten baut Risikoparität auf?",
+    "o": [
+     "Volatilität und Beta",
+     "Nur auf Kerzenmustern, die Methode hat keine andere theoretische Grundlage",
+     "Nur auf dem täglichen Wirtschaftskalender, sie berücksichtigt keinen anderen Faktor",
+     "Nur auf dem Fibonacci-Retracement, das Konzept stützt sich auf keinen anderen Begriff"
+    ],
+    "e": "Das Konzept der Risikoparität baut auf den früher gelernten Konzepten Volatilität und Beta auf."
+   }
+  ]
+ },
+ "188": {
+  "t": "Scaling und Stop-Loss kombinieren",
+  "s": "Wie man den Stop beim schrittweisen Positionsaufbau handhabt",
+  "cards": [
+   {
+    "t": "Warum ist das Stop-Loss-Management beim Scaling in komplizierter?",
+    "b": "<p>Baust du eine Position mit der früher gelernten <strong style=\"color:#FF3D5A\">Scaling-in</strong>-Technik schrittweise auf, musst du mit jeder Aufstockung neu überlegen, wo das Stop-Loss-Niveau der Gesamtposition liegen soll.</p>"
+   },
+   {
+    "t": "Ein Ansatz: ein einziger Stop für die ganze Position",
+    "b": "<p>Eine Methode ist, für die GESAMTE Position <strong style=\"color:#FF3D5A\">ein einziges, gemeinsames Stop-Loss-Niveau</strong> festzulegen — einfacher, berücksichtigt aber nicht, dass die einzelnen Einstiege zu unterschiedlichen Kursen erfolgten.</p>"
+   },
+   {
+    "t": "Ein anderer Ansatz: ein eigener Stop für jeden Teil",
+    "b": "<p>Die andere Methode gibt <strong style=\"color:#FF3D5A\">jedem aufgestockten Teil einen eigenen Stop-Loss</strong> — das erlaubt genaueres Risikomanagement, erfordert aber aufwendigeres Nachverfolgen.</p>"
+   },
+   {
+    "t": "Warum sollte man das vorab statt spontan entscheiden?",
+    "b": "<p>Wie jede andere Risikoentscheidung lohnt es sich auch, <strong style=\"color:#FF3D5A\">die Art der Kombination von Scaling und Stop-Loss vorab</strong> im Trading-Plan festzulegen, nicht spontan und emotional zu improvisieren.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist das Stop-Loss-Management beim Scaling in komplizierter?",
+    "o": [
+     "Weil Scaling in den Einsatz eines Stop-Loss völlig ausschließt",
+     "Mit jedem neuen Teil muss auch der Stop der Gesamtposition neu berechnet werden",
+     "Ist es nicht, es ist in jedem Fall genau wie bei einem einzigen Einstieg",
+     "Weil Scaling in den Stop stets automatisch ohne Eingriff regelt"
+    ],
+    "e": "Beim schrittweisen Aufbau muss der Stop der Gesamtposition mit jeder Aufstockung neu durchdacht werden."
+   },
+   {
+    "q": "Was ist der Kern des Einzel-Stop-Ansatzes?",
+    "o": [
+     "Jedem Teil einen eigenen Stop-Loss zu geben und jeden einzeln zu führen",
+     "Nur dem letzten Teil einen Stop zu geben, den anderen keinen",
+     "Beim Scaling nie einen Stop-Loss zu nutzen und das Werkzeug ganz wegzulassen",
+     "Ein einziges, gemeinsames Stop-Loss-Niveau für die ganze Position festzulegen"
+    ],
+    "e": "Beim Einzel-Stop-Ansatz legen wir ein gemeinsames Stop-Loss-Niveau für die ganze Position fest."
+   },
+   {
+    "q": "Was ist der Vorteil des Ansatzes mit getrennten Stops?",
+    "o": [
+     "Er erfordert einfacheres Nachverfolgen als der Einzelansatz",
+     "Er erlaubt genaueres Risikomanagement unter Berücksichtigung unterschiedlicher Einstiegskurse",
+     "Es gibt weniger Stop-Loss-Orders zu verwalten",
+     "Er bedeutet stets automatisch und garantiert geringeres Risiko"
+    ],
+    "e": "Der Ansatz mit getrennten Stops erlaubt genaueres Risikomanagement unter Berücksichtigung der unterschiedlichen Einstiegskurse."
+   },
+   {
+    "q": "Warum sollte man die Kombination von Scaling und Stop-Loss vorab festlegen?",
+    "o": [
+     "Weil nur der Broker das entscheiden kann, nicht der Trader",
+     "Emotionale Improvisation lässt sich vermeiden, wenn man es vorab entscheidet",
+     "Muss man nicht, das kann man auch spontan und emotional entscheiden",
+     "Weil die Art der Entscheidung das Ergebnis in keinem Fall beeinflusst"
+    ],
+    "e": "Eine vorab festgelegte Methode vermeidet emotionale Improvisation während des Handelns."
+   },
+   {
+    "q": "Mit welchem früher gelernten Konzept hängt die Kombination von Scaling und Stop-Loss zusammen?",
+    "o": [
+     "Mit den Typen von Marktteilnehmern, ebenfalls ein eigenständiges Thema",
+     "Mit Fibonacci-Zeitzonen, die ein eigenständiges Thema bleiben",
+     "Mit dem täglichen Wirtschaftskalender, der zu einem grundlegend anderen Thema gehört",
+     "Mit dem Konzept des Position Scaling (gestaffelter Ein-/Ausstieg)"
+    ],
+    "e": "Die Kombination von Scaling und Stop-Loss hängt eng mit dem früher gelernten Position-Scaling-Konzept zusammen."
+   }
+  ]
+ },
+ "197": {
+  "t": "Dimensionierung nach Kapital-Meilensteinen",
+  "s": "Wie man das Risiko skaliert, während das Konto wächst",
+  "cards": [
+   {
+    "t": "Warum nicht immer einen festen Dollareinsatz verwenden?",
+    "b": "<p>Wenn dein Konto <strong style=\"color:#FF3D5A\">wächst, dein dollarbasierter Einsatz aber fest bleibt</strong>, wird dein Risiko PROZENTUAL immer kleiner — das wird konservativer, nutzt aber die Möglichkeiten des wachsenden Kapitals nicht.</p>"
+   },
+   {
+    "t": "Wie skaliert man nach Meilensteinen?",
+    "b": "<p>Ein praktischer Ansatz: Lege <strong style=\"color:#FF3D5A\">Kapital-Meilensteine</strong> fest (z. B. alle 20 % Wachstum) und passe an diesen die Einsatzgröße bewusst und schrittweise an das GEWACHSENE Kapital an, unter Beibehaltung deines ursprünglichen, beständigen Risiko-%.</p>"
+   },
+   {
+    "t": "Warum zählt auch die Gegenrichtung — beim Rückgang?",
+    "b": "<p>Dasselbe Prinzip <strong style=\"color:#FF3D5A\">funktioniert umgekehrt</strong> — schrumpft dein Konto erheblich (Drawdown), musst du gemäß dem früher gelernten Erholungsplan auch die Einsatzgröße proportional senken, statt die alte, auf größeres Kapital abgestimmte Größe beizubehalten.</p>"
+   },
+   {
+    "t": "Warum nicht auf jede kleine Schwankung reagieren?",
+    "b": "<p>Es lohnt sich nicht, die Einsatzgröße <strong style=\"color:#FF3D5A\">bei jeder einzelnen Tagesschwankung</strong> neu zu berechnen — Meilensteine (z. B. 10–20-%-Schritte) helfen, übermäßiges, unnötiges Feintuning zu vermeiden und sich trotzdem an bedeutendere Veränderungen anzupassen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist ein fester Dollareinsatz bei wachsendem Konto ein Problem?",
+    "o": [
+     "Weil der Broker feste Einsätze in jeder Rechtsordnung verbietet",
+     "Weil ein fester Einsatz ausnahmslos immer zu viel Risiko bedeutet",
+     "Kein Problem, es ist in jedem Fall der optimale Ansatz",
+     "Das Risiko wird prozentual immer kleiner und nutzt das wachsende Kapital nicht"
+    ],
+    "e": "Wächst das Konto bei festem Einsatz, wird das Risiko prozentual immer kleiner und die Möglichkeiten bleiben ungenutzt."
+   },
+   {
+    "q": "Wie kann man die Einsatzgröße nach Kapital-Meilensteinen skalieren?",
+    "o": [
+     "Indem man die Einsatzgröße an festgelegten Meilensteinen bewusst an das gewachsene Kapital anpasst",
+     "Indem man den Einsatz täglich zufällig ohne Analyse oder Logik ändert",
+     "Indem man die Einsatzgröße bei jeder Tagesschwankung laufend neu berechnet",
+     "Indem man die Anfangsgröße nie ändert, egal wie sich das Konto entwickelt"
+    ],
+    "e": "Wir legen Kapital-Meilensteine fest und passen dort die Einsatzgröße bewusst an, bei gleichbleibendem Risikoprozentsatz."
+   },
+   {
+    "q": "Warum zählt dasselbe Prinzip umgekehrt, beim Rückgang?",
+    "o": [
+     "Weil man beim Rückgang den Einsatz stets erhöhen muss, um den Verlust zurückzuholen",
+     "Weil ein Rückgang die Einsatzbemessung in keiner Weise beeinflusst",
+     "Es zählt nicht, beim Rückgang muss der Einsatz nie geändert werden",
+     "Im Drawdown muss auch die Einsatzgröße proportional gesenkt werden"
+    ],
+    "e": "Im Drawdown muss die Einsatzgröße gemäß dem früher gelernten Erholungsplan ebenfalls proportional gesenkt werden."
+   },
+   {
+    "q": "Warum nicht bei jeder kleinen Tagesschwankung die Einsatzgröße anpassen?",
+    "o": [
+     "Man muss auf jede kleine Änderung ausnahmslos sofort reagieren",
+     "Weil die Einsatzgröße unter keinen Umständen geändert werden darf",
+     "Meilensteine helfen, übermäßiges, unnötiges Feintuning zu vermeiden",
+     "Weil die Reaktion auf kleine Schwankungen das Ergebnis stets deutlich verbessert"
+    ],
+    "e": "Meilensteine helfen, übermäßiges, unnötiges Feintuning bei jeder kleinen Tagesschwankung zu vermeiden."
+   },
+   {
+    "q": "Welches Grundprinzip steckt hinter der Dimensionierung nach Kapital-Meilensteinen?",
+    "o": [
+     "Stets nur den größtmöglichen Einsatz zu nutzen, ganz ohne Risiko",
+     "Den Dollareinsatz unabhängig von der tatsächlichen Kapitalentwicklung stets fest zu halten",
+     "Das Risikomanagement in jedem Schritt völlig zu ignorieren",
+     "Den Risikoprozentsatz fest zu halten, während sich das Kapital ändert"
+    ],
+    "e": "Grundprinzip ist, den Risikoprozentsatz fest zu halten und den Dollareinsatz an die tatsächliche Kapitalentwicklung anzupassen."
+   }
+  ]
+ },
+ "198": {
+  "t": "Notgroschen getrennt vom Trading-Kapital halten",
+  "s": "Warum deine gesamten Ersparnisse nicht auf einem einzigen Trading-Konto liegen sollten",
+  "cards": [
+   {
+    "t": "Was ist ein Notgroschen und warum ist er wichtig?",
+    "b": "<p>Ein <strong style=\"color:#FF3D5A\">Notgroschen</strong> ist eine separate, leicht zugängliche Geldsumme für unerwartete Lebenslagen (Jobverlust, medizinischer Notfall) — ein GRUNDLEGENDES Prinzip persönlicher Finanzen, unabhängig vom Trading.</p>"
+   },
+   {
+    "t": "Warum sollte man ihn nicht mit dem Trading-Kapital vermischen?",
+    "b": "<p>Liegt dein Notgroschen <strong style=\"color:#FF3D5A\">auf demselben Konto, mit dem du handelst</strong>, kann eine schlechte Trading-Serie Geld gefährden, das du in einer unerwarteten Lage womöglich lebenswichtig brauchst.</p>"
+   },
+   {
+    "t": "Warum nur mit „übrigem“ Geld handeln?",
+    "b": "<p>Daytrading-Kapital <strong style=\"color:#FF3D5A\">muss Geld sein, dessen Verlust du verkraften kannst</strong>, ohne deinen Lebensunterhalt zu gefährden — handle nie mit Geld für Wohnen, Essen oder Notfälle.</p>"
+   },
+   {
+    "t": "Warum hilft das auch psychologisch?",
+    "b": "<p>Wenn du weißt, dass dein Trading-Kapital <strong style=\"color:#FF3D5A\">wirklich „übriges“ Geld</strong> ist, kannst du viel ruhiger und weniger emotional entscheiden — dein Lebensunterhalt hängt nicht vom Ausgang eines Trades ab.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Notgroschen?",
+    "o": [
+     "Der aggressive Teil des Trading-Kapitals",
+     "Die Analyse der Korrelationsmatrix des Portfolios",
+     "Eine auf dem Trading-Konto gehaltene Kapitalreserve für Positionen",
+     "Eine separate Geldsumme für unerwartete Lebenslagen"
+    ],
+    "e": "Ein Notgroschen ist eine separate, leicht zugängliche Geldsumme für unerwartete Lebenslagen."
+   },
+   {
+    "q": "Warum sollte man den Notgroschen nicht mit dem Trading-Kapital vermischen?",
+    "o": [
+     "Es ist egal, man kann sie vermischen",
+     "Weil der Notgroschen immer größer ist",
+     "Weil das Gesetz die Trennung verbietet",
+     "Eine schlechte Serie könnte auch das Notfallgeld gefährden"
+    ],
+    "e": "Liegen beide auf einem Konto, kann eine schlechte Trading-Serie auch das Notfallgeld gefährden."
+   },
+   {
+    "q": "Mit welchem Geld lohnt sich Daytrading?",
+    "o": [
+     "Mit Geld fürs Wohnen",
+     "Immer mit geliehenem Geld",
+     "Mit Geld, dessen Verlust den Lebensunterhalt nicht gefährdet",
+     "Mit den gesamten Ersparnissen"
+    ],
+    "e": "Daytrading-Kapital muss Geld sein, dessen Verlust man verkraftet, ohne den Lebensunterhalt zu gefährden."
+   },
+   {
+    "q": "Warum hilft die Trennung psychologisch?",
+    "o": [
+     "Sie verschlechtert die Entscheidungsfindung",
+     "Sie senkt stets die Gewinnchance",
+     "Sie ermöglicht ruhigere, weniger emotionale Entscheidungen",
+     "Sie hilft nicht, es bleibt genauso stressig"
+    ],
+    "e": "Ist das Kapital wirklich „übriges“ Geld, sind ruhigere, weniger emotionale Entscheidungen möglich."
+   },
+   {
+    "q": "Warum ist der Notgroschen unabhängig vom Trading grundlegend?",
+    "o": [
+     "Er ersetzt das Trading-Kapital",
+     "Er ist nur für Trader relevant",
+     "Unerwartete Lagen können jeden treffen, unabhängig vom Trading",
+     "Nur wohlhabende Menschen brauchen ihn"
+    ],
+    "e": "Ein Notgroschen ist ein grundlegendes Finanzprinzip, weil unerwartete Lebenslagen jeden treffen können, unabhängig vom Trading."
+   }
+  ]
+ },
+ "207": {
+  "t": "Positionsgröße rund um wichtige Nachrichten",
+  "s": "Warum du den Einsatz bei nahender Unsicherheit senken solltest",
+  "cards": [
+   {
+    "t": "Warum lohnt es sich, die Positionsgröße vor Nachrichten zu senken?",
+    "b": "<p>Wegen der früher gelernten Risiken des Nachrichtenhandels (extreme Volatilität, Slippage) <strong style=\"color:#FF3D5A\">senken viele erfahrene Trader ihre Positionsgröße bewusst</strong> vor wichtigen Wirtschaftsdaten oder Unternehmensmeldungen.</p>"
+   },
+   {
+    "t": "Was passiert, wenn du eine normal große Position durch die Nachricht hältst?",
+    "b": "<p>Hältst du <strong style=\"color:#FF3D5A\">eine für ruhige Marktbedingungen bemessene Position durch eine Nachricht</strong>, kann eine plötzliche, extreme Bewegung einen weit größeren Verlust verursachen, als du im normalen täglichen Risikomanagement akzeptieren würdest.</p>"
+   },
+   {
+    "t": "Wie passt man die Größe konkret an?",
+    "b": "<p>Ein einfacher Ansatz: <strong style=\"color:#FF3D5A\">Halbiere oder senke weiter</strong> deine übliche Positionsgröße, wenn während der offenen Position eine wichtige Nachricht erwartet wird — oder schließe die Position einfach vor der Nachricht.</p>"
+   },
+   {
+    "t": "Warum ist völliges Draußenbleiben nicht immer die beste Lösung?",
+    "b": "<p>Obwohl <strong style=\"color:#FF3D5A\">völliges Draußenbleiben</strong> am sichersten ist, kann eine kleinere Größe + ein engerer Stop ein realistischerer Kompromiss sein als ganz auszulassen, wenn deine Strategie gerade auf der Bewegung nach der Nachricht beruht (News Trading).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum lohnt es sich, die Positionsgröße vor wichtigen Nachrichten zu senken?",
+    "o": [
+     "Es ist egal, die Größe muss in keinem Fall angepasst werden",
+     "Wegen des Risikos extremer Volatilität und Slippage",
+     "Weil Nachrichten stets risikolos Gewinn garantieren",
+     "Weil Broker das Halten von Positionen über jede Nachricht verbieten"
+    ],
+    "e": "Wegen der extremen Volatilität und des Slippage-Risikos beim Nachrichtenhandel senken viele Trader ihre Positionsgröße."
+   },
+   {
+    "q": "Was kann passieren, wenn man eine normal große Position durch wichtige Nachrichten hält?",
+    "o": [
+     "Sie bringt jedes Mal risikolos garantierten Gewinn",
+     "Nachrichten beeinflussen offene Positionen in keiner Weise",
+     "Eine plötzliche, extreme Bewegung kann einen viel größeren Verlust verursachen",
+     "Kein zusätzliches Risiko, sie bleibt in jedem Fall genauso sicher"
+    ],
+    "e": "Eine plötzliche, extreme Bewegung kann einen viel größeren Verlust als das normale Tagesrisiko verursachen."
+   },
+   {
+    "q": "Was ist ein einfacher, konkreter Ansatz zur Größenreduzierung vor Nachrichten?",
+    "o": [
+     "Die übliche Größe halbieren oder weiter senken oder die Position schließen",
+     "Nichts ändern, völlig unabhängig von der kommenden Nachricht",
+     "Die Positionsgröße verdoppeln, um die erwartete Bewegung auszunutzen",
+     "Nur den Stop-Loss löschen und die Größe unverändert lassen"
+    ],
+    "e": "Ein einfacher Ansatz ist, die übliche Positionsgröße vor der Nachricht zu halbieren oder weiter zu senken."
+   },
+   {
+    "q": "Warum ist völliges Draußenbleiben nicht immer die beste Lösung?",
+    "o": [
+     "Weil Draußenbleiben stets höheres Risiko bedeutet als Dabeibleiben",
+     "Weil News Trading nie eine echte Strategie ist, nur ein theoretisches Konstrukt",
+     "Völliges Draußenbleiben ist in jedem Fall die einzig richtige Lösung",
+     "Baut die Strategie auf der Bewegung nach der Nachricht, ist Größenreduzierung ein realistischerer Kompromiss"
+    ],
+    "e": "Baut die Strategie auf der Bewegung nach der Nachricht, kann eine Größenreduzierung ein realistischerer Kompromiss sein als ganz auszulassen."
+   },
+   {
+    "q": "Mit welchem früher gelernten Konzept hängt die Positionsgröße rund um Nachrichten zusammen?",
+    "o": [
+     "Nur mit dem Fibonacci-Retracement, mit keinem anderen Konzept",
+     "Mit den früher gelernten Risiken des Nachrichtenhandels und dem Wirtschaftskalender",
+     "Ausschließlich mit dem Kelly-Kriterium, mit keinem anderen Thema",
+     "Nur mit Kerzenmustern, sie berührt kein anderes Thema"
+    ],
+    "e": "Diese Lektion hängt eng mit den früher gelernten Themen Nachrichtenhandel und Wirtschaftskalender zusammen."
+   }
+  ]
+ },
+ "208": {
+  "t": "Liquiditätsbasierte Positionsgröße",
+  "s": "Warum du keinen zu großen Anteil am Tagesvolumen beanspruchen solltest",
+  "cards": [
+   {
+    "t": "Warum ist Liquidität für die Positionsgröße relevant?",
+    "b": "<p>Das früher gelernte Konzept der Marktliquidität beeinflusst direkt, <strong style=\"color:#FF3D5A\">wie große Position du eröffnen kannst</strong>, ohne den Kurs selbst deutlich zu bewegen — je weniger liquide ein Wert, desto problematischer kann schon eine kleinere Position sein.</p>"
+   },
+   {
+    "t": "Eine praktische Faustregel",
+    "b": "<p>Viele Trader empfehlen, dass eine einzelne Position <strong style=\"color:#FF3D5A\">einen kleinen Prozentsatz des durchschnittlichen Tagesvolumens nicht übersteigen sollte</strong> (z. B. 1 %) — das hilft zu vermeiden, dass deine eigene Order unverhältnismäßig auf den Kurs wirkt.</p>"
+   },
+   {
+    "t": "Was passiert, wenn man das ignoriert?",
+    "b": "<p>Versuchst du, in einem illiquiden Wert eine <strong style=\"color:#FF3D5A\">zu große Position</strong> zu eröffnen/schließen, kann deine eigene Order selbst ungünstigen Slippage verursachen — du bewegst den Kurs praktisch „gegen dich selbst“.</p>"
+   },
+   {
+    "t": "Warum ist das besonders beim Notausstieg wichtig?",
+    "b": "<p>Müsstest du eine <strong style=\"color:#FF3D5A\">große, illiquide Position</strong> im Notfall schnell schließen, kommst du viel schwerer zu gutem Kurs heraus als bei einem liquideren Wert — ein zusätzlicher Grund, die Liquidität schon beim Eröffnen zu berücksichtigen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist Liquidität für die Positionsgröße relevant?",
+    "o": [
+     "Liquidität und Größe wirken nie zusammen, daher kann man sie ignorieren",
+     "Sie betrifft nur die Brokerprovision, keinen anderen Bereich",
+     "Sie ist nur für langfristige Anleger relevant, gar nicht für Daytrader",
+     "Sie bestimmt, wie große Position man eröffnen kann, ohne den Kurs selbst zu bewegen"
+    ],
+    "e": "Liquidität bestimmt, wie große Position man eröffnen kann, ohne dass die eigene Order den Kurs bewegt."
+   },
+   {
+    "q": "Welche praktische Faustregel empfehlen viele?",
+    "o": [
+     "Die Positionsgröße kann nie vom Volumen abhängen, andere Faktoren zählen",
+     "Eine einzelne Position sollte einen kleinen Prozentsatz des Durchschnitts-Tagesvolumens nicht übersteigen",
+     "Die Positionsgröße muss ausnahmslos immer 50 % des Tagesvolumens betragen",
+     "Eine einzelne Position muss stets das ganze Tagesvolumen beanspruchen"
+    ],
+    "e": "Viele empfehlen, dass eine einzelne Position einen kleinen Prozentsatz des durchschnittlichen Tagesvolumens nicht übersteigt."
+   },
+   {
+    "q": "Was kann passieren, wenn man Liquidität bei der Positionsgröße ignoriert?",
+    "o": [
+     "Die eigene Order kann selbst ungünstigen Slippage verursachen",
+     "Nichts Negatives, die Position bleibt in jedem Fall sicher",
+     "Die Ausführungsqualität verbessert sich jedes Mal risikolos",
+     "Liquidität beeinflusst die Ausführung unter keinen Umständen"
+    ],
+    "e": "Eröffnet man in einem illiquiden Wert eine zu große Position, kann die eigene Order selbst ungünstigen Slippage verursachen."
+   },
+   {
+    "q": "Warum ist die Beachtung der Liquidität beim Notausstieg besonders wichtig?",
+    "o": [
+     "Weil die Liquidität im Notfall in jedem Fall automatisch steigt",
+     "Eine große, illiquide Position lässt sich viel schwerer schnell zu gutem Kurs schließen",
+     "Weil im Notfall jede Order ausnahmslos sofort ausgeführt wird",
+     "Auch im Notfall ist es egal, es ist in jedem Fall genauso leicht"
+    ],
+    "e": "Eine große, illiquide Position lässt sich im Notfall viel schwerer schnell zu gutem Kurs schließen."
+   },
+   {
+    "q": "Mit welchem früher gelernten Konzept hängt die liquiditätsbasierte Positionsgröße eng zusammen?",
+    "o": [
+     "Mit Fibonacci-Zeitzonen, die zu einem grundlegend anderen Thema gehören",
+     "Mit den früher gelernten Konzepten Marktliquidität und Slippage",
+     "Nur mit dem täglichen Wirtschaftskalender, sie berührt kein anderes Thema",
+     "Nur mit Kerzenmustern, sie berührt keinen anderen Begriff"
+    ],
+    "e": "Die liquiditätsbasierte Positionsgröße hängt eng mit den früher gelernten Konzepten Marktliquidität und Slippage zusammen."
+   }
+  ]
+ },
+ "216": {
+  "t": "Einsatzreduzierung nach einer Verlustserie",
+  "s": "Eine konkrete, mechanische Regel statt einer Gefühlsentscheidung",
+  "cards": [
+   {
+    "t": "Warum ist eine konkrete, mechanische Regel nützlich?",
+    "b": "<p>Statt nach jeder Verlustserie <strong style=\"color:#FF3D5A\">emotional</strong> über die Einsatzgröße zu entscheiden, bietet eine vorab festgelegte, MECHANISCHE Regel (z. B. „nach 3 Verlusttrades in Folge halbiere ich meinen Einsatz“) einen objektiveren, disziplinierteren Ansatz.</p>"
+   },
+   {
+    "t": "Eine konkrete Beispielregel",
+    "b": "<p>Beispiel: <strong style=\"color:#FF3D5A\">„Verliere ich 3 Trades in Folge, halbiert sich mein Einsatz für die nächsten 5 Trades, bis ich mindestens 2 gewinne“</strong> — ein vorab festgelegtes, objektives Protokoll.</p>"
+   },
+   {
+    "t": "Warum schützt das vor Tilt und Eskalation?",
+    "b": "<p>Eine solche Regel <strong style=\"color:#FF3D5A\">begrenzt den Schaden automatisch</strong> während einer schlechten Serie, genau dann, wenn wegen des früher gelernten Tilts und der Commitment-Eskalation das Risiko am größten ist, dass jemand den Einsatz ERHÖHT.</p>"
+   },
+   {
+    "t": "Warum zählt auch die Rücksetzbedingung?",
+    "b": "<p>Die Regel sollte auch eine <strong style=\"color:#FF3D5A\">klare Rücksetzbedingung</strong> haben (z. B. „nach 2 Gewinntrades kehrt die normale Größe zurück“) — das verhindert, nach einer vorübergehenden schlechten Serie für immer im „Strafmodus“ zu bleiben.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist eine konkrete, mechanische Regel zur Einsatzreduzierung nützlich?",
+    "o": [
+     "Sie bietet einen objektiveren, disziplinierteren Ansatz als eine Gefühlsentscheidung",
+     "Ist sie nicht, man muss in jeder Lage emotional entscheiden",
+     "Weil mechanische Regeln in jedem Fall schlechtere Ergebnisse bringen",
+     "Weil das Gesetz jedem Trader mechanische Regeln vorschreibt"
+    ],
+    "e": "Eine mechanische Regel bietet einen objektiveren, disziplinierteren Ansatz als eine gefühlsbasierte Entscheidung."
+   },
+   {
+    "q": "Was ist ein konkretes Beispiel einer Einsatzreduzierungsregel?",
+    "o": [
+     "Die Einsatzgröße unter keinen Umständen ausnahmslos zu ändern",
+     "Den Einsatz täglich zufällig ohne Logik oder System zu ändern",
+     "Den Einsatz nach einem Verlust sofort zu verdoppeln, um das Geld zurückzuholen",
+     "„Nach 3 Verlusttrades in Folge halbiert sich die Einsatzgröße“"
+    ],
+    "e": "Ein konkretes Beispiel: „Nach 3 Verlusttrades in Folge halbiert sich die Einsatzgröße.“"
+   },
+   {
+    "q": "Warum schützt eine solche Regel vor Tilt und Eskalation?",
+    "o": [
+     "Sie begrenzt den Schaden automatisch genau dann, wenn das Risiko am größten ist",
+     "Sie schützt vor nichts, eine unnötige Regel ohne praktischen Nutzen",
+     "Weil Tilt in der Trading-Praxis in Wahrheit nie vorkommt",
+     "Weil die Regel den Einsatz nach Verlust entgegen ihrem Zweck stets erhöht"
+    ],
+    "e": "Die mechanische Regel begrenzt den Schaden automatisch genau dann, wenn das Risiko einer Einsatzerhöhung am größten ist."
+   },
+   {
+    "q": "Warum ist die Rücksetzbedingung in der Regel wichtig?",
+    "o": [
+     "Weil die Rücksetzung stets sofort und automatisch erfolgt",
+     "Sie verhindert, nach einer vorübergehenden schlechten Serie für immer im „Strafmodus“ zu bleiben",
+     "Ist sie nicht, man muss in jedem Fall für immer beim reduzierten Einsatz bleiben",
+     "Weil die Regel nie enden darf und für immer gelten muss"
+    ],
+    "e": "Die Rücksetzbedingung verhindert, nach einer vorübergehenden schlechten Serie für immer beim reduzierten Einsatz zu bleiben."
+   },
+   {
+    "q": "Gegen welche früher gelernten Phänomene schützt diese Regel?",
+    "o": [
+     "Nur gegen den täglichen Wirtschaftskalender, gegen andere Risiken schützt sie nicht",
+     "Nur gegen das Fibonacci-Retracement, gegen kein anderes Phänomen",
+     "Gegen Trading-Tilt und Commitment-Eskalation",
+     "Nur gegen das Ausführungsmodell des Brokers, sie löst kein anderes Problem"
+    ],
+    "e": "Diese mechanische Regel dient vor allem als Schutz gegen Trading-Tilt und Commitment-Eskalation."
+   }
+  ]
+ },
+ "217": {
+  "t": "Das Konzept des Tax-Loss Harvesting",
+  "s": "Wenn das Schließen einer Verlustposition auch steuerlich vorteilhaft sein kann",
+  "cards": [
+   {
+    "t": "Was ist Tax-Loss Harvesting?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Tax-Loss Harvesting</strong> (steuerliche Verlustrealisierung) bedeutet, eine Verlustposition bewusst zu schließen, um den realisierten Verlust steuerlich mit deinen Gewinnpositionen zu VERRECHNEN — in vielen Rechtsordnungen kann das die Steuerlast senken.</p>"
+   },
+   {
+    "t": "Warum ist das vor allem im Swing-/längerfristigen Kontext wichtig?",
+    "b": "<p>Das Konzept ist <strong style=\"color:#FF3D5A\">vor allem für längerfristige Anleger/Swingtrader relevant</strong>, die steuerlich etwas zu „realisieren“ haben — für Daytrader, deren Positionen ohnehin alle innerhalb des Tages schließen, ist es ein weniger direkter Faktor bei täglichen Entscheidungen.</p>"
+   },
+   {
+    "t": "Warum sollte man es trotzdem kennen, wenn man andere, längerfristige Anlagen hat?",
+    "b": "<p>Hast du neben dem Daytrading <strong style=\"color:#FF3D5A\">auch andere, längerfristige Anlagen</strong>, ist es nützlich zu wissen, dass es diese Möglichkeit gibt — das bewusste Schließen einer schwachen langfristigen Position kann auch aus steuerlichen Gründen erwägenswert sein.</p>"
+   },
+   {
+    "t": "Warum ersetzt diese Lektion keine fachliche Steuerberatung?",
+    "b": "<p>Die <strong style=\"color:#FF3D5A\">genauen Regeln</strong> des Tax-Loss Harvesting (z. B. „Wash Sale“-Regeln in manchen Rechtsordnungen, die einen sofortigen Rückkauf einschränken) unterscheiden sich je nach Land — frag vor der Anwendung immer einen Steuerexperten.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Tax-Loss Harvesting?",
+    "o": [
+     "Eine Verlustposition bewusst zu schließen, damit der Verlust steuerlich verrechnet werden kann",
+     "Ein eng an den Verfall gebundener Stop-Loss-Typ",
+     "Ein Oszillator, der Momentum-Schwankungen im Tagesverlauf verfolgt",
+     "Die Brokerprovision in jedem Fall automatisch zu senken"
+    ],
+    "e": "Tax-Loss Harvesting heißt, eine Verlustposition bewusst zu schließen, damit der Verlust steuerlich verrechnet werden kann."
+   },
+   {
+    "q": "Warum ist dieses Konzept vor allem im längerfristigen Kontext relevant?",
+    "o": [
+     "Weil es nur für Daytrader relevant ist, für keinen anderen Tradertyp",
+     "Weil das Gesetz Daytradern diese Praxis in jeder Rechtsordnung verbietet",
+     "Weil es nur bei Kryptowährungen anwendbar ist, nie bei anderen Anlageklassen",
+     "Längerfristige Anleger haben etwas zu realisieren; im Daytrading ist es weniger direkt"
+    ],
+    "e": "Es ist vor allem für längerfristige Anleger relevant, da im Daytrading jede Position innerhalb des Tages schließt."
+   },
+   {
+    "q": "Warum ist dieses Konzept nützlich, wenn man auch längerfristige Anlagen hat?",
+    "o": [
+     "Das bewusste Schließen einer schwachen Position kann steuerlich erwägenswert sein",
+     "Weil es der einzige Weg ist, Steuern zu vermeiden, eine andere Option gibt es nicht",
+     "Weil jeder Anleger diese Technik in jedem Fall anwenden muss",
+     "Es hat keinerlei Nutzen, für jeden Trader völlig unnötiges Wissen"
+    ],
+    "e": "Das bewusste Schließen einer schwachen, langfristigen Position kann aus steuerlichen Gründen erwägenswert sein."
+   },
+   {
+    "q": "Warum ersetzt diese Lektion keine fachliche Steuerberatung?",
+    "o": [
+     "Weil diese Lektion stets falsche Informationen enthält, eine unzuverlässige Quelle",
+     "Weil Steuerberatung in keinem Fall nötig ist, eine unnötige Ausgabe",
+     "Weil Tax-Loss Harvesting nirgends legal ist, eine illegale Praxis",
+     "Die genauen Regeln unterscheiden sich je nach Land, daher ist ein Experte nötig"
+    ],
+    "e": "Die genauen Regeln unterscheiden sich je nach Land, daher lohnt sich immer die Rücksprache mit einem Steuerexperten."
+   },
+   {
+    "q": "Was ist der allgemeine Zweck der „Wash Sale“-Regel?",
+    "o": [
+     "Die Handelsgebühren für alle betroffenen Trader zu senken",
+     "Jeden Anleger zur Gewinnmaximierung zu ermutigen",
+     "Die Zahl täglicher Trades zu maximieren und aktiveres Handeln zu fördern",
+     "Das steuerlich motivierte Schließen mit sofortigem Rückkauf einzuschränken"
+    ],
+    "e": "Die Wash-Sale-Regel schränkt ein, eine Position rein aus Steuergründen zu schließen und sofort zurückzukaufen."
+   }
+  ]
+ },
+ "225": {
+  "t": "Begrenzte vs. unbegrenzte Verlustprofile",
+  "s": "Warum das Risiko nicht bei jedem Instrument gleich ist",
+  "cards": [
+   {
+    "t": "Was ist ein begrenztes Verlustprofil?",
+    "b": "<p>Manche Positionen haben einen <strong style=\"color:#FF3D5A\">begrenzten, im Voraus bekannten Maximalverlust</strong> — z. B. kann bei einer gekauften (Long-)Option dein Maximalverlust nie die gezahlte Prämie übersteigen.</p>"
+   },
+   {
+    "t": "Was ist ein unbegrenztes (oder theoretisch unbegrenztes) Verlustprofil?",
+    "b": "<p>Andere Positionen können <strong style=\"color:#FF3D5A\">theoretisch unbegrenzten Verlust</strong> tragen — die früher gelernte Short-Position (bei der der Kurs grenzenlos steigen kann) oder eine verkaufte (geschriebene) Option haben ein solches Profil.</p>"
+   },
+   {
+    "t": "Warum sollte man das im Risikomanagement bewusst berücksichtigen?",
+    "b": "<p>Bei einer <strong style=\"color:#FF3D5A\">Position mit unbegrenztem Verlustprofil</strong> ist der Einsatz eines Stop-Loss noch kritischer als bei einer Position mit von vornherein begrenztem Risiko — hier kann fehlende Disziplin viel dramatischere Folgen haben.</p>"
+   },
+   {
+    "t": "Warum darf dieser Unterschied beim Hebel nicht ignoriert werden?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Der Hebel vergrößert für sich</strong> das Risiko beider Profile, doch bei Positionen mit unbegrenztem Verlust kann die Kombination aus Hebel und unbegrenztem Risiko bei undiszipliniertem Risikomanagement besonders gefährlich sein.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet eine Position mit begrenztem Verlustprofil?",
+    "o": [
+     "Sie hat einen im Voraus bekannten Maximalverlust",
+     "Der Verlust kann theoretisch unbegrenzt sein, wenn der Kurs gegen uns läuft",
+     "Sie kann nie verlieren, sie garantiert in jedem Fall Gewinn",
+     "Sie bringt stets garantierten Gewinn, völlig unabhängig von der Marktbewegung"
+    ],
+    "e": "Bei einer Position mit begrenztem Verlustprofil ist der Maximalverlust im Voraus bekannt und begrenzt."
+   },
+   {
+    "q": "Was kennzeichnet eine Position mit unbegrenztem Verlustprofil?",
+    "o": [
+     "Sie ist in jedem Vergleich risikoärmer als das begrenzte Profil",
+     "Der Verlust kann theoretisch unbegrenzt sein, z. B. bei einer Short-Position",
+     "Sie kommt nur am Devisenmarkt vor, nie bei anderen Anlageklassen",
+     "Sie kann nie verlieren, sie garantiert in jedem einzelnen Fall Gewinn"
+    ],
+    "e": "Eine Position mit unbegrenztem Verlustprofil kann theoretisch unbegrenzten Verlust tragen."
+   },
+   {
+    "q": "Warum ist der Stop-Loss bei einer Position mit unbegrenztem Verlustprofil kritischer?",
+    "o": [
+     "Ist er nicht, er ist für beide Typen gleich wichtig, gar kein Unterschied",
+     "Fehlende Disziplin kann hier viel dramatischere Folgen haben",
+     "Weil Positionen mit unbegrenztem Profil nie einen Stop-Loss brauchen",
+     "Weil Stop-Losses bei begrenztem Profil gesetzlich verboten sind"
+    ],
+    "e": "Bei einer Position mit unbegrenztem Verlustprofil kann fehlende Disziplin viel dramatischere Folgen haben."
+   },
+   {
+    "q": "Warum ist Hebel in Kombination mit einem unbegrenzten Verlustprofil besonders gefährlich?",
+    "o": [
+     "Nicht gefährlicher als jede andere Kombination, gleiches Risiko",
+     "Die Kombination aus Hebel und unbegrenztem Risiko ist bei Undiszipliniertheit gefährlich",
+     "Weil das unbegrenzte Profil die Hebelwirkung stets aufhebt und neutralisiert",
+     "Weil Hebel das Risiko entgegen der Definition stets senkt"
+    ],
+    "e": "Der Hebel vergrößert das Risiko von Positionen mit unbegrenztem Verlust, bei Undiszipliniertheit gefährlich."
+   },
+   {
+    "q": "Welcher Positionstyp hat typischerweise ein begrenztes Verlustprofil?",
+    "o": [
+     "Eine gekaufte (Long-)Option",
+     "Eine Short-Position, die unbegrenzten Verlust tragen kann",
+     "Eine gehebelte Long-Aktienposition, die kein begrenztes Profil hat",
+     "Eine verkaufte (geschriebene) Option, die ebenfalls unbegrenztes Risiko tragen kann"
+    ],
+    "e": "Bei einer gekauften (Long-)Option ist der Maximalverlust auf die gezahlte Prämie begrenzt."
+   }
+  ]
+ },
+ "226": {
+  "t": "Operationelles Risiko durch Plattformabhängigkeit",
+  "s": "Wenn die Technik versagt, nicht der Markt",
+  "cards": [
+   {
+    "t": "Was ist operationelles Risiko in diesem Zusammenhang?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Operationelles Risiko</strong> bezeichnet die Gefahr, dass ein TECHNISCHES oder betriebliches Problem beim Broker/der Plattform (nicht der Markt selbst) einen Verlust verursacht oder das Handeln verhindert.</p>"
+   },
+   {
+    "t": "Welche konkreten operationellen Risiken können auftreten?",
+    "b": "<p>Ein Plattformabsturz im kritischen Moment, <strong style=\"color:#FF3D5A\">Serverüberlastung bei hoher Volatilität</strong> (wenn alle gleichzeitig handeln wollen) oder sogar die Insolvenz/der Betrug des Brokers sind alles operationelle Risiken.</p>"
+   },
+   {
+    "t": "Warum steigt dieses Risiko gerade in den wichtigsten Momenten?",
+    "b": "<p>Ironischerweise ist <strong style=\"color:#FF3D5A\">Plattformüberlastung am häufigsten</strong>, wenn zuverlässiger Betrieb am dringendsten gebraucht wird — bei extremer Marktvolatilität, wenn alle gleichzeitig reagieren wollen.</p>"
+   },
+   {
+    "t": "Wie kann man dieses Risiko senken?",
+    "b": "<p>Der <strong style=\"color:#FF3D5A\">früher gelernte Notfallplan, die Wahl eines regulierten Brokers und eventuell die Verteilung des Kapitals auf mehrere Plattformen</strong> senken alle die Wirkung operationellen Risikos (beseitigen sie aber nicht ganz).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist operationelles Risiko in diesem Zusammenhang?",
+    "o": [
+     "Ein Anstieg der Brokerprovision, der zu einem anderen Thema gehört",
+     "Die Wirkung des täglichen Wirtschaftskalenders, ebenfalls eine andere Risikokategorie",
+     "Verlust/Behinderung durch ein technisches Problem bei Broker/Plattform",
+     "Verlust durch Marktkursbewegung, Teil des normalen Risikos"
+    ],
+    "e": "Operationelles Risiko bezeichnet die Gefahr durch ein technisches oder betriebliches Problem bei Broker/Plattform."
+   },
+   {
+    "q": "Welche konkreten operationellen Risiken können auftreten?",
+    "o": [
+     "Nur eine Änderung der Brokerprovision, ein Gebühren-, kein operationelles Risiko",
+     "Nur der offizielle Marktschluss, ein geplantes Ereignis, kein Risiko",
+     "Nur tägliche Kursschwankungen, Teil des Markt-, nicht des operationellen Risikos",
+     "Plattformabsturz, Serverüberlastung, Insolvenz/Betrug des Brokers"
+    ],
+    "e": "Ein Plattformabsturz, Serverüberlastung oder Insolvenz/Betrug des Brokers sind alles operationelle Risiken."
+   },
+   {
+    "q": "Warum ist es ironisch, dass Plattformüberlastung bei extremer Volatilität häufig ist?",
+    "o": [
+     "Es ist nicht ironisch, die Last verteilt sich in jeder Marktlage gleichmäßig",
+     "Weil Plattformen in volatilen Phasen die Last stets automatisch senken",
+     "Weil Volatilität die Plattformlast in keiner Weise beeinflusst",
+     "Sie ist am häufigsten, wenn zuverlässiger Betrieb am dringendsten gebraucht wird"
+    ],
+    "e": "Plattformüberlastung ist gerade bei extremer Volatilität häufig, wenn zuverlässiger Betrieb am dringendsten gebraucht wird."
+   },
+   {
+    "q": "Wie kann man operationelles Risiko senken?",
+    "o": [
+     "Indem man es ignoriert, weil es sich ohnehin nicht verhindern lässt",
+     "Mit möglichst hohem Hebel, was das Risiko eher erhöht als senkt",
+     "Mit Notfallplan, reguliertem Broker und eventueller Kapitalverteilung",
+     "Indem man sich auf eine einzige, unregulierte Plattform ohne Alternative verlässt"
+    ],
+    "e": "Ein Notfallplan, die Wahl eines regulierten Brokers und Kapitalverteilung senken operationelles Risiko."
+   },
+   {
+    "q": "Warum lässt sich operationelles Risiko nicht vollständig beseitigen?",
+    "o": [
+     "Weil es operationelles Risiko in Wahrheit nicht gibt, nur ein theoretischer Begriff",
+     "Weil technische Systeme nie perfekt sind; ein Restrisiko kann immer bleiben",
+     "Weil operationelles Risiko nur Theorie ohne praktische Bedeutung ist",
+     "Weil der Broker ausnahmslos fehlerfreien Betrieb garantiert"
+    ],
+    "e": "Operationelles Risiko lässt sich nie vollständig beseitigen, weil technische Systeme nie perfekt sind."
+   }
+  ]
+ },
+ "231": {
+  "t": "Korrelationszusammenbruch in der Krise",
+  "s": "Wenn „sichere“ Diversifikation plötzlich verschwindet",
+  "cards": [
+   {
+    "t": "Was ist ein Korrelationszusammenbruch?",
+    "b": "<p>Ein <strong style=\"color:#FF3D5A\">Korrelationszusammenbruch</strong> (Correlation Breakdown) ist das Phänomen, dass zuvor GERING korrelierte (unabhängig laufende) Werte in einer Krise plötzlich ENG zusammen laufen — typischerweise abwärts.</p>"
+   },
+   {
+    "t": "Warum passiert das gerade in der Krise?",
+    "b": "<p>Unter extremem Stress <strong style=\"color:#FF3D5A\">flüchten die Marktteilnehmer in Panik gleichzeitig aus allem</strong> („Flucht in Sicherheit“ oder schlicht Liquiditätsbedarf) — eine extreme, plötzliche Verstärkung des früher gelernten Korrelationsrisikos.</p>"
+   },
+   {
+    "t": "Warum ruiniert das ein für gut diversifiziert gehaltenes Portfolio?",
+    "b": "<p>Hast du deine Diversifikation auf <strong style=\"color:#FF3D5A\">Korrelationsdaten aus ruhigen Märkten</strong> gestützt, stellst du im Krisenmoment womöglich fest, dass alle deine Positionen gleichzeitig fallen — genau dann, wenn Schutz am nötigsten ist.</p>"
+   },
+   {
+    "t": "Was ist die praktische Lehre für einen Daytrader?",
+    "b": "<p>Vertraue unter normalen Marktbedingungen gemessenen Korrelationsdaten <strong style=\"color:#FF3D5A\">nie zu 100 %</strong> — strenge Positionsgrößen und tägliche/wöchentliche Verlustlimits bleiben der einzig wirklich verlässliche Schutz vor Extremereignissen mit Korrelationszusammenbruch.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Korrelationszusammenbruch?",
+    "o": [
+     "Wenn gering korrelierte Werte in einer Krise gemeinsam laufen",
+     "Wenn korrelierte Werte stets unabhängig bleiben",
+     "Eine vom Broker in der Krise garantierte feste Rendite",
+     "Eine automatische, sofortige Neugewichtung des Portfolios"
+    ],
+    "e": "Ein Korrelationszusammenbruch tritt ein, wenn zuvor unabhängige Werte in einer Krise gemeinsam laufen."
+   },
+   {
+    "q": "Warum passiert ein Korrelationszusammenbruch in einer Krise?",
+    "o": [
+     "In Panik verkaufen die Teilnehmer riskante Werte alle gleichzeitig",
+     "Weil eine Krise die Korrelation nie beeinflusst",
+     "Weil sich die Diversifikation in der Krise verbessert",
+     "So etwas passiert nie"
+    ],
+    "e": "Unter extremem Stress flüchten die Marktteilnehmer gleichzeitig in Panik, was extreme Korrelation verursacht."
+   },
+   {
+    "q": "Warum ruiniert das ein diversifiziertes Portfolio?",
+    "o": [
+     "Weil Diversifikation nie von Korrelation abhängt",
+     "Weil Korrelation die Leistung stets verbessert",
+     "Korrelationsdaten aus ruhigen Märkten zerfallen in der Krise",
+     "Tut es nicht, sie schützt immer perfekt"
+    ],
+    "e": "Auf Ruhemarkt-Daten gestützte Diversifikation kann in der Krise zerfallen; jede Position kann gleichzeitig fallen."
+   },
+   {
+    "q": "Was ist die praktische Lehre daraus?",
+    "o": [
+     "Strenge Positionsgrößen bleiben der verlässliche Schutz",
+     "Neben Diversifikation ist Risikomanagement nie nötig",
+     "Korrelationsdaten ändern sich nie",
+     "Diversifikation bietet stets vollständigen Schutz"
+    ],
+    "e": "Strenge Positionsgrößen und Verlustlimits bleiben der verlässliche Schutz gegen Extremereignisse."
+   },
+   {
+    "q": "Was bedeutet der Ausdruck „Flucht in Sicherheit“?",
+    "o": [
+     "Eine Volumenspitze",
+     "Marktruhe",
+     "Eine massenhafte, panische Flucht in sichere Werte",
+     "Eine Trendfortsetzung"
+    ],
+    "e": "„Flucht in Sicherheit“ bezeichnet die massenhafte, panische Marktflucht in einer Krise."
+   }
+  ]
+ },
+ "235": {
+  "t": "Fallstudie: die vollständige Risikoberechnung eines Trades",
+  "s": "Vom Einstieg bis zur Positionsgröße, jeder Schritt durchgerechnet",
+  "cards": [
+   {
+    "t": "Die Lage und die Grunddaten",
+    "b": "<p>Petras Konto beträgt 8.000 $. Ein Wert steht bei 250 $, eine nahe Unterstützung bei 242 $, ein früherer Widerstand bei 274 $. Petra befolgt die <strong style=\"color:#FF3D5A\">1-%-Regel</strong>.</p>"
+   },
+   {
+    "t": "Schritt 1: Chance-Risiko berechnen",
+    "b": "<p>Risiko pro Einheit: 250 $ − 242 $ = <strong style=\"color:#FF3D5A\">8 $</strong>. Ertrag pro Einheit: 274 $ − 250 $ = <strong style=\"color:#FF3D5A\">24 $</strong>. Chance-Risiko: 24 $ ÷ 8 $ = <strong style=\"color:#FF3D5A\">1:3</strong> — ein ausgezeichnetes Verhältnis, Petra macht weiter.</p>"
+   },
+   {
+    "t": "Schritt 2: Positionsgröße berechnen",
+    "b": "<p>Maximales Risiko: 8.000 $ × 1 % = <strong style=\"color:#FF3D5A\">80 $</strong>. Stückzahl: 80 $ ÷ 8 $ = <strong style=\"color:#FF3D5A\">10 Einheiten</strong>.</p>"
+   },
+   {
+    "t": "Schritt 3: Abgleich mit Tageslimit und Liquidität",
+    "b": "<p>Petra prüft: Es ist ihr erster Trade heute, ihr <strong style=\"color:#FF3D5A\">Tageslimit (240 $, 3 % des Kapitals)</strong> ist längst nicht erreicht. Die 10 Einheiten liegen weit unter 1 % des durchschnittlichen Tagesvolumens — auch liquiditätsmäßig sicher. Petra steigt ein.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Wie hoch ist das Risiko pro Einheit bei Petras Trade?",
+    "o": [
+     "8 $",
+     "24 $, was in diesem Beispiel eher der Ertrag pro Einheit wäre",
+     "16 $, was nicht zu den angegebenen Einstiegs- und Stop-Kursen passt",
+     "32 $, was für dieses konkrete Beispiel zu groß wäre"
+    ],
+    "e": "Das Risiko pro Einheit ist die Differenz zwischen Einstiegs- und Stop-Loss-Kurs: 250 $ − 242 $ = 8 $."
+   },
+   {
+    "q": "Wie hoch ist das Chance-Risiko-Verhältnis bei diesem Trade?",
+    "o": [
+     "1:3",
+     "1:2, was das tatsächliche Verhältnis unterschätzen würde",
+     "1:1, was nicht zum angegebenen Ziel- und Stop-Niveau passen würde",
+     "1:8, was das tatsächliche Verhältnis in diesem Fall überschätzen würde"
+    ],
+    "e": "Das Chance-Risiko-Verhältnis: 24 $ (Ertrag) ÷ 8 $ (Risiko) = 1:3, ein ausgezeichnetes Verhältnis."
+   },
+   {
+    "q": "Wie viele Einheiten kann Petra nach der 1-%-Regel kaufen?",
+    "o": [
+     "5 Einheiten, was das verfügbare Risikobudget unterschätzen würde",
+     "20 Einheiten, was den erlaubten Risikobetrag überschätzen würde",
+     "80 Einheiten, was eine realistische Positionsgröße weit übersteigen würde",
+     "10 Einheiten"
+    ],
+    "e": "Das maximale Risiko beträgt 80 $; geteilt durch 8 $ Risiko pro Einheit ergibt das 10 Einheiten."
+   },
+   {
+    "q": "Was prüft Petra nach der Positionsgrößenberechnung vor dem Einstieg?",
+    "o": [
+     "Nur die Brokerprovision, kein anderer Aspekt lohnt die Prüfung",
+     "Nur die Farbe des Charts, keine anderen Daten vor der Entscheidung",
+     "Nichts, die berechnete Größe ist stets automatisch sicher",
+     "Das tägliche Verlustlimit und die Liquidität im Verhältnis zum Tagesvolumen"
+    ],
+    "e": "Petra prüft vor dem tatsächlichen Einstieg das tägliche Verlustlimit und die Liquidität."
+   },
+   {
+    "q": "Warum ist diese mehrstufige Prüfung wichtig, nicht nur die Chance-Risiko-Berechnung?",
+    "o": [
+     "Weil Tageslimit und Liquidität die Sicherheit eines Trades nie beeinflussen",
+     "Weil die Chance-Risiko-Berechnung in jeder Lage stets genügt",
+     "Verantwortungsvolles Risikomanagement erfordert, mehrere Faktoren gemeinsam zu betrachten",
+     "Ist sie nicht, das Chance-Risiko allein genügt, weitere Schritte sind unnötig"
+    ],
+    "e": "Verantwortungsvolles Risikomanagement erfordert, mehrere Faktoren (Verhältnis, Einsatz, Limit, Liquidität) gemeinsam zu betrachten."
+   }
+  ]
+ },
+ "239": {
+  "t": "Fallstudie: wenn das Setup ungültig wird",
+  "s": "Disziplinierter Ausstieg aus einer nicht aufgehenden Analyse",
+  "cards": [
+   {
+    "t": "Die Lage: eine gut aussehende Tasse mit Henkel",
+    "b": "<p>Léna erkennt ein <strong style=\"color:#FF3D5A\">Cup-and-Handle-Muster</strong> (Tasse mit Henkel) und steigt beim Bruch der oberen Trendlinie des Henkels ein, in Erwartung eines Ausbruchs über den Tassenrand.</p>"
+   },
+   {
+    "t": "Das Signal: der Ausbruch bleibt aus",
+    "b": "<p>Statt dass sich die Aufwärtsbewegung fortsetzt, <strong style=\"color:#FF3D5A\">fällt der Kurs zurück in den Henkel, dann in die Tasse</strong> — genau nach dem früher gelernten „Cup Failure“-Muster.</p>"
+   },
+   {
+    "t": "Die Entscheidung: der vorab festgelegte Invalidierungspunkt",
+    "b": "<p>Léna hat SCHON BEIM EINSTIEG den <strong style=\"color:#FF3D5A\">Invalidierungspunkt</strong> festgelegt — fällt der Kurs unter das untere Niveau des Henkels, ist das Setup ungültig. Als das passiert, schließt Léna sofort, ohne Emotion.</p>"
+   },
+   {
+    "t": "Das Ergebnis: ein kleiner, kein großer Verlust",
+    "b": "<p>Weil Léna einen vorab festgelegten, engen Stop am Invalidierungspunkt nutzte, blieb ihr Verlust <strong style=\"color:#FF3D5A\">klein und beherrschbar</strong> — sie wartete nicht länger auf eine Umkehr, was den Verlust weiter vergrößert hätte.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welches Muster erkennt Léna zu Beginn des Trades?",
+    "o": [
+     "Kopf-Schulter, was ein Muster anderer Struktur bedeuten würde",
+     "Ein Dreieck, was eine andere geometrische Struktur bedeuten würde",
+     "Cup and Handle (Tasse mit Henkel)",
+     "Ein Doppeltop, was in der Beschreibung ebenfalls ein anderes Muster wäre"
+    ],
+    "e": "Léna erkennt ein Cup-and-Handle-Muster und steigt beim Bruch der Henkel-Trendlinie ein."
+   },
+   {
+    "q": "Was passiert statt des erwarteten Ausbruchs?",
+    "o": [
+     "Das Volumen verdreifacht sich plötzlich nach oben und bestätigt den Ausbruch",
+     "Nichts ändert sich, der Kurs bleibt den ganzen Handelstag stehen",
+     "Der Kurs bricht sofort stark nach oben aus und bestätigt die ursprüngliche Analyse",
+     "Der Kurs fällt zurück in den Henkel, dann in die Tasse — nach dem Cup-Failure-Muster"
+    ],
+    "e": "Der Kurs fällt zurück in den Henkel, dann in die Tasse, nach dem früher gelernten Cup-Failure-Muster."
+   },
+   {
+    "q": "Wann hat Léna den Invalidierungspunkt festgelegt?",
+    "o": [
+     "Gar nicht, sie hat den Trade völlig improvisiert",
+     "Schon beim Einstieg, im Voraus",
+     "Erst als es zu spät war, um noch etwas zu tun",
+     "Erst nach dem Verlust, um die Entscheidung nachträglich zu rationalisieren"
+    ],
+    "e": "Léna legte den Invalidierungspunkt schon beim Einstieg mit disziplinierter Planung fest."
+   },
+   {
+    "q": "Warum blieb Lénas Verlust klein und beherrschbar?",
+    "o": [
+     "Weil sie in Wahrheit keine offene Position hatte, nur eine theoretische Übung",
+     "Weil sie Glück hatte und die Marktbewegung zufällig so lief",
+     "Weil der Broker den Verlust mit einem besonderen Eingriff automatisch minimierte",
+     "Der vorab festgelegte, enge Stop begrenzte den Verlust"
+    ],
+    "e": "Der vorab festgelegte, enge Stop am Invalidierungspunkt begrenzte den Verlust."
+   },
+   {
+    "q": "Was ist die Lehre, wenn ein Setup ungültig wird?",
+    "o": [
+     "Das Cup-and-Handle-Muster ist stets unzuverlässig und in jedem Fall zu meiden",
+     "Ein vorab festgelegter Invalidierungspunkt und disziplinierter Ausstieg sind entscheidend",
+     "Man sollte nie nach Chartmustern handeln, weil sie unzuverlässig sind",
+     "Man muss immer auf eine Umkehr warten und nie früh schließen"
+    ],
+    "e": "Ein vorab festgelegter Invalidierungspunkt und ein disziplinierter, emotionsloser Ausstieg sind entscheidend."
+   }
+  ]
+ },
+ "240": {
+  "t": "Fallstudie: Portfolio Heat in einer echten Situation",
+  "s": "Wenn drei „verschiedene“ Positionen in Wahrheit ein großes Risiko sind",
+  "cards": [
+   {
+    "t": "Die Lage: drei gleichzeitig eröffnete Positionen",
+    "b": "<p>Tomi eröffnet gleichzeitig Long-Positionen in einer Tech-Aktie, einem Tech-Sektor-ETF und Bitcoin — bei jeder hält er die <strong style=\"color:#FF3D5A\">1-%-Risikoregel</strong> einzeln ein.</p>"
+   },
+   {
+    "t": "Das versteckte Problem: Korrelation",
+    "b": "<p>Tomi bemerkt nicht, dass alle drei Werte <strong style=\"color:#FF3D5A\">stark mit einer allgemeinen</strong> „Risk-on/Risk-off“-Marktstimmung korrelieren — wird der Markt risikoscheu, fallen alle drei Positionen wahrscheinlich GLEICHZEITIG.</p>"
+   },
+   {
+    "t": "Die echte Portfolio Heat berechnen",
+    "b": "<p>Obwohl er bei jeder 1 % riskiert, liegt sein <strong style=\"color:#FF3D5A\">echtes Gesamtrisiko eher bei 3 %</strong> bei einem einzigen korrelierten Marktereignis — nicht bei drei unabhängigen 1-%-Risiken.</p>"
+   },
+   {
+    "t": "Die Lehre und die Korrektur",
+    "b": "<p>Als Tomi das erkennt, <strong style=\"color:#FF3D5A\">verkleinert er eine Position</strong>, sodass die echte, korrelationsbereinigte Portfolio Heat auf ein für ihn akzeptables Niveau zurückkehrt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum glaubt Tomi anfangs, sein Risiko gut zu steuern?",
+    "o": [
+     "Weil der Broker unabhängig von seinen Entscheidungen Sicherheit garantiert",
+     "Weil er die 1-%-Regel bei allen drei Positionen einzeln einhält",
+     "Weil er nur eine einzige Position hat, was die Risikoanalyse vereinfacht",
+     "Weil er gar kein Risikomanagement nutzt und spontan handelt"
+    ],
+    "e": "Tomi hält die 1-%-Risikoregel bei allen drei Positionen einzeln ein, deshalb glaubt er, sein Risiko gut zu steuern."
+   },
+   {
+    "q": "Was ist das versteckte Problem in Tomis Portfolio?",
+    "o": [
+     "Die Positionen sind zu klein, was das echte Risiko minimieren würde",
+     "Es gibt kein Problem, alles ist perfekt diversifiziert",
+     "Er hat zu wenige Positionen, was geringes Risiko bedeuten würde",
+     "Die drei Werte korrelieren stark mit einer allgemeinen Marktstimmung"
+    ],
+    "e": "Das versteckte Problem ist, dass alle drei Werte stark mit einer allgemeinen Risk-on/Risk-off-Stimmung korrelieren."
+   },
+   {
+    "q": "Wie groß ist das echte Gesamtrisiko bei einem einzigen korrelierten Ereignis?",
+    "o": [
+     "Eher bei 3 %, weil die Positionen gemeinsam laufen können",
+     "Genau 1 %, wie bei jeder einzelnen Position, ohne sich zu summieren",
+     "Stets kleiner als jedes Einzelrisiko, automatisch sinkend",
+     "0 %, weil Diversifikation in jeder Lage perfekt funktioniert"
+    ],
+    "e": "Das echte Gesamtrisiko liegt bei einem einzigen korrelierten Marktereignis eher bei 3 %."
+   },
+   {
+    "q": "Was tut Tomi, als er das Problem erkennt?",
+    "o": [
+     "Er schließt alle Konten für immer, eine drastische, übertriebene Reaktion",
+     "Er verkleinert eine Position, damit die Portfolio Heat akzeptabel wird",
+     "Er verdoppelt sofort alle Positionen, entgegen dem erkannten Problem",
+     "Nichts, er ignoriert das erkannte Korrelationsrisiko"
+    ],
+    "e": "Tomi verkleinert eine Position, damit die echte Portfolio Heat ein akzeptables Niveau erreicht."
+   },
+   {
+    "q": "Welche zwei Konzepte verbindet diese Fallstudie?",
+    "o": [
+     "Nur das Fibonacci-Retracement, das nicht zum Risikothema gehört",
+     "Nur den täglichen Wirtschaftskalender, der eher einen anderen Bereich berührt",
+     "Nur das Ausführungsmodell des Brokers, das ebenfalls zu einem anderen Thema gehört",
+     "Korrelationsrisiko und Portfolio-Heat-Berechnung"
+    ],
+    "e": "Diese Fallstudie zeigt die praktische Verbindung der Konzepte Korrelationsrisiko und Portfolio Heat."
+   }
+  ]
+ }
+});
