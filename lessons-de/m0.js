@@ -4003,3 +4003,2787 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 5: Lektionen 276–337 ----
+Object.assign(window.LESSONS_DE, {
+ "276": {
+  "t": "Datenschutz-Grundlagen bei Handelsplattformen",
+  "s": "Welche Daten der Broker sammelt und warum man das wissen sollte",
+  "cards": [
+   {
+    "t": "Welche Daten kann eine Handelsplattform sammeln?",
+    "b": "<p>Plattformen sammeln typischerweise <strong style=\"color:#00D1FF\">Handelsdaten, Nutzungsmuster des Geräts</strong> und manchmal auch <strong style=\"color:#00D1FF\">Standortdaten</strong> — es lohnt sich, die Datenschutzerklärung zu lesen.</p>"
+   },
+   {
+    "t": "Warum prüfen, wofür deine Daten genutzt werden?",
+    "b": "<p>Manche Plattformen <strong style=\"color:#00D1FF\">können</strong> anonymisierte Handelsdaten auch an Dritte verkaufen — das ist nicht unbedingt ein Problem, aber man sollte es wissen.</p>"
+   },
+   {
+    "t": "Welche Rolle spielt hier die DSGVO (oder eine ähnliche Regelung)?",
+    "b": "<p>In der EU und vielen anderen Regionen verlangen <strong style=\"color:#00D1FF\">Datenschutzgesetze</strong>, dass die Plattform deine Daten transparent behandelt und auf Wunsch löscht.</p>"
+   },
+   {
+    "t": "Welchen praktischen Schritt kannst du zum Schutz deiner Daten tun?",
+    "b": "<p>Es lohnt sich, <strong style=\"color:#00D1FF\">die Einstellungen der Plattform durchzugehen</strong>, unnötige Datenweitergabe abzuschalten und vorsichtig zu sein, welche Daten du öffentlich teilst (z. B. in Social-Trading-Foren).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche Daten kann eine Handelsplattform typischerweise sammeln?",
+    "o": [
+     "Nur eigene interne Daten des Brokers, nichts über den Kunden",
+     "Nur deinen Namen, andere Daten sammelt die Plattform nie",
+     "Nichts, Plattformen sammeln nie Nutzerdaten",
+     "Handelsdaten, Nutzungsmuster des Geräts und manchmal Standortdaten"
+    ],
+    "e": "Plattformen sammeln typischerweise Handelsdaten, Nutzungsmuster des Geräts und manchmal Standortdaten."
+   },
+   {
+    "q": "Warum lohnt es sich zu prüfen, wofür deine Daten genutzt werden?",
+    "o": [
+     "Weil Datennutzung bei jeder Plattform ausnahmslos illegal ist",
+     "Weil das Gesetz jeden Kunden zu dieser Prüfung verpflichtet",
+     "Manche Plattformen können anonymisierte Daten auch an Dritte verkaufen",
+     "Spielt keine Rolle, Plattformen nutzen die Daten für keinen Zweck"
+    ],
+    "e": "Manche Plattformen können anonymisierte Handelsdaten auch an Dritte verkaufen, daher sollte man es wissen."
+   },
+   {
+    "q": "Was verlangt die DSGVO (oder eine ähnliche Regelung)?",
+    "o": [
+     "Nichts, die DSGVO ist nur eine formale Regelung ohne praktische Bedeutung",
+     "Transparenten Umgang mit Daten und deren Löschung auf Wunsch des Nutzers",
+     "Dass Plattformen ohne Einwilligung unbegrenzt Daten sammeln dürfen",
+     "Dass jede Plattform die Daten selbstverständlich an Dritte verkaufen darf"
+    ],
+    "e": "Die DSGVO und ähnliche Regelungen verlangen einen transparenten Umgang mit Daten und die Möglichkeit, sie auf Wunsch zu löschen."
+   },
+   {
+    "q": "Welchen praktischen Schritt kannst du zum Schutz deiner Daten tun?",
+    "o": [
+     "Die Einstellungen der Plattform durchgehen und unnötige Datenweitergabe abschalten",
+     "Daten lassen sich nur schützen, indem man das Konto komplett löscht",
+     "Nichts, auf die eigenen Daten auf der Plattform hat man keinen Einfluss",
+     "Nur durch einen Brokerwechsel, kein anderer praktischer Schritt ist möglich"
+    ],
+    "e": "Es lohnt sich, die Einstellungen durchzugehen, unnötige Datenweitergabe abzuschalten und bei öffentlich geteilten Daten vorsichtig zu sein."
+   },
+   {
+    "q": "Warum in Social-Trading-Foren vorsichtig sein?",
+    "o": [
+     "Weil Foren geteilte Daten immer nach kurzer Zeit automatisch löschen",
+     "Weil das Gesetz das Teilen von Daten in öffentlichen Foren überall verbietet",
+     "Geteilte Handelsdaten können für andere sichtbar werden",
+     "Spielt keine Rolle, dort kann man beliebige Daten ohne Einschränkung teilen"
+    ],
+    "e": "In Social-Trading-Foren geteilte Daten können für andere sichtbar werden, daher sollte man vorsichtig sein."
+   }
+  ]
+ },
+ "281": {
+  "t": "Die Balance der Handelspräsenz — das Leben neben dem Bildschirm",
+  "s": "Warum bewusstes Abschalten vom Beobachten wichtig ist",
+  "cards": [
+   {
+    "t": "Warum ist ununterbrochenes Beobachten riskant?",
+    "b": "<p>Stundenlanges, ununterbrochenes <strong style=\"color:#00D1FF\">Starren auf den Bildschirm</strong> erschöpft die Entscheidungsfähigkeit und erhöht das Risiko der zuvor gelernten Entscheidungsmüdigkeit und des Overtradings.</p>"
+   },
+   {
+    "t": "Warum bedeutet „mehr Aufmerksamkeit“ nicht „bessere Ergebnisse“?",
+    "b": "<p>Vielen erfahrenen Tradern zufolge bringt <strong style=\"color:#00D1FF\">hochwertige, fokussierte</strong> Aufmerksamkeit bessere Ergebnisse als ständige, erschöpfende Präsenz vor dem Bildschirm.</p>"
+   },
+   {
+    "t": "Wie baust du bewusste Pausen in deine Tagesroutine ein?",
+    "b": "<p>Vorab festgelegte <strong style=\"color:#00D1FF\">Handelsfenster</strong> (z. B. nur in den ersten zwei Stunden nach der Eröffnung aktiv handeln) können helfen, den Fokus zu halten und Burnout zu vermeiden.</p>"
+   },
+   {
+    "t": "Warum hängt das mit langfristiger Nachhaltigkeit zusammen?",
+    "b": "<p>Daytrading ist <strong style=\"color:#00D1FF\">als langfristige Laufbahn</strong> nur nachhaltig, wenn der Trader nicht ausbrennt — eine bewusste Balance zwischen Bildschirmzeit und Erholung ist entscheidend.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist stundenlanges, ununterbrochenes Beobachten des Bildschirms riskant?",
+    "o": [
+     "Weil Beobachten die Qualität von Handelsentscheidungen nie beeinflusst",
+     "Weil das Gesetz die tägliche Bildschirmzeit für jeden Trader begrenzt",
+     "Ist es nicht, es verbessert immer die Entscheidungsqualität",
+     "Es erschöpft die Entscheidungsfähigkeit und erhöht das Risiko der Entscheidungsmüdigkeit"
+    ],
+    "e": "Stundenlanges, ununterbrochenes Beobachten erschöpft die Entscheidungsfähigkeit und erhöht das Risiko der Entscheidungsmüdigkeit."
+   },
+   {
+    "q": "Warum bedeutet „mehr Aufmerksamkeit“ nicht „bessere Ergebnisse“?",
+    "o": [
+     "Weil ununterbrochenes Beobachten automatisch immer die besten Entscheidungen garantiert",
+     "Doch, immer: Je mehr Aufmerksamkeit, desto besser das Ergebnis",
+     "Hochwertige, fokussierte Aufmerksamkeit kann bessere Ergebnisse bringen als erschöpfende Dauerpräsenz",
+     "Weil Aufmerksamkeit die Handelsergebnisse in keinem Fall beeinflusst"
+    ],
+    "e": "Vielen erfahrenen Tradern zufolge bringt hochwertige, fokussierte Aufmerksamkeit bessere Ergebnisse als erschöpfende Dauerpräsenz."
+   },
+   {
+    "q": "Was kann in der Tagesroutine helfen, den Fokus zu halten?",
+    "o": [
+     "Die Zahl täglicher Trades maximieren, unabhängig vom eigenen Fokus",
+     "Nie eine Pause machen und den Markt ohne Unterbrechung beobachten",
+     "Die Bildschirmzeit jeden Tag unbegrenzt maximieren",
+     "Vorab festgelegte, konkrete Handelsfenster bestimmen"
+    ],
+    "e": "Vorab festgelegte Handelsfenster (z. B. nur die ersten zwei Stunden nach der Eröffnung) können helfen, den Fokus zu halten."
+   },
+   {
+    "q": "Warum ist die Balance für die langfristige Nachhaltigkeit wichtig?",
+    "o": [
+     "Weil ununterbrochenes Handeln langfristig immer bessere Ergebnisse bringt",
+     "Weil eine langfristige Laufbahn nie von der täglichen Bildschirmzeit abhängt",
+     "Ist sie nicht, Daytradern droht nie ein Burnout",
+     "Daytrading ist langfristig nur nachhaltig, wenn der Trader nicht ausbrennt"
+    ],
+    "e": "Daytrading ist als langfristige Laufbahn nur nachhaltig, wenn der Trader nicht durch ständige, erschöpfende Präsenz ausbrennt."
+   },
+   {
+    "q": "Mit welchem zuvor gelernten Konzept ist diese Lektion eng verbunden?",
+    "o": [
+     "Mit Entscheidungsmüdigkeit und kognitiver Belastung",
+     "Mit den Risiken des Hebels",
+     "Mit der Korrelationsmatrix",
+     "Mit Fibonacci-Extensionen"
+    ],
+    "e": "Diese Lektion ist eng mit den zuvor gelernten Konzepten Entscheidungsmüdigkeit und kognitive Belastung verbunden."
+   }
+  ]
+ },
+ "287": {
+  "t": "Trading-Glossar — gängige englische Begriffe",
+  "s": "Die häufigsten englischen Daytrading-Begriffe, die auch im Deutschen benutzt werden",
+  "cards": [
+   {
+    "t": "Warum haben sich englische Begriffe im Trading überhaupt verbreitet?",
+    "b": "<p>Daytrading stammt aus einer <strong style=\"color:#00D1FF\">globalen, vor allem englischsprachigen</strong> Fachgemeinschaft — für viele Begriffe gibt es keine verbreitete, natürliche Entsprechung in der eigenen Sprache.</p>"
+   },
+   {
+    "t": "Was bedeutet „Stop Hunt“ und woher kommt es?",
+    "b": "<p><strong style=\"color:#00D1FF\">„Stop Hunt“</strong> heißt wörtlich Jagd auf Stops — es ist die ursprüngliche englische Bezeichnung der zuvor gelernten Theorie der Stop-Loss-Jagd.</p>"
+   },
+   {
+    "t": "Warum diese Begriffe kennen, wenn man in einer anderen Sprache lernt?",
+    "b": "<p>Die meisten <strong style=\"color:#00D1FF\">Online-Quellen, Foren und Analysen</strong> sind auf Englisch — ohne diese Begriffe ist der Zugang zur globalen Fachgemeinschaft schwerer.</p>"
+   },
+   {
+    "t": "Was ist der praktische Rat zum Lernen der Fachsprache?",
+    "b": "<p>Es lohnt sich, die wichtigeren Begriffe <strong style=\"color:#00D1FF\">in beiden Sprachen</strong> zu kennen — auch diese Akademie zeigt oft beide Varianten in Klammern.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum haben sich englische Begriffe in der Daytrading-Gemeinschaft verbreitet?",
+    "o": [
+     "Daytrading stammt aus einer globalen, vor allem englischsprachigen Fachgemeinschaft",
+     "Weil Brokerplattformen überall nur auf Englisch verfügbar sind",
+     "Weil das Gesetz im Handel ausschließlich Englisch vorschreibt",
+     "Weil andere Sprachen ungeeignet sind, Finanzbegriffe auszudrücken"
+    ],
+    "e": "Daytrading stammt aus einer globalen, vor allem englischsprachigen Fachgemeinschaft, daher haben sich englische Begriffe verbreitet."
+   },
+   {
+    "q": "Was bedeutet der Begriff „Stop Hunt“?",
+    "o": [
+     "Eine Ordertyp, der die sofortige Ausführung garantiert",
+     "Die ursprüngliche englische Bezeichnung der zuvor gelernten Theorie der Stop-Loss-Jagd",
+     "Die englische Bezeichnung der offiziellen Marktöffnungszeit",
+     "Die englische Bezeichnung der Brokerprovision, das Wort hat keine andere Bedeutung"
+    ],
+    "e": "„Stop Hunt“ ist die ursprüngliche englische Bezeichnung der zuvor gelernten Theorie der Stop-Loss-Jagd."
+   },
+   {
+    "q": "Warum lohnt es sich, auch die englischen Begriffe zu kennen?",
+    "o": [
+     "Spielt keine Rolle, jede wichtige Quelle ist vollständig übersetzt verfügbar",
+     "Die meisten Online-Quellen und Analysen sind auf Englisch, das erleichtert den Zugang zur globalen Gemeinschaft",
+     "Weil das Gesetz jeden Trader zur Kommunikation auf Englisch verpflichtet",
+     "Weil übersetzte Begriffe im Gegensatz zu englischen immer irreführend sind"
+    ],
+    "e": "Die meisten Online-Quellen und Analysen sind auf Englisch, daher erleichtern diese Begriffe den Zugang zur globalen Gemeinschaft."
+   },
+   {
+    "q": "Was ist der praktische Rat zum Lernen der Fachsprache?",
+    "o": [
+     "Nur die englische Version merken und die Übersetzung ganz weglassen",
+     "Nur die Übersetzung nutzen und das englische Original immer meiden",
+     "Sich nie mit Fachsprache befassen, weil sie praktisch unnötig ist",
+     "Die wichtigeren Begriffe in beiden Sprachen kennen"
+    ],
+    "e": "Es lohnt sich, die wichtigeren Begriffe in beiden Sprachen zu kennen, wie die Akademie es oft zeigt."
+   }
+  ]
+ },
+ "294": {
+  "t": "Slippage-Toleranz auf Krypto-Plattformen einstellen",
+  "s": "Warum sie weder zu eng noch zu weit sein sollte",
+  "cards": [
+   {
+    "t": "Was ist die Einstellung der Slippage-Toleranz?",
+    "b": "<p>Viele Krypto-Handelsplattformen erlauben es, beim Platzieren einer Order die <strong style=\"color:#00D1FF\">maximal akzeptable Kursbewegung</strong> festzulegen.</p>"
+   },
+   {
+    "t": "Was passiert, wenn du sie zu eng einstellst?",
+    "b": "<p>Die Order <strong style=\"color:#00D1FF\">kann oft scheitern</strong>, weil schon eine minimale Bewegung den Kurs aus dem erlaubten Toleranzband bringen kann.</p>"
+   },
+   {
+    "t": "Was passiert, wenn du sie zu weit einstellst?",
+    "b": "<p>Die Order <strong style=\"color:#00D1FF\">kann zu einem deutlich ungünstigen Preis ausgeführt werden</strong> und bei extremer Volatilität möglicherweise einen großen Verlust verursachen.</p>"
+   },
+   {
+    "t": "Was ist ein sinnvoller Mittelweg?",
+    "b": "<p>Es lohnt sich, die Toleranz an die <strong style=\"color:#00D1FF\">typische Volatilität</strong> des Werts anzupassen — weder zu eng noch zu weit, sondern gemessen an der normalen Schwankung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Einstellung der Slippage-Toleranz?",
+    "o": [
+     "Das Festlegen der offiziellen Obergrenze für tägliche Trades",
+     "Das Festlegen der maximalen Brokerprovision",
+     "Das Festlegen der maximal akzeptablen Kursbewegung beim Platzieren einer Order",
+     "Die maximale Zahl von Orders innerhalb eines Tages"
+    ],
+    "e": "Die Slippage-Toleranz bezeichnet die maximal akzeptable Kursbewegung beim Platzieren einer Order."
+   },
+   {
+    "q": "Was kann passieren, wenn du die Slippage-Toleranz zu eng einstellst?",
+    "o": [
+     "Der Broker weitet die Toleranz in jedem Fall automatisch für dich aus",
+     "Kein Unterschied, eine enge Toleranz verhält sich immer wie eine weite",
+     "Die Order kann oft scheitern, weil der Kurs aus dem engen Band fallen kann",
+     "Die Order wird in jedem Fall sofort zu einem perfekten Preis ausgeführt"
+    ],
+    "e": "Bei zu enger Toleranz kann die Order oft scheitern, weil der Kurs aus dem erlaubten Band fallen kann."
+   },
+   {
+    "q": "Was kann passieren, wenn du die Slippage-Toleranz zu weit einstellst?",
+    "o": [
+     "Die Order wird ausnahmslos sofort zum besten verfügbaren Preis ausgeführt",
+     "Die Order kann unabhängig von der Marktbewegung nie ausgeführt werden",
+     "Sie kann zu einem deutlich ungünstigen Preis ausgeführt werden und bei extremer Volatilität großen Verlust verursachen",
+     "Der Broker verengt die Toleranz in jedem Fall automatisch für dich"
+    ],
+    "e": "Bei zu weiter Toleranz kann die Order bei extremer Volatilität zu einem deutlich ungünstigen Preis ausgeführt werden."
+   },
+   {
+    "q": "Was ist ein sinnvoller Ansatz für die Einstellung der Toleranz?",
+    "o": [
+     "Die Toleranz an die typische Volatilität des Werts anpassen",
+     "Immer die weiteste Einstellung wählen, um die Ausführung zu garantieren",
+     "Sich nie um diese Einstellung kümmern und immer den Standard des Brokers lassen",
+     "Immer die engste Einstellung wählen, in jedem Fall risikofrei"
+    ],
+    "e": "Man sollte die Toleranz an die typische Volatilität des Werts anpassen, weder zu eng noch zu weit."
+   }
+  ]
+ },
+ "298": {
+  "t": "Kalendereffekte im Handel",
+  "s": "Monatsanfang, Monatsende und andere wiederkehrende Kalendermuster",
+  "cards": [
+   {
+    "t": "Was ist der „Turn of the Month“-Effekt?",
+    "b": "<p>Laut manchen Untersuchungen lässt sich <strong style=\"color:#00D1FF\">um die letzten und ersten Tage des Monats</strong> bei manchen Werten ein abweichendes durchschnittliches Marktverhalten beobachten.</p>"
+   },
+   {
+    "t": "Warum bei diesen Mustern skeptisch sein?",
+    "b": "<p>Ähnlich wie bei der zuvor gelernten Saisonalität können auch diese Effekte <strong style=\"color:#00D1FF\">statistische Zufälle</strong> sein, die man durch nachträgliches Suchen in den Daten gefunden hat.</p>"
+   },
+   {
+    "t": "Was könnte die logische Erklärung sein, wenn der Effekt echt ist?",
+    "b": "<p>Das Portfolio-Rebalancing institutioneller Anleger zum <strong style=\"color:#00D1FF\">Monatsende/-anfang</strong> kann solche wiederkehrenden Muster verursachen.</p>"
+   },
+   {
+    "t": "Was tun, wenn du ein solches Kalendermuster entdeckst?",
+    "b": "<p>Wie bei jeder statistischen Beobachtung lohnt es sich, es <strong style=\"color:#00D1FF\">mit eigenen Tests</strong> zu prüfen, bevor man eine Strategie darauf stützt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der „Turn of the Month“-Effekt?",
+    "o": [
+     "Das aufsummierte gesamte Tagesvolumen in jedem Monat",
+     "Abweichendes durchschnittliches Marktverhalten um die letzten und ersten Tage des Monats",
+     "Die genaue Monatsprovision des Brokers in Forint",
+     "Immer höheres durchschnittliches Marktvolumen in der Monatsmitte"
+    ],
+    "e": "Der „Turn of the Month“-Effekt bezeichnet abweichendes durchschnittliches Marktverhalten um die letzten und ersten Tage des Monats bei manchen Werten."
+   },
+   {
+    "q": "Warum bei diesen Kalendermustern skeptisch sein?",
+    "o": [
+     "Keine Skepsis nötig, jedes Kalendermuster ist immer völlig zuverlässig",
+     "Weil Kalendereffekte nur theoretische Konzepte ohne praktische Bedeutung sind",
+     "Weil diese Muster in der Marktpraxis nie tatsächlich auftreten",
+     "Sie können durch nachträgliches Suchen gefundene statistische Zufälle sein"
+    ],
+    "e": "Wie die Saisonalität können diese Effekte durch nachträgliches Suchen gefundene statistische Zufälle sein."
+   },
+   {
+    "q": "Was könnte die logische Erklärung sein, wenn der Kalendereffekt echt ist?",
+    "o": [
+     "Die offizielle, verpflichtende Marktschließung zu jedem Monatsende",
+     "Die offizielle, vorab angekündigte Veröffentlichung des Wirtschaftskalenders",
+     "Das Portfolio-Rebalancing institutioneller Anleger zum Monatsende/-anfang",
+     "Der offiziell wechselnde Monatsprovisionssatz des Brokers"
+    ],
+    "e": "Das Portfolio-Rebalancing institutioneller Anleger zum Monatsende/-anfang kann solche wiederkehrenden Muster verursachen."
+   },
+   {
+    "q": "Was sollte man tun, wenn man ein Kalendermuster entdeckt?",
+    "o": [
+     "Es mit eigenen Tests prüfen, bevor man eine Strategie darauf stützt",
+     "Sich ausschließlich auf die Meinung anderer verlassen, ohne eigene Analyse",
+     "Jedes Kalendermuster ignorieren, weil sie nie echt sind",
+     "Sofort mit vollem Kapital und ohne Test eine Strategie darauf bauen"
+    ],
+    "e": "Wie bei jeder statistischen Beobachtung sollte man das Muster mit eigenen Tests prüfen, bevor man eine Strategie darauf stützt."
+   }
+  ]
+ },
+ "302": {
+  "t": "Orderbuchtiefe und Markttiefe",
+  "s": "Nicht nur der beste Preis, auch die Menge dahinter zählt",
+  "cards": [
+   {
+    "t": "Was ist Markttiefe?",
+    "b": "<p>Die <strong style=\"color:#00D1FF\">Markttiefe</strong> zeigt, wie viel Menge <strong style=\"color:#00D1FF\">auf den verschiedenen Preisniveaus</strong> des Orderbuchs verfügbar ist, nicht nur beim besten Bid/Ask.</p>"
+   },
+   {
+    "t": "Warum ist das wichtiger als nur der Blick auf den Spread?",
+    "b": "<p>Ein enger Spread kann <strong style=\"color:#00D1FF\">irreführend</strong> sein, wenn die Menge dahinter extrem dünn ist — eine größere Order kann den Kurs leicht bewegen.</p>"
+   },
+   {
+    "t": "Wie nutzt man die Tiefenanalyse in der Praxis?",
+    "b": "<p>Vor dem Eröffnen einer größeren Position lohnt es sich, <strong style=\"color:#00D1FF\">die Tiefe zu prüfen</strong> — gibt es genug Liquidität, damit deine Order den Kurs nicht deutlich bewegt?</p>"
+   },
+   {
+    "t": "Warum ist das bei kleineren, illiquiden Werten besonders relevant?",
+    "b": "<p>Bei großen, liquiden Werten (z. B. großen Aktienindizes) ist die Tiefe <strong style=\"color:#00D1FF\">selten ein Problem</strong> — bei kleineren Werten kann sie für die Positionsgröße aber entscheidend sein.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Markttiefe?",
+    "o": [
+     "Die tägliche prozentuale Kursschwankung des Werts",
+     "Das tiefste historische Tief des Kurses",
+     "Die tägliche prozentuale Kursänderung des Werts",
+     "Die auf den verschiedenen Preisniveaus des Orderbuchs verfügbare Menge"
+    ],
+    "e": "Die Markttiefe zeigt, wie viel Menge auf den verschiedenen Preisniveaus des Orderbuchs verfügbar ist."
+   },
+   {
+    "q": "Warum ist die Tiefe wichtiger als nur der Blick auf den Spread?",
+    "o": [
+     "Weil die Tiefe die tatsächliche Ausführungsqualität nie beeinflusst",
+     "Weil der Spread die gesamte Markttiefe immer automatisch genau widerspiegelt",
+     "Ein enger Spread kann irreführend sein, wenn die Menge dahinter dünn ist",
+     "Ist sie nicht, der Spread allein gibt immer genug Information"
+    ],
+    "e": "Ein enger Spread kann irreführend sein, wenn die Menge dahinter extrem dünn ist, weil eine größere Order den Kurs bewegen kann."
+   },
+   {
+    "q": "Wie nutzt man die Tiefenanalyse in der Praxis?",
+    "o": [
+     "Sie hilft zu entscheiden, ob genug Liquidität für eine reibungslose größere Position da ist",
+     "Sie lässt sich für keine praktische Handelsentscheidung nutzen",
+     "Sie eignet sich nur zur Berechnung der Brokerprovision, sonst nichts",
+     "Sie zeigt, wohin sich der Kurs in der nächsten Minute bewegt"
+    ],
+    "e": "Vor einer größeren Position sollte man die Tiefe prüfen, um zu sehen, ob genug Liquidität da ist, ohne den Kurs deutlich zu bewegen."
+   },
+   {
+    "q": "Warum ist der Blick auf die Tiefe bei kleineren, illiquiden Werten besonders relevant?",
+    "o": [
+     "Bei kleineren Werten kann sie für die Positionsgröße entscheidend sein",
+     "Weil die Tiefe bei illiquiden Werten automatisch immer unendlich ist",
+     "Weil für große, liquide Werte nie Tiefendaten verfügbar sind",
+     "Ist sie nicht, die Rolle der Tiefe ist bei jedem Wert gleich vernachlässigbar"
+    ],
+    "e": "Bei großen, liquiden Werten ist die Tiefe selten ein Problem, bei kleineren, illiquiden Werten kann sie für die Positionsgröße aber entscheidend sein."
+   }
+  ]
+ },
+ "305": {
+  "t": "Täglicher Marktrückblick — was nach Handelsschluss zu prüfen ist",
+  "s": "Die Abendroutine, die dich auf den nächsten Tag vorbereitet",
+  "cards": [
+   {
+    "t": "Warum ist eine abendliche Abschlussroutine nützlich?",
+    "b": "<p>Ein <strong style=\"color:#00D1FF\">ruhiger, analytischer Abschluss</strong> des Tages hilft, das Geschehene zu verarbeiten und dich auf den nächsten Tag vorzubereiten, statt direkt weiterzumachen.</p>"
+   },
+   {
+    "t": "Was sollte man neben dem Journal durchgehen?",
+    "b": "<p>Es lohnt sich zu prüfen, <strong style=\"color:#00D1FF\">welche wichtigen Nachrichten</strong> morgen anstehen und ob etwas von heute die morgige Watchlist beeinflusst.</p>"
+   },
+   {
+    "t": "Warum nicht direkt am Tagesende eine neue Analyse beginnen?",
+    "b": "<p>Ein müdes Gehirn, das <strong style=\"color:#00D1FF\">unter Entscheidungsmüdigkeit leidet</strong>, liefert schwächere Analysen — detaillierte Planung macht man besser ausgeruht am nächsten Morgen.</p>"
+   },
+   {
+    "t": "Was ist eine einfache, praktische Abend-Checkliste?",
+    "b": "<p>Journal ausfüllen, den morgigen Kalender ansehen und eine <strong style=\"color:#00D1FF\">kurze, objektive</strong> Selbsteinschätzung — das dauert nur wenige Minuten, hilft aber viel.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist eine abendliche Abschlussroutine nützlich?",
+    "o": [
+     "Weil der Broker von jedem Kunden einen Abendbericht verlangt",
+     "Weil das Gesetz jeden Trader zu einer Abendroutine verpflichtet",
+     "Ist sie nicht, am Tagesende muss man ohne Analyse sofort weitermachen",
+     "Sie hilft, das Geschehene zu verarbeiten und sich auf den nächsten Tag vorzubereiten"
+    ],
+    "e": "Ein ruhiger, analytischer Tagesabschluss hilft, die Ereignisse des Tages zu verarbeiten und sich auf den nächsten Tag vorzubereiten."
+   },
+   {
+    "q": "Was sollte man abends neben dem Journal durchgehen?",
+    "o": [
+     "Nur die offiziellen Öffnungszeiten des Marktes, keine anderen Daten",
+     "Nur die gesamte Tagesprovision des Brokers in Forint",
+     "Die wichtigen Nachrichten von morgen und eine mögliche Aktualisierung der Watchlist",
+     "Nur die tägliche Kursänderung, keine anderen Daten"
+    ],
+    "e": "Man sollte prüfen, welche wichtigen Nachrichten morgen anstehen und ob etwas die morgige Watchlist beeinflusst."
+   },
+   {
+    "q": "Warum nicht direkt am Tagesende eine neue, detaillierte Analyse beginnen?",
+    "o": [
+     "Ein Gehirn mit Entscheidungsmüdigkeit liefert schwächere Analysen",
+     "Weil abendliche Analysen für jeden Trader gesetzlich verboten sind",
+     "Weil der Markt am Tagesende nie relevante Informationen liefert",
+     "Die beste Analyse gelingt immer sofort, auch im müden Zustand"
+    ],
+    "e": "Ein müdes Gehirn mit Entscheidungsmüdigkeit liefert schwächere Analysen; planen sollte man besser ausgeruht."
+   },
+   {
+    "q": "Was kann eine einfache, praktische Abend-Checkliste enthalten?",
+    "o": [
+     "Keinen konkreten Schritt, nur passives Beobachten der Marktstimmung",
+     "Nur die Berechnung des Tagesgewinns/-verlusts, sonst gar nichts",
+     "Journal ausfüllen, den morgigen Kalender ansehen und eine kurze, objektive Selbsteinschätzung",
+     "In jedem Fall eine detaillierte, stundenlange Neuanalyse des ganzen Handelstags"
+    ],
+    "e": "Eine nützliche Abend-Checkliste kann das Ausfüllen des Journals, den Blick in den morgigen Kalender und eine kurze, objektive Selbsteinschätzung enthalten."
+   }
+  ]
+ },
+ "313": {
+  "t": "Sonderformen von Ordertypen — Trailing Limit",
+  "s": "Trailing Stop und Limit-Order kombiniert",
+  "cards": [
+   {
+    "t": "Was ist eine Trailing-Stop-Limit-Order?",
+    "b": "<p>Eine <strong style=\"color:#00D1FF\">Trailing-Stop-Limit</strong>-Order kombiniert einen Trailing Stop mit einer Limit-Order — nach dem Auslösen versucht sie nicht zum Marktpreis, sondern <strong style=\"color:#00D1FF\">zu einem Limitpreis</strong> ausgeführt zu werden.</p>"
+   },
+   {
+    "t": "Warum sollte man sie statt eines einfachen Trailing Stops wählen?",
+    "b": "<p>Die Limit-Komponente <strong style=\"color:#00D1FF\">schützt</strong> vor extremer Slippage — sie wird nicht zu jedem Preis ausgeführt, nur um das festgelegte Limit herum.</p>"
+   },
+   {
+    "t": "Was ist das Hauptrisiko dieses Ordertyps?",
+    "b": "<p>Bei extrem volatilen Bewegungen wird die Order <strong style=\"color:#00D1FF\">möglicherweise gar nicht ausgeführt</strong>, wenn der Kurs zu schnell über das Limit hinausläuft — ein größeres Risiko als beim einfachen Trailing Stop.</p>"
+   },
+   {
+    "t": "Wann kann sie trotzdem nützlich sein?",
+    "b": "<p>Bei stabileren, weniger volatilen Werten, bei denen das <strong style=\"color:#00D1FF\">Slippage-Risiko</strong> schwerer wiegt als das Risiko der Nichtausführung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist eine Trailing-Stop-Limit-Order?",
+    "o": [
+     "Ein Stop auf festem Niveau, der sich nie bewegt",
+     "Eine Kombination aus Trailing Stop und Limit-Order",
+     "Ein fester Stop, der als Market-Order ausgeführt wird",
+     "Nur ein einfacher Trailing Stop, ganz ohne Limit-Komponente"
+    ],
+    "e": "Eine Trailing-Stop-Limit-Order kombiniert einen Trailing Stop mit einer Limit-Order: Nach dem Auslösen versucht sie, zu einem Limitpreis ausgeführt zu werden."
+   },
+   {
+    "q": "Warum sollte man sie statt eines einfachen Trailing Stops wählen?",
+    "o": [
+     "Sie hat keinen Vorteil, sie ist immer schlechter als ein einfacher Trailing Stop",
+     "Weil eine Trailing-Stop-Limit-Order nie riskant ist, in jedem Fall völlig sicher",
+     "Die Limit-Komponente schützt vor extremer Slippage",
+     "Weil sie immer schneller ausgeführt wird als ein einfacher Trailing Stop"
+    ],
+    "e": "Die Limit-Komponente schützt vor extremer Slippage, weil sie nicht zu jedem Preis, sondern nur um das festgelegte Limit ausgeführt wird."
+   },
+   {
+    "q": "Was ist das Hauptrisiko einer Trailing-Stop-Limit-Order?",
+    "o": [
+     "Bei extrem volatilen Bewegungen wird die Order möglicherweise gar nicht ausgeführt",
+     "Sie hat kein Risiko, sie ist immer sicherer als jeder andere Ordertyp",
+     "Weil sie auf den meisten Handelsplattformen nie verfügbar ist",
+     "Weil dieser Ordertyp immer eine höhere Provision mit sich bringt"
+    ],
+    "e": "Bei extrem volatilen Bewegungen wird die Order womöglich gar nicht ausgeführt, wenn der Kurs zu schnell über das Limit hinausläuft."
+   },
+   {
+    "q": "Wann kann eine Trailing-Stop-Limit-Order nützlich sein?",
+    "o": [
+     "Nur bei extrem volatilen Meme-Aktien, nie bei anderen Werten",
+     "Bei extrem volatilen Werten, bei denen Gaps häufig sind",
+     "Nie nützlich, der einfache Trailing Stop ist immer die bessere Wahl",
+     "Bei stabileren, weniger volatilen Werten, bei denen Slippage schwerer wiegt"
+    ],
+    "e": "Sie kann bei stabileren, weniger volatilen Werten nützlich sein, bei denen das Slippage-Risiko schwerer wiegt als die Nichtausführung."
+   }
+  ]
+ },
+ "317": {
+  "t": "Zahlungsmethoden von Brokern im Vergleich",
+  "s": "Warum es zählt, wie ein Trader Geld ein- und auszahlt",
+  "cards": [
+   {
+    "t": "Welche Einzahlungsmethoden sind bei den meisten Brokern üblich?",
+    "b": "<p>Typischerweise <strong style=\"color:#00D1FF\">Banküberweisung, Bankkarte</strong> und mancherorts Kryptowährung — jede kann eine andere Geschwindigkeit und Gebühr haben.</p>"
+   },
+   {
+    "t": "Warum ist die Auszahlungsgeschwindigkeit wichtig?",
+    "b": "<p>Brauchst du das Geld dringend, kann ein <strong style=\"color:#00D1FF\">langsamer Auszahlungsprozess</strong> (z. B. eine mehrtägige Überweisung) ernsthafte Unannehmlichkeiten verursachen.</p>"
+   },
+   {
+    "t": "Warum Auszahlungsgebühren vorab prüfen?",
+    "b": "<p>Manche Broker verlangen bei der Auszahlung <strong style=\"color:#00D1FF\">hohe Gebühren</strong>, die den tatsächlich erhaltenen Betrag deutlich schmälern können.</p>"
+   },
+   {
+    "t": "Was sollte man bei der Wahl eines neuen Brokers testen?",
+    "b": "<p>Es lohnt sich, den gesamten Ein- und Auszahlungszyklus <strong style=\"color:#00D1FF\">mit einem kleinen Betrag zu testen</strong>, bevor man größeres Kapital auf die Plattform bringt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche Einzahlungsmethoden sind bei den meisten Brokern üblich?",
+    "o": [
+     "Nur Schecks, Broker bieten nie eine andere Einzahlungsmethode",
+     "Nur Bareinzahlungen im Büro des Brokers",
+     "Banküberweisung, Bankkarte und mancherorts Kryptowährung",
+     "Nur Bareinzahlungen, eine andere Methode gibt es nie"
+    ],
+    "e": "Die meisten Broker akzeptieren Banküberweisung, Bankkarte und mancherorts Kryptowährung als Einzahlungsmethoden."
+   },
+   {
+    "q": "Warum ist die Auszahlungsgeschwindigkeit wichtig?",
+    "o": [
+     "Weil die Auszahlungsgeschwindigkeit die Entscheidungen des Traders nie beeinflusst",
+     "Ist sie nicht, jeder Broker zahlt ausnahmslos gleich schnell aus",
+     "Weil per Gesetz jede Auszahlung sofort, binnen Minuten erfolgt",
+     "Bei dringendem Bedarf kann eine langsame Auszahlung ernsthafte Unannehmlichkeiten verursachen"
+    ],
+    "e": "Braucht man das Geld dringend, kann ein langsamer Auszahlungsprozess ernsthafte Unannehmlichkeiten verursachen."
+   },
+   {
+    "q": "Warum Auszahlungsgebühren vorab prüfen?",
+    "o": [
+     "Weil der Broker per Gesetz nie eine Auszahlungsgebühr verlangen darf",
+     "Weil Auszahlungsgebühren den tatsächlichen Nettogewinn nie beeinflussen",
+     "Unnötig, jeder Broker verlangt immer dieselbe niedrige Gebühr",
+     "Hohe Gebühren können den tatsächlich erhaltenen Betrag deutlich schmälern"
+    ],
+    "e": "Manche Broker verlangen hohe Auszahlungsgebühren, die den tatsächlich erhaltenen Betrag deutlich schmälern können."
+   },
+   {
+    "q": "Was sollte man bei der Wahl eines neuen Brokers testen?",
+    "o": [
+     "In jedem Fall sofort das gesamte Kapital ohne Test einzahlen",
+     "Den gesamten Ein- und Auszahlungszyklus mit einem kleinen Betrag testen",
+     "Nie etwas testen, das Marketing des Brokers reicht",
+     "Nur das optische Erscheinungsbild der Plattform, sonst nichts"
+    ],
+    "e": "Man sollte den gesamten Ein- und Auszahlungszyklus mit einem kleinen Betrag testen, bevor man größeres Kapital auf die Plattform bringt."
+   }
+  ]
+ },
+ "323": {
+  "t": "Netting- vs. Hedge-Kontotypen",
+  "s": "Warum manche Broker Long und Short auf denselben Wert unterschiedlich behandeln",
+  "cards": [
+   {
+    "t": "Was ist die Logik eines „Netting“-Kontos?",
+    "b": "<p>Bei <strong style=\"color:#00D1FF\">Netting</strong>-Konten werden eine Long- und eine Short-Position <strong style=\"color:#00D1FF\">automatisch zusammengeführt</strong> — man kann nicht beide gleichzeitig auf denselben Wert halten.</p>"
+   },
+   {
+    "t": "Was ist die Logik eines „Hedge“-Kontos?",
+    "b": "<p>Bei Konten im <strong style=\"color:#00D1FF\">Hedge-Modus</strong> kann man gleichzeitig eine Long- und eine Short-Position auf denselben Wert halten, <strong style=\"color:#00D1FF\">getrennt verwaltet</strong>.</p>"
+   },
+   {
+    "t": "Warum ist es wichtig zu wissen, welchen Kontotyp du hast?",
+    "b": "<p>Wenn eine deiner Strategien gleichzeitig eine Long- und eine Short-Position <strong style=\"color:#00D1FF\">erfordern würde</strong> (z. B. zur Absicherung), ist das auf einem Netting-Konto technisch nicht möglich.</p>"
+   },
+   {
+    "t": "In welchen Märkten sind Hedge-Konten verbreiteter?",
+    "b": "<p>Die Möglichkeit eines Hedge-Kontos ist vor allem am <strong style=\"color:#00D1FF\">Forex- und Kryptomarkt</strong> verbreitet, während bei Aktien oft Netting der Standard ist.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Logik eines „Netting“-Kontos?",
+    "o": [
+     "Long und Short gleichzeitig, jede als eigenes Ticket geführt",
+     "Long- und Short-Position werden automatisch zusammengeführt und können nicht gleichzeitig gehalten werden",
+     "Long und Short nebeneinander als unabhängige Positionen",
+     "Long und Short gleichzeitig auf denselben Wert, getrennt verwaltet"
+    ],
+    "e": "Bei Netting-Konten werden Long- und Short-Position automatisch zusammengeführt und können nicht gleichzeitig auf denselben Wert gehalten werden."
+   },
+   {
+    "q": "Was ist die Logik eines „Hedge“-Kontos?",
+    "o": [
+     "Nur Long-Positionen sind möglich, eine Short-Position nie",
+     "Long- und Short-Position werden immer automatisch zusammengeführt",
+     "Man kann gleichzeitig Long und Short auf denselben Wert halten, getrennt verwaltet",
+     "Die Long- und Short-Positionen werden automatisch verrechnet"
+    ],
+    "e": "Bei Konten im Hedge-Modus kann man gleichzeitig eine Long- und eine Short-Position auf denselben Wert halten, getrennt verwaltet."
+   },
+   {
+    "q": "Warum ist es wichtig zu wissen, welchen Kontotyp man hat?",
+    "o": [
+     "Weil ein Hedge-Konto immer höheres Risiko bedeutet, ein Netting-Konto immer geringeres",
+     "Spielt keine Rolle, jede Strategie lässt sich auf beiden Konten gleich umsetzen",
+     "Weil der Kontotyp nie beeinflusst, welche Strategien umsetzbar sind",
+     "Braucht die Strategie gleichzeitig Long und Short, geht das auf einem Netting-Konto nicht"
+    ],
+    "e": "Braucht eine Strategie gleichzeitig eine Long- und eine Short-Position, ist das auf einem Netting-Konto technisch nicht möglich."
+   },
+   {
+    "q": "In welchen Märkten ist das Hedge-Konto verbreiteter?",
+    "o": [
+     "Nur auf eigenen Plattformen des Brokers, nirgends sonst",
+     "Vor allem am Forex- und Kryptomarkt",
+     "Nur am Optionsmarkt, nie bei anderen Anlageklassen",
+     "Nur am Anleihemarkt, bei anderen Anlageklassen nie verfügbar"
+    ],
+    "e": "Die Möglichkeit eines Hedge-Kontos ist vor allem am Forex- und Kryptomarkt verbreitet, bei Aktien ist oft Netting der Standard."
+   }
+  ]
+ },
+ "327": {
+  "t": "Stufen von Marktdaten-Abos im Vergleich",
+  "s": "Kostenloser, verzögerter oder Premium-Datenfeed — was solltest du wählen?",
+  "cards": [
+   {
+    "t": "Welche Datenstufen gibt es typischerweise?",
+    "b": "<p>Typischerweise wählt man zwischen <strong style=\"color:#00D1FF\">kostenlos/verzögert</strong>, einfacher Echtzeit und <strong style=\"color:#00D1FF\">Premium (Orderbuchtiefe, Zusatzfunktionen)</strong>.</p>"
+   },
+   {
+    "t": "Wann lohnt sich ein Premium-Datenfeed?",
+    "b": "<p>Wenn du <strong style=\"color:#00D1FF\">ernsthaft und regelmäßig daytradest</strong>, können Premiumdaten (z. B. das Level-2-Orderbuch) einen deutlichen Vorteil für genauere Entscheidungen bieten.</p>"
+   },
+   {
+    "t": "Wann reichen die einfachen, kostenlosen Echtzeitdaten?",
+    "b": "<p>Für Einsteiger oder Trader, die <strong style=\"color:#00D1FF\">seltener und mit kleineren Einsätzen</strong> handeln, reicht der einfache, kostenlose Echtzeit-Datenfeed oft aus.</p>"
+   },
+   {
+    "t": "Was sollte man bei der Entscheidung abwägen?",
+    "b": "<p>Es lohnt sich, die <strong style=\"color:#00D1FF\">Kosten der Premiumdaten</strong> mit dem erwarteten Nutzen zu vergleichen — bei kleinen Einsätzen können die Zusatzkosten unverhältnismäßig sein.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche Datenstufen gibt es auf Plattformen typischerweise?",
+    "o": [
+     "Nur eine einzige, einheitliche Stufe ohne andere Wahl",
+     "Ein einziges, für alle auf jeder Plattform identisches Datenpaket",
+     "Nur eine kostenpflichtige Premiumstufe, eine kostenlose Option gibt es nie",
+     "Kostenlos/verzögert, einfache Echtzeit und Premium"
+    ],
+    "e": "Typischerweise wählt man zwischen kostenlos/verzögert, einfacher Echtzeit und Premium (z. B. Orderbuchtiefe)."
+   },
+   {
+    "q": "Wann lohnt sich ein Premium-Datenfeed?",
+    "o": [
+     "Wenn man ernsthaft und regelmäßig daytradet, kann er einen deutlichen Entscheidungsvorteil bieten",
+     "Nur wenn der Broker den Trader ausdrücklich und verpflichtend darum bittet",
+     "Nie, die kostenlose Version ist immer die beste Wahl",
+     "Nur am Wochenende, wenn der Markt ohnehin für jeden Wert geschlossen ist"
+    ],
+    "e": "Wer ernsthaft und regelmäßig daytradet, für den können Premiumdaten (z. B. das Level-2-Orderbuch) einen deutlichen Vorteil bieten."
+   },
+   {
+    "q": "Wann reichen die einfachen, kostenlosen Echtzeitdaten?",
+    "o": [
+     "Immer, unabhängig von Handelshäufigkeit oder Größe",
+     "Nie, jeder Trader braucht immer einen Premium-Datenfeed",
+     "Diese Stufe reicht nur für Trader mit großem, institutionellem Kapital",
+     "Oft für Einsteiger oder Trader, die seltener und mit kleineren Einsätzen handeln"
+    ],
+    "e": "Für Einsteiger oder Trader, die seltener und mit kleineren Einsätzen handeln, reichen die einfachen, kostenlosen Echtzeitdaten oft aus."
+   },
+   {
+    "q": "Was sollte man bei der Entscheidung über ein Datenabo abwägen?",
+    "o": [
+     "Nur die Funktionen der Premiumdaten, ohne Blick auf die Kosten",
+     "Nichts, man sollte automatisch immer das teuerste Paket wählen",
+     "Nur, was andere bekannte Trader nutzen, ohne Blick auf die eigenen Bedürfnisse",
+     "Die Kosten der Premiumdaten gegen den erwarteten Nutzen, unter Berücksichtigung der Einsatzgröße"
+    ],
+    "e": "Man sollte die Kosten der Premiumdaten mit dem erwarteten Nutzen vergleichen und dabei Einsatzgröße und Handelshäufigkeit berücksichtigen."
+   }
+  ]
+ },
+ "331": {
+  "t": "Updates der Handelsplattform handhaben",
+  "s": "Warum man Software-Updates beachten sollte und wann sie riskant sind",
+  "cards": [
+   {
+    "t": "Warum Plattform-Updates beachten?",
+    "b": "<p>Updates bringen oft <strong style=\"color:#00D1FF\">Sicherheitskorrekturen</strong> und neue Funktionen, können aber manchmal auch Fehler einführen.</p>"
+   },
+   {
+    "t": "Warum ist ein Update während des aktiven Handels riskant?",
+    "b": "<p>Ein <strong style=\"color:#00D1FF\">unerwarteter Absturz oder Fehler</strong> während eines Updates kann besonders ungünstig getimt sein, wenn du offene Positionen hast.</p>"
+   },
+   {
+    "t": "Wann ist ein Update besser?",
+    "b": "<p>Wenn möglich, sollte man Updates auf Zeiten legen, <strong style=\"color:#00D1FF\">in denen der Markt geschlossen ist</strong>, nicht in den aktiven Handel.</p>"
+   },
+   {
+    "t": "Was tun nach einem größeren Update?",
+    "b": "<p>Es lohnt sich, schnell <strong style=\"color:#00D1FF\">die wichtigsten Funktionen zu prüfen</strong> (Stop-Loss setzen, Order platzieren), bevor man wieder aktiv mit vollem Kapital handelt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum lohnt es sich, Plattform-Updates zu beachten?",
+    "o": [
+     "Sie bringen oft Sicherheitskorrekturen und neue Funktionen, können aber auch Fehler einführen",
+     "Weil Updates immer automatisch und unsichtbar laufen und keine Aufmerksamkeit brauchen",
+     "Weil das Gesetz jeden Broker verpflichtet, Updates sofort zu installieren",
+     "Sie sind unwichtig, Updates beeinflussen die Nutzererfahrung nie"
+    ],
+    "e": "Updates bringen oft Sicherheitskorrekturen und neue Funktionen, können aber manchmal auch Fehler einführen."
+   },
+   {
+    "q": "Warum ist ein Plattform-Update während des aktiven Handels riskant?",
+    "o": [
+     "Weil ein Update immer automatisch jede offene Position schließt",
+     "Weil der Markt während des Updates in jedem Fall offiziell stoppt",
+     "Ist es nicht, ein Update beeinflusst offene Positionen nie",
+     "Ein unerwarteter Absturz oder Fehler kann bei offenen Positionen ungünstig getimt sein"
+    ],
+    "e": "Ein unerwarteter Absturz oder Fehler während eines Updates kann besonders ungünstig getimt sein, wenn man offene Positionen hat."
+   },
+   {
+    "q": "Wann ist ein Plattform-Update besser?",
+    "o": [
+     "Nur wenn der Broker das Update ausdrücklich erzwingt",
+     "Immer mitten im aktiven Handel, während der besten Marktbewegungen",
+     "Nie, man muss immer die alte Version behalten",
+     "Wenn möglich bei geschlossenem Markt, nicht während des aktiven Handels"
+    ],
+    "e": "Wenn möglich, sollte man Updates auf Zeiten legen, in denen der Markt geschlossen ist, nicht in den aktiven Handel."
+   },
+   {
+    "q": "Was sollte man nach einem größeren Update tun?",
+    "o": [
+     "Schnell die wichtigsten Funktionen prüfen, bevor man mit vollem Kapital handelt",
+     "Nie etwas prüfen und sich ausschließlich auf die automatischen Tests des Brokers verlassen",
+     "Nach jedem einzelnen Update ausnahmslos sofort den Broker wechseln",
+     "Sofort mit vollem Einsatz ohne Prüfung weiterhandeln"
+    ],
+    "e": "Man sollte schnell die wichtigsten Funktionen (Stop-Loss setzen, Order platzieren) prüfen, bevor man mit vollem Kapital handelt."
+   }
+  ]
+ },
+ "332": {
+  "t": "Kryptobörsen vs. klassische Broker",
+  "s": "Warum sich Regulierungs- und Sicherheitsumfeld der beiden Plattformtypen unterscheiden",
+  "cards": [
+   {
+    "t": "Wie unterscheidet sich das Regulierungsumfeld von Kryptobörsen?",
+    "b": "<p>Die Regulierung von Kryptobörsen ist <strong style=\"color:#00D1FF\">von Land zu Land extrem unterschiedlich</strong> und in vielen Fällen weniger ausgereift als die klassischer Aktienbroker.</p>"
+   },
+   {
+    "t": "Was ist der Hauptunterschied bei der Sicherheit von Einlagen?",
+    "b": "<p>Klassische Broker sind oft durch <strong style=\"color:#00D1FF\">Anlegerschutzsysteme</strong> abgedeckt — bei Kryptobörsen gilt das viel seltener oder gar nicht.</p>"
+   },
+   {
+    "t": "Warum ist der Grundsatz „Not your keys, not your coins“ wichtig?",
+    "b": "<p>Bleiben deine Kryptowerte <strong style=\"color:#00D1FF\">auf einer Börse gespeichert</strong> (nicht in deiner eigenen Wallet), kannst du sie verlieren, wenn die Börse pleitegeht oder gehackt wird.</p>"
+   },
+   {
+    "t": "Was sollte man bei der Plattformwahl abwägen?",
+    "b": "<p>Es lohnt sich, den Zielkonflikt zwischen <strong style=\"color:#00D1FF\">Bequemlichkeit (Halten auf der Börse) und Sicherheit (eigene Wallet)</strong> im Verhältnis zur gespeicherten Summe bewusst abzuwägen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Wie unterscheidet sich das Regulierungsumfeld von Kryptobörsen von dem klassischer Broker?",
+    "o": [
+     "Klassische Broker sind im Gegensatz zu Krypto gar nicht reguliert",
+     "Genau gleich, für beide gelten in jeder Rechtsordnung identische Regeln",
+     "Es ist von Land zu Land extrem unterschiedlich und in vielen Fällen weniger ausgereift",
+     "Kryptobörsen sind immer strenger reguliert als klassische Broker"
+    ],
+    "e": "Die Regulierung von Kryptobörsen unterscheidet sich stark von Land zu Land und ist oft weniger ausgereift als die klassischer Broker."
+   },
+   {
+    "q": "Was ist der Hauptunterschied bei der Sicherheit von Einlagen?",
+    "o": [
+     "Für klassische Broker gilt nie ein Anlegerschutzsystem",
+     "Klassische Broker sind oft durch Anlegerschutz abgedeckt, Kryptobörsen seltener",
+     "Kein nennenswerter Unterschied, beide Plattformtypen bieten immer denselben Schutz",
+     "Kryptobörsen sind immer durch strengeren Anlegerschutz abgedeckt als klassische Broker"
+    ],
+    "e": "Klassische Broker sind oft durch Anlegerschutzsysteme abgedeckt, bei Kryptobörsen gilt das viel seltener oder gar nicht."
+   },
+   {
+    "q": "Warum ist es wichtig, den Grundsatz „Not your keys, not your coins“ zu kennen?",
+    "o": [
+     "Weil dieser Grundsatz nur für klassische Broker gilt, nie für Krypto",
+     "Bleiben die Kryptowerte auf der Börse, können sie bei Pleite oder Hack verloren gehen",
+     "Spielt keine Rolle, auf einer Börse gespeicherte Kryptowerte sind immer völlig sicher",
+     "Weil Kryptowerte in der eigenen Wallet immer riskanter sind als auf einer Börse"
+    ],
+    "e": "Bleiben die Kryptowerte auf einer Börse (nicht in der eigenen Wallet), können sie bei einer Pleite oder einem Hack der Börse verloren gehen."
+   },
+   {
+    "q": "Was sollte man bei der Wahl einer Plattform für Krypto abwägen?",
+    "o": [
+     "Nur die Bequemlichkeit, Sicherheitsaspekte völlig ignorieren",
+     "Den Zielkonflikt zwischen Bequemlichkeit (Börse) und Sicherheit (eigene Wallet)",
+     "Nichts, jede Plattform ist gleich sicher und bequem",
+     "Nur die Sicherheit, die Bequemlichkeit in jedem Fall völlig außer Acht lassen"
+    ],
+    "e": "Man sollte den Zielkonflikt zwischen Bequemlichkeit (Halten auf der Börse) und Sicherheit (eigene Wallet) im Verhältnis zur gespeicherten Summe abwägen."
+   }
+  ]
+ },
+ "337": {
+  "t": "Wenn der Markt geschlossen ist — der Einfluss nationaler Feiertage",
+  "s": "Den Handelskalender kennen, um Überraschungen zu vermeiden",
+  "cards": [
+   {
+    "t": "Warum ist es wichtig, Börsenfeiertage zu kennen?",
+    "b": "<p>Ist der Markt an einem <strong style=\"color:#00D1FF\">nationalen Feiertag</strong> geschlossen und du rechnest nicht damit, kann ein geplanter, nicht zustande gekommener Trade überraschen.</p>"
+   },
+   {
+    "t": "Warum können Feiertage zwischen Märkten abweichen?",
+    "b": "<p>Amerikanische, europäische und asiatische Märkte haben <strong style=\"color:#00D1FF\">unterschiedliche nationale Feiertage</strong> — ein Tag kann in einem Markt Feiertag und in einem anderen ein normaler Handelstag sein.</p>"
+   },
+   {
+    "t": "Was kennzeichnet den Handel vor/nach einem Feiertag?",
+    "b": "<p>Der <strong style=\"color:#00D1FF\">Tag vor</strong> einem Feiertag hat oft geringeres Volumen (wegen eines früheren Schlusses), der <strong style=\"color:#00D1FF\">Tag danach</strong> höheres, wegen der Verarbeitung aufgestauter Nachrichten.</p>"
+   },
+   {
+    "t": "Was sollte man im Rahmen der vorbörslichen Routine tun?",
+    "b": "<p>Es lohnt sich, regelmäßig den <strong style=\"color:#00D1FF\">Handelskalender</strong> zu prüfen, um unerwartete, liquiditätsschwache oder geschlossene Markttage zu vermeiden.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist es wichtig, Börsenfeiertage zu kennen?",
+    "o": [
+     "Weil Feiertage auf der Plattform immer automatisch markiert sind und keine Aufmerksamkeit brauchen",
+     "Ein unerwarteter Feiertag kann mit einem nicht zustande gekommenen geplanten Trade überraschen",
+     "Sie sind unwichtig, jeder Tag ist ausnahmslos gleich zum Handeln verfügbar",
+     "Weil das Gesetz jeden Broker verpflichtet, Feiertage gleich zu behandeln"
+    ],
+    "e": "Ist der Markt an einem nationalen Feiertag geschlossen und man rechnet nicht damit, kann ein nicht zustande gekommener geplanter Trade überraschen."
+   },
+   {
+    "q": "Warum können Feiertage zwischen Märkten abweichen?",
+    "o": [
+     "Weil Feiertage allein von der Entscheidung des Brokers abhängen",
+     "Amerikanische, europäische und asiatische Märkte haben unterschiedliche nationale Feiertage",
+     "Können sie nicht, jeder Markt pausiert überall an denselben Tagen",
+     "Weil es überall nur einen globalen, einheitlichen Handelskalender gibt"
+    ],
+    "e": "Amerikanische, europäische und asiatische Märkte haben unterschiedliche nationale Feiertage, daher kann ein Tag in einem Markt Feiertag sein und im anderen nicht."
+   },
+   {
+    "q": "Was kennzeichnet den Handelstag vor einem Feiertag?",
+    "o": [
+     "Kein typischer Unterschied zu einem durchschnittlichen Handelstag",
+     "Oft geringeres Volumen wegen des früheren Schlusses",
+     "Immer höheres Volumen als an einem durchschnittlichen Handelstag",
+     "Schon am Tag vor dem Feiertag gibt es immer einen vollständigen Marktstopp"
+    ],
+    "e": "Der Tag vor einem Feiertag hat oft geringeres Volumen, mit weniger Aktivität wegen des früheren Schlusses."
+   },
+   {
+    "q": "Was sollte man im Rahmen der vorbörslichen Routine zu Feiertagen tun?",
+    "o": [
+     "Nur prüfen, wenn der Broker ausdrücklich darauf hinweist",
+     "Den Handelskalender nie prüfen, weil es ein unnötiger Schritt ist",
+     "Jeden Tag gleich handeln, unabhängig vom Kalender",
+     "Regelmäßig den Handelskalender prüfen und unerwartete geschlossene Tage meiden"
+    ],
+    "e": "Man sollte regelmäßig den Handelskalender prüfen, um unerwartete, liquiditätsschwache oder geschlossene Markttage zu vermeiden."
+   }
+  ]
+ }
+});
+
+// ---- Teil 6: Lektionen 339–395 ----
+Object.assign(window.LESSONS_DE, {
+ "339": {
+  "t": "Abwicklung und Clearing — was nach dem Trade passiert",
+  "s": "Der unsichtbare Vorgang nach der Ausführung der Order",
+  "cards": [
+   {
+    "t": "Was passiert direkt nach der Ausführung eines Trades?",
+    "b": "<p>Nach dem Trade übernimmt eine <strong style=\"color:#00D1FF\">Clearingstelle</strong> die Garantie der Verpflichtungen zwischen den Parteien und verringert so das Kontrahentenrisiko.</p>"
+   },
+   {
+    "t": "Was bedeutet Abwicklung T+1 oder T+2?",
+    "b": "<p>In vielen Märkten erfolgt die <strong style=\"color:#00D1FF\">tatsächliche finanzielle Abwicklung</strong> nicht sofort, sondern 1–2 Tage nach dem Trade.</p>"
+   },
+   {
+    "t": "Warum betrifft das einen Daytrader nicht direkt?",
+    "b": "<p>Da ein Daytrader <strong style=\"color:#00D1FF\">innerhalb des Tages schließt</strong>, bleibt die Abwicklung T+1/T+2 ein technischer Hintergrundvorgang, den er selten direkt bemerkt.</p>"
+   },
+   {
+    "t": "Wann kann dieser Vorgang trotzdem relevant werden?",
+    "b": "<p>In bestimmten regulatorischen Situationen (z. B. der <strong style=\"color:#00D1FF\">Pattern-Day-Trader-Regel</strong>) kann der Abwicklungsvorgang das verfügbare Kapital indirekt beeinflussen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was macht die Clearingstelle nach der Ausführung eines Trades?",
+    "o": [
+     "Sie berechnet die genaue Tagesprovision des Brokers in Forint",
+     "Nichts, der Trade ist sofort ohne weiteren Schritt vollständig endgültig",
+     "Sie übernimmt die Garantie der Verpflichtungen zwischen den Parteien und verringert das Kontrahentenrisiko",
+     "Sie erfasst die genaue Länge der offiziellen Öffnungs- und Schlusszeiten"
+    ],
+    "e": "Nach dem Trade übernimmt eine Clearingstelle die Garantie der Verpflichtungen zwischen den Parteien und verringert das Kontrahentenrisiko."
+   },
+   {
+    "q": "Was bedeutet Abwicklung T+1 oder T+2?",
+    "o": [
+     "Die tatsächliche finanzielle Abwicklung erfolgt 1–2 Tage nach dem Trade",
+     "Der Trade wird sofort, in derselben Sekunde abgewickelt",
+     "Der Trade wird sofort im selben Moment endgültig finanziell abgewickelt",
+     "Der Trade wird an diesem Tag in zwei Raten ausgeführt"
+    ],
+    "e": "In vielen Märkten erfolgt die tatsächliche finanzielle Abwicklung nicht sofort, sondern 1–2 Tage nach dem Trade."
+   },
+   {
+    "q": "Warum betrifft die Abwicklung T+1/T+2 den Daytrader nicht direkt?",
+    "o": [
+     "Da er alles innerhalb des Tages schließt, bleibt sie ein selten bemerkter Hintergrundvorgang",
+     "Weil Daytrader immer ein eigenes, sofortiges Abwicklungssystem haben",
+     "Weil das Gesetz Daytrader vollständig vom Abwicklungsvorgang ausschließt",
+     "Weil ein Daytrader nie einen abwicklungspflichtigen Trade macht"
+    ],
+    "e": "Da der Daytrader alles innerhalb des Tages schließt, bleibt die Abwicklung T+1/T+2 ein technischer Hintergrundvorgang, den er selten direkt bemerkt."
+   },
+   {
+    "q": "Wann kann der Abwicklungsvorgang für einen Daytrader relevant werden?",
+    "o": [
+     "Nur für langfristige Anleger, nie für einen Daytrader",
+     "In bestimmten regulatorischen Situationen, etwa bei der Pattern-Day-Trader-Regel",
+     "Nur wenn der Broker ausdrücklich eine manuelle Freigabe der Abwicklung verlangt",
+     "Nie, er ist völlig unabhängig von der Daytrading-Praxis"
+    ],
+    "e": "In bestimmten regulatorischen Situationen, etwa bei der Pattern-Day-Trader-Regel, kann die Abwicklung das verfügbare Kapital indirekt beeinflussen."
+   }
+  ]
+ },
+ "343": {
+  "t": "Die Zahlungsfähigkeit eines Brokers — wie man sie prüft",
+  "s": "Konkrete Schritte, um die Sicherheit einer Plattform einzuschätzen",
+  "cards": [
+   {
+    "t": "Warum reicht es nicht, sich auf die Webseite des Brokers zu verlassen?",
+    "b": "<p>Das <strong style=\"color:#00D1FF\">eigene Marketing</strong> des Brokers stellt ihn naturgemäß positiv dar — es lohnt sich, auch unabhängige Quellen zu suchen.</p>"
+   },
+   {
+    "t": "Was sollte man im Register der Aufsichtsbehörde prüfen?",
+    "b": "<p>Prüfe, ob in der offiziellen Datenbank der Aufsicht ein <strong style=\"color:#00D1FF\">Disziplinarverfahren</strong> oder eine Beschwerde gegen den Broker vorliegt.</p>"
+   },
+   {
+    "t": "Warum ist es nützlich, Muttergesellschaft und Eigentümer des Brokers zu kennen?",
+    "b": "<p>Ein Broker mit einer <strong style=\"color:#00D1FF\">kapitalstarken Muttergesellschaft</strong> im Rücken kann stabiler wirken als eine unbekannte, unabhängige, kleine Plattform.</p>"
+   },
+   {
+    "t": "Was ist ein einfacher, praktischer Test der Zahlungsfähigkeit?",
+    "b": "<p>Versuche, <strong style=\"color:#00D1FF\">einen kleineren Betrag abzuheben</strong>, bevor du größeres Kapital einzahlst — läuft die Auszahlung reibungslos, ist das ein gutes Zeichen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum reicht es nicht, sich auf die eigene Webseite des Brokers zu verlassen?",
+    "o": [
+     "Sie liefert in jedem Fall völlig objektive, unvoreingenommene Informationen",
+     "Weil die Webseite nie relevante Informationen über den Broker enthält",
+     "Weil das Gesetz verbietet, die Webseite des Brokers dafür anzusehen",
+     "Das eigene Marketing stellt ihn naturgemäß positiv dar, daher braucht es eine unabhängige Quelle"
+    ],
+    "e": "Das eigene Marketing des Brokers stellt ihn naturgemäß positiv dar, daher sollte man auch unabhängige Quellen suchen."
+   },
+   {
+    "q": "Was sollte man im Register der Aufsichtsbehörde prüfen?",
+    "o": [
+     "Ob ein Disziplinarverfahren oder eine Beschwerde gegen den Broker vorliegt",
+     "Nur das Gründungsdatum des Brokers, keine anderen Daten",
+     "Nur Logo und Erscheinungsbild des Brokers, sonst nichts",
+     "Nur die Spracheinstellungen der Plattform, keine anderen Daten"
+    ],
+    "e": "Man sollte prüfen, ob in der offiziellen Datenbank der Aufsicht ein Disziplinarverfahren oder eine Beschwerde gegen den Broker vorliegt."
+   },
+   {
+    "q": "Warum ist es nützlich, die Muttergesellschaft des Brokers zu kennen?",
+    "o": [
+     "Weil die Muttergesellschaft ausnahmslos für jeden Kundenverlust haftet",
+     "Ein Broker mit kapitalstarker Muttergesellschaft im Rücken kann stabiler wirken",
+     "Weil die Eigentümerstruktur die finanzielle Stabilität des Brokers nie beeinflusst",
+     "Spielt keine Rolle, jeder Broker ist unabhängig vom Hintergrund gleich stabil"
+    ],
+    "e": "Ein Broker mit kapitalstarker Muttergesellschaft kann stabiler wirken als eine unbekannte, unabhängige, kleine Plattform."
+   },
+   {
+    "q": "Was ist ein praktischer Test zur Einschätzung der Zahlungsfähigkeit eines Brokers?",
+    "o": [
+     "Einen kleineren Betrag abheben, bevor man größeres Kapital einzahlt",
+     "Nur das Marketing des Brokers lesen, ohne weiteren Schritt",
+     "Sofort das gesamte Kapital ohne Test einzahlen",
+     "Nie etwas testen, Empfehlungen von Freunden reichen"
+    ],
+    "e": "Man sollte einen kleineren Betrag abheben, bevor man größeres Kapital einzahlt, um zu testen, wie reibungslos Auszahlungen laufen."
+   }
+  ]
+ },
+ "348": {
+  "t": "Das Trading-Journal per API automatisieren",
+  "s": "Wie man Zeit bei der manuellen Dateneingabe spart",
+  "cards": [
+   {
+    "t": "Was ist das Problem mit rein manuellem Journalführen?",
+    "b": "<p>Manuelle Dateneingabe ist <strong style=\"color:#00D1FF\">zeitaufwendig und fehleranfällig</strong> — ein Trade wird leicht vergessen oder eine Zahl falsch eingetippt.</p>"
+   },
+   {
+    "t": "Was ermöglicht eine Broker-API-Verbindung fürs Journal?",
+    "b": "<p>Viele Broker bieten <strong style=\"color:#00D1FF\">API-Zugang</strong>, über den sich Handelsdaten automatisch in ein Journal-Werkzeug importieren lassen.</p>"
+   },
+   {
+    "t": "Warum ist es trotzdem wichtig, die automatischen Daten manuell zu ergänzen?",
+    "b": "<p>Die API liefert nur <strong style=\"color:#00D1FF\">rohe, numerische Daten</strong> (Preis, Größe, Zeit) — die Begründung der Entscheidung und den emotionalen Zustand musst du manuell ergänzen.</p>"
+   },
+   {
+    "t": "Was ist ein guter Kompromiss zwischen Automatisierung und manueller Reflexion?",
+    "b": "<p>Automatisiere die <strong style=\"color:#00D1FF\">Rohdaten</strong>, aber führe kurze manuelle Notizen zum Kontext der Entscheidung — das Beste aus beiden Welten.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Problem mit rein manuellem Journalführen?",
+    "o": [
+     "Weil manuelles Journalführen immer automatisch genauer ist als jede API",
+     "Weil das Gesetz manuelles Journalführen jedem Trader ausnahmslos verbietet",
+     "Es ist zeitaufwendig und fehleranfällig, ein Datenpunkt wird leicht vergessen",
+     "Es gibt kein Problem, es bleibt immer ein schneller und fehlerfreier Vorgang"
+    ],
+    "e": "Manuelle Dateneingabe ist zeitaufwendig und fehleranfällig; ein Trade wird leicht vergessen oder eine Zahl falsch eingetippt."
+   },
+   {
+    "q": "Was ermöglicht eine Broker-API-Verbindung fürs Journal?",
+    "o": [
+     "Sie dient ausschließlich der Bestimmung der offiziellen Öffnungszeiten",
+     "Nur die Berechnung der Brokerprovision, keine andere Funktion",
+     "Nichts, eine API-Verbindung hat mit dem Journal nie etwas zu tun",
+     "Den automatischen Import von Handelsdaten in ein Journal-Werkzeug"
+    ],
+    "e": "Viele Broker bieten API-Zugang, über den sich Handelsdaten automatisch in ein Journal-Werkzeug importieren lassen."
+   },
+   {
+    "q": "Warum ist es wichtig, die automatischen Daten manuell zu ergänzen?",
+    "o": [
+     "Ist es nicht, die API liefert immer vollständige Daten ohne Ergänzungsbedarf",
+     "Weil die API nie zuverlässige, genaue Daten über Trades liefert",
+     "Weil manuelle Ergänzungen die API-Daten immer überschreiben",
+     "Die API liefert nur Rohdaten, die Begründung der Entscheidung muss man manuell ergänzen"
+    ],
+    "e": "Die API liefert nur rohe, numerische Daten (Preis, Größe, Zeit); Begründung der Entscheidung und emotionaler Zustand müssen manuell ergänzt werden."
+   },
+   {
+    "q": "Was ist ein guter Kompromiss zwischen Automatisierung und manueller Reflexion?",
+    "o": [
+     "Nur auf automatische Daten setzen, ganz ohne manuelle Notizen",
+     "Rohdaten automatisieren, aber manuelle Notizen zum Kontext führen",
+     "Nie etwas festhalten, weder automatisch noch manuell",
+     "Alles nur manuell festhalten und die API völlig ignorieren"
+    ],
+    "e": "Man sollte die Rohdaten automatisieren, aber kurze manuelle Notizen zum Kontext der Entscheidung führen."
+   }
+  ]
+ },
+ "351": {
+  "t": "Alarme auf Handy vs. Desktop einrichten",
+  "s": "Wie du auf dem Laufenden bleibst, ohne ständig auf den Bildschirm zu schauen",
+  "cards": [
+   {
+    "t": "Warum sind Kurs- und Volumenalarme nützlich?",
+    "b": "<p>Mit einem gut eingestellten <strong style=\"color:#00D1FF\">Alarm</strong> musst du nicht ständig auf den Bildschirm starren und kannst trotzdem rechtzeitig auf ein wichtiges Niveau reagieren.</p>"
+   },
+   {
+    "t": "Welche Arten von Alarmen lohnen sich?",
+    "b": "<p>Kursbasierte (z. B. Erreichen eines wichtigen Niveaus), <strong style=\"color:#00D1FF\">volumenbasierte</strong> (ungewöhnliche Aktivität) und nachrichtenbasierte Alarme können alle nützlich sein.</p>"
+   },
+   {
+    "t": "Warum hängt das mit der zuvor gelernten Zeitknappheit zusammen?",
+    "b": "<p>Gut eingestellte Alarme helfen, <strong style=\"color:#00D1FF\">das Gefühl ständigen Beobachtens zu verringern</strong>, und mildern so auch die Wirkung der Zeitknappheit.</p>"
+   },
+   {
+    "t": "Wie verhinderst du, dass Alarme zur Ablenkung werden?",
+    "b": "<p>Zu viele <strong style=\"color:#00D1FF\">unnötige Alarme</strong> können selbst ablenken — setze ein Signal nur an wirklich wichtigen Niveaus.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum sind Kurs- und Volumenalarme nützlich?",
+    "o": [
+     "Man muss nicht ständig zuschauen und kann trotzdem rechtzeitig reagieren",
+     "Weil das Gesetz jeden Trader verpflichtet, Alarme einzustellen",
+     "Sie sind unwichtig, man muss den Bildschirm immer ununterbrochen beobachten",
+     "Weil Alarme ohne menschliches Zutun automatisch für uns handeln"
+    ],
+    "e": "Mit einem gut eingestellten Alarm müssen wir nicht ständig auf den Bildschirm starren und können trotzdem rechtzeitig auf ein wichtiges Niveau reagieren."
+   },
+   {
+    "q": "Welche Arten von Alarmen lohnen sich?",
+    "o": [
+     "Nur kursbasierte Alarme, andere Arten völlig ignorieren",
+     "Kurs-, volumen- und nachrichtenbasierte Alarme gleichermaßen",
+     "Nur Alarme zur Brokerprovision, keine andere Art",
+     "Keine Alarme lohnen sich, man muss immer manuell beobachten"
+    ],
+    "e": "Kursbasierte (wichtiges Niveau), volumenbasierte (ungewöhnliche Aktivität) und nachrichtenbasierte Alarme können alle nützlich sein."
+   },
+   {
+    "q": "Wie hängt das Einrichten von Alarmen mit der zuvor gelernten Zeitknappheit zusammen?",
+    "o": [
+     "Weil Alarme das Gefühl der Zeitknappheit immer verstärken, nie verringern",
+     "Es gibt keinen Zusammenhang, es bleiben völlig getrennte Themen",
+     "Gut eingestellte Alarme können das Gefühl ständigen Beobachtens verringern",
+     "Weil Zeitknappheit nie mit Alarmeinstellungen zusammenhängt"
+    ],
+    "e": "Gut eingestellte Alarme helfen, das Gefühl ständigen Beobachtens zu verringern, und mildern so auch die Wirkung der Zeitknappheit."
+   },
+   {
+    "q": "Wie verhindert man, dass Alarme zur Ablenkung werden?",
+    "o": [
+     "Nie einen Alarm setzen, weil alle ablenken können",
+     "Nur an wirklich wichtigen Niveaus ein Signal setzen und zu viele Alarme meiden",
+     "Möglichst viele Alarme setzen, auch für winzigste Kursbewegungen",
+     "Nur einen Alarm setzen, wenn der Broker es ausdrücklich empfiehlt"
+    ],
+    "e": "Zu viele unnötige Alarme können selbst ablenken, daher sollte man Signale nur an wirklich wichtigen Niveaus setzen."
+   }
+  ]
+ },
+ "355": {
+  "t": "Trading-Simulatoren und Paper-Trading-Plattformen",
+  "s": "Gezieltere Übungsmöglichkeiten neben dem Demokonto",
+  "cards": [
+   {
+    "t": "Worin unterscheidet sich ein eigener Simulator vom einfachen Demokonto?",
+    "b": "<p>Manche <strong style=\"color:#00D1FF\">Simulatoren</strong> bieten Zusatzfunktionen (Replay, beschleunigtes Testen), die ein einfaches Broker-Demo nicht hat.</p>"
+   },
+   {
+    "t": "Wozu dient die „Replay“-Funktion?",
+    "b": "<p>Mit <strong style=\"color:#00D1FF\">Replay</strong> kannst du einen vergangenen Markttag Kerze für Kerze abspielen und Entscheidungen in Echtzeit üben.</p>"
+   },
+   {
+    "t": "Warum ist das neben dem zuvor gelernten Backtesting nützlich?",
+    "b": "<p>Backtesting liefert ein statistisches Ergebnis, während die <strong style=\"color:#00D1FF\">Replay-Simulation</strong> das psychologische Entscheiden in Echtzeit trainiert.</p>"
+   },
+   {
+    "t": "Worauf sollte man bei der Wahl eines Simulators achten?",
+    "b": "<p>Man sollte einen wählen, der <strong style=\"color:#00D1FF\">echte, historische Daten</strong> nutzt, keine künstlich erzeugten Kurse, damit das Üben möglichst realistisch ist.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Worin unterscheidet sich ein eigener Simulator vom einfachen Demokonto?",
+    "o": [
+     "Ein eigener Simulator ist immer viel teurer als ein einfaches Demokonto",
+     "Ein Demokonto bietet immer mehr Funktionen als jeder eigene Simulator",
+     "Kein nennenswerter Unterschied, beide bieten praktisch identische Funktionen",
+     "Er kann Zusatzfunktionen wie Replay oder beschleunigtes Testen bieten"
+    ],
+    "e": "Manche Simulatoren bieten Zusatzfunktionen (Replay, beschleunigtes Testen), die ein einfaches Broker-Demo nicht hat."
+   },
+   {
+    "q": "Wozu dient die „Replay“-Funktion?",
+    "o": [
+     "Einen vergangenen Tag Kerze für Kerze abspielen und Entscheidungen in Echtzeit üben",
+     "Den vergangenen Tag automatisch statt des Nutzers handeln",
+     "Nur das durchschnittliche Tagesvolumen messen, keine andere Funktion",
+     "Künftige Kurse vorhersagen"
+    ],
+    "e": "Mit Replay lässt sich ein vergangener Markttag Kerze für Kerze abspielen und Entscheiden in Echtzeit üben."
+   },
+   {
+    "q": "Warum ist die Replay-Simulation neben dem Backtesting nützlich?",
+    "o": [
+     "Weil Backtesting dem Trader nie ein nützliches statistisches Ergebnis liefert",
+     "Weil die Replay-Simulation das Backtesting immer überflüssig macht",
+     "Ist sie nicht, Backtesting allein reicht immer vollständig",
+     "Backtesting liefert ein statistisches Ergebnis, Replay trainiert psychologisches Entscheiden in Echtzeit"
+    ],
+    "e": "Backtesting liefert ein statistisches Ergebnis, während die Replay-Simulation das psychologische Entscheiden in Echtzeit übt."
+   },
+   {
+    "q": "Worauf sollte man bei der Wahl eines Simulators achten?",
+    "o": [
+     "Nur auf den Preis, keine andere Eigenschaft ist abzuwägen",
+     "Auf nichts, jeder Simulator eignet sich gleich gut zum Üben",
+     "Nur auf das Erscheinungsbild der Plattform, kein anderer Aspekt",
+     "Dass er echte, historische Daten nutzt, keine künstlich erzeugten Kurse"
+    ],
+    "e": "Man sollte einen Simulator wählen, der echte, historische Daten nutzt, keine künstlich erzeugten Kurse, für realistischeres Üben."
+   }
+  ]
+ },
+ "357": {
+  "t": "Globaler Überblick über die Handelssitzungen",
+  "s": "Ein einziges Diagramm mit allen Hauptsitzungen in UTC",
+  "cards": [
+   {
+    "t": "Warum ist ein globaler Sitzungsüberblick nützlich?",
+    "b": "<p>Auf einen Blick siehst du, <strong style=\"color:#00D1FF\">welche Märkte gerade aktiv sind</strong> und wann die nächste Überschneidung zu erwarten ist.</p>"
+   },
+   {
+    "t": "Warum in UTC denken?",
+    "b": "<p><strong style=\"color:#00D1FF\">UTC (koordinierte Weltzeit)</strong> ist ein gemeinsamer Bezugspunkt, der die Verwirrung durch lokale Zeitzonen und Sommerzeit vermeidet.</p>"
+   },
+   {
+    "t": "Was sollte man, angepasst an die eigene Zeitzone, notieren?",
+    "b": "<p>Es lohnt sich, einmal <strong style=\"color:#00D1FF\">auszurechnen und aufzuschreiben</strong>, wann Öffnung/Schluss der Hauptsitzungen in deiner Ortszeit liegen, um ständiges Umrechnen zu vermeiden.</p>"
+   },
+   {
+    "t": "Warum kann sich das im Laufe des Jahres ändern?",
+    "b": "<p>Wegen der <strong style=\"color:#00D1FF\">Sommerzeit</strong> können sich die Ortszeiten mancher Märkte in bestimmten Jahresabschnitten gegenüber UTC verschieben.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist ein globales Diagramm der Handelssitzungen nützlich?",
+    "o": [
+     "Auf einen Blick sieht man, welche Märkte aktiv sind und wann eine Überschneidung kommt",
+     "Spielt keine Rolle, jeder Markt ist zu jeder Stunde gleich aktiv",
+     "Weil der Sitzungsüberblick in jedem Fall automatisch für uns handelt",
+     "Weil das Gesetz jeden Trader verpflichtet, ein solches Diagramm zu nutzen"
+    ],
+    "e": "Ein globaler Sitzungsüberblick zeigt auf einen Blick, welche Märkte gerade aktiv sind und wann die nächste Überschneidung kommt."
+   },
+   {
+    "q": "Warum bei Sitzungszeiten in UTC denken?",
+    "o": [
+     "UTC ist ein gemeinsamer Bezugspunkt, der Verwirrung durch Zeitzonen und Sommerzeit vermeidet",
+     "Weil UTC nur für europäische Märkte gilt, nicht für andere Regionen",
+     "Lohnt sich nicht, die eigene Ortszeit ist immer der genaueste Bezug",
+     "Weil UTC beim Erstellen des Handelskalenders nie verwendbar ist"
+    ],
+    "e": "UTC ist ein gemeinsamer Bezugspunkt, der die Verwirrung durch lokale Zeitzonen und Sommerzeit vermeidet."
+   },
+   {
+    "q": "Was sollte man, angepasst an die eigene Zeitzone, notieren?",
+    "o": [
+     "Nur die genaue Tagesprovision des Brokers in Forint",
+     "Nichts, man muss immer in UTC denken, ohne in die eigene Zeitzone umzurechnen",
+     "Nur den offiziellen Namen des Marktes, sonst nichts",
+     "Wann Öffnung/Schluss der Hauptsitzungen in der eigenen Ortszeit liegen"
+    ],
+    "e": "Man sollte einmal ausrechnen und aufschreiben, wann Öffnung/Schluss der Hauptsitzungen in der eigenen Ortszeit liegen."
+   },
+   {
+    "q": "Warum kann sich die Ortszeit der Sitzungszeiten im Laufe des Jahres ändern?",
+    "o": [
+     "Weil die Märkte ihre Öffnungszeiten zufällig ändern",
+     "Weil sich UTC selbst je nach Jahreszeit ändert und so Verwirrung stiftet",
+     "Wegen der Sommerzeit können sich die Ortszeiten mancher Märkte gegenüber UTC verschieben",
+     "Sie ändert sich nicht, sie bleibt das ganze Jahr genau gleich"
+    ],
+    "e": "Wegen der Sommerzeit können sich die Ortszeiten mancher Märkte in bestimmten Jahresabschnitten gegenüber UTC verschieben."
+   }
+  ]
+ },
+ "361": {
+  "t": "Umgang mit einem Ausfall bei aktiver Position",
+  "s": "Was tun, wenn beim Handeln Internet oder Strom ausfällt",
+  "cards": [
+   {
+    "t": "Warum ist ein konkreter Plan für diese Situation wichtig?",
+    "b": "<p>Ein unerwarteter <strong style=\"color:#00D1FF\">Internet- oder Stromausfall</strong> kann genau dann passieren, wenn du in einer offenen Position bist — statt Panik brauchst du einen Plan.</p>"
+   },
+   {
+    "t": "Welchen Ersatzzugang sollte man vorab einrichten?",
+    "b": "<p>Es lohnt sich, die <strong style=\"color:#00D1FF\">telefonische Hotline</strong> deines Brokers zu kennen, damit du im Notfall eine Position auch manuell schließen kannst.</p>"
+   },
+   {
+    "t": "Warum sind mobile Daten als Ersatz-Internetverbindung nützlich?",
+    "b": "<p>Fällt das <strong style=\"color:#00D1FF\">kabelgebundene Internet</strong> aus, kann ein mobiler Hotspot einen schnellen, alternativen Zugang zur Plattform bieten.</p>"
+   },
+   {
+    "t": "Mit welchem zuvor gelernten Konzept hängt diese Lektion zusammen?",
+    "b": "<p>Diese Lektion ist eine konkrete, praktische Erweiterung des zuvor gelernten <strong style=\"color:#00D1FF\">Notfallplans</strong>.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist ein konkreter Plan für einen Ausfall wichtig?",
+    "o": [
+     "Ein unerwarteter Ausfall kann genau bei einer offenen Position passieren",
+     "Weil der Broker diese Situation in jedem Fall automatisch löst",
+     "Weil das Gesetz jeden Trader verpflichtet, einen solchen Plan schriftlich festzuhalten",
+     "Ist er nicht, das passiert in der Handelspraxis nie"
+    ],
+    "e": "Ein unerwarteter Internet- oder Stromausfall kann genau bei einer offenen Position passieren, daher ist Vorausplanung wichtig."
+   },
+   {
+    "q": "Welchen Ersatzzugang sollte man vorab einrichten?",
+    "o": [
+     "Nichts, in einer solchen Situation ist man ohnehin hilflos",
+     "Nur die Registrierungsdaten eines anderen Brokers, keine andere Option",
+     "Nur den Link zur Webseite des Brokers, sonst nichts",
+     "Die telefonische Hotline des Brokers, um im Notfall manuell zu schließen"
+    ],
+    "e": "Man sollte die telefonische Hotline des Brokers kennen, um im Notfall eine Position auch manuell schließen zu können."
+   },
+   {
+    "q": "Warum sind mobile Daten als Ersatz-Internetverbindung nützlich?",
+    "o": [
+     "Sind sie nicht, mobile Daten sind nie eine zuverlässige Alternative zum Kabelnetz",
+     "Weil mobile Daten immer schneller sind als jede Kabelverbindung",
+     "Weil die Plattform des Brokers immer nur über mobile Daten erreichbar ist",
+     "Fällt das Kabelinternet aus, bieten sie einen schnellen, alternativen Zugang zur Plattform"
+    ],
+    "e": "Fällt das kabelgebundene Internet aus, kann ein mobiler Hotspot einen schnellen, alternativen Zugang zur Plattform bieten."
+   },
+   {
+    "q": "Mit welchem zuvor gelernten Konzept hängt der Umgang mit einem Ausfall zusammen?",
+    "o": [
+     "Mit dem Begriff Hebel",
+     "Mit dem Fibonacci-Retracement",
+     "Mit dem Notfallplan",
+     "Mit dem On-Balance-Volume-Indikator"
+    ],
+    "e": "Diese Lektion ist eine konkrete, praktische Erweiterung des zuvor gelernten Notfallplans."
+   }
+  ]
+ },
+ "365": {
+  "t": "Ein vollständiger Überblick über die Handelskosten",
+  "s": "Nicht nur die Provision — alle versteckten Posten berücksichtigen",
+  "cards": [
+   {
+    "t": "Welche Kostenarten gibt es neben der Provision?",
+    "b": "<p>Neben der Provision gehören zu den gesamten Handelskosten auch <strong style=\"color:#00D1FF\">Spreadkosten, Slippage, mögliche Plattformgebühren und Haltegebühren (Swap)</strong>.</p>"
+   },
+   {
+    "t": "Warum sie aufaddieren statt einzeln betrachten?",
+    "b": "<p>Einzeln klein wirkende Kosten können <strong style=\"color:#00D1FF\">zusammengerechnet</strong> das Nettoergebnis deutlich beeinflussen, besonders bei aktivem Handel.</p>"
+   },
+   {
+    "t": "Was ist eine einfache Methode, um die Gesamtkosten zu schätzen?",
+    "b": "<p>Es lohnt sich, anhand eines <strong style=\"color:#00D1FF\">typischen Monats</strong> zu berechnen, wie hoch die tatsächlichen Gesamtkosten im Verhältnis zum Bruttogewinn sind.</p>"
+   },
+   {
+    "t": "Warum ist das für die Break-even-Trefferquote nützlich?",
+    "b": "<p>Die Gesamtkosten zu kennen, hilft genau zu berechnen, <strong style=\"color:#00D1FF\">welche Trefferquote nötig ist</strong>, um die Gewinnschwelle zu erreichen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche Kostenarten gibt es neben der Provision?",
+    "o": [
+     "Spreadkosten, Slippage, mögliche Plattformgebühren und Haltegebühren",
+     "Nur die Jahresgebühr des Brokers, keine anderen Kosten",
+     "Es gibt nur Provision, im Handel nie einen anderen Kostenposten",
+     "Nur die offizielle Gebühr des Wirtschaftskalenders, andere Posten ignorieren"
+    ],
+    "e": "Neben der Provision gehören zu den gesamten Handelskosten auch Spreadkosten, Slippage, mögliche Plattformgebühren und Haltegebühren."
+   },
+   {
+    "q": "Warum ist es wichtig, die verschiedenen Kostenarten aufzuaddieren?",
+    "o": [
+     "Weil sich die einzelnen Kostenarten nie gegenseitig oder das Gesamtergebnis beeinflussen",
+     "Einzeln klein wirkende Kosten können zusammen das Nettoergebnis deutlich beeinflussen",
+     "Weil die Provision allein immer genügt, um die tatsächlichen Kosten zu beurteilen",
+     "Ist es nicht, es reicht, jede einzeln zu betrachten, ohne sie zu addieren"
+    ],
+    "e": "Einzeln klein wirkende Kosten können zusammen das Nettoergebnis deutlich beeinflussen, besonders bei aktivem Handel."
+   },
+   {
+    "q": "Was ist eine einfache Methode, um die Gesamtkosten zu schätzen?",
+    "o": [
+     "Anhand eines typischen Monats die tatsächlichen Gesamtkosten berechnen",
+     "Nie schätzen, das Marketing des Brokers reicht",
+     "Nur den schlechtesten, teuersten Monat in die Schätzung einbeziehen",
+     "Nur den besten, günstigsten Monat in die Schätzung einbeziehen"
+    ],
+    "e": "Man sollte anhand eines typischen Monats berechnen, wie hoch die tatsächlichen Gesamtkosten im Verhältnis zum Bruttogewinn sind."
+   },
+   {
+    "q": "Warum ist die Kenntnis der Gesamtkosten für die Break-even-Trefferquote nützlich?",
+    "o": [
+     "Weil die Kenntnis der Kosten nie mit der Berechnung der Trefferquote zusammenhängt",
+     "Weil die Break-even-Quote unabhängig von Handelskosten immer fest ist",
+     "Sie hilft genau zu berechnen, welche Trefferquote für die Gewinnschwelle nötig ist",
+     "Ist sie nicht, die Break-even-Quote hängt nie von den Handelskosten ab"
+    ],
+    "e": "Die Gesamtkosten zu kennen, hilft genau zu berechnen, welche Trefferquote für die Gewinnschwelle nötig ist."
+   }
+  ]
+ },
+ "369": {
+  "t": "Zwangsschließung durch den Broker (Force Liquidation)",
+  "s": "Wann und warum der Broker deine Position ohne dein Zutun schließen kann",
+  "cards": [
+   {
+    "t": "Was ist eine Zwangsliquidation?",
+    "b": "<p>Eine <strong style=\"color:#00D1FF\">Zwangsliquidation</strong> liegt vor, wenn der Broker deine Position <strong style=\"color:#00D1FF\">automatisch schließt</strong>, typischerweise wegen eines Margin Calls oder unzureichender Margin.</p>"
+   },
+   {
+    "t": "Wann passiert das am häufigsten?",
+    "b": "<p>Wenn deine gehebelte Position <strong style=\"color:#00D1FF\">im Minus ist</strong> und deine Margin unter das Mindestniveau des Brokers fällt, kann eine Zwangsschließung folgen.</p>"
+   },
+   {
+    "t": "Warum erfolgt eine Zwangsschließung oft zu einem schlechteren Preis?",
+    "b": "<p>Eine Zwangsschließung wird <strong style=\"color:#00D1FF\">als Market-Order</strong> ausgeführt, oft im ungünstigsten Moment und mit zusätzlicher Slippage.</p>"
+   },
+   {
+    "t": "Wie kann man eine Zwangsschließung verhindern?",
+    "b": "<p>Wenn du <strong style=\"color:#00D1FF\">dein Margin-Niveau beobachtest</strong> und das Engagement rechtzeitig verringerst, vermeidest du, dass der Broker im ungünstigsten Moment für dich entscheidet.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist eine Zwangsliquidation?",
+    "o": [
+     "Wenn der Trader seine eigene Position freiwillig und bewusst schließt",
+     "Wenn der Trader beschließt, die Position mit Gewinn zu schließen",
+     "Wenn der Broker die Position automatisch schließt, typischerweise wegen unzureichender Margin",
+     "Eine von Hand durchgeführte Schließung auf eigene Initiative des Traders"
+    ],
+    "e": "Eine Zwangsliquidation liegt vor, wenn der Broker die Position automatisch schließt, typischerweise wegen eines Margin Calls oder unzureichender Margin."
+   },
+   {
+    "q": "Wann passiert eine Zwangsschließung am häufigsten?",
+    "o": [
+     "Wenn die gehebelte Position im Minus ist und die Margin unter das Minimum fällt",
+     "Nie, sie ist ein in der Praxis nicht genutztes theoretisches Konzept",
+     "Wenn die Position im Gewinn ist und die Margin ständig wächst",
+     "Nur wenn der Trader den Broker ausdrücklich um die Schließung bittet"
+    ],
+    "e": "Ist die gehebelte Position im Minus und fällt die Margin unter das Mindestniveau des Brokers, kann eine Zwangsschließung folgen."
+   },
+   {
+    "q": "Warum erfolgt eine Zwangsschließung oft zu einem schlechteren Preis?",
+    "o": [
+     "Weil eine Zwangsschließung immer zu einem Limitpreis erfolgt, nie als Market-Order",
+     "Weil der Broker jedem Kunden bei Zwangsschließungen bewusst einen schlechteren Preis gibt",
+     "Tut sie nicht, sie erfolgt immer zum besten verfügbaren Preis",
+     "Sie wird als Market-Order ausgeführt, oft im ungünstigsten Moment, mit zusätzlicher Slippage"
+    ],
+    "e": "Eine Zwangsschließung wird als Market-Order ausgeführt, oft im ungünstigsten Moment und mit zusätzlicher Slippage."
+   },
+   {
+    "q": "Wie kann man eine Zwangsschließung verhindern?",
+    "o": [
+     "Nur durch die Wahl eines anderen Brokers, der nie zwangsschließt",
+     "Gar nicht, eine Zwangsschließung ist immer unvorhersehbar und unvermeidbar",
+     "Indem man das Margin-Niveau beobachtet und das Engagement rechtzeitig verringert",
+     "Nur durch vollständigen und endgültigen Verzicht auf gehebelten Handel"
+    ],
+    "e": "Wer sein Margin-Niveau beobachtet und das Engagement rechtzeitig verringert, vermeidet, dass der Broker im ungünstigsten Moment entscheidet."
+   }
+  ]
+ },
+ "373": {
+  "t": "Die Qualität des Broker-Kundendienstes einschätzen",
+  "s": "Konkrete Kriterien, die vorhersagen, wie der Support im Notfall sein wird",
+  "cards": [
+   {
+    "t": "Warum den Kundendienst vor der Registrierung testen?",
+    "b": "<p>Eine <strong style=\"color:#00D1FF\">schnelle, hilfreiche Antwort</strong> auf eine Testfrage ist ein gutes Zeichen — eine langsame, inhaltsleere Antwort kann im Notfall auf ein ernstes Problem hindeuten.</p>"
+   },
+   {
+    "t": "Über welche Kanäle sollte man den Support testen?",
+    "b": "<p>Es lohnt sich, die Erreichbarkeit per <strong style=\"color:#00D1FF\">Live-Chat, E-Mail und Telefon</strong> zu prüfen — nicht jeder Kanal ist gleich schnell oder hilfreich.</p>"
+   },
+   {
+    "t": "Was sollte man bei einer Testanfrage fragen?",
+    "b": "<p>Eine konkrete, <strong style=\"color:#00D1FF\">technische Frage</strong> (z. B. wie ein bestimmter Ordertyp funktioniert) zeigt die Kompetenz des Support-Teams besser als eine allgemeine Frage.</p>"
+   },
+   {
+    "t": "Warum ist das für den Notfall besonders wichtig?",
+    "b": "<p>Diese Lektion ist Teil des zuvor gelernten <strong style=\"color:#00D1FF\">Notfallplans</strong> — wer weiß, wie der Support ist, kann sich besser auf ein technisches Problem vorbereiten.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum den Kundendienst vor der Registrierung testen?",
+    "o": [
+     "Weil der Broker jedem automatisch einen hervorragenden Support garantiert",
+     "Weil das Gesetz jeden Trader verpflichtet, den Support vorab zu testen",
+     "Spielt keine Rolle, der Support jedes Brokers ist gleich gut und schnell",
+     "Eine schnelle, hilfreiche Antwort ist ein gutes Zeichen, eine langsame kann im Notfall ein Problem bedeuten"
+    ],
+    "e": "Eine schnelle, hilfreiche Antwort auf eine Testfrage ist ein gutes Zeichen, eine langsame, inhaltsleere kann im Notfall ein ernstes Problem bedeuten."
+   },
+   {
+    "q": "Über welche Kanäle sollte man den Support des Brokers testen?",
+    "o": [
+     "Nur telefonisch, andere Kanäle völlig ignorieren",
+     "Live-Chat, E-Mail und Telefon gleichermaßen",
+     "Nur per E-Mail, kein anderer Kanal lohnt einen Test",
+     "Nur die FAQ auf der Webseite des Brokers, kein anderer Kanal"
+    ],
+    "e": "Man sollte Live-Chat, E-Mail und Telefon prüfen, weil nicht jeder Kanal gleich schnell oder hilfreich ist."
+   },
+   {
+    "q": "Was sollte man bei einer Testanfrage fragen?",
+    "o": [
+     "Eine konkrete, technische Frage, die die Kompetenz des Support-Teams besser zeigt",
+     "Nichts Konkretes, einfach registrieren und auf das Beste hoffen",
+     "Nur nach der Brokerprovision, nie nach anderen Themen",
+     "Nur eine allgemeine Begrüßungsfrage ohne konkretes Thema"
+    ],
+    "e": "Eine konkrete, technische Frage (z. B. wie ein Ordertyp funktioniert) zeigt die Kompetenz des Support-Teams besser als eine allgemeine."
+   },
+   {
+    "q": "Mit welchem zuvor gelernten Konzept hängt die Einschätzung des Broker-Supports zusammen?",
+    "o": [
+     "Mit dem Notfallplan, weil in einer Krise die Erreichbarkeit des Supports entscheidend ist",
+     "Mit dem RSI-Indikator",
+     "Mit dem Golden-Cross-Signal",
+     "Mit dem Prinzip der Diversifikation"
+    ],
+    "e": "Diese Lektion ist Teil des zuvor gelernten Notfallplans, weil die Kenntnis der Supportqualität hilft, sich auf ein technisches Problem vorzubereiten."
+   }
+  ]
+ },
+ "376": {
+  "t": "Kontoarten bei Brokern im Vergleich (Cash vs. Margin vs. Prop)",
+  "s": "Ein kurzer, praktischer Überblick über die drei Hauptkontoarten",
+  "cards": [
+   {
+    "t": "Worin unterscheidet sich ein Prop-Trading-Konto von klassischen Konten?",
+    "b": "<p>Bei <strong style=\"color:#00D1FF\">Prop-Trading</strong>-Firmen riskierst du nicht dein eigenes Kapital — du handelst mit dem Kapital einer Firma gegen eine Gewinnbeteiligung.</p>"
+   },
+   {
+    "t": "Welchen Test muss man bei Prop-Firmen typischerweise bestehen?",
+    "b": "<p>Die meisten Prop-Firmen verlangen eine <strong style=\"color:#00D1FF\">Bewertungs-Challenge</strong>, in der du beständigen, risikobewussten Handel nachweisen musst.</p>"
+   },
+   {
+    "t": "Warum ist das für Menschen mit weniger Eigenkapital attraktiv?",
+    "b": "<p>Prop-Trading ermöglicht es, mit <strong style=\"color:#00D1FF\">mehr Kapital</strong> zu handeln, als du selbst einzahlen könntest.</p>"
+   },
+   {
+    "t": "Welches Risiko verbirgt das Prop-Trading-Modell?",
+    "b": "<p>Wegen der <strong style=\"color:#00D1FF\">Gebühr</strong> für die Bewertung und strenger Regeln (Tageslimit, Gesamt-Drawdown-Limit) bestehen viele die Challenge nicht.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Worin unterscheidet sich ein Prop-Trading-Konto von klassischen Konten?",
+    "o": [
+     "Es gleicht einem Demokonto, nur mit echten Kursen",
+     "Es gleicht einem Eigenkapitalkonto, nur mit höherer Provision",
+     "Man riskiert kein eigenes Kapital, sondern handelt mit Firmenkapital gegen Gewinnbeteiligung",
+     "Es gleicht einem klassischen Konto, nur unter anderem Namen"
+    ],
+    "e": "Bei Prop-Trading-Firmen riskiert man kein eigenes Kapital, sondern handelt mit dem Kapital einer Firma gegen eine Gewinnbeteiligung."
+   },
+   {
+    "q": "Welchen Test muss man bei Prop-Firmen typischerweise bestehen?",
+    "o": [
+     "Keinen Test, man erhält sofort bedingungslos Zugang zum Firmenkapital",
+     "Eine Bewertungs-Challenge, die beständigen, risikobewussten Handel nachweist",
+     "Nur ein einfaches Registrierungsformular, ganz ohne Test",
+     "Nur die Zahlung der Brokerprovision, ohne weitere Bedingung"
+    ],
+    "e": "Die meisten Prop-Firmen verlangen eine Bewertungs-Challenge, in der man beständigen, risikobewussten Handel nachweisen muss."
+   },
+   {
+    "q": "Warum ist Prop-Trading für Menschen mit weniger Eigenkapital attraktiv?",
+    "o": [
+     "Ist es nicht, es erfordert immer mehr Eigenkapital als ein klassisches Konto",
+     "Weil Prop-Trading vom Trader nie einen Nachweis verlangt",
+     "Weil Prop-Trading immer kostenlos und ohne jedes Risiko verfügbar ist",
+     "Es ermöglicht den Handel mit mehr Kapital, als man selbst einzahlen könnte"
+    ],
+    "e": "Prop-Trading ermöglicht es, mit mehr Kapital zu handeln, als man selbst einzahlen könnte."
+   },
+   {
+    "q": "Welches Risiko verbirgt das Prop-Trading-Modell?",
+    "o": [
+     "Weil Prop-Trading jedem Teilnehmer Erfolg garantiert",
+     "Weil Prop-Firmen nie Regeln oder Einschränkungen anwenden",
+     "Wegen der Bewertungsgebühr und strenger Regeln bestehen viele die Challenge nicht",
+     "Es hat kein Risiko, es ist für jeden Trader immer leicht zu bestehen"
+    ],
+    "e": "Wegen der Bewertungsgebühr und strenger Regeln (Tageslimit, Gesamt-Drawdown-Limit) bestehen viele die Challenge nicht."
+   }
+  ]
+ },
+ "381": {
+  "t": "Der Ablauf eines Depotübertrags",
+  "s": "Wie man die Plattform wechselt, ohne das Marktengagement zu verlieren",
+  "cards": [
+   {
+    "t": "Was ist ein ACATS-Übertrag (oder ähnlicher)?",
+    "b": "<p>In manchen Regionen gibt es einen Mechanismus, um <strong style=\"color:#00D1FF\">Positionen direkt</strong> von einem Broker zu einem anderen zu übertragen, ohne sie schließen zu müssen.</p>"
+   },
+   {
+    "t": "Warum ist das besser, als alles zu verkaufen und zurückzukaufen?",
+    "b": "<p>Ein direkter Übertrag vermeidet <strong style=\"color:#00D1FF\">mögliche steuerliche Folgen</strong> und den vorübergehenden Verlust des Marktengagements beim Schließen und Neukauf.</p>"
+   },
+   {
+    "t": "Wie lange kann ein typischer Übertrag dauern?",
+    "b": "<p>Der Übertrag kann <strong style=\"color:#00D1FF\">von einigen Tagen bis zu Wochen</strong> dauern, je nach Broker und Anlageklasse.</p>"
+   },
+   {
+    "t": "Was sollte man vor dem Stellen eines Übertragsantrags prüfen?",
+    "b": "<p>Man sollte prüfen, ob eine <strong style=\"color:#00D1FF\">Übertragsgebühr</strong> anfällt und ob der neue Broker die betreffende Anlageklasse akzeptiert, bevor man den Vorgang startet.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein ACATS-Übertrag (oder ähnlicher)?",
+    "o": [
+     "Das verpflichtende Schließen und Neueröffnen der Positionen beim neuen Broker",
+     "Das verpflichtende Schließen der Positionen vor dem Brokerwechsel",
+     "Es bedeutet beim Wechsel immer die verpflichtende, vollständige Liquidation der Positionen",
+     "Ein Mechanismus zur direkten Übertragung von Positionen zwischen Brokern, ohne Schließen"
+    ],
+    "e": "In manchen Regionen gibt es einen Mechanismus, um Positionen direkt von einem Broker zu einem anderen zu übertragen, ohne sie zu schließen."
+   },
+   {
+    "q": "Warum ist ein direkter Übertrag besser als Verkaufen und Zurückkaufen?",
+    "o": [
+     "Weil Verkaufen und Zurückkaufen nie Risiken oder Kosten birgt",
+     "Er vermeidet mögliche steuerliche Folgen und den vorübergehenden Verlust des Marktengagements",
+     "Ist er nicht, das Ergebnis ist unabhängig von der Methode immer gleich",
+     "Weil ein direkter Übertrag immer teurer ist als Verkaufen und Zurückkaufen"
+    ],
+    "e": "Ein direkter Übertrag vermeidet mögliche steuerliche Folgen und den vorübergehenden Verlust des Marktengagements beim Schließen und Neukauf."
+   },
+   {
+    "q": "Wie lange kann ein typischer Übertrag dauern?",
+    "o": [
+     "Er endet nie, ein Übertrag ist technisch in jedem Fall unmöglich",
+     "Er erfolgt immer vollständig und sofort, binnen Sekunden",
+     "Von einigen Tagen bis zu Wochen, je nach Broker und Anlageklasse",
+     "Immer genau einen Tag, unabhängig vom Broker"
+    ],
+    "e": "Der Übertrag kann von einigen Tagen bis zu Wochen dauern, je nach Broker und Anlageklasse."
+   },
+   {
+    "q": "Was sollte man vor dem Stellen eines Übertragsantrags prüfen?",
+    "o": [
+     "Ob eine Übertragsgebühr anfällt und ob der neue Broker die Anlageklasse akzeptiert",
+     "Nichts, der Übertrag läuft immer automatisch und problemlos",
+     "Nur die Spracheinstellung der Plattform, kein anderer Faktor",
+     "Nur das Logo des Brokers, kein anderer Aspekt"
+    ],
+    "e": "Man sollte prüfen, ob eine Übertragsgebühr anfällt und ob der neue Broker die Anlageklasse akzeptiert, bevor man startet."
+   }
+  ]
+ },
+ "386": {
+  "t": "Margin-Anforderungen des Brokers",
+  "s": "Wie der Broker berechnet, wie viel Kapital eine Position braucht",
+  "cards": [
+   {
+    "t": "Was ist eine Margin-Anforderung?",
+    "b": "<p>Der <strong style=\"color:#00D1FF\">Betrag</strong>, den der Broker als Sicherheit auf deinem Konto verlangt, um eine gehebelte Position zu halten.</p>"
+   },
+   {
+    "t": "Worin unterscheiden sich Initial- und Erhaltungsmargin?",
+    "b": "<p>Die <strong style=\"color:#00D1FF\">Initial Margin</strong> wird zum Eröffnen der Position benötigt, die <strong style=\"color:#00D1FF\">Erhaltungsmargin</strong> (niedriger) ist das Minimum, das zum Offenhalten genügt.</p>"
+   },
+   {
+    "t": "Warum kann sich die Margin-Anforderung in einem volatilen Markt ändern?",
+    "b": "<p>Bei extremer Volatilität <strong style=\"color:#00D1FF\">erhöhen</strong> Broker die Margin-Anforderung oft und verringern so den verfügbaren Hebel.</p>"
+   },
+   {
+    "t": "Warum sollte man das bei der Positionsgröße berücksichtigen?",
+    "b": "<p>Lässt du über der Margin-Anforderung <strong style=\"color:#00D1FF\">nicht genug Puffer</strong>, kann eine unerwartete Erhöhung zu einer Zwangsschließung führen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist eine Margin-Anforderung?",
+    "o": [
+     "Der tägliche Finanzierungszins des Brokers",
+     "Die Provision des Brokers je Trade",
+     "Die Finanzierungsgebühr des Brokers für das Halten über Nacht",
+     "Der Betrag, den der Broker als Sicherheit für eine gehebelte Position verlangt"
+    ],
+    "e": "Die Margin-Anforderung ist der Betrag, den der Broker als Sicherheit auf dem Konto verlangt, um eine gehebelte Position zu halten."
+   },
+   {
+    "q": "Worin unterscheiden sich Initial- und Erhaltungsmargin?",
+    "o": [
+     "Kein nennenswerter Unterschied, beide sind praktisch derselbe Betrag",
+     "Die Initial Margin ist nie relevant, nur die Erhaltungsmargin zählt",
+     "Initial zum Eröffnen der Position, Erhaltung (niedriger) zum Offenhalten",
+     "Die Erhaltungsmargin ist in jedem Fall immer höher als die Initial Margin"
+    ],
+    "e": "Die Initial Margin wird zum Eröffnen benötigt, die Erhaltungsmargin (niedriger) ist das Minimum zum Offenhalten."
+   },
+   {
+    "q": "Warum kann sich die Margin-Anforderung in einem volatilen Markt ändern?",
+    "o": [
+     "Weil Volatilität die Risikobereitschaft des Brokers nie beeinflusst",
+     "Sie ändert sich nicht, sie bleibt unabhängig von der Volatilität immer fest",
+     "Broker erhöhen sie bei extremer Volatilität oft und verringern so den Hebel",
+     "Weil die Margin-Anforderung per Gesetz nie geändert werden darf"
+    ],
+    "e": "Bei extremer Volatilität erhöhen Broker die Margin-Anforderung oft und verringern so den verfügbaren Hebel."
+   },
+   {
+    "q": "Warum ist es wichtig, die Margin-Anforderung bei der Positionsgröße zu berücksichtigen?",
+    "o": [
+     "Weil der Broker die Margin-Anforderung unter keinen Umständen erhöhen kann",
+     "Spielt keine Rolle, die Margin-Anforderung beeinflusst die Positionsgröße nie",
+     "Weil die Margin-Anforderung immer automatisch bei null bleibt",
+     "Ohne genug Puffer kann eine unerwartete Erhöhung zu einer Zwangsschließung führen"
+    ],
+    "e": "Lässt man über der Margin-Anforderung nicht genug Puffer, kann eine unerwartete Erhöhung zu einer Zwangsschließung führen."
+   }
+  ]
+ },
+ "389": {
+  "t": "Umgang mit Rate Limits der Broker-API",
+  "s": "Warum du die technischen Grenzen kennen solltest, wenn du ein automatisiertes Werkzeug nutzt",
+  "cards": [
+   {
+    "t": "Was ist ein Rate Limit bei einer Broker-API?",
+    "b": "<p>Ein <strong style=\"color:#00D1FF\">Rate Limit</strong> ist eine technische Obergrenze dafür, wie viele Anfragen du in einer bestimmten Zeit an das System des Brokers senden kannst.</p>"
+   },
+   {
+    "t": "Warum ist das relevant, wenn du ein Journal-Werkzeug oder Skript nutzt?",
+    "b": "<p>Fragt ein <strong style=\"color:#00D1FF\">automatisiertes Werkzeug</strong> zu oft Daten ab, kann das System des Brokers den Zugang vorübergehend sperren.</p>"
+   },
+   {
+    "t": "Was kann passieren, wenn du das Rate Limit überschreitest?",
+    "b": "<p>Typischerweise erhältst du eine <strong style=\"color:#00D1FF\">vorübergehende Sperre</strong> oder eine Fehlermeldung, die das automatische Journal oder den Datenabruf unterbrechen kann.</p>"
+   },
+   {
+    "t": "Was sollte man beim Einrichten eines automatisierten Werkzeugs prüfen?",
+    "b": "<p>Es lohnt sich, die <strong style=\"color:#00D1FF\">Dokumentation</strong> des Brokers zu lesen, welche Grenzen für API-Aufrufe gelten, um sie nicht versehentlich zu überschreiten.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Rate Limit bei einer Broker-API?",
+    "o": [
+     "Der Höchstbetrag, der über die Broker-API an einem Tag gehandelt werden kann",
+     "Eine Obergrenze dafür, wie viel Geld man pro Tag abheben kann",
+     "Eine technische Obergrenze, wie viele Anfragen man in einer bestimmten Zeit an das System senden kann",
+     "Eine Obergrenze dafür, wie viele Positionen man gleichzeitig offen halten kann"
+    ],
+    "e": "Ein Rate Limit ist eine technische Obergrenze dafür, wie viele Anfragen man in einer bestimmten Zeit an das System des Brokers senden kann."
+   },
+   {
+    "q": "Warum ist das Rate Limit relevant, wenn man ein automatisiertes Werkzeug nutzt?",
+    "o": [
+     "Fragt ein Werkzeug zu oft Daten ab, kann der Broker den Zugang vorübergehend sperren",
+     "Weil das Rate Limit nur für manuellen, menschlichen Handel gilt, nie für automatisierten",
+     "Spielt keine Rolle, automatisierte Werkzeuge betrifft das nie",
+     "Weil automatisierte Werkzeuge immer automatisch von jeder Grenze befreit sind"
+    ],
+    "e": "Fragt ein automatisiertes Werkzeug zu oft Daten ab, kann das System des Brokers den Zugang vorübergehend sperren."
+   },
+   {
+    "q": "Was kann passieren, wenn man das Rate Limit überschreitet?",
+    "o": [
+     "Man kann eine vorübergehende Sperre oder Fehlermeldung erhalten, die den automatischen Ablauf unterbricht",
+     "Der Broker erhöht das Limit nach jeder Überschreitung automatisch",
+     "Die Positionen schließen sich bei jeder Überschreitung automatisch",
+     "Nichts Negatives, jede Anfrage wird immer reibungslos weiter bedient"
+    ],
+    "e": "Typischerweise erhält man eine vorübergehende Sperre oder eine Fehlermeldung, die das automatische Journal oder den Datenabruf unterbrechen kann."
+   },
+   {
+    "q": "Was sollte man beim Einrichten eines automatisierten Werkzeugs prüfen?",
+    "o": [
+     "Die Dokumentation des Brokers dazu, welche Grenzen für API-Aufrufe gelten",
+     "Nur, in welcher Sprache die Oberfläche angezeigt wird",
+     "Nur das Logo des Brokers, keine andere Information vorab",
+     "Nichts, automatisierte Werkzeuge brauchen nie eine Vorabprüfung"
+    ],
+    "e": "Man sollte die Dokumentation des Brokers lesen, welche Grenzen für API-Aufrufe gelten, um sie nicht versehentlich zu überschreiten."
+   }
+  ]
+ },
+ "395": {
+  "t": "Cybersicherheits-Zertifizierungen von Brokern",
+  "s": "Welche Siegel und Zertifikate ein echtes Datenschutzniveau anzeigen",
+  "cards": [
+   {
+    "t": "Welche Zertifizierungen können das Sicherheitsniveau eines Brokers anzeigen?",
+    "b": "<p>Zertifizierungen nach <strong style=\"color:#00D1FF\">ISO 27001</strong> oder ähnlichen internationalen Normen für Informationssicherheit können gute Indikatoren für ernsthafte Sicherheitspraxis sein.</p>"
+   },
+   {
+    "t": "Warum reicht ein Logo auf der Webseite allein nicht?",
+    "b": "<p>Jeder Broker <strong style=\"color:#00D1FF\">kann ein Logo platzieren</strong> — man sollte die Echtheit des Zertifikats auch auf der Seite der offiziellen Zertifizierungsstelle prüfen.</p>"
+   },
+   {
+    "t": "Auf welche weiteren Zeichen sollte man achten?",
+    "b": "<p>Das Angebot von <strong style=\"color:#00D1FF\">Zwei-Faktor-Authentifizierung</strong>, eine verschlüsselte Verbindung (HTTPS) und regelmäßige Sicherheitsaudits sind gute Zeichen.</p>"
+   },
+   {
+    "t": "Warum hängt das mit der zuvor gelernten Lektion zur Kontosicherheit zusammen?",
+    "b": "<p>Diese Lektion erweitert das zuvor gelernte Konzept der <strong style=\"color:#00D1FF\">Kontosicherheit</strong> — diesmal mit Fokus auf die Sicherheit auf Seiten des Brokers, nicht deiner eigenen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche Zertifizierungen können das Sicherheitsniveau eines Brokers anzeigen?",
+    "o": [
+     "Nur Behauptungen aus dem internen Marketing des Brokers, ohne Prüfung",
+     "Die Zahl der Kundenbewertungen auf der Webseite des Brokers",
+     "Das verifizierte Social-Media-Abzeichen des Brokers",
+     "Zertifizierungen nach ISO 27001 oder ähnlichen internationalen Normen für Informationssicherheit"
+    ],
+    "e": "Zertifizierungen nach ISO 27001 oder ähnlichen internationalen Normen können gute Indikatoren für ernsthafte Sicherheitspraxis sein."
+   },
+   {
+    "q": "Warum reicht ein Zertifizierungslogo auf der Webseite allein nicht?",
+    "o": [
+     "Weil Logos rein ästhetischen Zwecken dienen, ohne praktische Bedeutung",
+     "Jeder Broker kann ein Logo platzieren, man sollte es bei der offiziellen Zertifizierungsstelle prüfen",
+     "Weil Logos auf keiner Brokerwebseite je erscheinen dürfen",
+     "Es reicht, jedes Logo ist automatisch echt und geprüft"
+    ],
+    "e": "Jeder Broker kann ein Logo platzieren, daher sollte man die Echtheit des Zertifikats auch bei der offiziellen Zertifizierungsstelle prüfen."
+   },
+   {
+    "q": "Auf welche weiteren Zeichen der Brokersicherheit sollte man achten?",
+    "o": [
+     "Nur auf die Obergrenze täglicher Trades, kein anderer Sicherheitsaspekt",
+     "Nur auf das Farbschema der Plattform, kein anderer Sicherheitsaspekt",
+     "Nur auf das Gründungsdatum des Brokers, kein anderes Sicherheitszeichen",
+     "Zwei-Faktor-Authentifizierung, verschlüsselte Verbindung und regelmäßige Sicherheitsaudits"
+    ],
+    "e": "Das Angebot von Zwei-Faktor-Authentifizierung, eine verschlüsselte Verbindung (HTTPS) und regelmäßige Sicherheitsaudits sind gute Zeichen."
+   },
+   {
+    "q": "Mit welchem zuvor gelernten Konzept hängen Cybersicherheits-Zertifizierungen von Brokern zusammen?",
+    "o": [
+     "Mit dem Double-Top-Muster",
+     "Mit dem Konzept der Kontosicherheit",
+     "Mit dem Volumenprofil",
+     "Mit der Positionsgrößenbestimmung"
+    ],
+    "e": "Diese Lektion erweitert das zuvor gelernte Konzept der Kontosicherheit, diesmal mit Fokus auf die Seite des Brokers."
+   }
+  ]
+ }
+});
+
+// ---- Teil 7: Lektionen 399–445 ----
+Object.assign(window.LESSONS_DE, {
+ "399": {
+  "t": "Farbcodierung und Wichtigkeitsstufen im Wirtschaftskalender",
+  "s": "Wie man schnell erkennt, welche Wirtschaftsnachricht wirklich zählt",
+  "cards": [
+   {
+    "t": "Warum nutzen Wirtschaftskalender eine Farbcodierung?",
+    "b": "<p>Die meisten Wirtschaftskalender verwenden eine <strong style=\"color:#00D1FF\">Rot/Gelb/Grün</strong>-Codierung (oder ähnlich), um die Stärke der erwarteten Marktwirkung eines Ereignisses zu zeigen.</p>"
+   },
+   {
+    "t": "Was bedeutet die höchste Wichtigkeitsstufe typischerweise?",
+    "b": "<p>Ereignisse der <strong style=\"color:#00D1FF\">höchsten Stufe</strong> (z. B. Zinsentscheidung, Arbeitsmarktbericht) können typischerweise die größte, plötzlichste Volatilität auslösen.</p>"
+   },
+   {
+    "t": "Warum sich nur auf sehr wichtige Ereignisse konzentrieren?",
+    "b": "<p>Wer <strong style=\"color:#00D1FF\">jede kleine</strong> Wirtschaftsdatenmeldung verfolgt, überlastet sich leicht unnötig — die wichtigsten verdienen echte Aufmerksamkeit.</p>"
+   },
+   {
+    "t": "Wie hängt das mit den zuvor gelernten Lektionen zum Nachrichtenhandel zusammen?",
+    "b": "<p>Die Farbcodierung ist ein praktisches Werkzeug, um das zuvor gelernte <strong style=\"color:#00D1FF\">Nachrichtenrisiko</strong> bewusst zu steuern und gefährliche Phasen vorab zu erkennen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum nutzen Wirtschaftskalender eine Farbcodierung?",
+    "o": [
+     "Weil die Farbcodierung in jedem Fall automatisch für uns handelt",
+     "Die Rot/Gelb/Grün-Codierung zeigt die Stärke der erwarteten Marktwirkung eines Ereignisses",
+     "Nur aus ästhetischen Gründen, ganz ohne praktische Bedeutung",
+     "Weil das Gesetz jedem Kalender eine einheitliche Farbcodierung vorschreibt"
+    ],
+    "e": "Die meisten Wirtschaftskalender zeigen mit Rot/Gelb/Grün (oder ähnlich) die Stärke der erwarteten Marktwirkung eines Ereignisses."
+   },
+   {
+    "q": "Was bedeutet die höchste Wichtigkeitsstufe im Kalender typischerweise?",
+    "o": [
+     "Die kleinste, vernachlässigbare Marktwirkung im Vergleich zu anderen Ereignissen",
+     "Immer die offizielle, verpflichtende Marktschließung an diesem Tag",
+     "Ereignisse mit der größten, plötzlichsten Volatilität, etwa eine Zinsentscheidung",
+     "Nur kleinere Datenveröffentlichungen ohne erwartete Wirkung"
+    ],
+    "e": "Ereignisse der höchsten Stufe (z. B. Zinsentscheidung, Arbeitsmarktbericht) können typischerweise die größte, plötzlichste Volatilität auslösen."
+   },
+   {
+    "q": "Warum sich nur auf sehr wichtige Ereignisse konzentrieren?",
+    "o": [
+     "Weil weniger wichtige Ereignisse für den Handel immer wichtiger sind",
+     "Lohnt sich nicht, jedes kleine Ereignis muss immer gleich beobachtet werden",
+     "Wer jede kleine Datenmeldung verfolgt, überlastet sich leicht unnötig",
+     "Weil sehr wichtige Ereignisse den Markt nie beeinflussen"
+    ],
+    "e": "Wer jede kleine Wirtschaftsdatenmeldung verfolgt, überlastet sich leicht unnötig; die wichtigsten verdienen echte Aufmerksamkeit."
+   },
+   {
+    "q": "Mit welchem zuvor gelernten Konzept hängt die Farbcodierung des Kalenders zusammen?",
+    "o": [
+     "Mit dem Muster „Drei schwarze Krähen“",
+     "Nur mit dem täglichen Verlustlimit, kein anderes Thema",
+     "Mit der bewussten Steuerung des Nachrichtenrisikos",
+     "Mit Kreuzungen gleitender Durchschnitte"
+    ],
+    "e": "Die Farbcodierung ist ein praktisches Werkzeug zur bewussten Steuerung des Nachrichtenrisikos und hilft, gefährliche Phasen vorab zu erkennen."
+   }
+  ]
+ },
+ "401": {
+  "t": "Broker nach Anlageklasse auswählen",
+  "s": "Warum es zählt, welchen Broker du für welchen Markt wählst",
+  "cards": [
+   {
+    "t": "Warum eignet sich nicht jeder Broker gleich gut für jede Anlageklasse?",
+    "b": "<p>Manche Broker haben sich <strong style=\"color:#00D1FF\">spezialisiert</strong> (z. B. Forex- oder Krypto-Plattformen) und bieten in ihrem Bereich bessere Bedingungen.</p>"
+   },
+   {
+    "t": "Welche Kriterien unterscheiden sich je nach Anlageklasse?",
+    "b": "<p><strong style=\"color:#00D1FF\">Spread, Hebel, Zahl verfügbarer Instrumente</strong> und Ausführungsqualität können sich je nach Ausrichtung des Brokers unterscheiden.</p>"
+   },
+   {
+    "t": "Warum kann es sich lohnen, mehrere spezialisierte Broker zu nutzen?",
+    "b": "<p>Handelst du <strong style=\"color:#00D1FF\">mehrere Anlageklassen</strong>, kann es sich lohnen, für jede die beste spezialisierte Plattform zu wählen.</p>"
+   },
+   {
+    "t": "Was ist der Nachteil mehrerer Broker?",
+    "b": "<p>Das hängt mit den zuvor gelernten Risiken des <strong style=\"color:#00D1FF\">Führens mehrerer Konten</strong> zusammen — dein gesamtes Risikoengagement ist schwerer zu überblicken.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum eignet sich nicht jeder Broker gleich gut für jede Anlageklasse?",
+    "o": [
+     "Manche Broker haben sich spezialisiert und bieten in ihrem Bereich bessere Bedingungen",
+     "Weil es weltweit für jede Anlageklasse nur einen Broker gibt",
+     "Weil das Gesetz Brokern verbietet, mehrere Anlageklassen anzubieten",
+     "Jeder Broker bietet ausnahmslos für jede Anlageklasse gleich gute Bedingungen"
+    ],
+    "e": "Manche Broker haben sich spezialisiert (z. B. auf Forex oder Krypto) und bieten in ihrem Bereich bessere Bedingungen."
+   },
+   {
+    "q": "Welche Kriterien unterscheiden sich zwischen Brokern typischerweise je nach Anlageklasse?",
+    "o": [
+     "Spread, Hebel, Zahl verfügbarer Instrumente und Ausführungsqualität",
+     "Nur Logo und Erscheinungsbild der Plattform, sonst nichts",
+     "Nichts, jeder Broker bietet für jedes Instrument dieselben Bedingungen",
+     "Nur das Gründungsdatum, jedes andere Kriterium bleibt immer gleich"
+    ],
+    "e": "Spread, Hebel, Zahl verfügbarer Instrumente und Ausführungsqualität können sich je nach Ausrichtung des Brokers unterscheiden."
+   },
+   {
+    "q": "Warum kann es sich lohnen, mehrere spezialisierte Broker zu nutzen?",
+    "o": [
+     "Weil ein einziger Broker für keine Anlageklasse je gute Bedingungen bieten kann",
+     "Lohnt sich nicht, ein einziger Broker ist für jede Anlageklasse immer die beste Lösung",
+     "Handelt man mehrere Anlageklassen, kann sich für jede die beste Plattform lohnen",
+     "Weil die Nutzung mehrerer Broker gesetzlich immer vorgeschrieben ist"
+    ],
+    "e": "Handelt man mehrere Anlageklassen, kann es sich lohnen, für jede die beste spezialisierte Plattform zu wählen."
+   },
+   {
+    "q": "Was ist der Nachteil mehrerer Broker?",
+    "o": [
+     "Er hat keinen Nachteil, es ist immer eine risikofreie und einfache Lösung",
+     "Er hängt mit den Risiken mehrerer Konten zusammen; die Übersicht ist schwerer",
+     "Weil bei mehreren Brokern nie Daten verfolgt werden können",
+     "Weil mehrere Broker das Risiko immer automatisch senken"
+    ],
+    "e": "Das hängt mit den zuvor gelernten Risiken mehrerer Konten zusammen; das gesamte Risikoengagement ist schwerer zu überblicken."
+   }
+  ]
+ },
+ "404": {
+  "t": "Statistiken der Handelssitzungen analysieren",
+  "s": "Warum es sich lohnt zu wissen, wann ein Wert am aktivsten ist",
+  "cards": [
+   {
+    "t": "Was sind Sitzungsstatistiken eines Werts?",
+    "b": "<p>Viele Plattformen zeigen, <strong style=\"color:#00D1FF\">in welchen Stunden</strong> Durchschnittsvolumen und Volatilität eines Werts am höchsten sind.</p>"
+   },
+   {
+    "t": "Warum ist das für die Planung der täglichen Routine nützlich?",
+    "b": "<p>Wenn du weißt, wann ein Wert <strong style=\"color:#00D1FF\">am aktivsten</strong> ist, kannst du dein Handelsfenster wirksamer legen statt in die ruhigeren Phasen.</p>"
+   },
+   {
+    "t": "Warum kann sich das zwischen Werten deutlich unterscheiden?",
+    "b": "<p>Eine US-Aktie ist typischerweise <strong style=\"color:#00D1FF\">in den Stunden nach der Eröffnung</strong> aktiver, während eine weltweit gehandelte Kryptowährung ein anderes Muster zeigen kann.</p>"
+   },
+   {
+    "t": "Wie hängt das mit der zuvor gelernten Saisonalität im Tagesverlauf zusammen?",
+    "b": "<p>Sitzungsstatistiken geben den zuvor gelernten Grundsätzen der Tagessaisonalität eine konkrete, <strong style=\"color:#00D1FF\">datengestützte</strong> Grundlage.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was sind Sitzungsstatistiken eines Werts?",
+    "o": [
+     "Die Zahl aller je mit dem Wert getätigten Trades",
+     "Sie zeigen, in welchen Stunden Durchschnittsvolumen und Volatilität des Werts am höchsten sind",
+     "Der tägliche Schlusskurs des Werts für jeden Wochentag",
+     "Die Gesamtzahl aller je geschlossenen Positionen im Wert"
+    ],
+    "e": "Auf vielen Plattformen zeigen Sitzungsstatistiken, in welchen Stunden Durchschnittsvolumen und Volatilität eines Werts am höchsten sind."
+   },
+   {
+    "q": "Warum sind Sitzungsstatistiken für die Planung der Tagesroutine nützlich?",
+    "o": [
+     "Sind sie nicht, jede Stunde eignet sich für jeden Wert gleich gut",
+     "Sie helfen, das Handelsfenster wirksamer statt in ruhigere Phasen zu legen",
+     "Weil jeder Trader jede Stunde ununterbrochen aktiv handeln muss",
+     "Weil Sitzungsstatistiken in jedem Fall automatisch für uns handeln"
+    ],
+    "e": "Wissen wir, wann ein Wert am aktivsten ist, können wir unser Handelsfenster wirksamer statt in ruhigere Phasen legen."
+   },
+   {
+    "q": "Warum können sich Sitzungsstatistiken zwischen Werten deutlich unterscheiden?",
+    "o": [
+     "Weil der Broker diese Daten für jeden Wert zufällig erzeugt",
+     "Eine US-Aktie ist nach der Eröffnung aktiver, eine Kryptowährung kann ein anderes Muster zeigen",
+     "Können sie nicht, jeder Wert ist immer genau zur selben Zeit aktiv",
+     "Weil Sitzungsstatistiken die tatsächliche Marktaktivität nie widerspiegeln"
+    ],
+    "e": "Eine US-Aktie ist typischerweise nach der Eröffnung aktiver, eine weltweit gehandelte Kryptowährung kann ein anderes Muster zeigen."
+   },
+   {
+    "q": "Wie hängen Sitzungsstatistiken mit der zuvor gelernten Tagessaisonalität zusammen?",
+    "o": [
+     "Sitzungsstatistiken widerlegen die Existenz der Tagessaisonalität",
+     "Sitzungsstatistiken widersprechen immer den Grundsätzen der Tagessaisonalität",
+     "Die Tagessaisonalität hängt nie mit sitzungsbasierten Daten zusammen",
+     "Sie geben den Grundsätzen der Tagessaisonalität eine konkrete, datengestützte Grundlage"
+    ],
+    "e": "Sitzungsstatistiken geben den zuvor gelernten Grundsätzen der Tagessaisonalität eine konkrete, datengestützte Grundlage."
+   }
+  ]
+ },
+ "407": {
+  "t": "Die Ausführungsgeschwindigkeit des Brokers messen",
+  "s": "Wie man objektiv testet, wie schnell die Plattform deine Order ausführt",
+  "cards": [
+   {
+    "t": "Warum ist die Ausführungsgeschwindigkeit beim Daytrading wichtig?",
+    "b": "<p><strong style=\"color:#00D1FF\">Langsamere Ausführung</strong> kann zu mehr Slippage führen, besonders in volatilen Momenten, in denen schnelles Reagieren entscheidend ist.</p>"
+   },
+   {
+    "t": "Wie testest du die Geschwindigkeit deines Brokers objektiv?",
+    "b": "<p>Sieh dir den <strong style=\"color:#00D1FF\">Zeitstempel der Ordererteilung</strong> und den Zeitpunkt der tatsächlichen Ausführung an — sofern die Plattform diese Daten liefert.</p>"
+   },
+   {
+    "t": "Warum kann sich die Geschwindigkeit beim selben Broker je nach Wert unterscheiden?",
+    "b": "<p>Bei weniger liquiden Werten kann die Ausführung <strong style=\"color:#00D1FF\">langsamer</strong> sein als bei den beliebtesten, liquiden Werten, unabhängig von der Technik des Brokers.</p>"
+   },
+   {
+    "t": "Was tun, wenn du regelmäßig langsame Ausführung erlebst?",
+    "b": "<p>Es lohnt sich, mit anderen Plattformen <strong style=\"color:#00D1FF\">zu vergleichen</strong> und einen Wechsel zu erwägen, wenn die Geschwindigkeit regelmäßig Probleme macht.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist die Ausführungsgeschwindigkeit beim Daytrading wichtig?",
+    "o": [
+     "Ist sie nicht, jeder Broker führt jede Order gleich schnell aus",
+     "Langsamere Ausführung kann zu mehr Slippage führen, besonders in volatilen Momenten",
+     "Weil die Ausführungsgeschwindigkeit die Handelsergebnisse nie beeinflusst",
+     "Weil das Gesetz jedem Broker dieselbe feste Geschwindigkeit vorschreibt"
+    ],
+    "e": "Langsamere Ausführung kann zu mehr Slippage führen, besonders in volatilen Momenten, in denen schnelles Reagieren entscheidend ist."
+   },
+   {
+    "q": "Wie testet man die Ausführungsgeschwindigkeit des eigenen Brokers objektiv?",
+    "o": [
+     "Nur durch Vertrauen auf das Marketing des Brokers, ohne eigene Messung",
+     "Nur anhand der Meinung anderer Trader, ohne eigene Erfahrung",
+     "Durch Vergleich der Zeitstempel von Ordererteilung und tatsächlicher Ausführung",
+     "Gar nicht objektiv, man muss sich immer auf den subjektiven Eindruck verlassen"
+    ],
+    "e": "Die Ausführungsgeschwindigkeit lässt sich objektiv messen, indem man den Zeitstempel der Ordererteilung mit dem der tatsächlichen Ausführung vergleicht."
+   },
+   {
+    "q": "Warum kann sich die Geschwindigkeit beim selben Broker je nach Wert unterscheiden?",
+    "o": [
+     "Bei weniger liquiden Werten kann die Ausführung langsamer sein als bei liquiden",
+     "Weil die Ausführungsgeschwindigkeit allein von der Tageszeit abhängt",
+     "Kann sie nicht, jeder Wert wird genau gleich schnell ausgeführt",
+     "Weil der Broker die Ausführung bestimmter Werte für alle absichtlich verlangsamt"
+    ],
+    "e": "Bei weniger liquiden Werten kann die Ausführung langsamer sein als bei den beliebtesten, liquiden Werten, unabhängig von der Technik des Brokers."
+   },
+   {
+    "q": "Was sollte man tun, wenn man regelmäßig langsame Ausführung erlebt?",
+    "o": [
+     "Sofort mit dem Handeln aufhören, weil langsame Ausführung unlösbar ist",
+     "Nichts, die Ausführungsgeschwindigkeit lässt sich nie verbessern oder vergleichen",
+     "Mit anderen Plattformen vergleichen und bei regelmäßigen Problemen einen Wechsel erwägen",
+     "Sich nur beim Broker beschweren, sonst keinen Schritt unternehmen"
+    ],
+    "e": "Man sollte mit anderen Plattformen vergleichen und einen Wechsel erwägen, wenn die Geschwindigkeit regelmäßig Probleme macht."
+   }
+  ]
+ },
+ "410": {
+  "t": "Die Aktualisierungsrate von Handelswerkzeugen",
+  "s": "Warum es zählt, wie oft sich die Daten auf deiner Plattform aktualisieren",
+  "cards": [
+   {
+    "t": "Welche Bedeutung hat die Aktualisierungsrate?",
+    "b": "<p>Manche Plattformen aktualisieren Kurs und Chart nur <strong style=\"color:#00D1FF\">in bestimmten Abständen</strong>, nicht fortlaufend in Echtzeit.</p>"
+   },
+   {
+    "t": "Warum ist das beim Daytrading besonders wichtig?",
+    "b": "<p>Aktualisiert die Plattform nur <strong style=\"color:#00D1FF\">alle 1–2 Sekunden</strong>, kannst du bei schnellen Bewegungen die Kursänderung in Echtzeit verpassen.</p>"
+   },
+   {
+    "t": "Auf welchen Plattformen kann das besonders problematisch sein?",
+    "b": "<p>Kostenlose oder einfache <strong style=\"color:#00D1FF\">Web-Chartwerkzeuge</strong> arbeiten oft mit langsamerer Aktualisierung als spezielle Handelssoftware.</p>"
+   },
+   {
+    "t": "Was sollte man am eigenen Werkzeug prüfen?",
+    "b": "<p>Es lohnt sich, die <strong style=\"color:#00D1FF\">Spezifikationen</strong> der Plattform anzusehen oder einfach zu testen, wie schnell sie auf eine bekannte, schnelle Bewegung reagiert.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche Bedeutung hat die Aktualisierungsrate?",
+    "o": [
+     "Die Plattform aktualisiert Kurse überall einmal am Tag",
+     "Die Bildwiederholrate des Bildschirms, die mit den Daten nichts zu tun hat",
+     "Jede Plattform aktualisiert ausnahmslos immer genau, fortlaufend in Echtzeit",
+     "Manche Plattformen aktualisieren den Kurs nur in bestimmten Abständen, nicht fortlaufend"
+    ],
+    "e": "Manche Plattformen aktualisieren Kurs und Chart nur in bestimmten Abständen, nicht fortlaufend in Echtzeit."
+   },
+   {
+    "q": "Warum ist die Aktualisierungsrate beim Daytrading wichtig?",
+    "o": [
+     "Ist sie nicht, jede Plattform ist unabhängig davon gleich schnell",
+     "Weil die Aktualisierungsrate die Qualität von Handelsentscheidungen nie beeinflusst",
+     "Aktualisiert sie nur alle 1–2 Sekunden, verpasst man bei schnellen Bewegungen die Kursänderung in Echtzeit",
+     "Weil jede Plattform mit derselben gesetzlich vorgeschriebenen Rate arbeiten muss"
+    ],
+    "e": "Aktualisiert die Plattform nur alle 1–2 Sekunden, kann man bei schnellen Bewegungen die Kursänderung in Echtzeit verpassen."
+   },
+   {
+    "q": "Auf welchen Plattformen kann langsame Aktualisierung problematisch sein?",
+    "o": [
+     "Nur in mobilen Apps, nie auf Desktop-Plattformen",
+     "Nur auf kostenpflichtigen Premiumplattformen, nie bei kostenlosen Werkzeugen",
+     "Bei kostenlosen oder einfachen Web-Chartwerkzeugen, die langsamer aktualisieren können",
+     "Nirgends, jede Plattform arbeitet mit derselben schnellen Aktualisierung"
+    ],
+    "e": "Kostenlose oder einfache Web-Chartwerkzeuge arbeiten oft mit langsamerer Aktualisierung als spezielle Handelssoftware."
+   },
+   {
+    "q": "Was sollte man an der Aktualisierungsgeschwindigkeit des eigenen Werkzeugs prüfen?",
+    "o": [
+     "Nur das Marketing des Brokers, dessen Behauptungen ohne eigenen Test übernehmen",
+     "Nichts, die Aktualisierungsgeschwindigkeit lässt sich nie prüfen oder testen",
+     "Die Spezifikationen der Plattform oder testen, wie schnell sie auf eine bekannte Bewegung reagiert",
+     "Nur das Farbschema der Plattform"
+    ],
+    "e": "Man sollte die Spezifikationen der Plattform ansehen oder einfach testen, wie schnell sie auf eine bekannte, schnelle Bewegung reagiert."
+   }
+  ]
+ },
+ "413": {
+  "t": "Fallstricke bei der Registrierung beim Broker",
+  "s": "Worauf man bei der Kontoeröffnung achten sollte, um künftige Probleme zu vermeiden",
+  "cards": [
+   {
+    "t": "Warum die Nutzungsbedingungen bei der Registrierung sorgfältig lesen?",
+    "b": "<p>Die <strong style=\"color:#00D1FF\">Bedingungen</strong> enthalten oft wichtige Details zu Gebühren, Einschränkungen und den Bedingungen für die Kontoschließung.</p>"
+   },
+   {
+    "t": "Welche Daten kann der Broker bei der Identitätsprüfung (KYC) verlangen?",
+    "b": "<p>Typischerweise werden ein <strong style=\"color:#00D1FF\">Ausweisdokument und ein Adressnachweis</strong> verlangt — eine gesetzliche Pflicht im Rahmen der Geldwäschevorschriften.</p>"
+   },
+   {
+    "t": "Warum anfangs nicht das gesamte Kapital einzahlen?",
+    "b": "<p>Das hängt mit dem zuvor gelernten Test der <strong style=\"color:#00D1FF\">Zahlungsfähigkeit des Brokers</strong> zusammen — man sollte mit einem kleinen Betrag beginnen, bevor man größeres Kapital einzahlt.</p>"
+   },
+   {
+    "t": "Was sollte man nach der Registrierung speichern?",
+    "b": "<p>Es lohnt sich, <strong style=\"color:#00D1FF\">Kontodaten, Support-Kontakte</strong> und die Nutzungsbedingungen zu speichern, damit sie später leicht auffindbar sind.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum die Nutzungsbedingungen bei der Registrierung sorgfältig lesen?",
+    "o": [
+     "Spielt keine Rolle, die Bedingungen jedes Brokers sind identisch und rein formal",
+     "Weil Nutzungsbedingungen nie relevante Informationen enthalten",
+     "Weil das Lesen der Bedingungen per Gesetz nie Pflicht ist",
+     "Sie enthalten oft wichtige Details zu Gebühren, Einschränkungen und Kontoschließung"
+    ],
+    "e": "Die Nutzungsbedingungen enthalten oft wichtige Details zu Gebühren, Einschränkungen und den Bedingungen für die Kontoschließung."
+   },
+   {
+    "q": "Welche Daten kann der Broker bei der Identitätsprüfung (KYC) verlangen?",
+    "o": [
+     "Gar keine, die Prüfung läuft voll automatisch und ohne Daten",
+     "Nur die genaue Länge der offiziellen Öffnungs- und Schlusszeiten",
+     "Nur eine E-Mail-Adresse, keine anderen Daten",
+     "Ein Ausweisdokument und einen Adressnachweis, aufgrund gesetzlicher Pflichten"
+    ],
+    "e": "Typischerweise werden ein Ausweisdokument und ein Adressnachweis verlangt, eine gesetzliche Pflicht im Rahmen der Geldwäschevorschriften."
+   },
+   {
+    "q": "Warum anfangs nicht das gesamte Kapital einzahlen?",
+    "o": [
+     "Es hängt mit dem Test der Zahlungsfähigkeit des Brokers zusammen; man sollte klein beginnen",
+     "Weil der Broker beim ersten Mal nie eine kleine Einzahlung annimmt",
+     "Lohnt sich nicht, man muss immer sofort das gesamte Kapital einzahlen",
+     "Weil die Einzahlung des gesamten Kapitals immer sofort eine höhere Rendite garantiert"
+    ],
+    "e": "Das hängt mit dem Test der Zahlungsfähigkeit des Brokers zusammen; man sollte mit einem kleinen Betrag beginnen, bevor man größeres Kapital einzahlt."
+   },
+   {
+    "q": "Was sollte man nach der Registrierung speichern?",
+    "o": [
+     "Nichts, nach der Registrierung muss man keine Daten speichern",
+     "Kontodaten, Support-Kontakte und die Nutzungsbedingungen",
+     "Nur das Farbschema der Plattform, keine andere Information",
+     "Nur das Logo des Brokers, keine anderen Daten"
+    ],
+    "e": "Man sollte Kontodaten, Support-Kontakte und die Nutzungsbedingungen speichern, damit sie später leicht auffindbar sind."
+   }
+  ]
+ },
+ "417": {
+  "t": "Spracheinstellungen der Plattform und Fehlübersetzungen",
+  "s": "Warum es sich lohnt, die Funktionen der Plattform auch auf Englisch zu kennen",
+  "cards": [
+   {
+    "t": "Warum kann es auf Plattformen zu Fehlübersetzungen kommen?",
+    "b": "<p>Die <strong style=\"color:#00D1FF\">Lokalisierung</strong> (Übersetzung) hat für Entwickler oft keine hohe Priorität, was zu ungenauen oder mehrdeutigen Texten in deiner Sprache führen kann.</p>"
+   },
+   {
+    "t": "Warum ist das bei kritischen Funktionen wie Ordertypen riskant?",
+    "b": "<p>Erscheint der <strong style=\"color:#00D1FF\">Name eines Ordertyps</strong> falsch übersetzt, kannst du leicht zwei völlig verschiedene Funktionen verwechseln.</p>"
+   },
+   {
+    "t": "Was tun, wenn du unsicher bist, was eine Funktion bedeutet?",
+    "b": "<p>Es lohnt sich, auf <strong style=\"color:#00D1FF\">Englisch</strong> umzustellen und mit der englischen Originalbezeichnung zu vergleichen — die ist oft eindeutiger.</p>"
+   },
+   {
+    "t": "Warum hängt das mit dem zuvor gelernten Trading-Glossar zusammen?",
+    "b": "<p>Das zuvor gelernte <strong style=\"color:#00D1FF\">zweisprachige Fachwissen</strong> hilft genau in solchen Situationen, wenn die Übersetzung unsicher oder ungenau ist.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum kann es auf Handelsplattformen zu Fehlübersetzungen kommen?",
+    "o": [
+     "Kann es nie, jede Plattform ist perfekt und fehlerfrei übersetzt",
+     "Weil das Gesetz genaue Übersetzungen auf jeder Handelsplattform verbietet",
+     "Weil Plattformen überall absichtlich irreführende Übersetzungen nutzen",
+     "Die Lokalisierung hat oft keine hohe Priorität, was zu ungenauen Texten führen kann"
+    ],
+    "e": "Die Lokalisierung (Übersetzung) hat für Entwickler oft keine hohe Priorität, was zu ungenauen oder mehrdeutigen Texten führen kann."
+   },
+   {
+    "q": "Warum ist eine Fehlübersetzung bei kritischen Funktionen wie Ordertypen riskant?",
+    "o": [
+     "Man kann bei ungenauer Übersetzung leicht zwei völlig verschiedene Funktionen verwechseln",
+     "Weil eine Fehlübersetzung die Richtigkeit von Handelsentscheidungen nie beeinflusst",
+     "Ist sie nicht, Ordertypen können auf keiner Plattform falsch übersetzt sein",
+     "Weil Ordertypen ausnahmslos in jeder Sprache denselben Namen haben"
+    ],
+    "e": "Erscheint der Name eines Ordertyps falsch übersetzt, kann man leicht zwei völlig verschiedene Funktionen verwechseln."
+   },
+   {
+    "q": "Was sollte man tun, wenn man unsicher ist, was eine Funktion bedeutet?",
+    "o": [
+     "Die Funktion nie nutzen und jede Unsicherheit völlig meiden",
+     "Auf Englisch umstellen und mit der englischen Originalbezeichnung vergleichen",
+     "Nie prüfen und den übersetzten Text in jedem Fall unkritisch übernehmen",
+     "Nur den Support des Brokers anrufen, sonst keinen Schritt unternehmen"
+    ],
+    "e": "Man sollte auf Englisch umstellen und mit der englischen Originalbezeichnung vergleichen, die oft eindeutiger ist."
+   },
+   {
+    "q": "Mit welchem zuvor gelernten Konzept hängen Fehlübersetzungen auf Plattformen zusammen?",
+    "o": [
+     "Mit dem zuvor gelernten zweisprachigen Trading-Fachwissen",
+     "Mit der Messung des Drawdowns",
+     "Mit der Doji-Kerze",
+     "Mit der Volumenanalyse"
+    ],
+    "e": "Das zuvor gelernte zweisprachige Fachwissen hilft genau in Situationen, in denen die Übersetzung unsicher oder ungenau ist."
+   }
+  ]
+ },
+ "423": {
+  "t": "Brokerberichte lesen — die Monatsabrechnung",
+  "s": "Was man in der offiziellen monatlichen Brokerabrechnung prüfen sollte",
+  "cards": [
+   {
+    "t": "Warum die monatliche Brokerabrechnung regelmäßig durchgehen?",
+    "b": "<p>Die <strong style=\"color:#00D1FF\">offizielle Abrechnung</strong> enthält alle Gebühren, Provisionen und Transaktionen — eine nützliche Gegenprobe zu deinem eigenen Journal.</p>"
+   },
+   {
+    "t": "Was sollte man mit dem eigenen Journal vergleichen?",
+    "b": "<p>Prüfe, ob die <strong style=\"color:#00D1FF\">tatsächlichen Gebühren</strong> mit deinen Erwartungen übereinstimmen — gibt es eine Abweichung, lohnt es sich, nachzuhaken.</p>"
+   },
+   {
+    "t": "Warum ist das bei automatisiertem Journal besonders wichtig?",
+    "b": "<p>Nutzt du ein <strong style=\"color:#00D1FF\">automatisiertes Werkzeug</strong>, hilft die offizielle Abrechnung zu prüfen, ob alle Daten korrekt synchronisiert wurden.</p>"
+   },
+   {
+    "t": "Was ist gute Praxis im Umgang mit der Monatsabrechnung?",
+    "b": "<p>Es lohnt sich, die Abrechnungen zu <strong style=\"color:#00D1FF\">archivieren</strong>, sowohl für die Steuererklärung als auch für die langfristige Leistungsanalyse.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist es wichtig, die monatliche Brokerabrechnung regelmäßig durchzugehen?",
+    "o": [
+     "Weil das Gesetz jeden Trader verpflichtet, die Abrechnung täglich zu prüfen",
+     "Ist es nicht, die Abrechnung enthält nie relevante Informationen",
+     "Weil die Abrechnung automatisch die Leistung der Handelsstrategie verbessert",
+     "Sie enthält alle Gebühren, Provisionen und Transaktionen, eine nützliche Gegenprobe zum Journal"
+    ],
+    "e": "Die offizielle Abrechnung enthält alle Gebühren, Provisionen und Transaktionen, eine nützliche Gegenprobe zum eigenen Journal."
+   },
+   {
+    "q": "Was sollte man aus der Abrechnung mit dem eigenen Journal vergleichen?",
+    "o": [
+     "Die tatsächlichen Gebühren, ob sie mit den Erwartungen übereinstimmen",
+     "Nur das Farbschema der Plattform, keine andere Information",
+     "Nur das Logo des Brokers, keine anderen Daten",
+     "Nichts, die Abrechnung enthält nie vergleichbare Daten"
+    ],
+    "e": "Man sollte prüfen, ob die tatsächlichen Gebühren mit den Erwartungen übereinstimmen; bei Abweichungen lohnt es sich, nachzuhaken."
+   },
+   {
+    "q": "Warum ist die Monatsabrechnung bei automatisiertem Journal wichtig?",
+    "o": [
+     "Ist sie nicht, automatisiertes Journal muss nie geprüft werden",
+     "Weil die Abrechnung nur für manuelles Journal relevant ist, nicht für automatisiertes",
+     "Sie hilft zu prüfen, ob alle Daten korrekt ins Journal-Werkzeug synchronisiert wurden",
+     "Weil automatisiertes Journal auch ohne Prüfung immer fehlerfrei ist"
+    ],
+    "e": "Nutzt man ein automatisiertes Werkzeug, hilft die offizielle Abrechnung zu prüfen, ob alle Daten korrekt synchronisiert wurden."
+   },
+   {
+    "q": "Was ist gute Praxis im Umgang mit der Monatsabrechnung?",
+    "o": [
+     "Nie eine Abrechnung speichern, ein einmaliger Blick reicht",
+     "Nur ausdrucken, ganz ohne digitale Archivierung",
+     "Jede Abrechnung nach einmaligem Durchsehen sofort löschen",
+     "Die Abrechnungen archivieren, für die Steuererklärung und die Leistungsanalyse"
+    ],
+    "e": "Man sollte die Abrechnungen archivieren, sowohl für die Steuererklärung als auch für die langfristige Leistungsanalyse."
+   }
+  ]
+ },
+ "427": {
+  "t": "Push-Benachrichtigungen der Trading-App optimieren",
+  "s": "Wie man Benachrichtigungen so einstellt, dass sie helfen statt ablenken",
+  "cards": [
+   {
+    "t": "Warum gut überlegen, welche Push-Benachrichtigungen man aktiviert?",
+    "b": "<p><strong style=\"color:#00D1FF\">Zu viele unnötige</strong> Benachrichtigungen können die kognitive Belastung und das Gefühl der zuvor gelernten Zeitknappheit erhöhen.</p>"
+   },
+   {
+    "t": "Welche Benachrichtigungen sind beim Daytrading wirklich nützlich?",
+    "b": "<p><strong style=\"color:#00D1FF\">Kursalarme, Positionsstatus</strong> und wichtige Nachrichten sind oft nützlicher als allgemeine Marketingmeldungen der Plattform.</p>"
+   },
+   {
+    "t": "Warum nicht kritische Benachrichtigungen abschalten?",
+    "b": "<p>Jede unnötige <strong style=\"color:#00D1FF\">Unterbrechung</strong> kann den Konzentrationsverlust und die Gefahr unnötiger, impulsiver Entscheidungen erhöhen.</p>"
+   },
+   {
+    "t": "Wie hängt das mit der zuvor gelernten Lektion zu mobilen Alarmen zusammen?",
+    "b": "<p>Diese Lektion <strong style=\"color:#00D1FF\">erweitert</strong> die zuvor gelernten Grundsätze zum Einrichten von Alarmen, diesmal mit Fokus auf den bewussten Umgang mit Push-Benachrichtigungen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum gut überlegen, welche Push-Benachrichtigungen man aktiviert?",
+    "o": [
+     "Weil das Gesetz jeden Trader verpflichtet, alle Benachrichtigungen zu aktivieren",
+     "Zu viele unnötige Benachrichtigungen können kognitive Belastung und Zeitknappheit verstärken",
+     "Weil Push-Benachrichtigungen Konzentration und Stress nie beeinflussen",
+     "Spielt keine Rolle, jede Benachrichtigung ist für jeden Trader gleich nützlich"
+    ],
+    "e": "Zu viele unnötige Benachrichtigungen können die kognitive Belastung und das Gefühl der zuvor gelernten Zeitknappheit erhöhen."
+   },
+   {
+    "q": "Welche Benachrichtigungen sind beim Daytrading wirklich nützlich?",
+    "o": [
+     "Nur die Marketingmeldungen der Plattform, jede andere Art ist unnötig",
+     "Nur eine tägliche Zusammenfassung der gezahlten Provisionen",
+     "Keine Benachrichtigung ist nützlich, man muss alle abschalten",
+     "Kursalarme, Positionsstatus und wichtige Nachrichten"
+    ],
+    "e": "Kursalarme, Positionsstatus und wichtige Nachrichten sind oft nützlicher als allgemeine Marketingmeldungen der Plattform."
+   },
+   {
+    "q": "Warum nicht kritische Benachrichtigungen abschalten?",
+    "o": [
+     "Jede unnötige Unterbrechung kann Konzentrationsverlust und impulsive Entscheidungen verstärken",
+     "Weil nicht kritische Benachrichtigungen die Entscheidungsqualität immer verbessern",
+     "Weil Push-Benachrichtigungen Handelsentscheidungen nie beeinflussen",
+     "Lohnt sich nicht, je mehr Benachrichtigungen, desto besser, ob kritisch oder nicht"
+    ],
+    "e": "Jede unnötige Unterbrechung kann den Konzentrationsverlust und die Gefahr unnötiger, impulsiver Entscheidungen erhöhen."
+   },
+   {
+    "q": "Mit welchem zuvor gelernten Konzept hängt das Optimieren von Push-Benachrichtigungen zusammen?",
+    "o": [
+     "Mit Fibonacci-Niveaus",
+     "Mit den Bollinger-Bändern",
+     "Mit der Monte-Carlo-Simulation",
+     "Mit den zuvor gelernten Grundsätzen zu mobilen Alarmen"
+    ],
+    "e": "Diese Lektion erweitert die zuvor gelernten Grundsätze zum Einrichten von Alarmen, mit Fokus auf den bewussten Umgang mit Push-Benachrichtigungen."
+   }
+  ]
+ },
+ "430": {
+  "t": "Provisionsstrukturen von Brokern — fest vs. prozentual",
+  "s": "Zwei grundlegende Gebührenmodelle im Vergleich",
+  "cards": [
+   {
+    "t": "Was ist eine feste Provisionsstruktur?",
+    "b": "<p>Eine <strong style=\"color:#00D1FF\">feste Provision</strong> kostet bei jedem Trade gleich viel, unabhängig von der Positionsgröße (z. B. 1 $ pro Trade).</p>"
+   },
+   {
+    "t": "Was ist eine prozentuale Provisionsstruktur?",
+    "b": "<p>Eine <strong style=\"color:#00D1FF\">prozentuale Provision</strong> ist ein bestimmter Prozentsatz des Positionswerts — eine größere Position bringt eine entsprechend höhere Gebühr.</p>"
+   },
+   {
+    "t": "Was ist für Trader mit kleinen Einsätzen günstiger?",
+    "b": "<p>Für Trader mit kleinen Einsätzen ist die <strong style=\"color:#00D1FF\">prozentuale</strong> Struktur oft günstiger, weil eine feste Provision bei kleinen Positionen eine unverhältnismäßig große Last sein kann.</p>"
+   },
+   {
+    "t": "Was ist für größere, häufige Trader günstiger?",
+    "b": "<p>Für große, häufige Trader ist eine <strong style=\"color:#00D1FF\">feste Provision</strong> oft günstiger, weil die prozentuale Gebühr bei großer Positionsgröße höher ausfallen kann.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist eine feste Provisionsstruktur?",
+    "o": [
+     "Ein fester Prozentsatz des Positionswerts",
+     "Eine Gebühr, die proportional zum Positionswert wächst",
+     "Ein bestimmter, je nach Größe schwankender Anteil am Positionswert",
+     "Bei jedem Trade derselbe Betrag, unabhängig von der Positionsgröße"
+    ],
+    "e": "Eine feste Provision kostet bei jedem Trade gleich viel, unabhängig von der Positionsgröße."
+   },
+   {
+    "q": "Was ist eine prozentuale Provisionsstruktur?",
+    "o": [
+     "Bei jedem Trade gleich, völlig unabhängig von der Positionsgröße",
+     "Eine identische Gebühr bei jedem Trade, unabhängig von dessen Größe",
+     "Ein bestimmter Prozentsatz des Positionswerts, mit entsprechend höherer Gebühr bei größeren Positionen",
+     "Ein pauschaler Dollarbetrag je Ausführung"
+    ],
+    "e": "Eine prozentuale Provision ist ein bestimmter Prozentsatz des Positionswerts; eine größere Position bringt eine entsprechend höhere Gebühr."
+   },
+   {
+    "q": "Welche Struktur ist für Trader mit kleinen Einsätzen günstiger?",
+    "o": [
+     "Die prozentuale, weil eine feste Provision bei kleinen Positionen unverhältnismäßig belasten kann",
+     "Beide sind unabhängig von der Einsatzgröße immer gleich günstig",
+     "Eine feste Provision ist unabhängig von der Einsatzgröße immer günstiger",
+     "Keine, weil die Provisionsstruktur die tatsächlichen Kosten nie beeinflusst"
+    ],
+    "e": "Für Trader mit kleinen Einsätzen ist die prozentuale Struktur oft günstiger, weil eine feste Provision bei kleinen Positionen eine unverhältnismäßig große Last sein kann."
+   },
+   {
+    "q": "Welche Struktur ist für große, häufige Trader günstiger?",
+    "o": [
+     "Eine feste Provision, weil die prozentuale Gebühr bei großer Positionsgröße höher ausfallen kann",
+     "Beide sind unabhängig von Handelshäufigkeit oder Größe gleich günstig",
+     "Keine, weil die Struktur die Kosten großer Trader nie beeinflusst",
+     "Die prozentuale ist unabhängig von der Positionsgröße immer günstiger"
+    ],
+    "e": "Für große, häufige Trader ist eine feste Provision oft günstiger, weil die prozentuale Gebühr bei großer Positionsgröße höher ausfallen kann."
+   }
+  ]
+ },
+ "433": {
+  "t": "Handelsdaten exportieren und sichern",
+  "s": "Warum du dich bei der Aufbewahrung deiner Daten nicht allein auf das System des Brokers verlassen solltest",
+  "cards": [
+   {
+    "t": "Warum reicht es nicht, sich bei der Datenaufbewahrung nur auf den Broker zu verlassen?",
+    "b": "<p>Hat der Broker ein <strong style=\"color:#00D1FF\">technisches Problem</strong> oder schließt du dein Konto, kannst du den Zugriff auf deine früheren Daten verlieren.</p>"
+   },
+   {
+    "t": "Welche Daten sollte man regelmäßig exportieren?",
+    "b": "<p>Es lohnt sich, die <strong style=\"color:#00D1FF\">Handelshistorie, Monatsabrechnungen</strong> und die Daten deines Journal-Werkzeugs regelmäßig herunterzuladen und zu speichern.</p>"
+   },
+   {
+    "t": "Warum ist das für die Steuererklärung besonders wichtig?",
+    "b": "<p>Brauchst du alte Daten <strong style=\"color:#00D1FF\">Jahre später</strong> (Steuerprüfung, Rechtssache), ist deine eigene Sicherung verlässlicher als das Archiv des Brokers.</p>"
+   },
+   {
+    "t": "Was ist eine einfache, praktische Routine dafür?",
+    "b": "<p>Es lohnt sich, die wichtigsten Handelsunterlagen <strong style=\"color:#00D1FF\">monatlich oder vierteljährlich</strong> zu exportieren und sicher zu speichern (z. B. in der Cloud).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum reicht es nicht, sich bei der Datenaufbewahrung nur auf das System des Brokers zu verlassen?",
+    "o": [
+     "Weil das Gesetz verbietet, das System des Brokers zur Datenaufbewahrung zu nutzen",
+     "Es reicht, der Broker bewahrt alle Kundendaten immer vollständig für immer auf",
+     "Bei technischen Problemen oder Kontoschließung kann man den Zugriff auf frühere Daten verlieren",
+     "Weil das System des Brokers nie relevante Handelsdaten enthält"
+    ],
+    "e": "Hat der Broker ein technisches Problem oder schließt man das Konto, kann man den Zugriff auf frühere Daten verlieren."
+   },
+   {
+    "q": "Welche Daten sollte man regelmäßig exportieren?",
+    "o": [
+     "Nur das Logo des Brokers, keine anderen Daten",
+     "Handelshistorie, Monatsabrechnungen und die Daten des Journal-Werkzeugs",
+     "Nur das Farbschema der Plattform, keine andere Information",
+     "Nichts, ein Export ist für Handelsdaten nie nötig"
+    ],
+    "e": "Man sollte Handelshistorie, Monatsabrechnungen und die Daten des Journal-Werkzeugs regelmäßig herunterladen und speichern."
+   },
+   {
+    "q": "Warum ist das Sichern der Daten für die Steuererklärung wichtig?",
+    "o": [
+     "Ist es nicht, die Steuererklärung braucht nie alte Handelsdaten",
+     "Weil das Archiv des Brokers immer verlässlicher ist als jede eigene Sicherung",
+     "Braucht man alte Daten Jahre später, ist die eigene Sicherung verlässlicher als das Brokerarchiv",
+     "Weil das Finanzamt nie Daten aus älteren Handelszeiträumen verlangt"
+    ],
+    "e": "Braucht man alte Daten Jahre später (Steuerprüfung, Rechtssache), ist die eigene Sicherung verlässlicher als das Archiv des Brokers."
+   },
+   {
+    "q": "Was ist eine praktische Routine zum Sichern von Handelsdaten?",
+    "o": [
+     "Nie Daten exportieren und sich ganz auf das System des Brokers verlassen",
+     "Nur exportieren, wenn der Broker den Kunden ausdrücklich darum bittet",
+     "Nur einmal bei der Kontoeröffnung exportieren, später ist es nicht nötig",
+     "Monatlich oder vierteljährlich exportieren und die wichtigen Unterlagen sicher speichern"
+    ],
+    "e": "Man sollte die wichtigsten Handelsunterlagen monatlich oder vierteljährlich exportieren und sicher speichern (z. B. in der Cloud)."
+   }
+  ]
+ },
+ "438": {
+  "t": "Nachlassplanung für das Handelskonto",
+  "s": "Warum man durchdenken sollte, was im unerwarteten Fall mit dem Konto passiert",
+  "cards": [
+   {
+    "t": "Warum ist dieses Thema wichtig, auch wenn es unangenehm ist?",
+    "b": "<p>Bei einem <strong style=\"color:#00D1FF\">unerwarteten Ereignis</strong> können deine Angehörigen ohne passende Planung Schwierigkeiten haben, auf dein Handelskonto zuzugreifen.</p>"
+   },
+   {
+    "t": "Was sollte man für die Angehörigen dokumentieren?",
+    "b": "<p>Es lohnt sich, <strong style=\"color:#00D1FF\">an einem sicheren Ort</strong> die Namen der Broker, die Kontodaten und die verfügbaren Kontaktinformationen festzuhalten.</p>"
+   },
+   {
+    "t": "Warum das nicht einfach in einer offenen Notiz speichern?",
+    "b": "<p>Das hängt mit der zuvor gelernten <strong style=\"color:#00D1FF\">Kontosicherheit</strong> zusammen — sensible Daten müssen sicher, aber zugänglich gespeichert werden, nicht öffentlich.</p>"
+   },
+   {
+    "t": "Welche rechtlichen Schritte sollte man bei größerem Kapital erwägen?",
+    "b": "<p>Bei größerem Kapital lohnt es sich, einen <strong style=\"color:#00D1FF\">Experten</strong> (Anwalt, Finanzberater) zur formalen Nachlassplanung zu konsultieren.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum ist es wichtig, die Nachlassplanung fürs Handelskonto zu durchdenken?",
+    "o": [
+     "Weil das Gesetz jeden Trader zu einem formalen Nachlassplan verpflichtet",
+     "Weil der Broker sich automatisch um jedes unerwartete Ereignis kümmert",
+     "Ist es nicht, dieses Thema ist für keinen Trader je relevant",
+     "Bei einem unerwarteten Ereignis haben Angehörige ohne Planung womöglich Schwierigkeiten beim Zugriff"
+    ],
+    "e": "Bei einem unerwarteten Ereignis können Angehörige ohne passende Planung Schwierigkeiten haben, auf das Handelskonto zuzugreifen."
+   },
+   {
+    "q": "Was sollte man für die Angehörigen dokumentieren?",
+    "o": [
+     "Nichts, zu dieser Frage ist keine Dokumentation nötig",
+     "Nur das Farbschema der Plattform, keine andere Information",
+     "Nur das Logo des Brokers, keine anderen Daten",
+     "Die Namen der Broker, die Kontodaten und die verfügbaren Kontaktinformationen"
+    ],
+    "e": "Man sollte an einem sicheren Ort die Namen der Broker, die Kontodaten und die verfügbaren Kontaktinformationen festhalten."
+   },
+   {
+    "q": "Warum das nicht in einer einfachen, offenen Notiz speichern?",
+    "o": [
+     "Weil Kontosicherheit nie mit Nachlassplanung zusammenhängt",
+     "Spielt keine Rolle, man kann es in beliebiger Form ohne Sicherheitsrisiko speichern",
+     "Weil eine offene Notiz immer sicherer ist als jede andere Speicherform",
+     "Es hängt mit der Kontosicherheit zusammen; sensible Daten müssen sicher gespeichert werden"
+    ],
+    "e": "Das hängt mit der zuvor gelernten Kontosicherheit zusammen; sensible Daten müssen sicher, aber zugänglich gespeichert werden, nicht öffentlich."
+   },
+   {
+    "q": "Welche rechtlichen Schritte sollte man bei größerem Kapital erwägen?",
+    "o": [
+     "Nur die Notiz an einen sicheren Ort legen, ganz ohne weiteren rechtlichen Schritt",
+     "Einen Experten (Anwalt, Finanzberater) zur formalen Nachlassplanung konsultieren",
+     "Kein rechtlicher Schritt lohnt sich, unabhängig von der Kapitalgröße",
+     "Nur den Support des Brokers anrufen, sonst keinen Schritt"
+    ],
+    "e": "Bei größerem Kapital lohnt es sich, einen Experten (Anwalt, Finanzberater) zur formalen Nachlassplanung zu konsultieren."
+   }
+  ]
+ },
+ "442": {
+  "t": "Wartungsfenster der Handelsplattform",
+  "s": "Warum die Plattform manchmal eine geplante Pause macht und was dann zu tun ist",
+  "cards": [
+   {
+    "t": "Was ist ein geplantes Wartungsfenster?",
+    "b": "<p>Broker schalten die Plattform oft in <strong style=\"color:#00D1FF\">regelmäßigen, vorab angekündigten</strong> Zeiträumen für Updates oder Wartung ab.</p>"
+   },
+   {
+    "t": "Wann werden diese Fenster typischerweise angesetzt?",
+    "b": "<p>Typischerweise <strong style=\"color:#00D1FF\">am Wochenende oder bei geschlossenem Markt</strong>, um die Störung für Trader zu minimieren.</p>"
+   },
+   {
+    "t": "Warum ist es wichtig, den Wartungsplan deines Brokers zu kennen?",
+    "b": "<p>Hast du während einer geplanten Wartung eine <strong style=\"color:#00D1FF\">offene Position</strong>, lohnt es sich, vorab zu wissen, wann die Plattform nicht erreichbar ist.</p>"
+   },
+   {
+    "t": "Was tun, wenn die Wartung unerwartet während des aktiven Handels passiert?",
+    "b": "<p>Das hängt mit dem zuvor gelernten <strong style=\"color:#00D1FF\">Notfallplan</strong> zusammen — auch dann ist es wichtig, den alternativen Kontakt des Brokers zu kennen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein geplantes Wartungsfenster?",
+    "o": [
+     "Der monatliche Abrechnungszeitraum des Brokers",
+     "Ein außerordentlicher, unerwarteter Marktstopp wegen einer Nachricht",
+     "Ein regelmäßiger, vorab angekündigter Zeitraum, in dem der Broker die Plattform abschaltet",
+     "Ein unerwarteter, nie angekündigter technischer Fehler, der jederzeit auftreten kann"
+    ],
+    "e": "Ein geplantes Wartungsfenster ist ein regelmäßiger, vorab angekündigter Zeitraum, in dem der Broker die Plattform für Updates oder Wartung abschaltet."
+   },
+   {
+    "q": "Wann werden Wartungsfenster typischerweise angesetzt?",
+    "o": [
+     "Sie werden nie angesetzt, sie passieren immer sofort ohne Ankündigung",
+     "Nur mittags an Werktagen, wenn der Markt am aktivsten ist",
+     "Typischerweise am Wochenende oder bei geschlossenem Markt, um Störungen zu minimieren",
+     "Immer während der aktiven Handelszeiten, zur Zeit des größten Andrangs"
+    ],
+    "e": "Sie werden typischerweise am Wochenende oder bei geschlossenem Markt angesetzt, um die Störung für Trader zu minimieren."
+   },
+   {
+    "q": "Warum ist es wichtig, den Wartungsplan des eigenen Brokers zu kennen?",
+    "o": [
+     "Ist es nicht, Wartung beeinflusst offene Positionen nie",
+     "Hat man während der Wartung eine offene Position, hilft es zu wissen, wann die Plattform nicht erreichbar ist",
+     "Weil eine Wartung automatisch jede offene Position schließt",
+     "Weil das Gesetz jeden Broker verpflichtet, den Plan täglich zu ändern"
+    ],
+    "e": "Hat man während einer geplanten Wartung eine offene Position, lohnt es sich, vorab zu wissen, wann die Plattform nicht erreichbar ist."
+   },
+   {
+    "q": "Was sollte man tun, wenn die Wartung unerwartet während des aktiven Handels passiert?",
+    "o": [
+     "Einfach warten, bis die Plattform von selbst neu startet, ganz ohne weiteren Schritt",
+     "Sofort neue Positionen auf einer anderen Plattform eröffnen",
+     "Sofort den Broker wechseln, als würde das die Situation lösen",
+     "Es hängt mit dem Notfallplan zusammen; auch dann ist der alternative Kontakt des Brokers wichtig"
+    ],
+    "e": "Das hängt mit dem zuvor gelernten Notfallplan zusammen; auch dann ist es wichtig, den alternativen Kontakt des Brokers zu kennen."
+   }
+  ]
+ },
+ "445": {
+  "t": "Sicherheit von API-Schlüsseln der Handelsplattform",
+  "s": "Warum es gefährlich ist, wenn ein API-Schlüssel in falsche Hände gerät",
+  "cards": [
+   {
+    "t": "Was ist ein API-Schlüssel und warum ist er sensibel?",
+    "b": "<p>Ein <strong style=\"color:#00D1FF\">API-Schlüssel</strong> ist eine eindeutige Kennung, die programmatischen Zugriff auf dein Konto gewährt — oft genauso sensibel wie ein Passwort.</p>"
+   },
+   {
+    "t": "Was kann passieren, wenn dein API-Schlüssel in falsche Hände gerät?",
+    "b": "<p>Je nachdem, welche <strong style=\"color:#00D1FF\">Berechtigungen</strong> der Schlüssel hat, könnte jemand unbefugt handeln oder sogar Geld von deinem Konto abheben.</p>"
+   },
+   {
+    "t": "Warum ist das Prinzip der minimalen Rechte bei API-Schlüsseln wichtig?",
+    "b": "<p>Gib einem API-Schlüssel wenn möglich nur die <strong style=\"color:#00D1FF\">tatsächlich nötigen Rechte</strong> (z. B. nur Lesezugriff, wenn er nur fürs Journal gebraucht wird).</p>"
+   },
+   {
+    "t": "Was tun, wenn du vermutest, dass ein API-Schlüssel kompromittiert ist?",
+    "b": "<p>Den Schlüssel auf der Plattform des Brokers sofort <strong style=\"color:#00D1FF\">widerrufen oder ersetzen</strong>, genau wie man ein verlorenes Passwort sofort ändert.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein API-Schlüssel?",
+    "o": [
+     "Der telefonische Identifikationscode für den Kundendienst des Brokers",
+     "Eine eindeutige Kennung, die programmatischen Zugriff auf das Konto gewährt",
+     "Die eindeutige, öffentliche IBAN des Kontos",
+     "Eine Sicherungskopie des Kontopassworts"
+    ],
+    "e": "Ein API-Schlüssel ist eine eindeutige Kennung, die programmatischen Zugriff auf das Konto gewährt, oft genauso sensibel wie ein Passwort."
+   },
+   {
+    "q": "Was kann passieren, wenn dein API-Schlüssel in falsche Hände gerät?",
+    "o": [
+     "Das Konto wird in jedem Fall automatisch ohne Verlust gesperrt",
+     "Der Broker widerruft den Zugriff automatisch, bevor etwas passieren kann",
+     "Nichts Negatives, API-Schlüssel sind nie ein Sicherheitsrisiko",
+     "Jemand könnte je nach Berechtigungen unbefugt handeln oder sogar Geld abheben"
+    ],
+    "e": "Je nach Berechtigungen des Schlüssels könnte jemand unbefugt handeln oder sogar Geld vom Konto abheben."
+   },
+   {
+    "q": "Warum ist das Prinzip der minimalen Rechte bei API-Schlüsseln wichtig?",
+    "o": [
+     "Ist es nicht, man sollte jedem Schlüssel immer die weitesten Rechte geben",
+     "Weil minimale Rechte die Funktion des API-Schlüssels immer schwächen",
+     "Es verringert das Risiko, wenn man nur die tatsächlich nötigen Rechte vergibt",
+     "Weil der Broker nie erlaubt, die Rechte von API-Schlüsseln einzuschränken"
+    ],
+    "e": "Man sollte einem API-Schlüssel wenn möglich nur die tatsächlich nötigen Rechte geben, z. B. nur Lesezugriff, wenn er nur fürs Journal gebraucht wird."
+   },
+   {
+    "q": "Was sollte man tun, wenn man vermutet, dass ein API-Schlüssel kompromittiert ist?",
+    "o": [
+     "Sofort das ganze Konto löschen und drastisch reagieren",
+     "Nur den Broker warnen, sonst keinen Schritt unternehmen",
+     "Nichts, abwarten, ob vielleicht nichts mit dem Konto passiert",
+     "Den Schlüssel sofort auf der Plattform des Brokers widerrufen oder ersetzen"
+    ],
+    "e": "Der Schlüssel muss sofort auf der Plattform des Brokers widerrufen oder ersetzt werden, genau wie man ein verlorenes Passwort sofort ändert."
+   }
+  ]
+ }
+});
