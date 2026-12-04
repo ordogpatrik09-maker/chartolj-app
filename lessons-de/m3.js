@@ -3417,3 +3417,1151 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 4: Lektionen 244–301 ----
+Object.assign(window.LESSONS_DE, {
+ "244": {
+  "t": "Fallstudie: das Kelly-Kriterium vorsichtig anwenden",
+  "s": "Wenn die Mathematik einen größeren Einsatz verlangt — du ihn aber nicht wählst",
+  "cards": [
+   {
+    "t": "Die Lage: günstige Statistik",
+    "b": "<p>Iván berechnet aus seinem Journal die <strong style=\"color:#FF3D5A\">optimale Kelly-Einsatzgröße</strong> seiner Strategie — laut Formel sollte er pro Trade 8 % seines Kapitals riskieren.</p>"
+   },
+   {
+    "t": "Die nüchterne Abwägung: Warum wählt er nicht das volle Kelly?",
+    "b": "<p>Iván weiß aus dem früher Gelernten, dass der volle Kelly-Einsatz <strong style=\"color:#FF3D5A\">extrem aggressiv und volatil</strong> wäre — auch wenn langfristig mathematisch „optimal“, würde er kurzfristig unerträgliche Schwankungen verursachen.</p>"
+   },
+   {
+    "t": "Die Entscheidung: halbes Kelly, ein konservativer Ansatz",
+    "b": "<p>Iván entscheidet sich für <strong style=\"color:#FF3D5A\">halbes Kelly (4 %)</strong> — das senkt die Volatilität deutlich und erhält den Großteil der langfristigen Wachstumsrate.</p>"
+   },
+   {
+    "t": "Das Ergebnis: nachhaltigeres, ruhigeres Trading",
+    "b": "<p>Mit dem reduzierten Einsatz <strong style=\"color:#FF3D5A\">verkraftet Iván auch schlechte Serien emotional besser</strong> — das mathematische „Optimum“ zugunsten psychologischer Nachhaltigkeit zu opfern, erweist sich langfristig als bessere Entscheidung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was zeigte die Kelly-Formel für Ivans Strategie?",
+    "o": [
+     "Dass er pro Trade 8 % seines Kapitals riskieren sollte",
+     "Dass er 50 % seines Kapitals riskieren sollte, ein extrem hoher Anteil",
+     "Dass seine Strategie völlig nutzlos ist, mit grundlegenden Fehlern",
+     "Dass er nie handeln sollte und seinen ganzen Plan aufgeben müsste"
+    ],
+    "e": "Auf Basis von Ivans Journal zeigte die Kelly-Formel 8 % Risiko pro Trade für optimales Wachstum."
+   },
+   {
+    "q": "Warum wählt Iván nicht den vollen Kelly-Einsatz von 8 %?",
+    "o": [
+     "Weil der volle Kelly-Einsatz kurzfristig extrem aggressiv und volatil wäre",
+     "Weil 8 % stets ein zu niedriger Einsatz ist, der das Risiko nicht lohnt",
+     "Weil das Gesetz das Kelly-Kriterium in der Trading-Praxis verbietet",
+     "Weil das Kelly-Kriterium stets ein falsches, unzuverlässiges Modell ist"
+    ],
+    "e": "Iván weiß, dass der volle Kelly-Einsatz extrem aggressiv und volatil wäre, auch wenn er mathematisch optimal ist."
+   },
+   {
+    "q": "Für welche Einsatzgröße entscheidet sich Iván schließlich?",
+    "o": [
+     "Halbes Kelly (4 %)",
+     "0 %, er hört ganz auf und gibt seine Strategie auf",
+     "Den vollen Kelly-Einsatz von 8 %, unter Inkaufnahme höherer Volatilität",
+     "16 %, das Doppelte der Berechnung in der Hoffnung auf schnelleres Wachstum"
+    ],
+    "e": "Iván entscheidet sich für halbes Kelly (4 %), einen konservativeren Ansatz."
+   },
+   {
+    "q": "Warum lohnt es sich für Iván, das mathematische „Optimum“ zu opfern?",
+    "o": [
+     "Weil Mathematik bei Trading-Entscheidungen nie verlässlich ist",
+     "Lohnt sich nicht, dem Optimum muss man stets bedingungslos folgen",
+     "Geringere Volatilität sichert bessere psychologische Nachhaltigkeit",
+     "Weil halbes Kelly stets höhere Rendite bringt als volles Kelly"
+    ],
+    "e": "Die geringere Einsatzgröße sichert langfristig bessere psychologische Nachhaltigkeit."
+   },
+   {
+    "q": "Was ist die allgemeine Lehre dieser Fallstudie zum Kelly-Kriterium?",
+    "o": [
+     "Halbes Kelly ist in jedem Vergleich schlechter als volles Kelly",
+     "Dem Kelly-Kriterium muss man stets genau, bedingungslos und unverändert folgen",
+     "In der Praxis lohnt es sich, das Optimum mit Nachhaltigkeit abzuwägen",
+     "Das Kelly-Kriterium ist in der Trading-Praxis in keiner Form anwendbar"
+    ],
+    "e": "Die praktische Lehre: Es lohnt sich, das mathematische Optimum mit psychologischer Nachhaltigkeit abzuwägen."
+   }
+  ]
+ },
+ "246": {
+  "t": "Fallstudie: Beta-Ausgleich in der Praxis",
+  "s": "Wenn zwei Werte unterschiedlicher Volatilität verglichen werden müssen",
+  "cards": [
+   {
+    "t": "Die Lage: zwei Gelegenheiten, unterschiedliche Volatilität",
+    "b": "<p>Nóra wählt zwischen zwei möglichen Trades: einer stabilen <strong style=\"color:#FF3D5A\">Blue-Chip-Aktie mit niedrigem Beta (0,6)</strong> und einer <strong style=\"color:#FF3D5A\">kleineren Tech-Aktie mit hohem Beta (2,2)</strong>.</p>"
+   },
+   {
+    "t": "Der Fehler, den sie vermeiden will",
+    "b": "<p>Würde Nóra <strong style=\"color:#FF3D5A\">denselben Dollarbetrag</strong> in beide stecken, trüge die Tech-Position beim echten Risiko fast 3,5-mal so viel Last wie die Blue-Chip-Position.</p>"
+   },
+   {
+    "t": "Den Ausgleich berechnen",
+    "b": "<p>Nóra <strong style=\"color:#FF3D5A\">verkleinert die Positionsgröße der Tech-Aktie im Verhältnis zum Beta</strong> — würde sie 1.000 $ in die Blue-Chip-Aktie stecken, steckt sie entsprechend weniger in die Tech-Aktie, damit das echte Risiko-Exposure ähnlich bleibt.</p>"
+   },
+   {
+    "t": "Das Ergebnis: ausgeglichenes Risiko",
+    "b": "<p>So würde, falls <strong style=\"color:#FF3D5A\">beide Positionen falsch liefen</strong>, keine ihr Tagesergebnis unverhältnismäßig dominieren — das Risiko des Portfolios ist wirklich ausgeglichen, nicht nur die Dollarbeträge.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Zwischen welchen zwei Werten wählt Nóra?",
+    "o": [
+     "Zwischen einem Wert mit niedrigem und einem mit hohem Beta",
+     "Zwischen zwei Werten mit gleichem Beta, was die Entscheidung vereinfachen würde",
+     "Zwischen zwei Anleihen gleicher Volatilität, was nicht zur Beschreibung passt",
+     "Nur zwischen Devisenpaaren, andere Anlageklassen ausgeschlossen"
+    ],
+    "e": "Nóra wählt zwischen einer Blue-Chip-Aktie mit niedrigem Beta und einer Tech-Aktie mit hohem Beta."
+   },
+   {
+    "q": "Was wäre der Fehler, wenn Nóra in beide denselben Dollarbetrag steckte?",
+    "o": [
+     "Die Blue-Chip-Position bedeutete entgegen ihrem Beta stets mehr Risiko",
+     "Kein Fehler, das ist in jeder Lage der richtige Ansatz",
+     "Die Tech-Position trüge beim echten Risiko eine viel größere Last",
+     "Die beiden Werte unterscheiden sich im Risiko nicht, Beta ist irrelevant"
+    ],
+    "e": "Bei gleichem Dollarbetrag bedeutete die Tech-Aktie mit höherem Beta deutlich mehr Risiko."
+   },
+   {
+    "q": "Wie gleicht Nóra die Positionsgrößen aus?",
+    "o": [
+     "Sie investiert nur in den Wert mit hohem Beta und schließt den anderen aus",
+     "Sie verkleinert die Position des Werts mit höherem Beta im Verhältnis zum Beta",
+     "Sie teilt das Kapital zufällig, ganz ohne Logik oder System",
+     "Sie steckt unabhängig vom Beta denselben Dollarbetrag in beide"
+    ],
+    "e": "Nóra verkleinert die Position des Werts mit höherem Beta im Verhältnis zum Beta, für ausgeglichenes Risiko."
+   },
+   {
+    "q": "Was ist das Ergebnis der Beta-ausgeglichenen Positionsgröße?",
+    "o": [
+     "Am Ergebnis ändert sich nichts, der Ausgleich wäre ein unnötiger Schritt",
+     "Keine Position dominiert das Tagesergebnis unverhältnismäßig",
+     "Eine Position dominiert das Risiko stets, entgegen dem Ziel",
+     "Das Risiko wird stets größer als ohne Ausgleich, entgegen dem Ziel"
+    ],
+    "e": "Das Ergebnis: Keine Position dominiert das Tagesergebnis unverhältnismäßig, das Risiko ist ausgeglichen."
+   },
+   {
+    "q": "Welches früher gelernte Konzept wendet Nóra in dieser Fallstudie an?",
+    "o": [
+     "Die Beta-ausgeglichene Positionsgröße",
+     "Die Positionsgröße mit fester Stückzahl",
+     "Das Verdoppeln des Einsatzes nach jedem Verlust",
+     "Fibonacci-Zeitzonen, die nicht zum Beta-Thema gehören"
+    ],
+    "e": "Nóra wendet das früher gelernte Konzept der Beta-ausgeglichenen Positionsgröße an."
+   }
+  ]
+ },
+ "249": {
+  "t": "Fallstudie: Notgroschen und Trading-Kapital trennen",
+  "s": "Wenn ein unerwartetes Lebensereignis deine Disziplin prüft",
+  "cards": [
+   {
+    "t": "Die Lage: eine unerwartete Ausgabe",
+    "b": "<p>Edit braucht plötzlich Geld für eine dringende Autoreparatur. Zum Glück hält sie genau dafür einen <strong style=\"color:#FF3D5A\">separaten Notgroschen</strong> bereit.</p>"
+   },
+   {
+    "t": "Was wäre ohne Trennung passiert?",
+    "b": "<p>Hätte Edit diese Summe aus ihrem <strong style=\"color:#FF3D5A\">Trading-Kapital</strong> genommen, wäre sie mitten in einer offenen Position zu einer hastigen, nicht marktbasierten Entscheidung gezwungen gewesen — sie hätte schließen müssen, ob die Marktlage es rechtfertigte oder nicht.</p>"
+   },
+   {
+    "t": "Die Rolle des Notgroschens in diesem Moment",
+    "b": "<p>Weil der Notgroschen <strong style=\"color:#FF3D5A\">vollständig getrennt</strong> ist, kann Edit die unerwartete Ausgabe decken, ohne ihre Trading-Strategie oder ihre offenen Positionen zu stören.</p>"
+   },
+   {
+    "t": "Die Lehre bekräftigt",
+    "b": "<p>Dieser Fall bestätigt konkret das früher gelernte Prinzip: <strong style=\"color:#FF3D5A\">Notgroschen und Trading-Kapital zu trennen</strong> ist nicht nur ein theoretischer Rat, sondern praktischer Schutz vor unerwarteten Lebensereignissen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Mit welcher unerwarteten Lage sieht sich Edit konfrontiert?",
+    "o": [
+     "Mit einer sehr guten Trading-Gelegenheit, was ein positiver Ausgang wäre",
+     "Mit einer dringenden, unerwarteten Ausgabe (Autoreparatur)",
+     "Mit einem Brokerwechsel, was eher geplant als unerwartet wäre",
+     "Mit einem neuen Steuergesetz, was ebenfalls nicht zur Lage passt"
+    ],
+    "e": "Edit steht vor einer unerwarteten, dringenden Ausgabe in Form einer Autoreparatur."
+   },
+   {
+    "q": "Was wäre passiert, wenn Edit die Summe aus dem Trading-Kapital genommen hätte?",
+    "o": [
+     "Der Broker hätte ihr automatisch zusätzliches Geld als Ausgleich gezahlt",
+     "Kein Unterschied, der Ausgang wäre genau derselbe gewesen",
+     "Ihre Position hätte sich automatisch verdoppelt, mit günstigem Ergebnis",
+     "Sie wäre mitten in der Position zu einer hastigen, nicht marktbasierten Entscheidung gezwungen"
+    ],
+    "e": "Die Entnahme aus dem Trading-Kapital hätte sie zu einer hastigen, nicht marktgerechtfertigten Entscheidung gezwungen."
+   },
+   {
+    "q": "Warum kann Edit die unerwartete Ausgabe ohne Störung decken?",
+    "o": [
+     "Weil sie das Geld eigentlich nicht braucht, entgegen der Beschreibung",
+     "Weil der Broker solche Ausgaben für jeden Kunden automatisch übernimmt",
+     "Weil sie mit einem großen Gewinntrade Glück hatte, was nicht zur Beschreibung passt",
+     "Weil ihr Notgroschen vollständig vom Trading-Kapital getrennt ist"
+    ],
+    "e": "Dank ihres vollständig getrennten Notgroschens kann Edit die unerwartete Ausgabe decken."
+   },
+   {
+    "q": "Welches früher gelernte Prinzip bestätigt diese Fallstudie?",
+    "o": [
+     "Die Theorie des Kelly-Kriteriums, die eher zu einem anderen Thema gehört",
+     "Die Wahl des Ausführungsmodells des Brokers, die nicht zum Thema passt",
+     "Die Bedeutung, Notgroschen und Trading-Kapital getrennt zu halten",
+     "Das Beobachten des Wirtschaftskalenders, das ebenfalls einen anderen Bereich betrifft"
+    ],
+    "e": "Diese Fallstudie bestätigt die Bedeutung, Notgroschen und Trading-Kapital zu trennen."
+   },
+   {
+    "q": "Warum ist dieses Prinzip „nicht nur ein theoretischer Rat“?",
+    "o": [
+     "Weil der Notgroschen ausnahmslos immer dem Trading-Kapital entspricht",
+     "Weil dieses Prinzip rein theoretisch ist und im echten Leben nie gilt",
+     "Weil unerwartete Lebenslagen im echten Leben nie vorkommen",
+     "Weil es Edit in einer echten Lage tatsächlich vor einer schlechten Entscheidung schützte"
+    ],
+    "e": "Es ist nicht nur Theorie: In einer echten Lage schützte es Edit tatsächlich vor einer erzwungenen, schlechten Entscheidung."
+   }
+  ]
+ },
+ "251": {
+  "t": "Fallstudie: Wenn Risikomanagement einen schlechten Tag rettet",
+  "s": "Konkrete Zahlen, wie das Tageslimit den Schaden eindämmt",
+  "cards": [
+   {
+    "t": "Die Lage: ein objektiv schlechter Tag",
+    "b": "<p>Gábors Konto beträgt 12.000 $. Er macht vier Trades in Folge, jeder <strong style=\"color:#FF3D5A\">auf einem guten Setup basierend</strong>, doch der Markt ist an diesem Tag unberechenbar unruhig — alle vier verlieren.</p>"
+   },
+   {
+    "t": "Das Tageslimit greift",
+    "b": "<p>Gábors Tageslimit beträgt 3 % des Kapitals, also <strong style=\"color:#FF3D5A\">360 $</strong>. Nach dem vierten Verlusttrade erreicht er genau dieses Niveau — sein System (und seine Disziplin) beendet das Handeln für den Tag.</p>"
+   },
+   {
+    "t": "Was wäre ohne Limit passiert?",
+    "b": "<p>Hätte Gábor <strong style=\"color:#FF3D5A\">dieses Limit nicht vorab festgelegt</strong>, hätte ihn die Frustration wohl weiter probieren lassen — in die früher gelernte klassische Falle der Verlustjagd, mit potenziell viel größerem Verlust.</p>"
+   },
+   {
+    "t": "Die langfristige Wirkung",
+    "b": "<p>Gábor verliert an diesem Tag 360 $ — <strong style=\"color:#FF3D5A\">unangenehm, aber völlig beherrschbar</strong>, weniger als 3 % seines Kapitals. Dank des disziplinierten Stopps kann er am nächsten Tag mit klarem Kopf und intaktem Kapital weitermachen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Wie hoch ist Gábors Tagesverlust, als das Limit greift?",
+    "o": [
+     "1.200 $, was das angegebene 3-%-Limit weit übersteigen würde",
+     "120 $, was nicht zum beschriebenen Verhältnis von Kapital und Limit passt",
+     "360 $",
+     "3.600 $, ein für diesen Fall extremer Betrag"
+    ],
+    "e": "Gábors Tageslimit beträgt 3 % von 12.000 $, also 360 $, das er nach dem vierten Verlusttrade erreicht."
+   },
+   {
+    "q": "Warum verliert Gábor trotz guter Setups alle vier Trades?",
+    "o": [
+     "Der Markt war an dem Tag unruhig und unberechenbar, was statistisch vorkommen kann",
+     "Weil er seine eigenen Regeln brach und undiszipliniert handelte",
+     "Weil der Broker die Kurse betrügerisch manipulierte",
+     "Weil jede seiner Analysen falsch war, mit grundlegenden Fehlern"
+    ],
+    "e": "Der Markt war an dem Tag unruhig und unberechenbar, was statistisch auch bei guten Setups vorkommen kann."
+   },
+   {
+    "q": "Was wäre womöglich passiert, wenn Gábor kein Tageslimit gesetzt hätte?",
+    "o": [
+     "Der Broker hätte ihn automatisch gestoppt und ihm die Verantwortung abgenommen",
+     "Die Frustration hätte ihn wohl weiter probieren und in Verlustjagd abgleiten lassen",
+     "Sein Tag wäre entgegen der Marktlage automatisch profitabel geworden",
+     "Kein Unterschied, er hätte nach eigenem Urteil genauso aufgehört"
+    ],
+    "e": "Ohne Tageslimit hätte Gábor wohl weiter probiert und wäre in die Falle der Verlustjagd getappt."
+   },
+   {
+    "q": "Welchen Anteil seines Gesamtkapitals macht Gábors Tagesverlust aus?",
+    "o": [
+     "50 %, ein für die beschriebene Lage extremer Anteil",
+     "Weniger als 3 %",
+     "Genau 100 %, was den Verlust des ganzen Kontos bedeuten würde",
+     "Mehr als 10 %, was das angegebene Tageslimit weit übersteigen würde"
+    ],
+    "e": "Gábors Tagesverlust beträgt weniger als 3 % seines Gesamtkapitals — ein beherrschbarer Verlust."
+   },
+   {
+    "q": "Was ist die Lehre, wenn Risikomanagement einen schlechten Tag rettet?",
+    "o": [
+     "Gute Setups können entgegen der Marktrealität nie verlieren",
+     "Das Tageslimit ist stets eine unnötige Einschränkung, die Gewinn verhindert",
+     "Ein unruhiger Markt ist mit dem richtigen Setup immer profitabel handelbar",
+     "Ein vorab gesetztes Tageslimit begrenzt den Schaden an einem schlechten Tag konkret"
+    ],
+    "e": "Ein vorab gesetztes Tageslimit begrenzt den Schaden an einem statistisch schlechten Tag konkret."
+   }
+  ]
+ },
+ "265": {
+  "t": "Optimal f — alternative Einsatzbemessung",
+  "s": "Ralph Vinces mathematischer Ansatz als Alternative zu Kelly",
+  "cards": [
+   {
+    "t": "Was ist Optimal f?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Optimal f</strong> ist eine von Ralph Vince entwickelte mathematische Methode, die auf der <strong style=\"color:#FF3D5A\">tatsächlichen Abfolge vergangener Trades</strong> beruht, nicht auf theoretischen Wahrscheinlichkeiten.</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich vom Kelly-Kriterium?",
+    "b": "<p>Während das Kelly-Kriterium <strong style=\"color:#FF3D5A\">Trefferquote und CRV</strong> nutzt, optimiert Optimal f die <strong style=\"color:#FF3D5A\">konkrete, tatsächliche Trade-Abfolge</strong> in Abhängigkeit vom größten Verlust.</p>"
+   },
+   {
+    "t": "Warum wird Optimal f manchmal kritisiert?",
+    "b": "<p>Optimal f schlägt oft eine <strong style=\"color:#FF3D5A\">aggressivere Einsatzgröße</strong> vor als Kelly und reagiert stark auf die genaue Reihenfolge der historischen Daten.</p>"
+   },
+   {
+    "t": "Warum sollten Anfänger es nur als Theorie betrachten?",
+    "b": "<p>Optimal f ist ein komplexes mathematisches Werkzeug, das <strong style=\"color:#FF3D5A\">falsch verstanden zu gefährlich übermäßigem Risiko führen kann</strong> — gut zu wissen, dass es existiert, aber für Anfänger sind einfachere Methoden empfehlenswert.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Worauf beruht Optimal f?",
+    "o": [
+     "Auf einer einzigen, für alle Trader identisch vorgeschriebenen Risikoquote",
+     "Auf einem universellen Risikoprozentsatz, der für alle gleich gilt",
+     "Auf der konkreten Abfolge tatsächlicher vergangener Trades",
+     "Auf theoretischen Wahrscheinlichkeitsrechnungen, ähnlich dem Kelly-Kriterium"
+    ],
+    "e": "Optimal f ist eine mathematische Methode, die auf der konkreten Abfolge tatsächlicher vergangener Trades beruht."
+   },
+   {
+    "q": "Worin unterscheidet sich Optimal f vom Kelly-Kriterium?",
+    "o": [
+     "Das Kelly-Kriterium ist in jedem Fall aggressiver als Optimal f",
+     "Kein wesentlicher Unterschied, praktisch dieselbe Methode",
+     "Kelly nutzt Trefferquote und CRV, Optimal f optimiert die konkrete Trade-Abfolge",
+     "Optimal f ist in der Trading-Praxis nie anwendbar"
+    ],
+    "e": "Kelly nutzt Trefferquote und CRV, Optimal f optimiert die konkrete, tatsächliche Trade-Abfolge."
+   },
+   {
+    "q": "Warum wird Optimal f manchmal kritisiert?",
+    "o": [
+     "Weil es auf keine echte Trading-Strategie anwendbar ist",
+     "Weil es in jedem Fall einen zu konservativen, niedrigen Einsatz vorschlägt",
+     "Es schlägt oft aggressivere Einsätze vor und reagiert auf die Reihenfolge der Daten",
+     "Weil Optimal f unabhängig von den Daten stets dasselbe Ergebnis liefert"
+    ],
+    "e": "Optimal f schlägt oft aggressivere Einsätze vor und reagiert stark auf die genaue Reihenfolge der Daten."
+   },
+   {
+    "q": "Warum sollten Anfänger es nur als Theorie betrachten?",
+    "o": [
+     "Weil Optimal f nur professionellen, institutionellen Tradern zur Verfügung steht",
+     "Falsch verstanden kann es zu gefährlich übermäßigem Risiko führen",
+     "Weil das Gesetz Anfängern verbietet, diese Methode kennenzulernen",
+     "Sollen sie nicht — Anfänger sollten es sofort in voller Komplexität anwenden"
+    ],
+    "e": "Falsch verstanden kann Optimal f zu gefährlich übermäßigem Risiko führen, daher passen für Anfänger einfachere Methoden."
+   },
+   {
+    "q": "Wer hat die Optimal-f-Methode entwickelt?",
+    "o": [
+     "Das technische Team des Brokers, als interne Entwicklung",
+     "Ralph Vince",
+     "Larry Connors",
+     "Larry Williams, nach dem ein anderer früher gelernter Indikator benannt ist"
+    ],
+    "e": "Optimal f wurde von Ralph Vince als Alternative zum klassischen Kelly-Kriterium entwickelt."
+   }
+  ]
+ },
+ "266": {
+  "t": "Fixed Fractional vs. Fixed Ratio",
+  "s": "Zwei mathematische Philosophien, die Größe mit dem Kapitalwachstum zu skalieren",
+  "cards": [
+   {
+    "t": "Was ist Fixed-Fractional-Dimensionierung?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Fixed Fractional</strong> ist die früher gelernte klassische Methode: Du riskierst bei jedem Trade einen <strong style=\"color:#FF3D5A\">festen Prozentsatz</strong> des Kapitals (z. B. immer 1 %).</p>"
+   },
+   {
+    "t": "Was ist Fixed-Ratio-Dimensionierung?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Fixed Ratio</strong> (Ryan Jones’ Methode) legt einen <strong style=\"color:#FF3D5A\">„Delta“-Wert</strong> fest — den Gewinnbetrag, der nötig ist, um die Zahl der gehandelten Einheiten um eins zu erhöhen.</p>"
+   },
+   {
+    "t": "Wie unterscheiden sich die Wachstumskurven der beiden Methoden?",
+    "b": "<p>Fixed Fractional erhöht den Einsatz <strong style=\"color:#FF3D5A\">exponentiell</strong> mit dem Kapital, Fixed Ratio skaliert nach dem Delta-Prinzip anfangs langsamer, dann immer schneller.</p>"
+   },
+   {
+    "t": "Warum wählen manche Fixed Ratio für kleinere Konten?",
+    "b": "<p>Fixed Ratio erhöht den Einsatz bei kleinerem Kapital <strong style=\"color:#FF3D5A\">konservativer</strong>, was helfen kann, eine verfrühte, zu aggressive Dimensionierung zu vermeiden.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Kern der Fixed-Fractional-Dimensionierung?",
+    "o": [
+     "Bei jedem einzelnen Trade einen festen Prozentsatz des Kapitals zu riskieren",
+     "Bei jedem Trade dieselbe Stückzahl, unabhängig vom Kapital",
+     "Bei jedem Trade ausnahmslos einen festen, unveränderlichen Dollarbetrag zu riskieren",
+     "Die Positionsgröße nach jedem Verlusttrade zu erhöhen"
+    ],
+    "e": "Fixed Fractional riskiert bei jedem Trade einen festen Prozentsatz des Kapitals — die früher gelernte klassische Methode."
+   },
+   {
+    "q": "Worauf beruht Fixed-Ratio-Dimensionierung?",
+    "o": [
+     "Auf einem Delta-Wert, der festlegt, wie viel Gewinn für eine zusätzliche Einheit nötig ist",
+     "Auf der Standardabweichung der täglichen Kontoschwankung",
+     "Auf einem festen Kapitalprozentsatz, genau wie Fixed Fractional",
+     "Auf einem konstanten Anteil des Eigenkapitals pro Position"
+    ],
+    "e": "Fixed Ratio legt einen Delta-Wert fest, der angibt, wie viel Gewinn für eine zusätzliche Einheit nötig ist."
+   },
+   {
+    "q": "Wie unterscheiden sich die Wachstumsmuster der beiden Methoden?",
+    "o": [
+     "Fixed Fractional erhöht den Einsatz nie, egal was mit dem Kapital passiert",
+     "Fixed Ratio wächst in jedem Fall schneller als Fixed Fractional",
+     "Kein wesentlicher Unterschied, praktisch dieselbe Kurve",
+     "Fixed Fractional skaliert exponentiell, Fixed Ratio nach dem Delta-Prinzip"
+    ],
+    "e": "Fixed Fractional lässt den Einsatz exponentiell mit dem Kapital wachsen, Fixed Ratio skaliert nach dem Delta-Prinzip."
+   },
+   {
+    "q": "Wer hat die Fixed-Ratio-Methode entwickelt?",
+    "o": [
+     "Tom DeMark",
+     "J. Welles Wilder, bekannter für andere früher gelernte Indikatoren",
+     "Ralph Vince, der eigentlich für die Optimal-f-Methode bekannt ist",
+     "Ryan Jones"
+    ],
+    "e": "Die Fixed-Ratio-Methode wurde von Ryan Jones als Alternative zum klassischen Fixed Fractional entwickelt."
+   },
+   {
+    "q": "Warum wählen manche Fixed Ratio für kleinere Konten?",
+    "o": [
+     "Weil Fixed Ratio für kleinere Konten stets höheres Risiko bedeutet",
+     "Weil das Gesetz kleinere Konten ausschließlich zu Fixed Ratio verpflichtet",
+     "Weil es den Einsatz stets aggressiver erhöht als Fixed Fractional",
+     "Es erhöht den Einsatz bei kleinem Kapital konservativer und vermeidet frühe Überdimensionierung"
+    ],
+    "e": "Fixed Ratio erhöht den Einsatz bei kleinerem Kapital konservativer und vermeidet verfrühte, zu aggressive Dimensionierung."
+   }
+  ]
+ },
+ "267": {
+  "t": "Martingale- und Anti-Martingale-Strategien",
+  "s": "Zwei gegensätzliche Philosophien, den Einsatz nach Verlust oder Gewinn zu ändern",
+  "cards": [
+   {
+    "t": "Was ist die Martingale-Strategie?",
+    "b": "<p>Die <strong style=\"color:#FF3D5A\">Martingale</strong> <strong style=\"color:#FF3D5A\">verdoppelt den Einsatz</strong> nach jedem Verlust in der Hoffnung, dass ein letzter Gewinn alles zurückbringt — ursprünglich eine Casino-Strategie.</p>"
+   },
+   {
+    "t": "Warum ist Martingale im Trading extrem gefährlich?",
+    "b": "<p>Martingale <strong style=\"color:#FF3D5A\">erhöht das Risiko exponentiell</strong> während einer Verlustserie, genau dann, wenn es am wenigsten sollte — sie ist die mathematische Form der früher gelernten Verlustjagd.</p>"
+   },
+   {
+    "t": "Was ist die Anti-Martingale-Strategie?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Anti-Martingale</strong> ist das Gegenteil: Sie <strong style=\"color:#FF3D5A\">erhöht den Einsatz nach einem Gewinn</strong> und senkt ihn nach einem Verlust — ein viel sichererer Ansatz.</p>"
+   },
+   {
+    "t": "Warum passt Anti-Martingale besser zu verantwortungsvollem Risikomanagement?",
+    "b": "<p>Das Anti-Martingale-Prinzip ist <strong style=\"color:#FF3D5A\">im Einklang</strong> mit der früher gelernten Einsatzreduzierungsregel nach einer Verlustserie — es nutzt Gewinnmomentum und begrenzt Verlustserien.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Kern der Martingale-Strategie?",
+    "o": [
+     "Den Einsatz nach jedem Verlust zu verdoppeln, in der Hoffnung, ein Gewinn bringe alles zurück",
+     "Bei jedem Trade ausnahmslos einen festen Kapitalprozentsatz zu riskieren",
+     "Den Einsatz nach Gewinn zu erhöhen und nach Verlust zu senken, entgegen der Definition",
+     "Einen festen, unveränderten Einsatz unabhängig von früheren Ergebnissen"
+    ],
+    "e": "Martingale verdoppelt den Einsatz nach jedem Verlust in der Hoffnung, ein letzter Gewinn bringe alles zurück."
+   },
+   {
+    "q": "Warum ist Martingale im Trading extrem gefährlich?",
+    "o": [
+     "Sie erhöht das Risiko während einer Verlustserie exponentiell",
+     "Weil Martingale in der Trading-Praxis nie anwendbar ist",
+     "Weil Martingale das Risiko nach einer Verlustserie stets senkt",
+     "Sie ist nicht gefährlich, stets eine sichere, mathematisch fundierte Strategie"
+    ],
+    "e": "Martingale erhöht das Risiko während einer Verlustserie exponentiell, genau im schlechtesten Moment."
+   },
+   {
+    "q": "Als mathematische Form welches früher gelernten Phänomens lässt sich Martingale sehen?",
+    "o": [
+     "Des Kelly-Kriteriums, das eigentlich eine völlig gegensätzliche Philosophie vertritt",
+     "Des täglichen Verlustlimits, das in der Praxis dem Gegenteil dient",
+     "Des Trailing Stops, ein anderes Risikowerkzeug zu diesem Thema",
+     "Der Verlustjagd"
+    ],
+    "e": "Martingale lässt sich als mathematische, systematische Form der früher gelernten Verlustjagd sehen."
+   },
+   {
+    "q": "Was ist der Kern der Anti-Martingale-Strategie?",
+    "o": [
+     "Den Einsatz nach Verlusten zu erhöhen und nach Gewinnen zu senken",
+     "Den Einsatz nach jedem Verlust zu verdoppeln, genau wie Martingale",
+     "Den Einsatz nach Gewinnen zu erhöhen und nach Verlusten zu senken",
+     "In jedem Fall das ganze Kapital in einen einzigen Trade zu stecken"
+    ],
+    "e": "Anti-Martingale ist das Gegenteil von Martingale: Einsatz nach Gewinn erhöhen, nach Verlust senken."
+   },
+   {
+    "q": "Warum passt Anti-Martingale besser zu verantwortungsvollem Risikomanagement?",
+    "o": [
+     "Weil Anti-Martingale in jedem Fall Gewinn garantiert",
+     "Passt nicht besser, sie ist genauso riskant wie Martingale",
+     "Weil Anti-Martingale den Einsatz in keiner Lage senkt",
+     "Sie stimmt mit der Regel überein, den Einsatz nach einer Verlustserie zu senken"
+    ],
+    "e": "Das Anti-Martingale-Prinzip stimmt mit der früher gelernten Einsatzreduzierungsregel nach einer Verlustserie überein."
+   }
+  ]
+ },
+ "268": {
+  "t": "Monte-Carlo-Simulation beim Strategietest",
+  "s": "Trade-Abfolgen tausendfach durchgespielt, um echtes Risiko abzubilden",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee der Monte-Carlo-Simulation?",
+    "b": "<p>Die <strong style=\"color:#FF3D5A\">Monte-Carlo-Simulation</strong> <strong style=\"color:#FF3D5A\">spielt die im Journal erfassten Trades tausendfach in zufälliger Reihenfolge durch</strong> und bildet so eine breitere Spanne möglicher Ergebnisse ab.</p>"
+   },
+   {
+    "t": "Warum ist das nützlicher als ein einzelner Backtest?",
+    "b": "<p>Ein einzelner Backtest zeigt nur <strong style=\"color:#FF3D5A\">eine bestimmte Reihenfolge</strong> — Monte Carlo zeigt, wie groß der <strong style=\"color:#FF3D5A\">schlimmste realistische Drawdown</strong> sein könnte, wären die Trades in anderer Reihenfolge gekommen.</p>"
+   },
+   {
+    "t": "Was liefert die Simulation?",
+    "b": "<p>Eine <strong style=\"color:#FF3D5A\">Verteilung</strong> möglicher Endergebnisse und maximaler Drawdowns — z. B. „in 95 % der Durchläufe bleibt der Drawdown unter 15 %“.</p>"
+   },
+   {
+    "t": "Für wen ist sie vor allem nützlich?",
+    "b": "<p>Für ernsthaftere Trader <strong style=\"color:#FF3D5A\">mit einem Journal großer Stichprobe</strong> — für Anfänger eher als Theorie nützlich, um das Konzept zu verstehen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee der Monte-Carlo-Simulation?",
+    "o": [
+     "Einen Backtest ein einziges Mal in fester Reihenfolge laufen zu lassen",
+     "Einen bestimmten historischen Zeitraum genau zu wiederholen",
+     "Einen vergangenen Zeitraum exakt und unverändert erneut durchzuspielen",
+     "Die erfassten Trades vielfach in zufälliger Reihenfolge durchzuspielen"
+    ],
+    "e": "Die Monte-Carlo-Simulation spielt die im Journal erfassten Trades vielfach in zufälliger Reihenfolge durch."
+   },
+   {
+    "q": "Warum ist das nützlicher als ein einzelner Backtest?",
+    "o": [
+     "Weil ein Backtest dem Trader nie nützliche, relevante Informationen gibt",
+     "Ist es nicht, ein einzelner Backtest reicht stets vollständig",
+     "Weil Monte Carlo stets dasselbe Ergebnis wie ein einzelner Backtest liefert",
+     "Sie zeigt die Spanne des schlimmsten realistischen Drawdowns, nicht nur eine Reihenfolge"
+    ],
+    "e": "Monte Carlo zeigt die Spanne des schlimmsten realistischen Drawdowns, nicht nur eine bestimmte Reihenfolge."
+   },
+   {
+    "q": "Was liefert eine Monte-Carlo-Simulation?",
+    "o": [
+     "Eine Verteilung möglicher Endergebnisse und maximaler Drawdowns",
+     "Die genaue künftige Höhe der Brokerprovision in Forint",
+     "Eine einzige, genaue, garantierte Zahl künftigen Gewinns",
+     "Keine nützliche Information, sie bleibt ein abstraktes, theoretisches Konzept"
+    ],
+    "e": "Die Monte-Carlo-Simulation liefert eine Verteilung möglicher Endergebnisse und maximaler Drawdowns."
+   },
+   {
+    "q": "Für wen ist diese Technik vor allem nützlich?",
+    "o": [
+     "Nur für den Broker, der exklusiven Zugang zu diesem Werkzeug hat",
+     "Für niemanden, weil Monte Carlo in der Praxis nie anwendbar ist",
+     "Für ernsthaftere Trader mit einem Journal großer Stichprobe",
+     "Nur für Anfänger, die noch keine erfassten Trading-Daten haben"
+    ],
+    "e": "Die Monte-Carlo-Simulation ist vor allem für ernsthaftere Trader mit einem Journal großer Stichprobe nützlich."
+   },
+   {
+    "q": "Warum ist dieses Konzept auch für Anfänger relevant?",
+    "o": [
+     "Es zeigt, dass eine vergangene Leistung nicht alle möglichen Ergebnisse abbildet",
+     "Es ist für Anfänger nicht relevant, völlig unnötiges Wissen",
+     "Weil es der einzige Weg ist, eine Strategie zu testen, eine andere Methode gibt es nicht",
+     "Weil jeder Anfänger diese Technik sofort aktiv nutzen muss"
+    ],
+    "e": "Es hilft zu verstehen, dass eine einzelne vergangene Leistung nicht alle möglichen Ergebnisse abbildet."
+   }
+  ]
+ },
+ "269": {
+  "t": "Van Tharps R-Multiple-System",
+  "s": "Trades in Risikoeinheiten (R) messen",
+  "cards": [
+   {
+    "t": "Was ist das R-Multiple-Konzept?",
+    "b": "<p>Van Tharps <strong style=\"color:#FF3D5A\">R-Multiple</strong>-System misst Gewinn/Verlust nicht in Dollar, sondern als <strong style=\"color:#FF3D5A\">Vielfaches des Anfangsrisikos (R)</strong> — z. B. „+2R“ heißt, du hast das Doppelte des Riskierten gewonnen.</p>"
+   },
+   {
+    "t": "Warum ist das nützlicher als das bloße Dollarergebnis?",
+    "b": "<p>R-Multiples <strong style=\"color:#FF3D5A\">machen Trades unterschiedlicher Größe vergleichbar</strong> — 1.000 $ Gewinn bei 500 $ Risiko sind dasselbe +2R wie 100 $ Gewinn bei 50 $ Risiko.</p>"
+   },
+   {
+    "t": "Wie berechnet man das R-Multiple?",
+    "b": "<p>Man teilt den <strong style=\"color:#FF3D5A\">tatsächlichen Gewinn/Verlust</strong> durch den ursprünglich akzeptierten Risikobetrag (R) — so wird das Ergebnis jedes Trades einheitlich vergleichbar.</p>"
+   },
+   {
+    "t": "Warum ist das beim Journalführen nützlich?",
+    "b": "<p>Erfasst du jeden Trade <strong style=\"color:#FF3D5A\">in R-Multiples</strong>, lässt sich der durchschnittliche Erwartungswert leichter berechnen und die echte Leistung der Strategie wird klarer.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Kern des R-Multiple-Konzepts?",
+    "o": [
+     "Gewinn ausschließlich in Prozent zu messen",
+     "Gewinn/Verlust nur in Dollar zu messen, ohne andere Einheit",
+     "Gewinn/Verlust als Vielfaches des Anfangsrisikos (R) zu messen",
+     "Gewinn ausschließlich in der Kontowährung auszudrücken"
+    ],
+    "e": "Das R-Multiple-System misst Gewinn/Verlust als Vielfaches des Anfangsrisikos (R), nicht in Dollar."
+   },
+   {
+    "q": "Warum ist das nützlicher als nur das Dollarergebnis?",
+    "o": [
+     "Ist es nicht, das Dollarergebnis ist stets genauer und relevanter",
+     "Es macht Trades unterschiedlicher Größe in einer einheitlichen Einheit vergleichbar",
+     "Weil R-Multiples dem Trader nie nützliche Informationen geben",
+     "Weil das Dollarergebnis jeden Vergleich in jedem Fall ausschließt"
+    ],
+    "e": "R-Multiples machen Trades unterschiedlicher Größe vergleichbar, weil sie in einer einheitlichen, relativen Einheit messen."
+   },
+   {
+    "q": "Wie berechnet man das R-Multiple eines Trades?",
+    "o": [
+     "Die Tradedauer durch die durchschnittliche tägliche Tradezahl teilen",
+     "Den tatsächlichen Gewinn/Verlust durch das ursprünglich akzeptierte Risiko teilen",
+     "Die Positionsgröße durch das Tageslimit teilen, ohne anderen Faktor",
+     "Die Brokerprovision durch das Tagesvolumen teilen, ohne andere Daten"
+    ],
+    "e": "Für das R-Multiple teilt man den tatsächlichen Gewinn/Verlust durch den ursprünglich akzeptierten Risikobetrag."
+   },
+   {
+    "q": "Was bedeutet ein Trade-Ergebnis von +2R?",
+    "o": [
+     "Die Brokerprovision hat sich bei diesem Trade verdoppelt",
+     "Du hast doppelt so viel verloren wie geplant",
+     "Du hast das Doppelte des Riskierten gewonnen",
+     "Die Positionsgröße hat sich während des Trades risikolos verdoppelt"
+    ],
+    "e": "+2R bedeutet, dass der Gewinn das Doppelte des ursprünglich akzeptierten Risikos betrug."
+   },
+   {
+    "q": "Wer hat das R-Multiple-System entwickelt?",
+    "o": [
+     "Ed Seykota",
+     "Van Tharp",
+     "Jack Schwager",
+     "Ryan Jones, eher bekannt als Schöpfer der Fixed-Ratio-Methode"
+    ],
+    "e": "Das R-Multiple-System wurde von Van Tharp entwickelt, bekannt als Experte für Trading-Psychologie und Risiko."
+   }
+  ]
+ },
+ "274": {
+  "t": "Die Sortino Ratio — Messung des Abwärtsrisikos",
+  "s": "Eine Verfeinerung der Sharpe Ratio, die nur „schlechte“ Volatilität bestraft",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee der Sortino Ratio?",
+    "b": "<p>Die <strong style=\"color:#FF3D5A\">Sortino Ratio</strong> misst die Rendite im Verhältnis zum Risiko, bestraft aber nur <strong style=\"color:#FF3D5A\">Abwärts- (negative) Volatilität</strong>, nicht jede Schwankung.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sie sich von der Sharpe Ratio?",
+    "b": "<p>Die Sharpe Ratio bestraft die <strong style=\"color:#FF3D5A\">Gesamtvolatilität</strong>, auch die nach oben — laut Sortino ist das unfair, denn Aufwärtsbewegungen sind kein „schlechtes“ Risiko.</p>"
+   },
+   {
+    "t": "Warum ist das aus Tradersicht logischer?",
+    "b": "<p>Eine Strategie mit <strong style=\"color:#FF3D5A\">großen, plötzlichen Gewinnen</strong> kann nach Sharpe „riskanter“ wirken, während das nach Sortino kein Problem ist — nur Verluste zählen.</p>"
+   },
+   {
+    "t": "Wann lohnt sich Sortino statt Sharpe?",
+    "b": "<p>Ist eine Strategie <strong style=\"color:#FF3D5A\">asymmetrisch</strong> — viele kleine Gewinne, gelegentlich große —, kann Sortino ein genaueres Bild des echten Risikos geben.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee der Sortino Ratio?",
+    "o": [
+     "Sie bestraft die Gesamtvolatilität, stets einschließlich der Aufwärtsseite",
+     "Sie behandelt Anstiege und Rückgänge als gleich riskant",
+     "Sie gewichtet Auf- und Abwärtsschwankungen identisch",
+     "Sie bestraft nur Abwärts-, negative Volatilität"
+    ],
+    "e": "Die Sortino Ratio misst Rendite im Verhältnis zum Risiko, bestraft aber nur Abwärts-, negative Volatilität."
+   },
+   {
+    "q": "Worin unterscheidet sich die Sortino Ratio von der Sharpe Ratio?",
+    "o": [
+     "Sortino ist in jedem Fall höher als Sharpe",
+     "Kein wesentlicher Unterschied, praktisch dieselbe Kennzahl",
+     "Sharpe ist im echten Trading nie zur Leistungsmessung nutzbar",
+     "Sharpe bestraft die Gesamtvolatilität, Sortino nur die Abwärtsseite"
+    ],
+    "e": "Die Sharpe Ratio bestraft die Gesamtvolatilität, die Sortino nur die Abwärts-, negative Volatilität."
+   },
+   {
+    "q": "Warum kann Sortino für Trader als logischer gelten?",
+    "o": [
+     "Aufwärtsbewegung ist kein „schlechtes“ Risiko, ihre Bestrafung ist nicht gerechtfertigt",
+     "Weil Sortino nie Risiko misst, nur den rohen Gewinn",
+     "Weil Sortino unabhängig von der Strategie stets dasselbe Ergebnis wie Sharpe liefert",
+     "Kann sie nicht — Sharpe ist in jedem Fall die genauere Kennzahl"
+    ],
+    "e": "Sortino gilt als logischer, weil Aufwärtsbewegung kein „schlechtes“ Risiko ist und nicht bestraft werden muss."
+   },
+   {
+    "q": "Bei welcher Art Strategie kann Sortino genauer sein als Sharpe?",
+    "o": [
+     "Nur bei theoretischen Strategien, die nie praktisch angewandt werden",
+     "Bei einer asymmetrischen Strategie mit vielen kleinen und gelegentlich großen Gewinnen",
+     "Bei einer Strategie, die nie Gewinn oder Verlust produziert",
+     "Ausschließlich bei einer Strategie mit perfekt symmetrischer Gewinn-/Verlustverteilung"
+    ],
+    "e": "Bei einer asymmetrischen Strategie mit vielen kleinen und gelegentlich großen Gewinnen kann Sortino genauer sein."
+   },
+   {
+    "q": "Was haben Sharpe und Sortino Ratio gemeinsam?",
+    "o": [
+     "Nichts, sie sind völlig unabhängige, unverbundene Kennzahlen",
+     "Beide messen Rendite relativ zum Risiko, mit unterschiedlicher Risikodefinition",
+     "Sortino misst nie die Rendite, nur das Risiko",
+     "Sharpe ignoriert stets die Rendite und betrachtet nur das Risiko"
+    ],
+    "e": "Beide messen Rendite im Verhältnis zum Risiko; sie definieren „Risiko“ nur unterschiedlich."
+   }
+  ]
+ },
+ "277": {
+  "t": "Risikobasierte Tageszielsetzung",
+  "s": "Warum Denken in Risiko bei Tageszielen besser ist als Denken in Dollar",
+  "cards": [
+   {
+    "t": "Was ist das Problem mit einem festen Dollar-Tagesziel?",
+    "b": "<p>Lautet dein Ziel „heute will ich 500 $ verdienen“, neigst du womöglich dazu, Trades zu <strong style=\"color:#FF3D5A\">erzwingen</strong>, auch wenn es kein echtes, hochwertiges Setup gibt.</p>"
+   },
+   {
+    "t": "Was ist der risikobasierte Ansatz?",
+    "b": "<p>Stattdessen kann das Ziel lauten: <strong style=\"color:#FF3D5A\">„heute riskiere ich höchstens X R“</strong> — der Schwerpunkt liegt auf disziplinierter Risikonahme, nicht auf einem festen Gewinnziel.</p>"
+   },
+   {
+    "t": "Warum hilft das, die Overtrading-Falle zu meiden?",
+    "b": "<p>Risikobasiertes Denken <strong style=\"color:#FF3D5A\">drängt dich nicht zu erzwungenen Trades</strong> — gibt es kein gutes Setup, nutzt du das tägliche Risikobudget einfach nicht.</p>"
+   },
+   {
+    "t": "Wie hängt das mit dem früher gelernten Tagesverlustlimit zusammen?",
+    "b": "<p>Risikobasierte Zielsetzung ist die <strong style=\"color:#FF3D5A\">positive Seite des Tagesverlustlimits</strong> — sie begrenzt nicht nur, wie viel du verlieren kannst, sondern macht dir bewusst, wie viel Risiko du insgesamt eingehst.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Problem mit einem festen Dollar-Tagesziel?",
+    "o": [
+     "Kein Problem, es ist stets der beste, wirksamste Ansatz",
+     "Weil ein festes Dollarziel stets geringeres Risiko bedeutet",
+     "Man neigt womöglich dazu, Trades auch ohne hochwertiges Setup zu erzwingen",
+     "Weil der Broker jedem Kunden feste Dollarziele verbietet"
+    ],
+    "e": "Ein festes Dollar-Tagesziel kann auch ohne echtes, hochwertiges Setup zu erzwungenen Trades drängen."
+   },
+   {
+    "q": "Was ist der Kern risikobasierter Tageszielsetzung?",
+    "o": [
+     "Eine feste Tagesgewinnsumme festzulegen, die um jeden Preis erreicht werden muss",
+     "Ein Tagesverdienstziel, das man um jeden Preis jagt",
+     "Einen festen Dollarbetrag unabhängig vom eingegangenen Risiko zu erreichen",
+     "Das maximale akzeptierte Tagesrisiko festzulegen (z. B. X R)"
+    ],
+    "e": "Beim risikobasierten Ansatz ist das Ziel das maximal akzeptierte Tagesrisiko, nicht ein fester Dollargewinn."
+   },
+   {
+    "q": "Warum hilft risikobasiertes Denken, die Overtrading-Falle zu meiden?",
+    "o": [
+     "Weil ein risikobasiertes Ziel den Einsatz eines Tageslimits ausschließt",
+     "Es drängt nicht zu erzwungenen Trades — ohne gutes Setup wird einfach ausgesetzt",
+     "Es hilft nicht, es verursacht dieselbe Overtrading-Neigung wie ein Dollarziel",
+     "Weil ein risikobasiertes Ziel stets zu mehr Trades führt"
+    ],
+    "e": "Risikobasiertes Denken drängt nicht zu erzwungenen Trades, weil kein fester Dollargewinndruck besteht."
+   },
+   {
+    "q": "Wie hängt das mit dem früher gelernten Tagesverlustlimit zusammen?",
+    "o": [
+     "Risikobasierte Zielsetzung schließt ein Tagesverlustlimit aus",
+     "Sie ist die positive, bewusstseinsbildende Seite des Tagesverlustlimits",
+     "Das Tagesverlustlimit übersteuert risikobasierte Zielsetzung stets vollständig",
+     "Kein Zusammenhang, völlig unabhängige Begriffe"
+    ],
+    "e": "Risikobasierte Zielsetzung ist die positive Seite des Tagesverlustlimits und macht das gesamte Risiko sichtbar."
+   },
+   {
+    "q": "Was ist der Hauptunterschied in der Motivation beider Ansätze?",
+    "o": [
+     "Ein Dollarziel kann zum Erzwingen verleiten, ein Risikoziel zum disziplinierten Warten",
+     "Ein risikobasiertes Ziel führt stets zu mehr, nicht weniger Trades",
+     "Kein wesentlicher Unterschied, beide fördern dasselbe Verhalten",
+     "Ein Dollarziel fördert stets disziplinierteres Handeln als ein Risikoziel"
+    ],
+    "e": "Ein Dollarziel kann zu erzwungenem Handeln drängen, ein risikobasiertes Ziel fördert diszipliniertes Warten."
+   }
+  ]
+ },
+ "280": {
+  "t": "Fallstudie: Strategievergleich mit der Sortino Ratio",
+  "s": "Wenn sich zwei Strategien mit gleicher Sharpe Ratio unterschiedlich verhalten",
+  "cards": [
+   {
+    "t": "Die Lage: zwei Strategien, gleiche Sharpe Ratio",
+    "b": "<p>Bori vergleicht zwei ihrer Strategien. Laut Journaldaten haben beide die <strong style=\"color:#FF3D5A\">gleiche Sharpe Ratio</strong> — auf den ersten Blick wirken sie gleich gut.</p>"
+   },
+   {
+    "t": "Die Entdeckung: unterschiedliche Volatilitätsmuster",
+    "b": "<p>Als sie auch die <strong style=\"color:#FF3D5A\">Sortino Ratio</strong> berechnet, zeigt sich: Die Volatilität von Strategie A stammt vor allem von der <strong style=\"color:#FF3D5A\">Aufwärtsseite</strong> (große Gewinne), die von Strategie B vor allem von der <strong style=\"color:#FF3D5A\">Abwärtsseite</strong> (große Verluste).</p>"
+   },
+   {
+    "t": "Die Entscheidung: Wahl nach Sortino",
+    "b": "<p>Bori wählt <strong style=\"color:#FF3D5A\">Strategie A</strong>, weil deren Sortino Ratio höher ist — ihre Volatilität ist die „gute“ Art, nicht aus Abwärtsrisiko.</p>"
+   },
+   {
+    "t": "Die Lehre bekräftigt",
+    "b": "<p>Dieser Fall zeigt konkret, warum <strong style=\"color:#FF3D5A\">eine einzige Kennzahl nicht reicht</strong> — die Sharpe Ratio allein hätte die echten, unterschiedlichen Risikoprofile der beiden Strategien verborgen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche Kennzahl teilen Boris zwei Strategien anfangs?",
+    "o": [
+     "Die Brokerprovision, die mit dieser Analyse nichts zu tun hat",
+     "Die Sharpe Ratio",
+     "Das durchschnittliche Tagesvolumen, keine relevante Kennzahl für diesen Vergleich",
+     "Die Sortino Ratio, die sich später als verschieden herausstellt"
+    ],
+    "e": "Boris zwei Strategien haben laut Journaldaten anfangs die gleiche Sharpe Ratio."
+   },
+   {
+    "q": "Was entdeckt Bori nach der Berechnung der Sortino Ratio?",
+    "o": [
+     "Dass die Volatilität beider Strategien genau gleich verteilt ist",
+     "Dass die Volatilität von A vor allem aufwärts, die von B vor allem abwärts ist",
+     "Dass die Sortino Ratio nie von der Sharpe Ratio abweichen kann",
+     "Dass keine der Strategien in der Praxis echte Volatilität trägt"
+    ],
+    "e": "Bori entdeckt, dass die Volatilität von A vor allem aus Aufwärts-, die von B vor allem aus Abwärtsbewegungen stammt."
+   },
+   {
+    "q": "Welche Strategie wählt Bori, und warum?",
+    "o": [
+     "Sie wählt zufällig, weil beide Kennzahlen ihrer Meinung nach nichts aussagen",
+     "Strategie A, weil deren Sortino Ratio höher ist",
+     "Strategie B, weil laut Analyse deren Sortino Ratio höher ist",
+     "Keine, sie verwirft beide nach der Analyse gleichermaßen"
+    ],
+    "e": "Bori wählt Strategie A, weil deren höhere Sortino Ratio „gute“, aufwärts gerichtete Volatilität signalisiert."
+   },
+   {
+    "q": "Was bestätigt dieser Fall über den Einsatz von Kennzahlen?",
+    "o": [
+     "Dass eine einzige Kennzahl für jeden Strategievergleich reicht",
+     "Dass die Sortino Ratio nie zum Vergleich echter Strategien nutzbar ist",
+     "Dass die Sharpe Ratio in jedem Fall genauer ist als Sortino",
+     "Dass eine Kennzahl nicht reicht, weil sie das echte Risikoprofil verbergen kann"
+    ],
+    "e": "Eine einzige Kennzahl reicht nicht, weil sie die echten, unterschiedlichen Risikoprofile verbergen kann."
+   },
+   {
+    "q": "Welche früher gelernten Konzepte verbindet diese Fallstudie?",
+    "o": [
+     "Nur das Ausführungsmodell des Brokers, kein anderes Konzept",
+     "Nur das Kelly-Kriterium, kein anderes Konzept",
+     "Die Sharpe Ratio und die Sortino Ratio",
+     "Nur den täglichen Wirtschaftskalender, kein anderes Thema"
+    ],
+    "e": "Diese Fallstudie verbindet Sharpe- und Sortino-Ratio in einer praktischen Entscheidung."
+   }
+  ]
+ },
+ "285": {
+  "t": "Überwachung von Korrelationszusammenbrüchen",
+  "s": "Korrelationen laufend beobachten, nicht nur einmal messen",
+  "cards": [
+   {
+    "t": "Warum reicht eine einmalige Korrelationsmessung nicht?",
+    "b": "<p>Marktkorrelationen <strong style=\"color:#FF3D5A\">ändern sich mit der Zeit</strong> — ein Paar, das letztes Jahr geringe Korrelation zeigte, kann heute eng zusammenlaufen.</p>"
+   },
+   {
+    "t": "Was bedeutet Überwachung von Korrelationszusammenbrüchen?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Regelmäßige, laufende</strong> Korrelationsbeobachtung, die rechtzeitig signalisiert, wenn sich die Beziehung zwischen den Werten deines Portfolios erheblich ändert.</p>"
+   },
+   {
+    "t": "Warum ist das für die Genauigkeit der Portfolio Heat wichtig?",
+    "b": "<p>Sind deine Korrelationsdaten <strong style=\"color:#FF3D5A\">veraltet</strong>, kann auch deine Portfolio-Heat-Berechnung falsch sein — das echte Risiko kann von der Schätzung abweichen.</p>"
+   },
+   {
+    "t": "Welcher praktische Schritt hilft hier?",
+    "b": "<p>Es lohnt sich, die Korrelationsmatrix <strong style=\"color:#FF3D5A\">in regelmäßigen Abständen</strong> (z. B. monatlich) neu zu berechnen, nicht nur einmal zu Beginn der Strategie.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Warum reicht es nicht, die Korrelation zwischen Portfoliowerten einmal zu messen?",
+    "o": [
+     "Marktkorrelationen ändern sich mit der Zeit, eine alte Messung kann veralten",
+     "Weil Korrelation für ein Paar stets ein fester, unveränderlicher Wert bleibt",
+     "Weil Korrelation das echte Portfoliorisiko nie beeinflusst",
+     "Weil die Korrelationsmatrix nur Theorie ist und nie praktisch genutzt wird"
+    ],
+    "e": "Marktkorrelationen ändern sich mit der Zeit, daher kann eine vor langer Zeit gemessene Korrelation veralten."
+   },
+   {
+    "q": "Was bedeutet Überwachung von Korrelationszusammenbrüchen?",
+    "o": [
+     "Die Korrelation einmal im Jahr zu berechnen",
+     "Regelmäßige, laufende Korrelationsbeobachtung, die Beziehungsänderungen anzeigt",
+     "Eine einzige Anfangsmessung beim Start der Strategie",
+     "Das Korrelationskonzept im Risikomanagement völlig zu ignorieren"
+    ],
+    "e": "Die Überwachung bedeutet regelmäßige, laufende Korrelationsbeobachtung, die Änderungen rechtzeitig anzeigt."
+   },
+   {
+    "q": "Warum ist das für die Genauigkeit der Portfolio Heat wichtig?",
+    "o": [
+     "Ist es nicht, die Portfolio Heat hängt nie von Korrelationsdaten ab",
+     "Weil die Portfolio Heat sich unabhängig von Korrelation stets automatisch aktualisiert",
+     "Veraltete Korrelationsdaten können zu einer falschen Portfolio-Heat-Berechnung führen",
+     "Weil Korrelation nur Theorie ist und die Heat-Berechnung nicht beeinflusst"
+    ],
+    "e": "Sind die Korrelationsdaten veraltet, kann die Portfolio-Heat-Berechnung falsch sein und vom echten Risiko abweichen."
+   },
+   {
+    "q": "Welcher praktische Schritt hilft, Korrelationen aktuell zu halten?",
+    "o": [
+     "Nur neu berechnen, wenn der Broker den Trader ausdrücklich darum bittet",
+     "Die Korrelationsmatrix in regelmäßigen Abständen (z. B. monatlich) neu berechnen",
+     "Die Korrelationsmatrix ganz weglassen und eine andere Methode nutzen",
+     "Nie neu berechnen — einmal zu Beginn der Strategie reicht"
+    ],
+    "e": "Es lohnt sich, die Korrelationsmatrix in regelmäßigen Abständen (z. B. monatlich) neu zu berechnen."
+   }
+  ]
+ },
+ "292": {
+  "t": "Grundlagen der Tail-Risk-Absicherung",
+  "s": "Billige Versicherung gegen seltene, extreme Ereignisse kaufen",
+  "cards": [
+   {
+    "t": "Was ist Tail-Risk-Absicherung?",
+    "b": "<p><strong style=\"color:#FF3D5A\">Tail-Risk-Absicherung</strong> (Tail Risk Hedging) bedeutet, Positionen einzugehen, die bei <strong style=\"color:#FF3D5A\">seltenen, extremen Ereignissen</strong> (z. B. einem Schwarzen Schwan) auszahlen und unter normalen Marktbedingungen wenig kosten.</p>"
+   },
+   {
+    "t": "Warum nennt man sie oft „billige Versicherung“?",
+    "b": "<p>Ein kleiner, regelmäßiger Aufwand (z. B. der Kauf weit aus dem Geld liegender Optionen) kann bei einem extremen, seltenen Ereignis <strong style=\"color:#FF3D5A\">erheblichen Schutz</strong> bieten.</p>"
+   },
+   {
+    "t": "Warum ist sie für reines Daytrading weniger relevant?",
+    "b": "<p>Weil ein Daytrader <strong style=\"color:#FF3D5A\">innerhalb des Tages schließt</strong>, ist er längerfristigen Extremereignissen weniger ausgesetzt — Tail-Risk-Absicherung dient vor allem dem Schutz längerfristiger Positionen.</p>"
+   },
+   {
+    "t": "Warum lohnt es sich trotzdem, das Konzept zu kennen?",
+    "b": "<p>Hast du neben dem Daytrading auch <strong style=\"color:#FF3D5A\">längerfristige Anlagen</strong>, kann Tail-Risk-Absicherung ein erwägenswertes Werkzeug zum Schutz des Gesamtportfolios sein.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Tail-Risk-Absicherung?",
+    "o": [
+     "Positionen einzugehen, die bei seltenen, extremen Ereignissen auszahlen",
+     "Kleine tägliche Verluste vollständig zu beseitigen",
+     "Kurzfristige Tagespositionen risikolos aggressiv zu bemessen",
+     "Tägliche Absicherung gegen kleine, häufige Verluste"
+    ],
+    "e": "Tail-Risk-Absicherung bedeutet, Positionen einzugehen, die bei seltenen, extremen Ereignissen (z. B. Schwarzer Schwan) auszahlen."
+   },
+   {
+    "q": "Warum nennt man sie oft „billige Versicherung“?",
+    "o": [
+     "Weil sie unabhängig von der Marktlage täglichen Gewinn garantiert",
+     "Weil der Broker die Kosten für jeden Kunden automatisch übernimmt",
+     "Ein kleiner, regelmäßiger Aufwand kann bei einem Extremereignis erheblichen Schutz bieten",
+     "Weil sie stets kostenlos ist und den Trader nichts kostet"
+    ],
+    "e": "Ein kleiner, regelmäßiger Aufwand (z. B. weit aus dem Geld liegende Optionen) kann bei einem extremen, seltenen Ereignis erheblichen Schutz bieten."
+   },
+   {
+    "q": "Warum ist Tail-Risk-Absicherung für reines Daytrading weniger relevant?",
+    "o": [
+     "Weil Daytrading stets höherem Risiko ausgesetzt ist als andere Stile",
+     "Ein Daytrader schließt innerhalb des Tages und ist längerfristigen Extremereignissen weniger ausgesetzt",
+     "Weil Tail-Risk-Absicherung nur Daytradern zur Verfügung steht",
+     "Weil das Gesetz Daytradern Tail-Risk-Absicherung überall verbietet"
+    ],
+    "e": "Weil ein Daytrader jede Position innerhalb des Tages schließt, ist er längerfristigen Extremereignissen weniger ausgesetzt."
+   },
+   {
+    "q": "Für wen kann Tail-Risk-Absicherung erwägenswert sein?",
+    "o": [
+     "Für niemanden, weil das Konzept in keiner echten Lage anwendbar ist",
+     "Für jene, die neben dem Daytrading auch längerfristige Anlagen haben",
+     "Nur für jene, die außer Daytrading keinerlei Anlagen haben",
+     "Nur für institutionelle Anleger, nie für Privatpersonen verfügbar"
+    ],
+    "e": "Wer neben dem Daytrading auch längerfristige Anlagen hat, kann Tail-Risk-Absicherung in Betracht ziehen."
+   }
+  ]
+ },
+ "297": {
+  "t": "Kill Switch — automatischer Notstopp",
+  "s": "Wenn Technik den Trader vor sich selbst schützt",
+  "cards": [
+   {
+    "t": "Was ist ein Kill Switch im Trading?",
+    "b": "<p>Ein <strong style=\"color:#FF3D5A\">Kill Switch</strong> ist ein automatischer Mechanismus, der weiteres Handeln <strong style=\"color:#FF3D5A\">automatisch sperrt</strong>, sobald eine vorab festgelegte Bedingung erfüllt ist (z. B. das Tageslimit erreicht).</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich von einer manuell befolgten Regel?",
+    "b": "<p>Ein Kill Switch <strong style=\"color:#FF3D5A\">verlässt sich nicht auf menschliche Willenskraft</strong> — das System verhindert weiteres Handeln physisch und schließt Entscheidungen im Tilt-Zustand aus.</p>"
+   },
+   {
+    "t": "Warum ist er stärkerer Schutz als ein Versprechen an sich selbst?",
+    "b": "<p>Das früher gelernte <strong style=\"color:#FF3D5A\">tägliche Verlustlimit</strong> wirkt nur, wenn du es tatsächlich einhältst — ein Kill Switch automatisiert es und schließt Undiszipliniertheit aus.</p>"
+   },
+   {
+    "t": "Welche Broker bieten eine solche Funktion?",
+    "b": "<p>Nicht jede Plattform bietet sie <strong style=\"color:#FF3D5A\">als eingebaute Funktion</strong> — prüfe, ob deine es tut oder ob du ein externes Werkzeug brauchst.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Kill Switch im Trading?",
+    "o": [
+     "Ein automatischer Mechanismus, der weiteres Handeln sperrt, sobald eine Bedingung erfüllt ist",
+     "Ein Knopf, der jede offene Position verdoppelt",
+     "Eine Stop-Loss-Order, die nur für eine einzelne Position gilt",
+     "Ein Tastenkürzel, das mit einem Klick eine neue Position eröffnet"
+    ],
+    "e": "Ein Kill Switch ist ein automatischer Mechanismus, der weiteres Handeln sperrt, wenn eine vorab festgelegte Bedingung (z. B. Tageslimit) erfüllt ist."
+   },
+   {
+    "q": "Worin unterscheidet sich ein Kill Switch von einer manuell befolgten Regel?",
+    "o": [
+     "Kein wesentlicher Unterschied, beide wirken praktisch gleich",
+     "Ein Kill Switch schützt stets schwächer als manuelle Selbstdisziplin",
+     "Er verlässt sich nicht auf Willenskraft; er verhindert das Handeln physisch",
+     "Eine manuelle Regel ist stets verlässlicher als jedes automatische System"
+    ],
+    "e": "Ein Kill Switch verlässt sich nicht auf menschliche Willenskraft; das System verhindert weiteres Handeln physisch."
+   },
+   {
+    "q": "Warum ist ein Kill Switch stärkerer Schutz als ein Versprechen an sich selbst?",
+    "o": [
+     "Weil Versprechen stets verlässlicher sind als jedes automatische System",
+     "Er automatisiert den Schutz und schließt Undiszipliniertheit und Tilt aus",
+     "Ist er nicht, er ist so verlässlich wie jedes Versprechen an sich selbst",
+     "Weil ein Kill Switch das tatsächliche Handelsverhalten nie beeinflusst"
+    ],
+    "e": "Ein Kill Switch automatisiert die Einhaltung des Tageslimits und schließt undisziplinierte Entscheidungen im Tilt aus."
+   },
+   {
+    "q": "Warum sollte man prüfen, ob der eigene Broker eine solche Funktion hat?",
+    "o": [
+     "Weil die Kill-Switch-Funktion für jeden Kunden stets kostenlos und automatisch ist",
+     "Weil ein Kill Switch bei jedem Broker gesetzlich vorgeschrieben ist",
+     "Nicht jede Plattform hat sie eingebaut, daher lohnt sich ein Blick auf die Optionen",
+     "Unnötig, jeder Broker bietet diese Funktion überall automatisch"
+    ],
+    "e": "Nicht jede Plattform bietet sie eingebaut, daher lohnt es sich, die Optionen zu prüfen oder ein externes Werkzeug zu suchen."
+   }
+  ]
+ },
+ "301": {
+  "t": "Kelly-Bruchteil und deine psychologische Komfortzone",
+  "s": "Wenn mathematisches Optimum und eigene Toleranz nicht zusammenpassen",
+  "cards": [
+   {
+    "t": "Was ist das Problem mit dem reinen mathematischen Optimum?",
+    "b": "<p>Der volle Kelly-Einsatz mag mathematisch optimal sein, kann aber für einen bestimmten Trader <strong style=\"color:#FF3D5A\">psychologisch unerträgliche</strong> Volatilität verursachen.</p>"
+   },
+   {
+    "t": "Was ist der Kern des Kelly-Bruchteil-Konzepts?",
+    "b": "<p>Ein <strong style=\"color:#FF3D5A\">Kelly-Bruchteil</strong> (z. B. halbes, viertel Kelly) skaliert das mathematische Optimum bewusst herunter, passend zu deiner eigenen <strong style=\"color:#FF3D5A\">psychologischen Komfortzone</strong>.</p>"
+   },
+   {
+    "t": "Warum ist es wichtig, die eigene Komfortzone zu kennen?",
+    "b": "<p>Wenn die <strong style=\"color:#FF3D5A\">Volatilität einer Strategie</strong> deine Toleranz <strong style=\"color:#FF3D5A\">übersteigt</strong>, neigst du womöglich dazu, sie in Panik und emotional aufzugeben, selbst wenn sie statistisch solide ist.</p>"
+   },
+   {
+    "t": "Wie findest du den passenden Kelly-Bruchteil?",
+    "b": "<p>Teste ihn <strong style=\"color:#FF3D5A\">schrittweise</strong> — beginne mit einem kleinen Kelly-Bruchteil und erhöhe ihn Schritt für Schritt, solange die Volatilität angenehm erträglich bleibt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Problem mit dem vollen, mathematisch optimalen Kelly-Einsatz?",
+    "o": [
+     "Weil der volle Kelly-Einsatz stets geringere Rendite bringt als halbes Kelly",
+     "Er kann psychologisch unerträgliche Volatilität verursachen, auch wenn er mathematisch optimal ist",
+     "Weil der volle Kelly-Einsatz in der echten Praxis nie anwendbar ist",
+     "Kein Problem, er ist für jeden Trader stets die beste Wahl"
+    ],
+    "e": "Der volle Kelly-Einsatz mag mathematisch optimal sein, kann aber psychologisch unerträgliche Volatilität verursachen."
+   },
+   {
+    "q": "Was ist der Kern des Kelly-Bruchteil-Konzepts?",
+    "o": [
+     "Jeden Morgen nach Laune eine neue Einsatzgröße zu wählen",
+     "Das Kelly-Kriterium ganz abzulehnen und durch eine andere Methode zu ersetzen",
+     "Das mathematische Optimum bewusst herunterzuskalieren, passend zur Komfortzone",
+     "Das mathematische Optimum in jedem Fall bewusst deutlich zu erhöhen"
+    ],
+    "e": "Ein Kelly-Bruchteil (z. B. halbes Kelly) skaliert das Optimum bewusst herunter, passend zur psychologischen Komfortzone."
+   },
+   {
+    "q": "Warum ist es wichtig, die eigene psychologische Komfortzone zu kennen?",
+    "o": [
+     "Übersteigt die Volatilität unsere Toleranz, geben wir womöglich in Panik auf",
+     "Weil die Komfortzone nur für Anfänger zählt, nicht für Erfahrene",
+     "Ist es nicht, die Komfortzone beeinflusst Trading-Entscheidungen nie",
+     "Weil die Komfortzone unabhängig von der Persönlichkeit für jeden Trader gleich ist"
+    ],
+    "e": "Übersteigt die Volatilität einer Strategie unsere Toleranz, geben wir sie womöglich panisch und emotional auf."
+   },
+   {
+    "q": "Wie findet man den passenden Kelly-Bruchteil für sich?",
+    "o": [
+     "Nie einen Kelly-Bruchteil testen und immer denselben Wert nutzen",
+     "Sofort mit dem vollen Kelly-Einsatz ohne jeden Test beginnen",
+     "Einen Wert zufällig wählen, ganz ohne Analyse oder Test",
+     "Schrittweise testen, mit kleinem Kelly-Bruchteil beginnen und dann erhöhen"
+    ],
+    "e": "Schrittweise testen: mit kleinem Kelly-Bruchteil beginnen und erhöhen, solange es angenehm erträglich bleibt."
+   }
+  ]
+ }
+});
