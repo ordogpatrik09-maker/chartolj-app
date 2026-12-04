@@ -3565,3 +3565,1191 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 4: Lektionen 118–151 ----
+Object.assign(window.LESSONS_DE, {
+ "118": {
+  "t": "Momentum-Trading als Stil",
+  "s": "Wenn du dich auf Werte konzentrierst, die sich bereits bewegen",
+  "cards": [
+   {
+    "t": "Was ist Momentum-Trading?",
+    "b": "<p><strong style=\"color:#CC66FF\">Momentum-Trading</strong> ist ein Stil, der gezielt Werte ansteuert, die SICH BEREITS stark und klar gerichtet bewegen — nach der Philosophie: „Was in Bewegung ist, bleibt meist in Bewegung“.</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich vom Handel an Unterstützung/Widerstand?",
+    "b": "<p>Während viele Strategien an einem Niveau auf einen <strong style=\"color:#CC66FF\">Abprall oder eine Umkehr</strong> warten, sucht der Momentum-Trader gezielt fortlaufende, starke Bewegungen, oft gepaart mit hohem relativem Volumen.</p>"
+   },
+   {
+    "t": "Welche Werte suchen Momentum-Trader?",
+    "b": "<p>Sie filtern typischerweise mit einem Screener nach <strong style=\"color:#CC66FF\">Werten mit hohem Volumen und den größten %-Bewegungen des Tages</strong> — den „aktivsten“ Werten des Tages.</p>"
+   },
+   {
+    "t": "Warum ist dieser Stil riskanter?",
+    "b": "<p>Weil Momentum-Trading <strong style=\"color:#CC66FF\">Werte ansteuert, die sich schon bewegt haben und oft überkauft/überverkauft sind</strong>, ist das Risiko einer plötzlichen Umkehr höher — strenges Risikomanagement und schnelle Reaktionen sind hier besonders wichtig.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundphilosophie des Momentum-Tradings?",
+    "o": [
+     "Was in Bewegung ist, bleibt meist in Bewegung",
+     "Mit diesem Stil kann man nur einen Seitwärtsmarkt handeln",
+     "Was in Bewegung ist, kehrt stets sofort um",
+     "Einen Wert, der sich schon bewegt, sollte man nie handeln"
+    ],
+    "e": "Die Philosophie des Momentum-Tradings ist, dass ein bereits stark bewegter Wert dazu neigt, sich weiterzubewegen."
+   },
+   {
+    "q": "Worin unterscheidet sich Momentum-Trading vom Handel an Unterstützung/Widerstand?",
+    "o": [
+     "Momentum-Trading zielt auf fortlaufende Bewegungen, nicht auf Abpraller",
+     "Momentum-Trading ist nur im Forex anwendbar",
+     "Momentum-Trading ist stets risikoärmer als andere Stile",
+     "Kein Unterschied, praktisch derselbe Ansatz"
+    ],
+    "e": "Während viele Strategien an einem Niveau auf einen Abprall warten, sucht der Momentum-Trader fortlaufende, starke Bewegungen."
+   },
+   {
+    "q": "Welche Werte suchen Momentum-Trader typischerweise?",
+    "o": [
+     "Nur die am wenigsten bewegten, stabilsten Werte am Markt",
+     "Nur die billigsten Werte, keine anderen",
+     "Nur die ältesten, bekanntesten Werte, nie andere",
+     "Werte mit hohem Volumen und den größten %-Bewegungen des Tages"
+    ],
+    "e": "Momentum-Trader filtern typischerweise nach Werten mit hohem Volumen und den größten %-Bewegungen des Tages."
+   },
+   {
+    "q": "Warum ist der Momentum-Stil riskanter?",
+    "o": [
+     "Weil er stets langes Halten erfordert, was von Natur aus riskanter ist",
+     "Weil er nur ein theoretischer Stil ist, der nie praktisch genutzt wird",
+     "Er zielt auf bereits bewegte, oft überkaufte Werte mit höherem Umkehrrisiko",
+     "Ist er nicht, er ist in jedem Fall sicherer als andere Stile"
+    ],
+    "e": "Momentum-Trading ist riskanter, weil es bereits bewegte, oft überkaufte Werte mit höherer Chance auf plötzliche Umkehr ansteuert."
+   },
+   {
+    "q": "Was ist beim Momentum-Stil besonders wichtig?",
+    "o": [
+     "Strenges Risikomanagement und schnelle Reaktionen",
+     "Das Risikomanagement bei jedem Trade völlig zu ignorieren",
+     "Langsames, bedächtiges Entscheiden bei jedem einzelnen Schritt",
+     "Langes Halten über Wochen oder Monate"
+    ],
+    "e": "Wegen des höheren Risikos sind beim Momentum-Trading strenges Risikomanagement und schnelle Reaktionen besonders wichtig."
+   }
+  ]
+ },
+ "119": {
+  "t": "Zeitbasierte Ausstiegsstrategie",
+  "s": "Wenn die Uhr, nicht der Kurs, über den Ausstieg entscheidet",
+  "cards": [
+   {
+    "t": "Was ist ein zeitbasierter Ausstieg?",
+    "b": "<p>Eine <strong style=\"color:#CC66FF\">zeitbasierte Ausstiegsstrategie</strong> bedeutet, eine Position nicht (nur) beim Erreichen eines Kursniveaus zu schließen, sondern nach Ablauf einer vorab festgelegten ZEIT, unabhängig vom aktuellen Ergebnis.</p>"
+   },
+   {
+    "t": "Wann ist dieser Ansatz nützlich?",
+    "b": "<p>Wenn ein Setup <strong style=\"color:#CC66FF\">innerhalb einer bestimmten Zeit nicht wie erwartet „aufgeht“</strong> (z. B. sich in 30 Minuten nicht wie erwartet bewegt), kann das allein signalisieren, dass das Setup ungültig geworden ist, auch wenn der Stop-Loss noch nicht ausgelöst hat.</p>"
+   },
+   {
+    "t": "Kombination mit anderen Ausstiegsmethoden",
+    "b": "<p>Viele Trader nutzen den zeitbasierten Ausstieg <strong style=\"color:#CC66FF\">als ergänzende Regel</strong> neben Stop-Loss/Take-Profit — „ist bis zu diesem Zeitpunkt nichts Wesentliches passiert, schließe ich die Position“.</p>"
+   },
+   {
+    "t": "Warum hilft er, Disziplin zu wahren?",
+    "b": "<p>Eine zeitbasierte Regel schützt dich davor, <strong style=\"color:#CC66FF\">eine „tote“ Position aus Hoffnung länger zu halten</strong> — passiert etwas nicht rechtzeitig, kann die Zeit selbst ein objektives, emotionsfreies Ausstiegssignal sein.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist eine zeitbasierte Ausstiegsstrategie?",
+    "o": [
+     "Eine Position nach Ablauf einer vorab festgelegten Zeit zu schließen",
+     "Positionen nur an Wochenenden zu schließen, nie an anderen Tagen",
+     "Eine Position nie zu schließen und um jeden Preis unbegrenzt zu halten",
+     "Nur an einem Kursniveau zu schließen, ohne jede andere Überlegung"
+    ],
+    "e": "Ein zeitbasierter Ausstieg schließt eine Position nach einer vorab festgelegten Zeit, unabhängig vom Ergebnis."
+   },
+   {
+    "q": "Wann ist ein zeitbasierter Ausstieg nützlich?",
+    "o": [
+     "Nie, eine völlig unnötige Regel ohne praktischen Nutzen",
+     "Wenn das Setup in einer bestimmten Zeit nicht wie erwartet „aufgeht“",
+     "Er gilt nur für Aktien, nie für andere Anlageklassen",
+     "Nur wenn die Position schon im Gewinn ist, sonst nie"
+    ],
+    "e": "Bewegt sich ein Setup in einer bestimmten Zeit nicht wie erwartet, kann das signalisieren, dass es ungültig geworden ist."
+   },
+   {
+    "q": "Wie kombinieren viele den zeitbasierten Ausstieg mit anderen Methoden?",
+    "o": [
+     "Sie kombinieren ihn nie, sondern nutzen ihn stets für sich",
+     "Als ergänzende Regel neben Stop-Loss/Take-Profit",
+     "Nur allein, ohne andere Regeln, nie mit einem anderen Werkzeug kombiniert",
+     "Nur als Ersatz für das Tageslimit, andere Methoden völlig ausgeschlossen"
+    ],
+    "e": "Viele Trader nutzen den zeitbasierten Ausstieg als ergänzende Regel neben Stop-Loss/Take-Profit."
+   },
+   {
+    "q": "Warum hilft eine zeitbasierte Regel, Disziplin zu wahren?",
+    "o": [
+     "Sie garantiert in jedem Fall sofortigen Gewinn",
+     "Sie hindert dich, eine „tote“ Position aus Hoffnung länger zu halten",
+     "Sie senkt den Analysebedarf auf null und macht ihn überflüssig",
+     "Tut sie nicht, sie verkompliziert die Entscheidung nur"
+    ],
+    "e": "Ein objektiver, emotionsfreier Zeitrahmen hindert dich, eine schwache Position aus Hoffnung länger zu halten."
+   },
+   {
+    "q": "Was ist der Hauptvorteil eines zeitbasierten Ausstiegs gegenüber einem rein kursbasierten?",
+    "o": [
+     "Er bringt in jedem Fall garantiert schnelleren Gewinn",
+     "Er gibt einen objektiven Zeitrahmen, wenn sich der Kurs nicht nennenswert bewegt",
+     "Er hat keinen Vorteil, er ist stets schlechter als jede andere Methode",
+     "Er ersetzt den Stop-Loss vollständig"
+    ],
+    "e": "Ein zeitbasierter Ausstieg gibt einen objektiven Zeitrahmen für Lagen, in denen sich der Kurs nicht nennenswert bewegt."
+   }
+  ]
+ },
+ "120": {
+  "t": "Nachrichtenkerzen im Chart erkennen",
+  "s": "Wie man nachträglich erkennt, wann eine Nachricht den Kurs traf",
+  "cards": [
+   {
+    "t": "Wie sieht eine Nachrichtenkerze aus?",
+    "b": "<p>Eine <strong style=\"color:#CC66FF\">durch Nachrichten entstandene Kerze</strong> hat im Vergleich zu den umgebenden oft einen ungewöhnlich großen Körper und/oder hohes Volumen — sie zeigt eine plötzliche, übergroße Bewegung ohne Vorwarnung.</p>"
+   },
+   {
+    "t": "Warum ist es wichtig, sie nachträglich zu erkennen?",
+    "b": "<p>Analysierst du ein Chartmuster oder einen Indikator und <strong style=\"color:#CC66FF\">„verdirbt“ eine Nachrichtenkerze das Muster</strong>, ist es nützlich zu wissen, dass das die Wirkung eines äußeren Ereignisses war, nicht das Ergebnis normaler Marktdynamik.</p>"
+   },
+   {
+    "t": "Warum lässt sich darauf schwerer eine Strategie bauen?",
+    "b": "<p>Nachrichtenkerzen sind <strong style=\"color:#CC66FF\">per Definition unvorhersehbar</strong> — die technische Analyse kann nicht vorhersagen, wann und in welche Richtung eine unerwartete Nachricht einschlägt, daher gehören diese Bewegungen in eine eigene Kategorie.</p>"
+   },
+   {
+    "t": "Wie nutzt man dieses Wissen rückblickend?",
+    "b": "<p>Im Trading-Journal lohnt es sich, <strong style=\"color:#CC66FF\">zu markieren, wann ein Trade von Nachrichten betroffen war</strong> — das hilft, die Leistung „normaler“ Marktsetups objektiv von solchen zu trennen, die durch äußere, unvorhersehbare Ereignisse gestört wurden.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Wie sieht eine Nachrichtenkerze optisch aus?",
+    "o": [
+     "Sie ist stets Doji-förmig, keine andere Form kommt vor",
+     "Sie unterscheidet sich in keiner Weise von normalen Kerzen",
+     "Ungewöhnlich großer Körper und/oder hohes Volumen gegenüber den umgebenden Kerzen",
+     "Sie hat in jedem Fall einen kleinen Körper und niedriges Volumen"
+    ],
+    "e": "Eine nachrichtengetriebene Kerze hat oft einen ungewöhnlich großen Körper und/oder hohes Volumen gegenüber den umgebenden."
+   },
+   {
+    "q": "Warum ist es wichtig, Nachrichtenkerzen nachträglich zu erkennen?",
+    "o": [
+     "Weil sie bei jedem Wert stets zur selben Zeit erscheinen",
+     "Es ist egal, stets eine völlig unnötige Analyse",
+     "Es hilft zu verstehen, dass ein äußeres Ereignis ein Muster „verdorben“ haben kann",
+     "Weil Nachrichtenkerzen den Chart in keiner Weise beeinflussen"
+    ],
+    "e": "Es hilft zu verstehen, dass ein Chartmuster von einem äußeren Ereignis beeinflusst worden sein kann, nicht von normaler Dynamik."
+   },
+   {
+    "q": "Warum ist es schwer, eine Strategie auf Nachrichtenkerzen zu bauen?",
+    "o": [
+     "Weil Nachrichten den Kurs in keinem Fall beeinflussen",
+     "Nachrichten sind per Definition unvorhersehbar und lassen sich nicht prognostizieren",
+     "Weil sie den Kurs stets ausnahmslos in dieselbe Richtung bewegen",
+     "Ist es nicht, sie sind jedes Mal leicht vorherzusagen"
+    ],
+    "e": "Nachrichtenkerzen sind unvorhersehbar, da die technische Analyse nicht prognostizieren kann, wann und wo unerwartete Nachrichten einschlagen."
+   },
+   {
+    "q": "Was sollte man im Journal mit nachrichtenbetroffenen Trades tun?",
+    "o": [
+     "Sie ignorieren und unter keinen Umständen festhalten",
+     "Die künftige Strategie allein darauf statt auf alles andere stützen",
+     "Sie stets sofort aus dem Journal löschen",
+     "Sie markieren, damit sich die Leistung „normaler“ Setups trennen lässt"
+    ],
+    "e": "Nachrichtenbetroffene Trades im Journal markieren, damit sie sich objektiv von normalen Setups trennen lassen."
+   },
+   {
+    "q": "Warum kann man nachrichtengetriebene Bewegungen gesondert einordnen?",
+    "o": [
+     "Sie entstehen durch äußere, unvorhersehbare Ereignisse, nicht durch die innere Marktdynamik",
+     "Weil sie ausnahmslos stets gleich große Bewegungen verursachen",
+     "Weil sie nur im Forex vorkommen, nie in anderen Anlageklassen",
+     "Es lohnt sich nicht, sie gesondert einzuordnen, sie sind stets gleich"
+    ],
+    "e": "Nachrichtengetriebene Bewegungen entstehen durch äußere, unvorhersehbare Ereignisse, anders als technische Muster aus innerer Marktdynamik."
+   }
+  ]
+ },
+ "127": {
+  "t": "ADX — Trendstärke messen",
+  "s": "Er misst die Stärke, nicht die Richtung",
+  "cards": [
+   {
+    "t": "Was ist der ADX?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">ADX (Average Directional Index)</strong> ist ein Indikator von 0–100, der misst, WIE STARK der aktuelle Trend ist — unabhängig davon, ob er aufwärts oder abwärts läuft.</p>"
+   },
+   {
+    "t": "Warum zeigt der ADX keine Richtung?",
+    "b": "<p>Der ADX misst nur die <strong style=\"color:#CC66FF\">Stärke</strong> — ein hoher ADX kann ebenso einen starken Anstieg wie einen starken Fall bedeuten. Für die Richtung braucht man eigene Werkzeuge (die DI+- und DI−-Linien oder einfach den Kurstrend).</p>"
+   },
+   {
+    "t": "Wie deutet man ADX-Niveaus?",
+    "b": "<p>Traditionell zeigen ADX-Werte <strong style=\"color:#CC66FF\">unter 25 einen schwachen/keinen Trend</strong> (Seitwärtsmarkt), über 25 einen sich verstärkenden Trend und über 50 einen sehr starken Trend.</p>"
+   },
+   {
+    "t": "Warum ist das für die Strategiewahl nützlich?",
+    "b": "<p>Bei niedrigem ADX (Seitwärtsmarkt) funktionieren <strong style=\"color:#CC66FF\">Range-Trading-Strategien</strong> womöglich besser; bei hohem ADX (starker Trend) können <strong style=\"color:#CC66FF\">Trendfolgestrategien</strong> wirksamer sein.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was misst der ADX?",
+    "o": [
+     "Die Trendstärke, unabhängig von der Richtung",
+     "Die gesamte Tagesprovision des Brokers",
+     "Das genaue Niveau des gesamten Tagesvolumens",
+     "Er bestimmt stets die genaue Trendrichtung"
+    ],
+    "e": "Der ADX misst die Trendstärke, unabhängig davon, ob der Trend auf- oder abwärts läuft."
+   },
+   {
+    "q": "Warum zeigt er für sich keine Richtung?",
+    "o": [
+     "Er misst die Stärke; ein hoher Wert kann Anstieg oder Fall bedeuten",
+     "Weil er nur im Forex anwendbar ist, sonst nirgends",
+     "Er zeigt stets nur Anstiege, nie Rückgänge",
+     "Weil sich der ADX nie ändert, er ist stets ein fester Wert"
+    ],
+    "e": "Der ADX misst nur die Stärke; ein hoher Wert kann einen Anstieg oder einen Fall bedeuten."
+   },
+   {
+    "q": "Was signalisiert ein ADX-Wert unter 25?",
+    "o": [
+     "Einen sehr starken, klaren Trend am Markt gerade jetzt",
+     "Eine garantierte, sofortige Umkehr in der nächsten Minute",
+     "Nichts, er hat keine echte, praktische Bedeutung",
+     "Einen schwachen Trend oder einen Seitwärtsmarkt"
+    ],
+    "e": "Ein ADX unter 25 signalisiert traditionell einen schwachen Trend oder einen Seitwärtsmarkt."
+   },
+   {
+    "q": "Welche Strategie passt zu einem hohen ADX?",
+    "o": [
+     "Den vollen Hebel um jeden Preis auszureizen",
+     "Eine Trendfolgestrategie",
+     "In einer solchen Lage gibt es nie eine relevante Strategie",
+     "Eine Range-Trading-, Seitwärtsmarkt-Strategie"
+    ],
+    "e": "Bei hohem ADX (starker Trend) können Trendfolgestrategien wirksamer sein."
+   },
+   {
+    "q": "Welche Strategie passt zu einem niedrigen ADX?",
+    "o": [
+     "Stets sofort maximalen Hebel einzusetzen",
+     "Keine relevante Strategie, dann lohnt sich Handeln nie",
+     "Eine Range-Trading-Strategie",
+     "Eine trendfolgende, langfristige Positionsstrategie"
+    ],
+    "e": "Bei niedrigem ADX (Seitwärtsmarkt) funktionieren Range-Trading-Strategien womöglich besser."
+   }
+  ]
+ },
+ "128": {
+  "t": "Heikin-Ashi-Kerzen",
+  "s": "Eine glatte, gemittelte Alternative zu normalen Kerzen",
+  "cards": [
+   {
+    "t": "Was ist Heikin Ashi?",
+    "b": "<p><strong style=\"color:#CC66FF\">Heikin Ashi</strong> (japanisch für „Durchschnittsbalken“) ist eine alternative Kerzenberechnung, die Kurse mit benachbarten Kerzen mittelt und so einen viel glatteren, leichter lesbaren Trend zeigt.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sich die Berechnung von normalen Kerzen?",
+    "b": "<p>Heikin-Ashi-Kerzen <strong style=\"color:#CC66FF\">zeigen nicht die echten Eröffnungs-/Schlusskurse</strong>, sondern eine mathematisch geglättete Version — daher taugen sie nicht für genaue kursbasierte Orders, nur zur Trendvisualisierung.</p>"
+   },
+   {
+    "t": "Warum lassen sich darauf Trends leichter erkennen?",
+    "b": "<p>Im Heikin-Ashi-Chart <strong style=\"color:#CC66FF\">erscheinen starke Trends als lange Serien gleichfarbiger Kerzen</strong>, ohne oder mit minimalen Dochten — die Trendrichtung ist weit klarer zu sehen als bei „verrauschten“ normalen Kerzen.</p>"
+   },
+   {
+    "t": "Warum ist es riskant, sich nur auf Heikin Ashi zu verlassen?",
+    "b": "<p>Weil Heikin Ashi <strong style=\"color:#CC66FF\">keine echten Kurse zeigt</strong>, musst du für genaue Ein-/Ausstiegsniveaus (z. B. einen Stop-Loss) zu normalen Kerzen oder anderen echten Kursdaten zurückwechseln.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Heikin Ashi?",
+    "o": [
+     "Eine genaue Kopie normaler Kerzen",
+     "Eines der kostenpflichtigen Abo-Pakete des Brokers",
+     "Eine alternative, geglättete Kerzenberechnung",
+     "Die Bezeichnung für den gewichteten Durchschnitt des Tagesvolumens"
+    ],
+    "e": "Heikin Ashi ist eine alternative, geglättete Kerzenberechnung, die Trends leichter lesbar macht."
+   },
+   {
+    "q": "Worin unterscheidet sich die Berechnung?",
+    "o": [
+     "Sie ist genau gleich",
+     "Sie zeigt nur das Volumen",
+     "Sie zeigt statt echter Eröffnung/Schluss eine geglättete Version",
+     "Sie lässt sich nur auf Wochencharts berechnen"
+    ],
+    "e": "Heikin Ashi zeigt eine mathematisch geglättete Version statt echter Kurse."
+   },
+   {
+    "q": "Warum lassen sich darauf Trends leichter erkennen?",
+    "o": [
+     "Starke Trends erscheinen als lange Serien gleichfarbiger Kerzen",
+     "Weil es stets den genauen Kurs zeigt",
+     "Ist es nicht, es ist genauso schwer",
+     "Weil es aus einer einzigen Kerze besteht"
+    ],
+    "e": "Im Heikin-Ashi-Chart erscheinen starke Trends klarer, als lange Serien gleichfarbiger Kerzen."
+   },
+   {
+    "q": "Warum ist es riskant, sich allein darauf zu verlassen?",
+    "o": [
+     "Weil es nur für Krypto funktioniert",
+     "Es zeigt keine echten Kurse, für genaue Niveaus muss man zurückwechseln",
+     "Ist es nicht, es reicht stets für sich",
+     "Weil es stets Fehlsignale gibt"
+    ],
+    "e": "Weil es nicht den echten Kurs zeigt, muss man für genaue Stop-Niveaus zu normalen Kerzen zurückwechseln."
+   },
+   {
+    "q": "Wofür eignet es sich vor allem?",
+    "o": [
+     "Zur Trendvisualisierung und Richtungsbestimmung",
+     "Zur genauen Messung des Tagesvolumens",
+     "Für genaue kursbasierte Orders",
+     "Um herauszufinden, was der Broker pro Trade berechnet"
+    ],
+    "e": "Heikin Ashi eignet sich vor allem zur Trendvisualisierung und zur klareren Bestimmung der Trendrichtung."
+   }
+  ]
+ },
+ "129": {
+  "t": "Der Renko-Chart",
+  "s": "Der Chart, der die Zeit völlig ignoriert",
+  "cards": [
+   {
+    "t": "Was ist ein Renko-Chart?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Renko-Chart</strong> ist ein alternativer Charttyp aus BAUSTEINEN — ein neuer Baustein erscheint nur, wenn sich der Kurs um einen vorab festgelegten Betrag bewegt, UNABHÄNGIG davon, wie viel Zeit vergangen ist.</p>"
+   },
+   {
+    "t": "Wie unterscheidet er sich grundlegend vom normalen Kerzenchart?",
+    "b": "<p>Ein normaler Chart zeichnet für jede <strong style=\"color:#CC66FF\">Zeiteinheit</strong> (z. B. alle 5 Minuten) eine Kerze, egal ob sich der Kurs bewegt hat — ein Renko-Chart ignoriert die Zeit dagegen völlig und konzentriert sich nur auf die Kursbewegung.</p>"
+   },
+   {
+    "t": "Warum hilft er, „Rauschen“ herauszufiltern?",
+    "b": "<p>Weil ein Renko-Baustein nur bei bedeutender Kursbewegung erscheint, <strong style=\"color:#CC66FF\">werden winzige, unbedeutende Schwankungen (Rauschen) automatisch herausgefiltert</strong> — das kann eine sauberere, einfachere Trenddarstellung ergeben.</p>"
+   },
+   {
+    "t": "Was ist der Nachteil des Zeitinformationsverlusts?",
+    "b": "<p>Weil ein Renko-Chart <strong style=\"color:#CC66FF\">nicht zeigt, wie viel Zeit</strong> zwischen zwei Bausteinen verging, verlierst du die Information, ob eine Bewegung schnell oder langsam geschah — was für manche Strategien zählen kann.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Worauf beruht ein Renko-Chart?",
+    "o": [
+     "Auf Kerzen in festen Zeitabständen",
+     "Auf der genauen Messung vergangener Minuten oder Stunden",
+     "Auf vorab festgelegten Kursbewegungsbeträgen in Form von Bausteinen",
+     "Darauf, wie viel der Broker pro Tag in Forint abrechnet"
+    ],
+    "e": "Ein Renko-Chart besteht aus Bausteinen; ein neuer erscheint erst nach einer vorab festgelegten Kursbewegung."
+   },
+   {
+    "q": "Worin unterscheidet er sich von einem normalen Kerzenchart?",
+    "o": [
+     "Er ignoriert die Zeit völlig und konzentriert sich nur auf den Kurs",
+     "Ein Renko-Chart ist nur im Forex anwendbar",
+     "Zwischen beiden besteht kein wesentlicher Unterschied",
+     "Ein Renko-Chart ist stets viel farbiger als ein normaler"
+    ],
+    "e": "Ein normaler Chart folgt der Zeit; Renko ignoriert sie völlig."
+   },
+   {
+    "q": "Warum hilft er, Rauschen herauszufiltern?",
+    "o": [
+     "Weil ein Renko-Chart stets falsche, verzerrte Daten zeigt",
+     "Weil ein Renko-Chart auf keine Kursbewegung reagiert",
+     "Tut er nicht, er zeigt so viel Rauschen wie jeder andere Chart",
+     "Ein neuer Baustein erscheint nur bei bedeutender Bewegung, kleine Schwankungen fallen weg"
+    ],
+    "e": "Weil ein Baustein nur bei bedeutender Bewegung erscheint, werden kleine, unbedeutende Schwankungen herausgefiltert."
+   },
+   {
+    "q": "Was ist der Nachteil fehlender Zeitinformation?",
+    "o": [
+     "Kein Nachteil, für den Trader stets ein Vorteil",
+     "Man verliert die Information, wie schnell eine Bewegung geschah",
+     "Weil ein Renko-Chart den aktuellen Kurs nie zeigt",
+     "Weil ein Renko-Chart dem Trader stets falsche Daten gibt"
+    ],
+    "e": "Ein Renko-Chart zeigt nicht, wie viel Zeit verging, wodurch die Information über das Bewegungstempo verloren geht."
+   },
+   {
+    "q": "Wann erscheint ein neuer Baustein?",
+    "o": [
+     "Automatisch nach jeder festgelegten Zeiteinheit, stets",
+     "Nur genau einmal am Tag, allein bei der Eröffnung",
+     "Nur wenn der Kurs eine vorab festgelegte Schwelle erreicht",
+     "Nie, die Bausteine bleiben für immer fest und unverändert"
+    ],
+    "e": "Ein neuer Baustein erscheint nur, wenn der Kurs eine vorab festgelegte Bewegungsschwelle erreicht."
+   }
+  ]
+ },
+ "130": {
+  "t": "Diamond Top und Diamond Bottom",
+  "s": "Das seltene, aber beachtenswerte Diamantmuster",
+  "cards": [
+   {
+    "t": "Was ist ein Diamond Top?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Diamond Top</strong> (Diamant-Top) ist ein seltenes Umkehrmuster aus einer sich erst weitenden, dann verengenden Form — optisch wie ein Diamant, am Ende eines Aufwärtstrends.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"54.0\" y1=\"70.0\" x2=\"54.0\" y2=\"94.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"46.0\" y=\"78.3\" width=\"16\" height=\"12.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"86.0\" y1=\"36.9\" x2=\"86.0\" y2=\"94.9\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"53.4\" width=\"16\" height=\"24.9\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"70.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"36.9\" width=\"16\" height=\"16.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"28.6\" x2=\"150.0\" y2=\"94.9\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"36.9\" width=\"16\" height=\"41.4\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"45.1\" x2=\"182.0\" y2=\"103.1\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"70.0\" width=\"16\" height=\"8.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"61.7\" x2=\"214.0\" y2=\"111.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"70.0\" width=\"16\" height=\"24.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"246.0\" y1=\"86.6\" x2=\"246.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"238.0\" y=\"94.9\" width=\"16\" height=\"16.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Diamond Top: eine Formation, die sich erst weitet, dann verengt</p>"
+   },
+   {
+    "t": "Das Muster hat zwei Phasen",
+    "b": "<p>Die erste Hälfte eines Diamanten ähnelt einem <strong style=\"color:#CC66FF\">sich weitenden Dreieck</strong> (immer größere Ausschläge), die zweite einem <strong style=\"color:#CC66FF\">sich verengenden Dreieck</strong> (immer kleinere Ausschläge) — zusammen ergibt das die Diamantform.</p>"
+   },
+   {
+    "t": "Warum ist dieses Muster selten?",
+    "b": "<p>Der Diamant <strong style=\"color:#CC66FF\">kommt in sauberer Form relativ selten</strong> an echten Märkten vor — viele Trader begegnen ihm nie live, es lohnt sich aber, ihn zu erkennen, falls er erscheint.</p>"
+   },
+   {
+    "t": "Was signalisiert ein Diamond Bottom?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Diamond Bottom</strong> ist sein Spiegelbild am Ende eines Abwärtstrends — ebenso selten, kann aber eine bullische Umkehr signalisieren, wenn er sich bildet und bestätigt wird.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet ein Diamond Top optisch?",
+    "o": [
+     "Nur ein scharfes Hoch ohne weiteres charakteristisches Element",
+     "Kurs in einem gleichmäßig engen Band mit unveränderten Ausschlägen",
+     "Ein Kanal zwischen zwei parallelen Linien",
+     "Eine Formation, die sich erst weitet, dann verengt und einem Diamanten ähnelt"
+    ],
+    "e": "Ein Diamond Top besteht aus einer sich erst weitenden, dann verengenden Form, die optisch einem Diamanten ähnelt."
+   },
+   {
+    "q": "Welche zwei Phasen hat das Diamantmuster?",
+    "o": [
+     "Einen sich weitenden, dann einen sich verengenden dreiecksartigen Teil",
+     "Nur eine Phase, ganz ohne getrennte Abschnitte",
+     "Zwei gleich große parallele Linien, die sich nie treffen",
+     "Nur zufällige, musterlose Bewegung, ganz ohne Logik"
+    ],
+    "e": "Die erste Hälfte eines Diamanten ähnelt einem sich weitenden, die zweite einem sich verengenden Dreieck."
+   },
+   {
+    "q": "Warum ist das Diamantmuster selten?",
+    "o": [
+     "Weil es nur theoretisch ist und praktisch nie existiert",
+     "Weil es nur bei Kryptowährungen vorkommt, nie in anderen Anlageklassen",
+     "Es kommt in sauberer Form an echten Märkten relativ selten vor",
+     "Ist es nicht, es erscheint täglich bei jedem Wert ausnahmslos"
+    ],
+    "e": "Der Diamant kommt in sauberer Form an echten Märkten relativ selten vor."
+   },
+   {
+    "q": "Was signalisiert ein Diamond Top typischerweise?",
+    "o": [
+     "Stets einen sofortigen, scharfen Sturz in der nächsten Minute, garantiert",
+     "Eine mögliche Umkehr am Ende eines Aufwärtstrends",
+     "Stets ausnahmslos einen weiteren Anstieg",
+     "Nichts, es ist nur Chartdekoration ohne echte Bedeutung"
+    ],
+    "e": "Ein Diamond Top ist ein Umkehrmuster am Ende eines Aufwärtstrends und signalisiert eine mögliche Wende nach unten."
+   },
+   {
+    "q": "Was ist ein Diamond Bottom?",
+    "o": [
+     "Ein Maß des Tagesdurchschnittskurses, das auch die Brokerprovision beeinflusst",
+     "Das Spiegelbild des Diamond Top, am Ende eines Abwärtstrends, mit bullischem Signal",
+     "Ein technischer Indikator, der den Tagesdurchschnittskurs stets genau verfolgt",
+     "In jeder Hinsicht genau dasselbe wie ein Diamond Top"
+    ],
+    "e": "Ein Diamond Bottom spiegelt den Diamond Top, erscheint am Ende eines Abwärtstrends und kann eine bullische Umkehr signalisieren."
+   }
+  ]
+ },
+ "131": {
+  "t": "Die Begriffe Throwback und Pullback",
+  "s": "Zwei Arten von Retests nach einem Ausbruch",
+  "cards": [
+   {
+    "t": "Was ist ein Pullback?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Pullback</strong> liegt vor, wenn der Kurs nach dem Bruch einer UNTERSTÜTZUNG (nach unten) zurückkommt und die frühere Unterstützung (jetzt Widerstand) von unten testet, bevor er weiter fällt.</p>"
+   },
+   {
+    "t": "Was ist ein Throwback?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Throwback</strong> ist sein Spiegelbild: Nach dem Bruch eines WIDERSTANDS (nach oben) kommt der Kurs zurück und testet den früheren Widerstand (jetzt Unterstützung) von oben, bevor er weiter steigt.</p>"
+   },
+   {
+    "t": "Warum zählt das als praktische Anwendung des Rollentauschs?",
+    "b": "<p>Beide Phänomene zeigen das früher gelernte Prinzip des <strong style=\"color:#CC66FF\">Rollentauschs</strong> in Aktion — ob der Retest gelingt (ob das Niveau seine neue Rolle hält), kann bestätigen oder infrage stellen, ob der Ausbruch echt war.</p>"
+   },
+   {
+    "t": "Warum kann das einen besseren Einstieg bieten als der Ausbruch selbst?",
+    "b": "<p>Viele Trader steigen <strong style=\"color:#CC66FF\">im Moment des Pullbacks/Throwbacks</strong> statt beim Ausbruch ein — das kann einen engeren Stop-Loss und ein besseres Chance-Risiko-Verhältnis erlauben als ein Einstieg mitten im Ausbruch.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Pullback?",
+    "o": [
+     "Wenn der Kurs nach einem Widerstand von oben zurückkommt",
+     "Wenn der Kurs nach dem Bruch einer Unterstützung zurückkommt und sie von unten testet",
+     "Die pflichtmäßige monatliche Prüfung der Backtest-Ergebnisse",
+     "Der Tagesbericht des Brokers"
+    ],
+    "e": "Ein Pullback liegt vor, wenn der Kurs nach dem Bruch einer Unterstützung nach unten zurückkommt und sie von unten testet."
+   },
+   {
+    "q": "Was ist ein Throwback?",
+    "o": [
+     "Wenn der Kurs nach dem Bruch eines Widerstands zurückkommt und ihn von oben testet",
+     "Die Bezeichnung für das Erreichen des Tageslimits",
+     "Ein technischer Fehler im Chart",
+     "Dasselbe wie ein Pullback"
+    ],
+    "e": "Ein Throwback liegt vor, wenn der Kurs nach dem Bruch eines Widerstands nach oben zurückkommt und ihn von oben testet."
+   },
+   {
+    "q": "Welches Prinzip zeigen Pullbacks/Throwbacks?",
+    "o": [
+     "Den täglichen Wirtschaftskalender",
+     "Das Prinzip des Rollentauschs",
+     "Das Ausführungsmodell des Brokers",
+     "Die Kelly-Formel zur Einsatzbemessung"
+    ],
+    "e": "Pullbacks und Throwbacks zeigen den Rollentausch: alte Unterstützung wird Widerstand und umgekehrt."
+   },
+   {
+    "q": "Warum kann ein Retest einen besseren Einstieg bieten als der Ausbruch selbst?",
+    "o": [
+     "Weil er Gewinn garantiert",
+     "Kann er nicht, er ist stets schlechter",
+     "Weil man beim Ausbruch nie einsteigen kann",
+     "Er kann einen engeren Stop und ein besseres Chance-Risiko erlauben"
+    ],
+    "e": "Ein Einstieg beim Retest kann einen engeren Stop und ein besseres Chance-Risiko-Verhältnis erlauben."
+   },
+   {
+    "q": "Was bestätigt ein erfolgreicher Retest?",
+    "o": [
+     "Dass der Ausbruch echt war",
+     "Nichts — Retests sind reiner Zufall",
+     "Dass der Ausbruch falsch war",
+     "Wie viel an einem durchschnittlichen Tag gehandelt wird"
+    ],
+    "e": "Ein erfolgreicher Retest kann bestätigen, dass der ursprüngliche Ausbruch echt war, wenn das Niveau seine neue Rolle hält."
+   }
+  ]
+ },
+ "138": {
+  "t": "Grundlagen der Elliott-Wellen-Theorie",
+  "s": "Fünf Wellen vor, drei zurück — der Rhythmus des Marktes",
+  "cards": [
+   {
+    "t": "Was ist die Kernidee der Elliott-Wellen-Theorie?",
+    "b": "<p>Nach der <strong style=\"color:#CC66FF\">Elliott-Wellen-Theorie</strong> bewegen sich Marktkurse in wiederkehrenden, erkennbaren Wellenmustern, die den Rhythmus der Massenpsychologie widerspiegeln.</p>"
+   },
+   {
+    "t": "Die 5-Wellen-Impulsphase",
+    "b": "<p>In Richtung des Haupttrends besteht die Bewegung aus <strong style=\"color:#CC66FF\">5 Wellen</strong> (1, 2, 3, 4, 5 — wobei 1, 3 und 5 mit dem Trend laufen und 2 und 4 als Korrekturwellen dagegen).</p>"
+   },
+   {
+    "t": "Die 3-Wellen-Korrekturphase",
+    "b": "<p>Auf den 5-Wellen-Impuls folgt eine <strong style=\"color:#CC66FF\">3-Wellen-Korrektur</strong> (A, B, C bezeichnet) — sie läuft gegen den Trend, bevor eine neue Impulsphase beginnt.</p>"
+   },
+   {
+    "t": "Warum ist diese Theorie in der Praxis schwierig und umstritten?",
+    "b": "<p>Das Zählen von Elliott-Wellen ist <strong style=\"color:#CC66FF\">extrem subjektiv</strong> — verschiedene Trader können denselben Chart unterschiedlich „zählen“, was eine objektive, beständige Anwendung schwer macht.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Kernidee der Elliott-Wellen-Theorie?",
+    "o": [
+     "Marktkurse bewegen sich in wiederkehrenden, erkennbaren Wellenmustern",
+     "Der Markt bewegt sich völlig zufällig, nie mit Muster",
+     "Der Markt zeigt in keinem Fall eine wiederkehrende Struktur",
+     "Nur das Volumen bestimmt den Kurs, kein anderer Faktor"
+    ],
+    "e": "Die Elliott-Wellen-Theorie besagt, dass sich Marktkurse in wiederkehrenden, erkennbaren Wellenmustern bewegen."
+   },
+   {
+    "q": "Aus wie vielen Wellen besteht die Impulsphase in Haupttrendrichtung?",
+    "o": [
+     "7 Wellen, die häufigste Standardzahl dieser Phase",
+     "5 Wellen",
+     "3 Wellen, keine andere Zahl kommt in dieser Phase vor",
+     "Nur 1 Welle, ohne weiteres Element in der Impulsphase"
+    ],
+    "e": "In Haupttrendrichtung besteht die Bewegung aus 5 Wellen: 1, 3 und 5 mit dem Trend, 2 und 4 dagegen."
+   },
+   {
+    "q": "Aus wie vielen Wellen besteht die Korrekturphase?",
+    "o": [
+     "Nur 1 Welle, ohne weiteres Element in der Korrekturphase",
+     "3 Wellen (A, B, C)",
+     "5 Wellen, genau so viele wie die Impulsphase",
+     "10 Wellen, für diese Phase extrem viele"
+    ],
+    "e": "Die Korrekturphase hat 3 Wellen (A, B, C) und läuft gegen den Trend."
+   },
+   {
+    "q": "Warum ist die praktische Anwendung der Elliott-Wellen-Theorie umstritten?",
+    "o": [
+     "Weil die Theorie auf keinen Markt praktisch anwendbar ist",
+     "Das Wellenzählen ist sehr subjektiv; Trader können es unterschiedlich deuten",
+     "Ist sie nicht, sie ist für jeden Trader stets klar und objektiv",
+     "Weil sie nur im Forex sinnvoll ist, nie in anderen Anlageklassen"
+    ],
+    "e": "Das Zählen von Elliott-Wellen ist extrem subjektiv, was eine objektive, beständige Anwendung schwer macht."
+   },
+   {
+    "q": "Welche Wellen laufen in einer Impulsphase in Trendrichtung?",
+    "o": [
+     "Keine Welle läuft mit dem Trend, alle dagegen",
+     "Die Wellen 1, 3 und 5",
+     "Nur die Wellen 2 und 4, keine andere läuft in diese Richtung",
+     "Nur Welle 5, keine andere läuft je mit dem Trend"
+    ],
+    "e": "In der Impulsphase laufen die Wellen 1, 3 und 5 mit dem Trend, die Wellen 2 und 4 sind Korrekturen."
+   }
+  ]
+ },
+ "139": {
+  "t": "Hammer und Shooting Star",
+  "s": "Zwei konkrete, benannte Varianten des Pin Bar",
+  "cards": [
+   {
+    "t": "Was ist ein Hammer?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Hammer</strong> ist eine Kerze mit langem unterem Docht und kleinem oberem Körper, die am ENDE eines Abwärtstrends erscheint — sie kann am Marktboden eine bullische Umkehr signalisieren.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"25.6\" width=\"16\" height=\"6.8\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Hammer: langer unterer Docht, am Ende eines Abwärtstrends</p>"
+   },
+   {
+    "t": "Was ist ein Shooting Star?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Shooting Star</strong> (Sternschnuppe) ist sein Spiegelbild: eine Kerze mit langem oberem Docht und kleinem unterem Körper am ENDE eines Aufwärtstrends — er kann eine bärische Umkehr signalisieren.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"109.7\" width=\"16\" height=\"12.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Shooting Star: langer oberer Docht, am Ende eines Aufwärtstrends</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom umgekehrten Hammer?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">umgekehrter Hammer</strong> (Inverted Hammer) hat dieselbe Form wie ein Shooting Star (langer oberer Docht), erscheint aber am ENDE eines Abwärtstrends — der Unterschied liegt im KONTEXT, nicht in der Kerzenform.</p>"
+   },
+   {
+    "t": "Warum ist die Lage im Trend entscheidend, nicht nur die Form?",
+    "b": "<p>Dieselbe Kerzenform <strong style=\"color:#CC66FF\">kann völlig Verschiedenes bedeuten</strong>, je nachdem, wo sie im Trend erscheint — die Form allein reicht nie; der Kontext (wo wir im Trend stehen) zählt genauso.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Wo erscheint das Hammer-Muster typischerweise?",
+    "o": [
+     "Mitten in einem Aufwärtstrend, nie in einer anderen Lage",
+     "Nur in einem Seitwärtsmarkt, nie bei anderen Trendarten",
+     "Am Ende eines Abwärtstrends",
+     "Nur in der ersten Minute des Tages, nie zu anderer Zeit"
+    ],
+    "e": "Der Hammer erscheint typischerweise am Ende eines Abwärtstrends und signalisiert eine bullische Umkehr."
+   },
+   {
+    "q": "Wo erscheint der Shooting Star typischerweise?",
+    "o": [
+     "Am Ende eines Aufwärtstrends",
+     "Nur mitten am Tag, nie zu anderer Zeit",
+     "Am Ende eines Abwärtstrends, nie in anderer Lage",
+     "In keinem Kontext, ein rein theoretisches Muster"
+    ],
+    "e": "Der Shooting Star erscheint typischerweise am Ende eines Aufwärtstrends und signalisiert eine bärische Umkehr."
+   },
+   {
+    "q": "Worin unterscheidet sich der umgekehrte Hammer vom Shooting Star?",
+    "o": [
+     "Gar nicht, beide sind in jeder Hinsicht genau gleich",
+     "Der umgekehrte Hammer ist stets größer als der Shooting Star",
+     "Gleiche Form, aber anderer Kontext (Lage im Trend)",
+     "Der umgekehrte Hammer kommt nur im Forex vor, nie anderswo"
+    ],
+    "e": "Der umgekehrte Hammer hat dieselbe Form wie der Shooting Star, erscheint aber am Ende eines Abwärtstrends, im umgekehrten Kontext."
+   },
+   {
+    "q": "Warum zählt der Kontext manchmal mehr als die Kerzenform?",
+    "o": [
+     "Tut er nicht, nur die Form zählt, ausnahmslos",
+     "Weil der Kontext bei keinem Kerzenmuster zählt",
+     "Weil jede Kerzenform unabhängig vom Kontext stets dasselbe bedeutet",
+     "Dieselbe Form kann je nach Lage im Trend Verschiedenes bedeuten"
+    ],
+    "e": "Dieselbe Kerzenform kann je nach Position im Trend völlig Verschiedenes bedeuten."
+   },
+   {
+    "q": "Welches Muster hat einen langen unteren Docht am Ende eines Abwärtstrends?",
+    "o": [
+     "Hammer",
+     "Engulfing, das stets aus zwei Kerzen besteht, nicht aus einer",
+     "Shooting Star, der eigentlich stets am Ende eines Aufwärtstrends erscheint",
+     "Doji, der stets symmetrische Dochte auf beiden Seiten hat"
+    ],
+    "e": "Das Muster mit langem unterem Docht am Ende eines Abwärtstrends ist der Hammer, als bullisches Signal gedeutet."
+   }
+  ]
+ },
+ "140": {
+  "t": "Tweezer Top und Tweezer Bottom",
+  "s": "Zwei Kerzen mit gleichem Hoch oder Tief",
+  "cards": [
+   {
+    "t": "Was ist ein Tweezer Top?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Tweezer Top</strong> (Pinzetten-Top) ist ein Zwei-Kerzen-Muster, bei dem die Hochs beider Kerzen NAHEZU GENAU gleich hoch sind — am Ende eines Aufwärtstrends als bärisches Signal.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"48.2\" width=\"16\" height=\"72.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"120.8\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"41.0\" width=\"16\" height=\"58.0\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Tweezer Top: zwei Kerzen mit gleichem Hoch</p>"
+   },
+   {
+    "t": "Was ist ein Tweezer Bottom?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Tweezer Bottom</strong> ist sein Spiegelbild: zwei Kerzen mit nahezu genau gleichen Tiefs — am Ende eines Abwärtstrends, als bullisches Signal.</p>"
+   },
+   {
+    "t": "Warum signalisiert er ein starkes Niveau?",
+    "b": "<p>Dass der Kurs <strong style=\"color:#CC66FF\">zweimal hintereinander genau am selben Niveau stoppte</strong>, deutet stark darauf hin, dass dort echte, bedeutende Unterstützung/Widerstand liegt — der Markt „versuchte es zweimal“ und stockte beide Male an derselben Stelle.</p>"
+   },
+   {
+    "t": "Warum ist das Signal stärker, wenn die beiden Kerzen entgegengesetzte Farben haben?",
+    "b": "<p>Ist beim Tweezer Top die erste Kerze <strong style=\"color:#CC66FF\">grün und die zweite rot</strong> (der Stimmungsumschwung zeigt sich auch im Farbwechsel), kann das Signal noch verlässlicher sein, als wenn beide dieselbe Farbe hätten.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet einen Tweezer Top?",
+    "o": [
+     "Drei gleich große Kerzen derselben Farbe hintereinander",
+     "Zwei Kerzen mit nahezu gleichem Hoch am Ende eines Aufwärtstrends",
+     "Ein Muster aus nur einer einzelnen Kerze im Chart",
+     "Zwei Kerzen mit völlig unterschiedlicher, unpassender Höhe"
+    ],
+    "e": "Ein Tweezer Top sind zwei Kerzen mit nahezu gleichem Hoch am Ende eines Aufwärtstrends."
+   },
+   {
+    "q": "Warum signalisiert das Tweezer-Muster ein starkes Niveau?",
+    "o": [
+     "Der Kurs stockte zweimal an derselben Stelle, was auf ein echtes Niveau deutet",
+     "Es signalisiert nichts, nur ein bedeutungsloser Zufall",
+     "Weil es aus einer einzigen Kerze ohne eigene Bedeutung besteht",
+     "Weil das Tweezer-Muster stets ein falsches, irreführendes Signal gibt"
+    ],
+    "e": "Stockt der Kurs zweimal am selben Niveau, kann das auf echte Unterstützung/Widerstand hindeuten."
+   },
+   {
+    "q": "Warum ist es stärker, wenn die beiden Kerzen verschiedenfarbig sind?",
+    "o": [
+     "Weil gleichfarbige Kerzen stets ein stärkeres Signal geben",
+     "Weil die Farbe eine rein ästhetische Frage ist",
+     "Entgegengesetzte Farben können auch einen Stimmungsumschwung signalisieren",
+     "Kann es nicht, die Farbe zählt in keinem Fall"
+    ],
+    "e": "Entgegengesetzte Farben können auch einen Stimmungsumschwung signalisieren und das Signal stärken."
+   },
+   {
+    "q": "Was ist ein Tweezer Bottom?",
+    "o": [
+     "Der offizielle, angekündigte Schluss des Handelstags",
+     "Das Spiegelbild des Tweezer Top, am Ende eines Abwärtstrends, mit bullischem Signal",
+     "Zwei gleich hohe Hochs mit bärischem Signal",
+     "In jeder Hinsicht genau dasselbe wie ein Tweezer Top"
+    ],
+    "e": "Ein Tweezer Bottom spiegelt den Tweezer Top, am Ende eines Abwärtstrends, mit bullischem Signal."
+   },
+   {
+    "q": "In welchem Kontext ist dieses Muster am bedeutsamsten?",
+    "o": [
+     "Es ist stets unbedeutend und nie zu berücksichtigen",
+     "An einem wichtigen Niveau, am Ende eines Trends",
+     "Mitten in einem Seitwärtsmarkt, unabhängig vom Niveau",
+     "Nur mitten in einem Seitwärtsmarkt, ohne Kontext"
+    ],
+    "e": "Wie andere Signale ist das Tweezer-Muster am Ende eines Trends an einem wichtigen Niveau am bedeutsamsten."
+   }
+  ]
+ },
+ "141": {
+  "t": "Volumenklimax (Buying/Selling Climax)",
+  "s": "Wenn das höchste Volumen das Ende einer Bewegung markieren kann",
+  "cards": [
+   {
+    "t": "Was ist ein Buying Climax?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Buying Climax</strong> (Kaufhöhepunkt) tritt ein, wenn der Kurs am Ende eines langen Anstiegs bei EXTREM hohem Volumen ein neues Hoch erreicht — viele „flüchten“ dann panisch in den Markt, aus Angst, etwas zu verpassen.</p>"
+   },
+   {
+    "t": "Warum kann er eher eine Umkehr als eine Fortsetzung signalisieren?",
+    "b": "<p>Extrem hohes Volumen am Ende einer langen Bewegung bedeutet oft, dass <strong style=\"color:#CC66FF\">auch die letzten, späten Käufer eingestiegen sind</strong> — wenn alle, die hinein wollten, schon drin sind, wer treibt den Kurs dann noch höher?</p>"
+   },
+   {
+    "t": "Was ist ein Selling Climax?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Selling Climax</strong> (Verkaufshöhepunkt) ist das Spiegelbild: Am Ende eines langen Falls erreicht der Kurs bei extrem hohem Volumen ein neues Tief — die Erschöpfung der Panikverkäufe kann oft eine nahende Umkehr signalisieren.</p>"
+   },
+   {
+    "t": "Warum auch bei diesem Signal Vorsicht?",
+    "b": "<p>Ein Klimax <strong style=\"color:#CC66FF\">garantiert keine sofortige Umkehr</strong> — es lohnt sich, auf Bestätigung zu warten (z. B. sinkendes Volumen in den Folgetagen oder eine Kerze in Gegenrichtung), bevor man allein darauf entscheidet.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Buying Climax?",
+    "o": [
+     "Ein neues Hoch bei extremem Volumen am Ende eines langen Anstiegs",
+     "Ein langsamer Anstieg mit niedrigem Volumen nach einer Seitwärtsphase",
+     "Die Bezeichnung des täglichen Eröffnungskurses",
+     "Ein langsamer Anstieg bei niedrigem Volumen"
+    ],
+    "e": "Ein Buying Climax ist ein bei extremem Volumen erreichtes neues Hoch am Ende eines langen Anstiegs."
+   },
+   {
+    "q": "Warum kann ein Buying Climax eine Umkehr signalisieren?",
+    "o": [
+     "Weil Volumen nie zählt",
+     "Er signalisiert stets nur Fortsetzung",
+     "Weil ein Klimax stets falsche Daten sind",
+     "Die letzten Käufer sind eingestiegen, es bleiben weniger zum Weitertreiben"
+    ],
+    "e": "Extremes Volumen kann zeigen, dass die letzten Käufer eingestiegen sind und weniger übrig bleiben, um den Kurs höher zu treiben."
+   },
+   {
+    "q": "Was ist ein Selling Climax?",
+    "o": [
+     "Ein langsamer Fall bei niedrigem Volumen",
+     "Extremes Volumen am Ende eines langen Falls, bei einem neuen Tief",
+     "Dasselbe wie ein Buying Climax",
+     "Der Jahresbericht des Brokers"
+    ],
+    "e": "Ein Selling Climax ist ein bei extremem Volumen erreichtes neues Tief am Ende eines langen Falls."
+   },
+   {
+    "q": "Warum nach einem Klimaxsignal auf Bestätigung warten?",
+    "o": [
+     "Unnötig, man kann sofort handeln",
+     "Weil ein Klimax stets zwei Wochen dauert",
+     "Weil das Gesetz Warten vorschreibt",
+     "Eine sofortige Umkehr ist nicht garantiert, Warten lohnt sich"
+    ],
+    "e": "Ein Klimax garantiert keine sofortige Umkehr, daher auf Bestätigung warten (sinkendes Volumen, Gegenkerze)."
+   },
+   {
+    "q": "Was verbindet die beiden Klimaxarten?",
+    "o": [
+     "Beide sind Brokermanipulation",
+     "Beide sind mögliche Erschöpfungssignale durch extremes Volumen",
+     "Nichts, völlig unverbundene Phänomene",
+     "Beide kommen nur freitags vor"
+    ],
+    "e": "Beide Klimaxarten sind Ereignisse bei extremem Volumen, die eine mögliche Erschöpfung der Bewegung signalisieren."
+   }
+  ]
+ },
+ "142": {
+  "t": "Das Megaphon-Muster (Broadening Formation)",
+  "s": "Wenn der Markt immer unberechenbarer wird",
+  "cards": [
+   {
+    "t": "Was ist das Megaphon-Muster?",
+    "b": "<p>Das <strong style=\"color:#CC66FF\">Megaphon (Broadening Formation)</strong> ist das Gegenteil eines Dreiecks: Der Kurs bewegt sich in einer sich immer WEITENDEN Spanne, mit immer höheren Hochs und immer tieferen Tiefs.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"86.0\" y1=\"61.7\" x2=\"86.0\" y2=\"78.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"78.0\" y=\"67.2\" width=\"16\" height=\"5.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"118.0\" y1=\"53.4\" x2=\"118.0\" y2=\"89.3\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"61.7\" width=\"16\" height=\"19.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"39.6\" x2=\"150.0\" y2=\"100.4\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"53.4\" width=\"16\" height=\"41.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"25.8\" x2=\"182.0\" y2=\"114.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"45.1\" width=\"16\" height=\"63.5\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"214.0\" y1=\"12.0\" x2=\"214.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"206.0\" y=\"34.1\" width=\"16\" height=\"88.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Megaphon: eine sich immer weitende, weniger berechenbare Kursspanne</p>"
+   },
+   {
+    "t": "Was signalisiert es über die Marktstimmung?",
+    "b": "<p>Die sich weitende Spanne signalisiert <strong style=\"color:#CC66FF\">steigende Unsicherheit und emotionale Stimmungsschwankungen</strong> unter den Marktteilnehmern — eine immer größere Uneinigkeit über den echten Wert des Werts.</p>"
+   },
+   {
+    "t": "Warum ist dieses Muster schwer zu handeln?",
+    "b": "<p>Weil das Megaphon <strong style=\"color:#CC66FF\">keinen klaren, sich verengenden Ausbruchspunkt hat</strong>, ist das Timing eines Einstiegs viel schwerer als bei einem Dreieck — Unberechenbarkeit ist gerade das Wesen des Musters.</p>"
+   },
+   {
+    "t": "Warum ist es für die meisten Trader riskanter?",
+    "b": "<p>Wegen der steigenden Volatilität trägt das Megaphon <strong style=\"color:#CC66FF\">größeres Risiko</strong> als die meisten anderen Chartmuster — viele erfahrene Trader meiden Märkte mit solch unberechenbaren Mustern lieber.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Megaphon (Broadening Formation)?",
+    "o": [
+     "Nur flache, unveränderte Bewegung ohne weiteres Merkmal",
+     "Zwei parallele Geraden, die nie auseinanderlaufen",
+     "Eine sich immer weiter verengende Kursspanne",
+     "Eine sich immer weitende Spanne mit höheren Hochs und tieferen Tiefs"
+    ],
+    "e": "Das Megaphon ist eine sich immer weitende Kursspanne mit immer höheren Hochs und tieferen Tiefs."
+   },
+   {
+    "q": "Inwiefern ist das Megaphon das Gegenteil eines Dreiecks?",
+    "o": [
+     "Ist es nicht, beide sind in jeder Hinsicht gleich",
+     "Ein Dreieck verengt sich, ein Megaphon weitet sich",
+     "Ein Megaphon ist stets kleiner als jedes Dreieck",
+     "Nur die Farben unterscheiden sich, alles andere ist gleich"
+    ],
+    "e": "Das Megaphon ist das Gegenteil eines Dreiecks: Ein Dreieck zeigt eine sich verengende Spanne, ein Megaphon eine sich weitende."
+   },
+   {
+    "q": "Was signalisiert das Megaphon über die Marktstimmung?",
+    "o": [
+     "Nichts, nur zufällige Bewegung ohne Bedeutung im Chart",
+     "Steigende Unsicherheit und Uneinigkeit unter den Teilnehmern",
+     "Völlige Ruhe und Einigkeit unter den Marktteilnehmern",
+     "Stets ausnahmslos eine sofortige Trendumkehr"
+    ],
+    "e": "Die sich weitende Spanne signalisiert steigende Unsicherheit und wachsende Uneinigkeit unter den Marktteilnehmern."
+   },
+   {
+    "q": "Warum ist das Megaphon schwer zu handeln?",
+    "o": [
+     "Weil es rein theoretisch ist und praktisch nie vorkommt",
+     "Ist es nicht, es ist stets so leicht wie jedes andere Muster",
+     "Es gibt keinen klaren, sich verengenden Ausbruchspunkt, was das Timing erschwert",
+     "Weil das Megaphon sich nie bewegt und auf festem Kurs bleibt"
+    ],
+    "e": "Das Megaphon hat keinen klaren, sich verengenden Ausbruchspunkt, was das Einstiegstiming viel schwerer macht."
+   },
+   {
+    "q": "Warum meiden viele erfahrene Trader Megaphon-Märkte?",
+    "o": [
+     "Steigende Volatilität bedeutet höheres Risiko als bei anderen Mustern",
+     "Weil das Gesetz den Handel solcher Muster überall verbietet",
+     "Weil sie stets garantierten Gewinn bringen und daher zu leicht sind",
+     "Weil das Megaphon an echten Märkten nie vorkommt"
+    ],
+    "e": "Wegen steigender Volatilität trägt das Megaphon größeres Risiko, daher meiden es viele erfahrene Trader."
+   }
+  ]
+ },
+ "149": {
+  "t": "Das Abandoned-Baby-Muster",
+  "s": "Das seltene, aber sehr starke Umkehrmuster mit zwei Lücken",
+  "cards": [
+   {
+    "t": "Was ist das Abandoned-Baby-Muster?",
+    "b": "<p>Das <strong style=\"color:#CC66FF\">Abandoned Baby</strong> (verlassenes Baby) ist ein Drei-Kerzen-Muster: Auf eine starke Richtungskerze folgt ein Doji, der auf beiden Seiten durch eine LÜCKE von seinen Nachbarn getrennt ist, dann eine starke Kerze in Gegenrichtung.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"80.7\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"16.3\" width=\"16\" height=\"55.9\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"93.6\" x2=\"150.0\" y2=\"110.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"102.2\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"37.8\" x2=\"182.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"46.4\" width=\"16\" height=\"77.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bullisches Abandoned Baby: Lücke nach unten zum Doji, dann Lücke nach oben zur starken grünen Kerze</p>"
+   },
+   {
+    "t": "Warum ist es seltener als Morning/Evening Star?",
+    "b": "<p>Anders als beim Morning/Evening Star, wo fehlende Überlappung reicht, braucht das Abandoned Baby <strong style=\"color:#CC66FF\">echte, saubere LÜCKEN</strong> auf beiden Seiten — das macht es seltener, aber wenn es erscheint, gilt es als stärkeres Signal.</p>"
+   },
+   {
+    "t": "Warum ist es ein so starkes Signal?",
+    "b": "<p>Die doppelte Lücke zeigt, dass der Markt <strong style=\"color:#CC66FF\">seine Stimmung plötzlich und dramatisch wechselte</strong> — erst „brach er aus“ in eine Richtung, dann, nach einem Doji der Unentschlossenheit, wieder in die andere.</p>"
+   },
+   {
+    "t": "Warum zählt auch hier die Volumenbestätigung?",
+    "b": "<p>Wie bei jedem seltenen, starken Signal ist das Abandoned Baby <strong style=\"color:#CC66FF\">bei hohem Volumen verlässlicher</strong> — es bestätigt, dass echte, bedeutende Marktkraft hinter dem plötzlichen Stimmungsumschwung stand.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Woraus besteht das Abandoned-Baby-Muster?",
+    "o": [
+     "Aus zwei aufeinanderfolgenden Dojis ohne Lücke",
+     "Aus fünf gleich großen Kerzen hintereinander",
+     "Aus einer starken Kerze, einem durch Lücken getrennten Doji, dann einer Gegenkerze",
+     "Aus einem passenden Paar gleichfarbiger Kerzen"
+    ],
+    "e": "Das Abandoned Baby ist eine starke Richtungskerze, ein beidseitig durch Lücken getrennter Doji, dann eine Gegenkerze."
+   },
+   {
+    "q": "Inwiefern ist das Abandoned Baby seltener als Morning/Evening Star?",
+    "o": [
+     "Es braucht echte, saubere Lücken auf beiden Seiten, nicht nur fehlende Überlappung",
+     "Weil das Abandoned Baby nur im Forex vorkommt, nie an anderen Märkten",
+     "Weil das Abandoned Baby nur auf Wochencharts erscheint",
+     "Ist es nicht, beide Muster sind an echten Märkten gleich häufig"
+    ],
+    "e": "Das Abandoned Baby braucht echte Lücken auf beiden Seiten, was das Muster seltener macht."
+   },
+   {
+    "q": "Warum ist das Abandoned Baby ein so starkes Signal?",
+    "o": [
+     "Die doppelte Lücke zeigt einen dramatischen, plötzlichen Stimmungsumschwung",
+     "Ist es nicht, Trader können es oft gefahrlos ignorieren",
+     "Weil es stets einen sofortigen, fortlaufenden Trend signalisiert",
+     "Weil es häufig und regelmäßig vorkommt"
+    ],
+    "e": "Die doppelte Lücke zeigt, dass der Markt seine Stimmung plötzlich und dramatisch wechselte."
+   },
+   {
+    "q": "Warum zählt das Volumen auch beim Abandoned Baby?",
+    "o": [
+     "Niedriges Volumen gibt bei diesem Muster stets ein verlässlicheres Signal",
+     "Hohes Volumen kann echte Marktkraft hinter dem Stimmungsumschwung bestätigen",
+     "Volumen ist bei diesem Muster völlig egal",
+     "Volumen zählt nur beim Doji, nicht bei den anderen Kerzen"
+    ],
+    "e": "Ein Abandoned Baby mit hohem Volumen ist verlässlicher, weil es echte Marktkraft bestätigt."
+   },
+   {
+    "q": "Was kennzeichnet den Doji im Abandoned-Baby-Muster?",
+    "o": [
+     "Eine Kerze mit großem Körper und langem Docht, die aus dem Muster heraussticht",
+     "Eine Kerze mit kleinem Körper, auf beiden Seiten durch Lücken getrennt",
+     "Er erscheint nur, wenn der Markt an dem Tag offiziell geschlossen ist",
+     "Er fehlt stets im Muster und existiert nur in der Beschreibung"
+    ],
+    "e": "Im Abandoned Baby hat der Doji einen kleinen Körper und ist beidseitig durch echte Lücken getrennt."
+   }
+  ]
+ },
+ "150": {
+  "t": "Das Kicker-Muster",
+  "s": "Eines der schnellsten, entschiedensten Umkehrsignale",
+  "cards": [
+   {
+    "t": "Was ist das Kicker-Muster?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Kicker</strong> ist ein Zwei-Kerzen-Muster: Auf eine starke Richtungskerze folgt eine SOFORTIGE, ENTGEGENGESETZTE Kerze, die mit einer LÜCKE in die andere Richtung eröffnet und selbst stark und langkörperig ist.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"18.1\" x2=\"134.0\" y2=\"91.4\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"30.3\" width=\"16\" height=\"48.8\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"12.0\" x2=\"166.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"24.2\" width=\"16\" height=\"97.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Bullischer Kicker: nach einer roten Kerze eine starke grüne Kerze mit Lücke nach oben</p>"
+   },
+   {
+    "t": "Warum ist dieses Signal so stark und unmittelbar?",
+    "b": "<p>Der Kicker hängt oft mit <strong style=\"color:#CC66FF\">unerwarteten, bedeutenden Nachrichten</strong> zusammen, die die Marktstimmung über Nacht völlig ändern — kein allmählicher Übergang, nur ein sofortiger, scharfer Wechsel.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom Engulfing-Muster?",
+    "b": "<p>Beim Kicker <strong style=\"color:#CC66FF\">eröffnet die zweite Kerze mit einer LÜCKE</strong> in die andere Richtung (keine Überlappung mit der vorherigen), während beim Engulfing die zweite Kerze dort anknüpft, wo die erste endete, und sie nur mit einem größeren Körper „umschließt“.</p>"
+   },
+   {
+    "t": "Warum beobachten so viele Trader dieses Muster genau?",
+    "b": "<p>Der Kicker gibt ein <strong style=\"color:#CC66FF\">sauberes, eindeutiges Signal</strong> — keine Mehrdeutigkeit oder allmählicher Übergang, was viele anspricht, obwohl, wie bei jedem Muster, auch hier Bestätigung (Volumen) zählt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Kicker-Muster?",
+    "o": [
+     "Zwei sich überlappende Kerzen derselben Farbe",
+     "Zwei allmählich gleichgerichtete Kerzen, die sich langsam bilden",
+     "Eine starke Kerze, dann eine sofortige Gegenkerze, die mit Lücke eröffnet",
+     "Drei gleich große, gleichfarbige Kerzen in Folge"
+    ],
+    "e": "Der Kicker ist eine starke Richtungskerze, gefolgt von einer Gegenkerze, die mit einer Lücke eröffnet."
+   },
+   {
+    "q": "Warum ist das Kicker-Signal so unmittelbar und stark?",
+    "o": [
+     "Weil es stets langsamen, allmählichen Wandel signalisiert",
+     "Weil es sich stets allmählich über mehrere Tage bildet",
+     "Es ist schwach — ein Kicker verdient selten Beachtung",
+     "Es hängt oft mit unerwarteten, bedeutenden Nachrichten zusammen, die die Stimmung sofort drehen"
+    ],
+    "e": "Der Kicker hängt oft mit unerwarteten, bedeutenden Nachrichten zusammen, die die Marktstimmung sofort ändern."
+   },
+   {
+    "q": "Worin unterscheidet sich der Kicker vom Engulfing-Muster?",
+    "o": [
+     "Der Kicker ist sicher stets kleiner als das Engulfing",
+     "Kein wesentlicher Unterschied, praktisch identisch",
+     "Beim Kicker gibt es eine Lücke zwischen den Kerzen, beim Engulfing nicht",
+     "Das Engulfing signalisiert nie eine Umkehr, es bedeutet etwas anderes"
+    ],
+    "e": "Beim Kicker eröffnet die zweite Kerze mit einer Lücke, beim Engulfing gibt es keine Lücke, nur Umschließen."
+   },
+   {
+    "q": "Warum spricht das Kicker-Muster viele Trader an?",
+    "o": [
+     "Weil es stets ein Fehlsignal gibt und daher leicht zu meiden ist",
+     "Weil es oft irreführende, mehrdeutige Signale gibt",
+     "Es gibt ein sauberes, klares Signal ohne Mehrdeutigkeit",
+     "Weil es stets das schwächste Signal aller Muster ist"
+    ],
+    "e": "Der Kicker gibt ein sauberes, eindeutiges Signal, was viele Trader anspricht."
+   },
+   {
+    "q": "Womit hängt die Bildung eines Kickers oft zusammen?",
+    "o": [
+     "Nur mit dem Wochenendschluss, keinem anderen Ereignis",
+     "Mit Änderungen der Brokerprovision, keinem anderen Faktor",
+     "Nur mit dem durchschnittlichen Tagesvolumen, keinem anderen Faktor",
+     "Mit unerwarteten, bedeutenden Nachrichten oder Ereignissen"
+    ],
+    "e": "Das Kicker-Muster hängt oft mit unerwarteten, bedeutenden Nachrichten oder Ereignissen zusammen."
+   }
+  ]
+ },
+ "151": {
+  "t": "Der Money Flow Index (MFI)",
+  "s": "Der volumengewichtete Verwandte des RSI",
+  "cards": [
+   {
+    "t": "Was ist der Money Flow Index?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Money Flow Index (MFI)</strong> ist ein Oszillator von 0–100, der ähnlich wie der RSI funktioniert, aber auch das VOLUMEN in die Berechnung einbezieht — daher wird er oft „volumengewichteter RSI“ genannt.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom einfachen RSI?",
+    "b": "<p>Während der RSI nur die <strong style=\"color:#CC66FF\">Kursänderung</strong> betrachtet, berücksichtigt der MFI, WIE VIEL Volumen diese Kursänderung begleitete — eine zusätzliche Dimension zur Beurteilung überkaufter/überverkaufter Zustände.</p>"
+   },
+   {
+    "t": "Wie deutet man MFI-Niveaus?",
+    "b": "<p>Traditionell signalisiert <strong style=\"color:#CC66FF\">über 80 überkauft, unter 20 überverkauft</strong>, wie beim RSI — doch weil er das Volumen berücksichtigt, halten manche ihn in bestimmten Lagen für verlässlicher.</p>"
+   },
+   {
+    "t": "Warum kann es nützlich sein, nach MFI-Divergenz zu suchen?",
+    "b": "<p>Eine MFI-Divergenz (wenn sich Kurs und MFI entgegengesetzt bewegen) kann gegenüber einer RSI-Divergenz <strong style=\"color:#CC66FF\">zusätzliche Bestätigung</strong> geben, weil die Volumendimension andere Informationen spiegelt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist der Money Flow Index?",
+    "o": [
+     "Ein Momentum-Oszillator ohne Volumen",
+     "Ein rein kursbasierter Oszillator, der das Volumen ignoriert",
+     "Ein volumengewichteter Oszillator ähnlich dem RSI",
+     "Ein einfaches, eigenständiges Maß des durchschnittlichen Tagesvolumens"
+    ],
+    "e": "Der MFI ist ein volumengewichteter Oszillator, der wie der RSI funktioniert, aber auch das Volumen berücksichtigt."
+   },
+   {
+    "q": "Worin unterscheidet er sich vom einfachen RSI?",
+    "o": [
+     "Zwischen beiden gibt es nie einen wesentlichen Unterschied",
+     "Der RSI liefert stets viel genauere Ergebnisse als der MFI",
+     "Er berücksichtigt, wie viel Volumen die Bewegung begleitete",
+     "Der MFI lässt sich nur im Forex berechnen, nirgends sonst"
+    ],
+    "e": "Während der RSI nur die Kursänderung betrachtet, berücksichtigt der MFI auch das Volumen dahinter."
+   },
+   {
+    "q": "Ab welchem Niveau gilt er als überkauft?",
+    "o": [
+     "Über 80",
+     "Über 50, dem Mittelpunkt",
+     "Über 10, eine extrem niedrige Schwelle",
+     "Es gibt kein überkauftes Niveau, der MFI bewegt sich unbegrenzt"
+    ],
+    "e": "Traditionell gilt ein MFI-Wert über 80 als überkauft."
+   },
+   {
+    "q": "Warum lohnt es sich, neben dem RSI nach MFI-Divergenz zu suchen?",
+    "o": [
+     "Sie kann dank der Volumendimension zusätzliche Bestätigung geben",
+     "Weil der MFI in keinem Fall Divergenz zeigen kann",
+     "Lohnt sich nicht, eine unnötige Doppelung zweier identischer Signale",
+     "Weil der MFI stets genau dasselbe zeigt wie der RSI"
+    ],
+    "e": "MFI-Divergenz kann zusätzliche Bestätigung geben, weil die Volumendimension andere Informationen spiegelt."
+   },
+   {
+    "q": "Warum nennt man ihn manchmal „volumengewichteten RSI“?",
+    "o": [
+     "Weil seine Formel genau der des klassischen RSI entspricht",
+     "Weil er mit ähnlicher Logik arbeitet, aber auch das Volumen einbezieht",
+     "Weil er nur das Volumen misst und den Kurs völlig ignoriert",
+     "Weil der Erfinder des RSI ihn zufällig durch einen Rechenfehler entdeckte"
+    ],
+    "e": "Der MFI heißt so, weil er mit ähnlicher Logik wie der RSI arbeitet, aber auch das Volumen einbezieht."
+   }
+  ]
+ }
+});
