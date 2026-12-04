@@ -10363,3 +10363,1351 @@ Object.assign(window.LESSONS_DE, {
   ]
  }
 });
+
+// ---- Teil 10: Lektionen 382–446 ----
+Object.assign(window.LESSONS_DE, {
+ "382": {
+  "t": "Das Deliberation-Muster",
+  "s": "Eine Aufwärtsserie, bei der die dritte Kerze nachlassendes Momentum signalisiert",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Deliberation-Muster?",
+    "b": "<p>Zwei <strong style=\"color:#CC66FF\">kräftig steigende grüne Kerzen</strong>, dann eine dritte grüne Kerze mit deutlich <strong style=\"color:#CC66FF\">kleinerem Körper</strong>, die nachlassendes Momentum signalisiert.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"64.2\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"70.0\" width=\"16\" height=\"52.2\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"17.8\" x2=\"150.0\" y2=\"75.8\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"23.6\" width=\"16\" height=\"46.4\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"41.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"23.6\" width=\"16\" height=\"11.6\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Deliberation: zwei starke Kerzen, dann eine kleinere, schwächelnde dritte</p>"
+   },
+   {
+    "t": "Warum heißt dieses Muster „Deliberation“?",
+    "b": "<p>Die dritte, kleinere Kerze deutet an, dass der Markt <strong style=\"color:#CC66FF\">„überlegt“</strong> (deliberiert) und sich bei weiteren Anstiegen unsicher wird — noch bevor eine tatsächliche Umkehr eintritt.</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich vom Evening Star?",
+    "b": "<p>Der Evening Star endet mit einer <strong style=\"color:#CC66FF\">klar bärischen Kerze</strong>; Deliberation signalisiert nur Schwäche, nicht zwingend eine Umkehr — eine subtilere, frühere Warnung.</p>"
+   },
+   {
+    "t": "Was tun nach einem Deliberation-Muster?",
+    "b": "<p>Da es nur ein <strong style=\"color:#CC66FF\">Warnzeichen</strong> ist, kein starkes Umkehrsignal, behandle es mit erhöhter Vorsicht, aber gehe nicht zwingend sofort short.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Deliberation-Muster?",
+    "o": [
+     "Ein Trio grüner Balken, die immer größer werden",
+     "Drei rote Kerzen, jede mit größerem Körper",
+     "Zwei kräftig steigende grüne Kerzen, dann eine dritte grüne mit deutlich kleinerem Körper",
+     "Zwei kräftig fallende rote Kerzen, dann eine dritte mit deutlich größerem Körper"
+    ],
+    "e": "Deliberation sind zwei kräftig steigende grüne Kerzen, dann eine dritte grüne mit deutlich kleinerem Körper, die nachlassendes Momentum signalisiert."
+   },
+   {
+    "q": "Warum heißt dieses Muster „Deliberation“?",
+    "o": [
+     "Weil eine solche Serie in echten Charts nie auftaucht",
+     "Weil das Muster stets eine sofortige, gedankenlose Umkehr bedeutet",
+     "Die dritte, kleinere Kerze deutet an, dass der Markt bei weiteren Anstiegen unsicher wird",
+     "Weil der Broker den Namen zufällig wählte, ohne Bedeutung"
+    ],
+    "e": "Die dritte, kleinere Kerze deutet an, dass der Markt „überlegt“ und bei weiteren Anstiegen unsicher wird."
+   },
+   {
+    "q": "Worin unterscheidet sich Deliberation vom Evening Star?",
+    "o": [
+     "Deliberation endet stets mit einer starken bärischen Kerze",
+     "Deliberation ist stets ein stärkeres Signal als der Evening Star",
+     "Der Evening Star signalisiert nie eine Umkehr, anders als Deliberation",
+     "Der Evening Star endet mit einer klar bärischen Kerze; Deliberation signalisiert nur Schwäche"
+    ],
+    "e": "Der Evening Star endet mit einer klar bärischen Kerze, während Deliberation nur Schwäche signalisiert — eine subtilere, frühere Warnung."
+   },
+   {
+    "q": "Was solltest du nach einem Deliberation-Muster tun?",
+    "o": [
+     "Sofort mit vollem Einsatz short gehen, weil eine Umkehr garantiert ist",
+     "Es mit erhöhter Vorsicht behandeln, aber nicht zwingend sofort shorten",
+     "Die Long-Position sofort verdoppeln, da das Muster bullische Fortsetzung signalisiert",
+     "Es völlig ignorieren, weil das Muster nie echte Bedeutung hat"
+    ],
+    "e": "Da es nur ein Warnzeichen ist, kein starkes Umkehrsignal, mit erhöhter Vorsicht behandeln, aber nicht zwingend sofort shorten."
+   }
+  ]
+ },
+ "384": {
+  "t": "Der Chandelier Exit",
+  "s": "Ein ATR-basierter Trailing Stop, gemessen vom höchsten/tiefsten Punkt",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Chandelier Exit?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Chandelier Exit</strong> ist eine Trailing-Stop-Technik, die den ATR-basierten Stop-Abstand vom <strong style=\"color:#CC66FF\">höchsten (oder tiefsten) Punkt</strong> misst, der seit Eröffnung der Position erreicht wurde.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich von einem einfachen ATR-Trailing-Stop?",
+    "b": "<p>Ein einfacher ATR-Trailing-Stop misst womöglich vom <strong style=\"color:#CC66FF\">aktuellen Kurs</strong>; der Chandelier Exit ausdrücklich vom <strong style=\"color:#CC66FF\">Höchststand</strong> — so schützt er den angesammelten Gewinn.</p>"
+   },
+   {
+    "t": "Warum heißt er „Chandelier“?",
+    "b": "<p>Das Konzept ähnelt einem <strong style=\"color:#CC66FF\">Kronleuchter</strong> (Chandelier), der von der Decke (dem höchsten Punkt) hängt — der Stop „hängt“ stets in festem Abstand unter dem Hoch.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn praktisch?",
+    "b": "<p>Er wird oft in <strong style=\"color:#CC66FF\">Trendfolgestrategien</strong> eingesetzt, um Gewinne zu schützen und dem Trend dennoch Raum zum Weiterlaufen zu lassen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des Chandelier Exit?",
+    "o": [
+     "Ein ATR-basierter Trailing Stop, gemessen vom seit Einstieg erreichten Hoch/Tief",
+     "Ein Stop mit festem Abstand vom aktuellen Kurs, ohne anderen Bezug",
+     "Ein fester Prozent-Stop, gemessen vom Einstiegskurs",
+     "Ein fester, punktbasierter Stop, gemessen vom Einstiegskurs"
+    ],
+    "e": "Der Chandelier Exit ist ein Trailing Stop, der den ATR-basierten Abstand vom seit Einstieg erreichten höchsten (oder tiefsten) Punkt misst."
+   },
+   {
+    "q": "Worin unterscheidet sich der Chandelier Exit von einem einfachen ATR-Trailing-Stop?",
+    "o": [
+     "Kein wesentlicher Unterschied; praktisch dieselbe Technik",
+     "Ein einfacher ATR-Stop misst vom aktuellen Kurs, der Chandelier Exit vom Höchststand",
+     "Der Chandelier Exit nutzt nie die ATR, anders als ein einfacher Trailing Stop",
+     "Ein einfacher ATR-Trailing-Stop misst stets ausdrücklich vom Höchststand"
+    ],
+    "e": "Ein einfacher ATR-Trailing-Stop misst womöglich vom aktuellen Kurs, der Chandelier Exit ausdrücklich vom Höchststand und schützt so den Gewinn."
+   },
+   {
+    "q": "Warum heißt diese Technik „Chandelier“?",
+    "o": [
+     "Weil eine Leuchtenfirma den Indikator sponserte",
+     "Sie ähnelt einem von der Decke hängenden Kronleuchter; der Stop hängt vom Hoch herab",
+     "Weil der Chandelier Exit nur für Einrichtungsmärkte gilt",
+     "Weil sein Erfinder zufällig Chandelier hieß"
+    ],
+    "e": "Das Konzept ähnelt einem von der Decke (dem Hoch) hängenden Kronleuchter — der Stop hängt stets in festem Abstand unter dem Hoch."
+   },
+   {
+    "q": "Wofür wird der Chandelier Exit praktisch genutzt?",
+    "o": [
+     "Allein zum Einstieg in Seitwärtsmärkten",
+     "Zum punktgenauen Einstieg in Seitwärtsmärkten",
+     "In Trendfolgestrategien, um Gewinn zu schützen und dem Trend Raum zu lassen",
+     "Zur Berechnung der Positionsgröße"
+    ],
+    "e": "Er wird oft in Trendfolgestrategien eingesetzt, um Gewinne zu schützen und dem Trend Raum zum Weiterlaufen zu lassen."
+   }
+  ]
+ },
+ "388": {
+  "t": "Der Balance-of-Power-Indikator (BOP)",
+  "s": "Ein einfaches, direktes Maß der Stärke von Käufern und Verkäufern",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee von Balance of Power?",
+    "b": "<p><strong style=\"color:#CC66FF\">BOP</strong> teilt die Differenz zwischen Schluss und Eröffnung durch die gesamte Tagesspanne — ein einfaches, direktes Maß der Stärke von Käufern/Verkäufern.</p>"
+   },
+   {
+    "t": "In welchem Bereich bewegt sich BOP?",
+    "b": "<p>Typischerweise <strong style=\"color:#CC66FF\">zwischen −1 und +1</strong> — ein positiver Wert signalisiert Käuferdominanz, ein negativer Verkäuferdominanz.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom früher gelernten CMF?",
+    "b": "<p>BOP <strong style=\"color:#CC66FF\">nutzt kein Volumen</strong>, nur Kursniveaus — einfacher, liefert aber ein weniger vollständiges Bild als volumenbasierte Maße.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn praktisch?",
+    "b": "<p>Viele nutzen ihn <strong style=\"color:#CC66FF\">in geglätteter Form</strong> (mit einem gleitenden Durchschnitt) und beobachten Nulllinienkreuzungen, wie bei anderen Momentum-Werkzeugen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee von Balance of Power?",
+    "o": [
+     "Er teilt die Differenz Schluss minus Eröffnung durch die gesamte Tagesspanne",
+     "Die einfache Differenz zwischen Kauf- und Verkaufsvolumen",
+     "Das Verhältnis der Zahl von Kauf- und Verkaufsorders",
+     "Er teilt das Tagesvolumen durch die Zahl der Kerzen"
+    ],
+    "e": "BOP teilt die Differenz Schluss minus Eröffnung durch die gesamte Tagesspanne, ein einfaches, direktes Maß der Stärke von Käufern/Verkäufern."
+   },
+   {
+    "q": "In welchem Bereich bewegt sich BOP typischerweise?",
+    "o": [
+     "Typischerweise zwischen −1 und +1",
+     "Zwischen −100 und +100, wie der CMO",
+     "Zwischen 0 und 10",
+     "Zwischen 0 und 1, nur mit positiven Werten"
+    ],
+    "e": "BOP bewegt sich typischerweise zwischen −1 und +1; positiv bedeutet Käufer-, negativ Verkäuferdominanz."
+   },
+   {
+    "q": "Worin unterscheidet sich BOP vom früher gelernten CMF?",
+    "o": [
+     "BOP nutzt kein Volumen, nur Kursniveaus — einfacher, aber weniger vollständig",
+     "BOP nutzt Volumen; der CMF nicht",
+     "Der CMF nutzt nie Volumen, entgegen seinem Namen",
+     "BOP liefert in jedem Fall stets dasselbe Ergebnis wie der CMF"
+    ],
+    "e": "BOP nutzt kein Volumen, nur Kursniveaus, was ihn einfacher, aber weniger vollständig macht als den volumenbasierten CMF."
+   },
+   {
+    "q": "Wofür wird BOP praktisch genutzt?",
+    "o": [
+     "Zur Messung von Kerzendochten",
+     "In geglätteter Form, mit Beobachtung von Nulllinienkreuzungen",
+     "Zur Prognose der täglichen Kursspanne",
+     "Zur Optimierung des Hebels"
+    ],
+    "e": "Viele nutzen BOP in geglätteter Form (mit gleitendem Durchschnitt) und beobachten Nulllinienkreuzungen wie bei anderen Momentum-Werkzeugen."
+   }
+  ]
+ },
+ "391": {
+  "t": "Der Ultimate Oscillator",
+  "s": "Verbindet das Momentum dreier verschiedener Horizonte zu einem Maß",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Ultimate Oscillator?",
+    "b": "<p>Larry Williams verbindet <strong style=\"color:#CC66FF\">drei Momentum-Maße verschiedener Perioden</strong> gewichtet und verringert so die Fehlsignale von Indikatoren, die auf einem einzigen Horizont beruhen.</p>"
+   },
+   {
+    "t": "Warum senkt das die Wahrscheinlichkeit von Fehlsignalen?",
+    "b": "<p>Stimmen alle drei Horizonte <strong style=\"color:#CC66FF\">überein</strong>, ist das Signal verlässlicher, als wenn man sich auf eine einzige, kurze Periode stützt.</p>"
+   },
+   {
+    "t": "In welchem Bereich bewegt er sich?",
+    "b": "<p>Zwischen 0 und 100, wie der <strong style=\"color:#CC66FF\">RSI</strong> — mit Überkauft-/Überverkauft-Zonen, wobei die Schwellen abweichen können.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn praktisch?",
+    "b": "<p>Viele nutzen ihn zum <strong style=\"color:#CC66FF\">Erkennen von Divergenzen</strong>, da die Verbindung dreier Horizonte ein stabileres Signal geben kann als ein einfacher RSI.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des Ultimate Oscillator?",
+    "o": [
+     "Er verbindet drei Momentum-Maße verschiedener Perioden, gewichtet",
+     "Ein einzelnes Momentum-Maß mit kurzer Periode",
+     "Ein einziger kurzperiodiger Momentumwert ohne anderen Horizont",
+     "Er misst das Momentum einer einzelnen Periode, ohne Glättung"
+    ],
+    "e": "Der Ultimate Oscillator verbindet drei Momentum-Maße verschiedener Perioden gewichtet und verringert so Fehlsignale."
+   },
+   {
+    "q": "Warum senkt die Verbindung mehrerer Horizonte die Wahrscheinlichkeit von Fehlsignalen?",
+    "o": [
+     "Stimmen alle drei Horizonte überein, ist das Signal verlässlicher als bei einer kurzen Periode",
+     "Weil der Ultimate Oscillator in Wahrheit nie mehrere Horizonte nutzt",
+     "Tut sie nicht; er bleibt so verrauscht wie ein einzelner Horizont",
+     "Weil die Verbindung mehrerer Horizonte Fehlsignale stets verstärkt"
+    ],
+    "e": "Stimmen alle drei Horizonte überein, ist das Signal verlässlicher, als wenn man sich auf eine einzige, kurze Periode stützt."
+   },
+   {
+    "q": "Auf welcher Skala bewegt sich der Ultimate Oscillator?",
+    "o": [
+     "Zwischen −1 und +1, wie der Balance-of-Power-Indikator",
+     "Zwischen 0 und 100, wie der RSI",
+     "Unbegrenzt in negative wie positive Richtung, ohne Obergrenze",
+     "Stets genau 50, ein fester Wert, der sich nie ändert"
+    ],
+    "e": "Der Ultimate Oscillator bewegt sich auf einer Skala von 0–100, wie der RSI, mit Überkauft-/Überverkauft-Zonen."
+   },
+   {
+    "q": "Wofür wird der Ultimate Oscillator oft genutzt?",
+    "o": [
+     "Zur langfristigen Prognose der Trendrichtung",
+     "Zur Prognose täglicher Volatilitätsspitzen",
+     "Zur Prognose des genauen Zeitpunkts eines Hochs",
+     "Zum Erkennen von Divergenzen, da drei Horizonte ein ruhigeres Signal geben"
+    ],
+    "e": "Viele nutzen den Ultimate Oscillator zum Erkennen von Divergenzen, da die Verbindung dreier Horizonte ein stabileres Signal geben kann."
+   }
+  ]
+ },
+ "393": {
+  "t": "Das Advance-Block-Muster",
+  "s": "Eine Aufwärtsserie, in der jede Kerze schwächer ist als die vorige",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Advance-Block-Muster?",
+    "b": "<p>Drei <strong style=\"color:#CC66FF\">steigende grüne Kerzen</strong>, jeder Körper <strong style=\"color:#CC66FF\">zunehmend kleiner</strong> und/oder mit längerem oberem Docht als der vorige.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"84.0\" x2=\"118.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"88.0\" width=\"16\" height=\"36.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"44.0\" x2=\"150.0\" y2=\"96.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"48.0\" width=\"16\" height=\"44.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"56.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"16.0\" width=\"16\" height=\"36.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Advance Block: drei steigende Kerzen mit zunehmend schwächeren Körpern</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich von Three White Soldiers?",
+    "b": "<p>Three White Soldiers hat <strong style=\"color:#CC66FF\">starke, ähnlich große</strong> Körper — der Advance Block signalisiert mit schwächer werdenden, sich verschlechternden Kerzen ermüdendes Momentum.</p>"
+   },
+   {
+    "t": "Was signalisiert der Advance Block?",
+    "b": "<p>Obwohl alle drei Kerzen grün sind, kann die <strong style=\"color:#CC66FF\">zunehmende Schwächung</strong> eine erschöpfte Kaufkraft signalisieren, ganz ähnlich wie das früher gelernte Deliberation-Muster.</p>"
+   },
+   {
+    "t": "Warum ist die Unterscheidung von Three White Soldiers wichtig?",
+    "b": "<p>Hält jemand den Advance Block für <strong style=\"color:#CC66FF\">Three White Soldiers</strong>, liest er womöglich ein fälschlich starkes Fortsetzungssignal, obwohl die Wirklichkeit das Gegenteil ist.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Advance-Block-Muster?",
+    "o": [
+     "Drei fallende rote Kerzen, im Widerspruch zum bullischen Kontext",
+     "Drei rote Kerzen mit immer stärkeren Körpern",
+     "Drei fallende rote Kerzen mit immer schwächeren Körpern",
+     "Drei steigende grüne Kerzen, jede mit zunehmend schwächerem Körper"
+    ],
+    "e": "Der Advance Block sind drei steigende grüne Kerzen, jeder Körper zunehmend kleiner und/oder mit längerem oberem Docht."
+   },
+   {
+    "q": "Worin unterscheidet sich der Advance Block von Three White Soldiers?",
+    "o": [
+     "Der Advance Block ist stets ein stärkeres Signal als Three White Soldiers",
+     "Three White Soldiers kommt in der echten Marktpraxis nie vor",
+     "Three White Soldiers hat starke, ähnliche Körper; der Advance Block schwächer werdende Kerzen",
+     "Der Advance Block hat sich verstärkende, immer größere Körper"
+    ],
+    "e": "Three White Soldiers hat starke, ähnlich große Körper, während der Advance Block mit schwächer werdenden Kerzen ermüdendes Momentum signalisiert."
+   },
+   {
+    "q": "Was kann das Advance-Block-Muster signalisieren?",
+    "o": [
+     "Sich verstärkende Kaufkraft",
+     "Wachsenden Kaufdruck und einen sich beschleunigenden Trend",
+     "Erschöpfte Kaufkraft, wie beim früher gelernten Deliberation-Muster",
+     "Immer stärkeres Kaufen bis zum Trendende"
+    ],
+    "e": "Obwohl alle drei Kerzen grün sind, kann die zunehmende Schwächung eine erschöpfte Kaufkraft signalisieren, wie bei Deliberation."
+   },
+   {
+    "q": "Warum ist es wichtig, den Advance Block von Three White Soldiers zu unterscheiden?",
+    "o": [
+     "Eine Verwechslung mit Three White Soldiers kann ein fälschlich starkes Fortsetzungssignal ergeben",
+     "Ist es nicht, was wir auch sehen, das Signal ist stets dasselbe",
+     "Weil die beiden Muster nie im selben Chart erscheinen können und sich ausschließen",
+     "Weil Three White Soldiers stets ein schwächeres Signal ist als der Advance Block"
+    ],
+    "e": "Wer den Advance Block für Three White Soldiers hält, liest womöglich ein fälschlich starkes Fortsetzungssignal, obwohl die Wirklichkeit das Gegenteil ist."
+   }
+  ]
+ },
+ "397": {
+  "t": "Der Know-Sure-Thing-Indikator (KST)",
+  "s": "Eine gewichtete Kombination von Momentum-Maßen über vier Horizonte",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee von Know Sure Thing?",
+    "b": "<p>Martin Pring verbindet <strong style=\"color:#CC66FF\">vier Momentum-Maße über verschiedene Horizonte</strong> gewichtet und liefert so ein einziges, saubereres Trendsignal.</p>"
+   },
+   {
+    "t": "Warum heißt er „Know Sure Thing“?",
+    "b": "<p>Der Name ist etwas <strong style=\"color:#CC66FF\">ironisch/humorvoll</strong> — in Wirklichkeit ist kein Indikator eine „sichere Sache“; er verspottet eher optimistische Werbesprache.</p>"
+   },
+   {
+    "t": "Worin ähnelt er dem früher gelernten Ultimate Oscillator?",
+    "b": "<p>Beide <strong style=\"color:#CC66FF\">verbinden mehrere Horizonte</strong> und verringern so die Schwächen von Indikatoren, die auf einer einzigen Periode beruhen.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn praktisch?",
+    "b": "<p>Trader beobachten <strong style=\"color:#CC66FF\">Kreuzungen</strong> der Signallinie und der Nulllinie, wie bei anderen momentumbasierten Werkzeugen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee von Know Sure Thing?",
+    "o": [
+     "Die Steigung eines einzelnen kurzfristigen gleitenden Durchschnitts",
+     "Eine gewichtete Kombination von Momentum-Maßen über vier verschiedene Horizonte",
+     "Nur ein einziger, kurzfristiger Momentumwert ohne Gewichtung",
+     "Die Steigung eines einzelnen langfristigen gleitenden Durchschnitts"
+    ],
+    "e": "Know Sure Thing verbindet vier Momentum-Maße über verschiedene Horizonte gewichtet und liefert ein saubereres Trendsignal."
+   },
+   {
+    "q": "Warum heißt dieser Indikator „Know Sure Thing“?",
+    "o": [
+     "Der Name ist etwas ironisch — kein Indikator ist wirklich eine „sichere Sache“",
+     "Weil sein Erfinder ursprünglich Sure Thing hieß",
+     "Weil der Indikator ausnahmslos stets 100 % genaue Signale gibt",
+     "Weil der Broker jedem Kunden die Genauigkeit des Signals garantiert"
+    ],
+    "e": "Der Name ist etwas ironisch — kein Indikator ist eine „sichere Sache“; er verspottet optimistische Werbesprache."
+   },
+   {
+    "q": "Worin ähnelt der KST dem früher gelernten Ultimate Oscillator?",
+    "o": [
+     "Der KST verbindet nie mehrere Horizonte, anders als der Ultimate Oscillator",
+     "Beide verbinden mehrere Horizonte und verringern so die Schwächen einperiodiger Indikatoren",
+     "Der Ultimate Oscillator stützt sich allein auf einen Horizont, wie der KST",
+     "Beide nutzen einen einzigen Horizont"
+    ],
+    "e": "Beide verbinden mehrere Horizonte und verringern so die Schwächen von Indikatoren, die auf einer einzigen Periode beruhen."
+   },
+   {
+    "q": "Wofür wird der KST praktisch genutzt?",
+    "o": [
+     "Zur Messung des Tagesvolumens",
+     "Zur Volatilitätsmessung statt Trendanalyse",
+     "Zur Prognose von Kurslücken",
+     "Zum Beobachten von Signallinien- und Nulllinienkreuzungen"
+    ],
+    "e": "Trader beobachten Signallinien- und Nulllinienkreuzungen, wie bei anderen momentumbasierten Werkzeugen."
+   }
+  ]
+ },
+ "402": {
+  "t": "Das Unique-Three-River-Bottom-Muster",
+  "s": "Ein seltenes bullisches Drei-Kerzen-Muster, eine Mischung aus Hammer und Harami",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Unique Three River Bottom?",
+    "b": "<p>Eine lange <strong style=\"color:#CC66FF\">rote Kerze</strong>, dann eine <strong style=\"color:#CC66FF\">Hammer-ähnliche</strong> Kerze, dann eine kleine grüne Kerze, die das vorige Hoch nicht erreicht.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"72.5\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"22.1\" width=\"16\" height=\"40.3\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"62.4\" x2=\"150.0\" y2=\"123.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"72.5\" width=\"16\" height=\"40.3\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"67.5\" x2=\"182.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"77.6\" width=\"16\" height=\"40.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Unique Three River: ein langer Fall, dann Hammer-artige Stabilisierung, dann ein kleiner Anstieg</p>"
+   },
+   {
+    "t": "Warum heißt es „unique“?",
+    "b": "<p>Das Muster <strong style=\"color:#CC66FF\">kommt in perfekter Form relativ selten vor</strong>, weshalb es in der klassischen japanischen Kerzenterminologie diesen Namen erhielt.</p>"
+   },
+   {
+    "t": "Was signalisiert dieses Muster?",
+    "b": "<p>Die zweite, langdochtige Kerze zeigt <strong style=\"color:#CC66FF\">Stabilisierung</strong> an einem Tief, und die dritte Kerze kann den Beginn bullischer Stimmung signalisieren.</p>"
+   },
+   {
+    "t": "Warum ist es ein schwächeres Signal als ein sauberer Hammer?",
+    "b": "<p>Das Muster ist <strong style=\"color:#CC66FF\">komplexer</strong>; seine Drei-Kerzen-Bedingungen machen es weniger eindeutig und schwerer zu erkennen als einen alleinstehenden Hammer.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Unique-Three-River-Bottom-Muster?",
+    "o": [
+     "Drei identische grüne Kerzen im Aufwärtstrend",
+     "Eine lange rote Kerze, dann eine Hammer-ähnliche, dann eine kleine grüne Kerze",
+     "Eine lange grüne Kerze, dann zwei rote, im Widerspruch zum bullischen Namen",
+     "Drei grüne Kerzen, jede tiefer schließend"
+    ],
+    "e": "Das Unique Three River Bottom ist eine lange rote Kerze, eine Hammer-ähnliche Kerze, dann eine kleine grüne Kerze."
+   },
+   {
+    "q": "Warum heißt dieses Muster „unique“?",
+    "o": [
+     "Weil es das einzige Muster der gesamten Kerzenterminologie ist",
+     "Es kommt in perfekter Form in echten Marktdaten relativ selten vor",
+     "Weil es jeden Tag vorkommt, das häufigste aller Muster",
+     "Weil es an jedem Handelstag vorkommt"
+    ],
+    "e": "Das Muster kommt in perfekter Form relativ selten vor, daher sein Name in der klassischen japanischen Kerzenterminologie."
+   },
+   {
+    "q": "Was signalisiert das Unique-Three-River-Bottom-Muster?",
+    "o": [
+     "Die Fortsetzung des Falls mit neuen Tiefs",
+     "Einen sich beschleunigenden Abwärtstrend",
+     "Ein Beschleunigen des Rückgangs mit der dritten Kerze",
+     "Stabilisierung an einem Tief; die dritte Kerze kann den Beginn bullischer Stimmung markieren"
+    ],
+    "e": "Die zweite, langdochtige Kerze zeigt Stabilisierung an einem Tief, und die dritte kann den Beginn bullischer Stimmung signalisieren."
+   },
+   {
+    "q": "Warum ist das Unique Three River Bottom ein schwächeres Signal als ein sauberer Hammer?",
+    "o": [
+     "Ist es nicht; es ist stets ein stärkeres Signal als jeder alleinstehende Hammer",
+     "Weil das Muster in keiner Weise mit dem Hammer zusammenhängt",
+     "Seine komplexeren Drei-Kerzen-Bedingungen machen es weniger eindeutig und schwerer zu erkennen",
+     "Weil der Hammer allein nie ein echtes, praktisches Signal gibt"
+    ],
+    "e": "Die komplexeren Drei-Kerzen-Bedingungen machen das Muster weniger eindeutig und schwerer zu erkennen als einen alleinstehenden Hammer."
+   }
+  ]
+ },
+ "406": {
+  "t": "Der Aroon-Oszillator",
+  "s": "Aroon Up und Down in einer einzigen Linie zusammengefasst",
+  "cards": [
+   {
+    "t": "Wie hängt der Aroon-Oszillator mit dem früher gelernten Aroon-Indikator zusammen?",
+    "b": "<p>Der <strong style=\"color:#CC66FF\">Aroon-Oszillator</strong> fasst die Differenz zwischen Aroon Up und Aroon Down in einer einzigen Linie zusammen, was ihn leichter lesbar macht.</p>"
+   },
+   {
+    "t": "In welchem Bereich bewegt sich der Aroon-Oszillator?",
+    "b": "<p>Auf einer Skala von −100 bis +100 — ein <strong style=\"color:#CC66FF\">positiver Wert</strong> signalisiert eine Aufwärtstendenz, ein <strong style=\"color:#CC66FF\">negativer Wert</strong> eine Abwärtstendenz.</p>"
+   },
+   {
+    "t": "Warum ist er manchmal einfacher als die zwei getrennten Linien?",
+    "b": "<p>Eine einzige Linie ist <strong style=\"color:#CC66FF\">schneller zu überblicken</strong>, als zwei sich kreuzende Linien zu beobachten — kann aber auch einen gewissen Informationsverlust bedeuten.</p>"
+   },
+   {
+    "t": "Was signalisiert eine Nulllinienkreuzung?",
+    "b": "<p>Wie eine <strong style=\"color:#CC66FF\">Kreuzung</strong> der ursprünglichen Aroon-Linien kann das Überqueren der Nulllinie als Zeichen eines möglichen Trendwechsels gelten.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Wie hängt der Aroon-Oszillator mit dem früher gelernten Aroon-Indikator zusammen?",
+    "o": [
+     "Der Aroon-Oszillator nutzt nie die Werte von Aroon Up und Down",
+     "Er fasst die Differenz zwischen Aroon Up und Aroon Down in einer Linie zusammen",
+     "Der Aroon-Indikator besteht stets aus zwei völlig unabhängigen, unverbundenen Linien",
+     "Kein Zusammenhang; sie bleiben völlig unabhängige Indikatoren"
+    ],
+    "e": "Der Aroon-Oszillator fasst die Differenz zwischen Aroon Up und Aroon Down in einer Linie zusammen, was ihn leichter lesbar macht."
+   },
+   {
+    "q": "Auf welcher Skala bewegt sich der Aroon-Oszillator?",
+    "o": [
+     "Von −100 bis +100, wobei positive Werte einen Aufwärtstrend bedeuten",
+     "Von 0 bis 1",
+     "Von −1 bis +1, wie ein Korrelationskoeffizient",
+     "Von 0 bis 50"
+    ],
+    "e": "Der Aroon-Oszillator bewegt sich von −100 bis +100; positive Werte signalisieren eine Aufwärts-, negative eine Abwärtstendenz."
+   },
+   {
+    "q": "Warum ist der Aroon-Oszillator manchmal einfacher als die zwei getrennten Aroon-Linien?",
+    "o": [
+     "Ist er nicht, er ist stets schwerer zu überblicken als die zwei getrennten Linien",
+     "Weil der Aroon-Oszillator nie ein nützliches Signal gibt, anders als der ursprüngliche Aroon",
+     "Eine einzige Linie ist schneller zu überblicken als zwei sich kreuzende",
+     "Weil der Aroon-Oszillator stets langsamer reagiert als der ursprüngliche Aroon"
+    ],
+    "e": "Eine einzige Linie ist schneller zu überblicken als zwei sich kreuzende Linien, kann aber etwas Informationsverlust bedeuten."
+   },
+   {
+    "q": "Was signalisiert eine Nulllinienkreuzung des Aroon-Oszillators?",
+    "o": [
+     "Einen Volumensprung",
+     "Nur steigende Volatilität, ohne Trendwechsel",
+     "Dass der Trend sicher weiterläuft",
+     "Einen möglichen Trendwechsel, wie eine Kreuzung der ursprünglichen Aroon-Linien"
+    ],
+    "e": "Das Überqueren der Nulllinie kann einen möglichen Trendwechsel signalisieren, wie eine Kreuzung der ursprünglichen Aroon-Linien."
+   }
+  ]
+ },
+ "411": {
+  "t": "Das Meeting-Lines-Muster",
+  "s": "Zwei Kerzen mit gleichem Schluss, aus entgegengesetzten Richtungen kommend",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Meeting-Lines-Muster?",
+    "b": "<p>Zwei <strong style=\"color:#CC66FF\">gegenfarbige</strong> Kerzen, die sich beim <strong style=\"color:#CC66FF\">selben Schlusskurs</strong> „treffen“ — die eine kommt von oben, die andere von unten.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"134.0\" y1=\"12.0\" x2=\"134.0\" y2=\"128.0\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"126.0\" y=\"31.3\" width=\"16\" height=\"77.3\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"166.0\" y1=\"108.7\" x2=\"166.0\" y2=\"12.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"158.0\" y=\"31.3\" width=\"16\" height=\"96.7\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Meeting Lines: zwei gegenläufige Kerzen mit gleichem Schluss</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich vom früher gelernten Matching Low/High?",
+    "b": "<p>Das Matching Low/High besteht aus <strong style=\"color:#CC66FF\">gleichgerichteten</strong> Kerzen — Meeting Lines verbindet gegenfarbige Kerzen mit gleichem Schluss.</p>"
+   },
+   {
+    "t": "Was signalisieren bullische Meeting Lines?",
+    "b": "<p>Im Abwärtstrend eine grüne Kerze nach einer roten, die <strong style=\"color:#CC66FF\">auf demselben Niveau schließt</strong> — das Momentum des Falls ist ins Stocken geraten, was eine mögliche Umkehr signalisiert.</p>"
+   },
+   {
+    "t": "Warum auf Bestätigung warten?",
+    "b": "<p>Wie bei vielen anderen <strong style=\"color:#CC66FF\">schwächeren Signalen</strong> ist es nützlich, vor der Entscheidung auf die Bestätigung durch die nächste Kerze zu achten.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Meeting-Lines-Muster?",
+    "o": [
+     "Zwei gegenfarbige Kerzen, die sich beim selben Schluss treffen",
+     "Zwei gleichfarbige Kerzen mit entgegengesetzten Schlusskursen, unabhängig voneinander",
+     "Zwei Kerzen ab derselben Eröffnung",
+     "Zwei gleichfarbige Kerzen mit verschiedenen Schlusskursen"
+    ],
+    "e": "Meeting Lines sind zwei gegenfarbige Kerzen, die sich beim selben Schluss „treffen“, aus entgegengesetzten Richtungen kommend."
+   },
+   {
+    "q": "Worin unterscheidet sich Meeting Lines vom Matching Low/High?",
+    "o": [
+     "Meeting Lines ist stets größer als jedes Matching-Muster",
+     "Meeting Lines besteht aus gleichfarbigen Kerzen mit verschiedenen Schlusskursen",
+     "Das Matching Low/High kommt in der echten Marktpraxis nie vor",
+     "Matching nutzt gleichgerichtete Kerzen; Meeting Lines gegenfarbige mit gleichem Schluss"
+    ],
+    "e": "Das Matching Low/High nutzt gleichgerichtete Kerzen, während Meeting Lines gegenfarbige Kerzen mit gleichem Schluss verbindet."
+   },
+   {
+    "q": "Was signalisieren bullische Meeting Lines?",
+    "o": [
+     "Bärische Fortsetzung",
+     "Das Momentum des Falls stockt, was eine mögliche Umkehr signalisiert",
+     "Vollständige Verkäuferdominanz",
+     "Eine Beschleunigung des Rückgangs"
+    ],
+    "e": "Im Abwärtstrend zeigt eine grüne Kerze nach einer roten mit gleichem Schluss, dass das Momentum des Falls stockt — eine mögliche Umkehr."
+   },
+   {
+    "q": "Warum lohnt es sich, nach Meeting Lines auf Bestätigung zu warten?",
+    "o": [
+     "Lohnt sich nicht, für sich ist es stets ein ausreichendes Signal",
+     "Wie bei vielen schwächeren Signalen hilft es, die Bestätigung der nächsten Kerze abzuwarten",
+     "Weil Meeting Lines stets ein Fehlsignal gibt und zu ignorieren ist",
+     "Weil Meeting Lines stets ein starkes, eigenständiges Signal ist"
+    ],
+    "e": "Wie bei vielen schwächeren Signalen hilft es, vor der Entscheidung auf die Bestätigung der nächsten Kerze zu achten."
+   }
+  ]
+ },
+ "414": {
+  "t": "Der Ichimoku-Kumo-Twist (Wolkendrehung)",
+  "s": "Wenn sich die beiden Randlinien der Wolke kreuzen und einen Trendwechsel ankündigen",
+  "cards": [
+   {
+    "t": "Was ist ein Kumo Twist?",
+    "b": "<p>Die beiden Randlinien (Senkou Span A und B) der früher gelernten <strong style=\"color:#CC66FF\">Ichimoku-Wolke</strong> kreuzen einander — dieses Phänomen heißt Kumo Twist.</p>"
+   },
+   {
+    "t": "Warum ist es interessant, dass man ihn vorab sehen kann?",
+    "b": "<p>Die Wolke wird <strong style=\"color:#CC66FF\">26 Perioden nach vorn projiziert</strong>, daher ist ein bevorstehender Kumo Twist schon heute sichtbar, bevor er tatsächlich eintritt.</p>"
+   },
+   {
+    "t": "Was signalisiert ein Kumo Twist von bärisch zu bullisch?",
+    "b": "<p>Wechselt die <strong style=\"color:#CC66FF\">Farbe der Wolke von Rot zu Grün</strong> (oder umgekehrt), kann das einen möglichen Trendwechsel anzeigen, den man vorwegnehmen kann.</p>"
+   },
+   {
+    "t": "Warum ist diese Vorausschau unter Indikatoren einzigartig?",
+    "b": "<p>Die meisten Indikatoren zeigen <strong style=\"color:#CC66FF\">nur gegenwärtige oder vergangene</strong> Daten — die Ichimoku-Wolke hat ausdrücklich eine in die Zukunft projizierte Komponente.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Welche zwei Linien erzeugen durch ihre Kreuzung einen Ichimoku-Kumo-Twist?",
+    "o": [
+     "Die Chikou Span, die den Kurs kreuzt",
+     "Die beiden Randlinien der Ichimoku-Wolke (Senkou Span A und B)",
+     "Die Tenkan-sen, die die Kijun-sen kreuzt",
+     "Ein eigenständiger, völlig neuer Indikator ohne Bezug zum Ichimoku-System"
+    ],
+    "e": "Ein Kumo Twist ist die Kreuzung der beiden Randlinien der Ichimoku-Wolke, Senkou Span A und B."
+   },
+   {
+    "q": "Warum ist es interessant, dass ein Kumo Twist vorab sichtbar ist?",
+    "o": [
+     "Die Wolke wird 26 Perioden nach vorn projiziert, daher ist eine künftige Drehung heute sichtbar",
+     "Ist er nicht; ein Kumo Twist lässt sich stets nur nachträglich erkennen",
+     "Weil sich ein Kumo Twist nur aus vergangenen Daten im Nachhinein berechnen lässt",
+     "Weil sich die Wolke keines Indikators je nach vorn projizieren lässt, anders als bei Ichimoku"
+    ],
+    "e": "Die Wolke wird 26 Perioden nach vorn projiziert, daher ist ein bevorstehender Kumo Twist schon heute sichtbar, bevor er eintritt."
+   },
+   {
+    "q": "Was signalisiert es, wenn die Farbe der Wolke von Rot zu Grün wechselt (oder umgekehrt)?",
+    "o": [
+     "Stets eine sofortige, garantierte Trendfortsetzung in der nächsten Minute",
+     "Nichts, die Farbe der Wolke hat in der Analyse nie echte Bedeutung",
+     "Nur sinkende Volatilität",
+     "Einen möglichen Trendwechsel, den man vorab vorwegnehmen kann"
+    ],
+    "e": "Ein Farbwechsel der Wolke von Rot zu Grün (oder umgekehrt) kann einen möglichen, vorwegnehmbaren Trendwechsel anzeigen."
+   },
+   {
+    "q": "Warum ist die Vorausschau der Ichimoku-Wolke unter Indikatoren einzigartig?",
+    "o": [
+     "Weil die Ichimoku-Wolke nie ein nach vorn projiziertes Element hat",
+     "Weil jeder andere Indikator ebenfalls genau 26 Perioden nach vorn projiziert wird",
+     "Ist sie nicht; jeder Indikator hat eine nach vorn projizierte Komponente",
+     "Die meisten Indikatoren zeigen nur Gegenwart oder Vergangenheit; Ichimoku projiziert auch nach vorn"
+    ],
+    "e": "Die meisten Indikatoren zeigen nur gegenwärtige oder vergangene Daten, während die Ichimoku-Wolke ausdrücklich eine nach vorn projizierte Komponente hat."
+   }
+  ]
+ },
+ "419": {
+  "t": "Relative Strength Comparative",
+  "s": "Misst die Wertentwicklung eines Werts gegenüber einer Benchmark",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee von Relative Strength Comparative?",
+    "b": "<p>Dieses Werkzeug ist <strong style=\"color:#CC66FF\">nicht dasselbe wie der RSI</strong> — es zeichnet den Kurs eines Werts als Verhältnis zu einem anderen Wert (z. B. einem Index).</p>"
+   },
+   {
+    "t": "Was bedeutet es, wenn die Relative-Stärke-Linie steigt?",
+    "b": "<p><strong style=\"color:#CC66FF\">Steigt</strong> die Linie, entwickelt sich der Wert besser als die Benchmark, unabhängig von der rohen Kursänderung.</p>"
+   },
+   {
+    "t": "Warum ist sie beim Screening nützlich?",
+    "b": "<p>Sie hilft zu erkennen, welche Werte den Markt <strong style=\"color:#CC66FF\">übertreffen</strong>, selbst wenn sich der Markt selbst seitwärts bewegt oder fällt.</p>"
+   },
+   {
+    "t": "Warum ist die Unterscheidung vom früher gelernten RSI wichtig?",
+    "b": "<p>Trotz des ähnlichen Namens ist es ein <strong style=\"color:#CC66FF\">völlig anderes</strong> Konzept — der RSI misst Momentum, Relative Strength Comparative die relative Wertentwicklung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee von Relative Strength Comparative?",
+    "o": [
+     "Dasselbe wie der RSI, nur unter anderem Namen, mit identischer Berechnung",
+     "Ein 7-Tage-Durchschnitt des RSI-Werts des Werts",
+     "Der eigene RSI-Wert des Werts, ohne Vergleich",
+     "Sie zeichnet den Kurs eines Werts als Verhältnis zu einem anderen Wert (einer Benchmark)"
+    ],
+    "e": "Relative Strength Comparative zeichnet den Kurs eines Werts als Verhältnis zu einem anderen Wert (z. B. einem Index); es ist nicht der RSI."
+   },
+   {
+    "q": "Was bedeutet es, wenn die Relative-Stärke-Linie steigt?",
+    "o": [
+     "Der Wert entwickelt sich besser als die Benchmark, unabhängig von der rohen Kursänderung",
+     "Dass der Kurs des Werts absolut stets fällt",
+     "Nichts, eine steigende Linie hat in der Marktanalyse nie echte Bedeutung",
+     "Dass der Kurs des Werts absolut steigt"
+    ],
+    "e": "Eine steigende Linie bedeutet, dass sich der Wert besser entwickelt als die Benchmark, unabhängig von der rohen Kursänderung."
+   },
+   {
+    "q": "Warum ist Relative Strength Comparative beim Screening nützlich?",
+    "o": [
+     "Ist sie nicht; Screening nutzt nie relative Leistungsmaße",
+     "Sie zeigt das Tagesvolumen des Werts",
+     "Sie hilft, marktschlagende Werte zu erkennen, selbst in Seitwärts- oder fallenden Märkten",
+     "Sie zeigt die tägliche Änderung des absoluten Kurses des Werts"
+    ],
+    "e": "Sie hilft zu erkennen, welche Werte den Markt übertreffen, selbst wenn der Markt selbst seitwärts läuft oder fällt."
+   },
+   {
+    "q": "Warum Relative Strength Comparative vom früher gelernten RSI unterscheiden?",
+    "o": [
+     "Unnötig, beide messen unter verschiedenen Namen genau dasselbe",
+     "Trotz ähnlichem Namen anders: Der RSI misst Momentum, dieses Werkzeug relative Wertentwicklung",
+     "Weil sich der RSI nie gegen eine Benchmark messen lässt",
+     "Weil Relative Strength Comparative stets denselben Wert liefert wie der RSI"
+    ],
+    "e": "Trotz ähnlichem Namen ein völlig anderes Konzept: Der RSI misst Momentum, dieses die Entwicklung gegenüber einer Benchmark."
+   }
+  ]
+ },
+ "420": {
+  "t": "Envelope-Kanäle",
+  "s": "Bänder mit festem Prozentabstand um einen gleitenden Durchschnitt — ein einfaches Volatilitätswerkzeug",
+  "cards": [
+   {
+    "t": "Was ist ein Envelope-Kanal?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">Envelope</strong> (Hüllkurve) ist ein festes <strong style=\"color:#CC66FF\">Prozentband</strong> (z. B. ±2 %) um einen gleitenden Durchschnitt, anders als das dynamische, abweichungsbasierte Band der Bollinger-Bänder.</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich von Bollinger-Bändern?",
+    "b": "<p>Die Breite der Bollinger-Bänder <strong style=\"color:#CC66FF\">passt sich der Volatilität</strong> dynamisch an, während der Envelope stets einen festen Prozentabstand hält, unabhängig von den Marktbedingungen.</p>"
+   },
+   {
+    "t": "Warum ist der Envelope einfacher, aber weniger flexibel?",
+    "b": "<p>Seine Einfachheit macht ihn <strong style=\"color:#CC66FF\">leicht verständlich</strong>, der Nachteil ist aber, dass er sich nicht automatisch an wechselnde Volatilität anpasst.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn praktisch?",
+    "b": "<p>Viele nutzen ihn, um <strong style=\"color:#CC66FF\">überkaufte/überverkaufte</strong> Zonen zu erkennen, ganz ähnlich wie Bollinger-Bänder, aber mit einfacherer Logik.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist ein Envelope-Kanal?",
+    "o": [
+     "Zwei abweichungsbasierte, sich dynamisch weitende Bänder",
+     "Ein dynamisches, abweichungsbasiertes Band um den Durchschnitt, genau wie Bollinger",
+     "Ein Band mit festem Prozentabstand um einen gleitenden Durchschnitt, anders als Bollingers dynamisches Band",
+     "Ein Band, das sich mit der Standardabweichung dynamisch weitet und verengt"
+    ],
+    "e": "Ein Envelope ist ein Band mit festem Prozentabstand (z. B. ±2 %) um einen gleitenden Durchschnitt, anders als das dynamische Bollinger-Band."
+   },
+   {
+    "q": "Worin unterscheidet sich der Envelope von Bollinger-Bändern?",
+    "o": [
+     "Kein wesentlicher Unterschied; praktisch dasselbe Werkzeug",
+     "Bollinger passt sich der Volatilität dynamisch an; der Envelope hält einen festen Abstand",
+     "Bollinger-Bänder passen sich nie der Volatilität an, entgegen ihrem Zweck",
+     "Der Envelope passt sich stets dynamisch der Volatilität an, wie Bollinger"
+    ],
+    "e": "Die Bollinger-Bandbreite passt sich dynamisch der Volatilität an, während der Envelope stets einen festen Prozentabstand hält."
+   },
+   {
+    "q": "Warum ist der Envelope einfacher, aber weniger flexibel?",
+    "o": [
+     "Weil sich der Envelope praktisch auf keinen Wert anwenden lässt",
+     "Weil der Envelope stets genauer ist als Bollinger-Bänder",
+     "Er ist leicht verständlich, passt sich aber nicht automatisch an wechselnde Volatilität an",
+     "Ist er nicht einfacher; er ist stets komplizierter als Bollinger-Bänder"
+    ],
+    "e": "Seine Einfachheit macht ihn leicht verständlich, er passt sich aber nicht automatisch an wechselnde Volatilität an."
+   },
+   {
+    "q": "Wofür wird der Envelope-Kanal praktisch genutzt?",
+    "o": [
+     "Zur Volumenmessung",
+     "Zum Erkennen überkaufter/überverkaufter Zonen, wie Bollinger, aber mit einfacherer Logik",
+     "Zur punktgenauen Bestimmung, wann ein Trend endet",
+     "Zur Berechnung eines genauen Zielkurses"
+    ],
+    "e": "Viele nutzen ihn zum Erkennen überkaufter/überverkaufter Zonen, wie Bollinger-Bänder, aber mit einfacherer Logik."
+   }
+  ]
+ },
+ "422": {
+  "t": "Three Black Crows: Zeichen der Erschöpfung",
+  "s": "Wenn die Größe der dritten roten Kerze die Fortsetzungschance verrät",
+  "cards": [
+   {
+    "t": "Erinnerung an das Three-Black-Crows-Muster",
+    "b": "<p>Drei aufeinanderfolgende <strong style=\"color:#CC66FF\">rote Kerzen, jede tiefer schließend</strong> — das klassische, früher gelernte bärische Fortsetzungsmuster.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"12.0\" x2=\"118.0\" y2=\"52.3\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"22.1\" width=\"16\" height=\"25.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"47.3\" x2=\"150.0\" y2=\"87.7\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"82.6\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"82.6\" x2=\"182.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"87.7\" width=\"16\" height=\"35.3\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Three Black Crows: drei absteigende rote Kerzen</p>"
+   },
+   {
+    "t": "Worauf bei der Größe der dritten Kerze achten?",
+    "b": "<p>Hat die <strong style=\"color:#CC66FF\">dritte Kerze einen größeren Körper</strong> als die vorigen zwei, kann das einen starken, weiterlaufenden Fall signalisieren — ist sie kleiner, könnte das Momentum nachlassen.</p>"
+   },
+   {
+    "t": "Warum zählt diese Verfeinerung des früheren Musters?",
+    "b": "<p>Das bloße Erkennen des Musters <strong style=\"color:#CC66FF\">reicht nicht</strong> — die relative Größe der Kerzen gibt zusätzliche Information über den Zustand des Momentums.</p>"
+   },
+   {
+    "t": "Welchem früheren Muster ähnelt diese Logik?",
+    "b": "<p>Sie ähnelt dem früher gelernten <strong style=\"color:#CC66FF\">Advance-Block</strong>-Muster, nur umgekehrt — die Analyse der Größe der fallenden Kerzen hilft, Erschöpfung zu erkennen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Three-Black-Crows-Muster?",
+    "o": [
+     "Drei aufeinanderfolgende grüne Kerzen, jede höher schließend, im Widerspruch zum Namen",
+     "Drei grüne Kerzen mit immer höheren Schlusskursen",
+     "Drei aufeinanderfolgende grüne Balken, jeder über dem vorigen schließend",
+     "Eine Folge dreier roter Balken, jeder Schluss unter dem vorigen"
+    ],
+    "e": "Three Black Crows sind drei aufeinanderfolgende rote Kerzen, jede tiefer schließend — ein klassisches bärisches Fortsetzungsmuster."
+   },
+   {
+    "q": "Worauf ist bei Three Black Crows bei der Größe der dritten Kerze zu achten?",
+    "o": [
+     "Sie muss stets gleich groß sein, sonst ist es kein echtes Three Black Crows",
+     "Ist sie größer als die vorigen, kann das starke Fortsetzung signalisieren; ist sie kleiner, nachlassendes Momentum",
+     "Die Größe der dritten Kerze beeinflusst die Bedeutung des Musters nie",
+     "Die Größe der dritten Kerze ist egal; sie bedeutet stets dasselbe"
+    ],
+    "e": "Ist der Körper der dritten Kerze größer als die vorigen zwei, kann das einen starken weiterlaufenden Fall signalisieren; ist er kleiner, nachlassendes Momentum."
+   },
+   {
+    "q": "Warum zählt die Verfeinerung des früheren Musters über die relative Kerzengröße?",
+    "o": [
+     "Die relative Kerzengröße gibt zusätzliche Information über den Zustand des Momentums",
+     "Weil das Three-Black-Crows-Muster nie eine Verfeinerung braucht",
+     "Tut sie nicht; das bloße Erkennen des Musters reicht stets",
+     "Weil die Kerzengröße nie zusätzliche Information trägt"
+    ],
+    "e": "Das bloße Erkennen des Musters reicht nicht; die relative Kerzengröße gibt zusätzliche Information über das Momentum."
+   },
+   {
+    "q": "Welchem früheren Muster ähnelt diese größenbasierte Logik?",
+    "o": [
+     "Dem Advance-Block-Muster, umgekehrt",
+     "Der Hammer-Kerze",
+     "Dem bullischen Engulfing-Muster",
+     "Dem Morning-Star-Muster"
+    ],
+    "e": "Sie ähnelt dem früher gelernten Advance-Block-Muster, umgekehrt — die Analyse der Größe fallender Kerzen hilft, Erschöpfung zu erkennen."
+   }
+  ]
+ },
+ "425": {
+  "t": "Der Rainbow Moving Average",
+  "s": "Viele gleitende Durchschnitte verschiedener Perioden zusammen dargestellt",
+  "cards": [
+   {
+    "t": "Was ist das Konzept des Rainbow Moving Average?",
+    "b": "<p>Viele gleitende Durchschnitte mit <strong style=\"color:#CC66FF\">eng beieinanderliegenden Perioden</strong> werden gleichzeitig im Chart gezeichnet, was ein regenbogenartiges, gebändertes Erscheinungsbild ergibt.</p>"
+   },
+   {
+    "t": "Was signalisiert es, wenn die Bänder eng beieinander bleiben?",
+    "b": "<p>Eng gebündelte Bänder können <strong style=\"color:#CC66FF\">Konsolidierung oder Seitwärtsbewegung</strong> signalisieren, ganz ähnlich wie die früher gelernte Konvergenz gleitender Durchschnitte.</p>"
+   },
+   {
+    "t": "Was signalisiert es, wenn sich die Bänder auffächern?",
+    "b": "<p>Sich auffächernde Bänder können einen <strong style=\"color:#CC66FF\">stärker werdenden Trend</strong> signalisieren — je breiter der „Regenbogen“, desto stärker das Momentum.</p>"
+   },
+   {
+    "t": "Warum ist dieser Ansatz optisch nützlich?",
+    "b": "<p>Trendstärke und -richtung sind <strong style=\"color:#CC66FF\">auf einen Blick klar</strong>, ohne jeden gleitenden Durchschnitt einzeln analysieren zu müssen.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Konzept des Rainbow Moving Average?",
+    "o": [
+     "Viele gleitende Durchschnitte mit eng beieinanderliegenden Perioden gleichzeitig gezeichnet, wie ein Regenbogen",
+     "Ein einzelner, farbcodierter gleitender Durchschnitt, der die Trendrichtung zeigt",
+     "Ein gleitender Durchschnitt, nach Trend eingefärbt",
+     "Ein einzelner, alleinstehender gleitender Durchschnitt ohne weitere Komponente"
+    ],
+    "e": "Der Rainbow Moving Average zeichnet viele gleitende Durchschnitte mit eng beieinanderliegenden Perioden gleichzeitig, mit regenbogenartigem Aussehen."
+   },
+   {
+    "q": "Was signalisiert es, wenn die Rainbow-Bänder eng beieinander bleiben?",
+    "o": [
+     "Konsolidierung oder Seitwärtsbewegung, wie die Konvergenz gleitender Durchschnitte",
+     "Einen starken, sich beschleunigenden Trend",
+     "Einen sich verstärkenden, extremen Trend laut den früher gelernten Formationen",
+     "Nichts, der Abstand der Bänder hat nie echte Bedeutung"
+    ],
+    "e": "Eng gebündelte Bänder können Konsolidierung oder Seitwärtsbewegung signalisieren, wie die früher gelernte Konvergenz gleitender Durchschnitte."
+   },
+   {
+    "q": "Was signalisiert es, wenn sich die Rainbow-Bänder auffächern?",
+    "o": [
+     "Konsolidierung oder Seitwärtsbewegung, im Widerspruch zur Bedeutung des Auffächerns",
+     "Einen stärker werdenden Trend — je breiter der „Regenbogen“, desto stärker das Momentum",
+     "Nichts, sich auffächernde Bänder haben am Markt nie echte Bedeutung",
+     "Eine nahende Umkehr und nachlassendes Momentum"
+    ],
+    "e": "Sich auffächernde Bänder können einen stärker werdenden Trend signalisieren; je breiter der „Regenbogen“, desto stärker das Momentum."
+   },
+   {
+    "q": "Warum ist der Rainbow-Moving-Average-Ansatz optisch nützlich?",
+    "o": [
+     "Weil der Rainbow Moving Average nie nützliche optische Information gibt",
+     "Ist er nicht; er ist stets schwerer zu lesen als ein einzelner gleitender Durchschnitt",
+     "Trendstärke und -richtung sind auf einen Blick klar, ohne jeden Durchschnitt einzeln zu analysieren",
+     "Weil viele gleitende Durchschnitte zugleich stets verwirrender sind als eine Linie"
+    ],
+    "e": "Trendstärke und -richtung sind auf einen Blick klar, ohne jeden gleitenden Durchschnitt einzeln analysieren zu müssen."
+   }
+  ]
+ },
+ "429": {
+  "t": "Das Rickshaw-Man-Muster",
+  "s": "Ein Doji mit extrem langen Dochten und einem ausgewogenen, mittigen Körper",
+  "cards": [
+   {
+    "t": "Was kennzeichnet das Rickshaw-Man-Muster?",
+    "b": "<p>Eine <strong style=\"color:#CC66FF\">Doji</strong>-Variante mit extrem langen, <strong style=\"color:#CC66FF\">ungefähr gleich langen</strong> oberen und unteren Dochten, deren Körper genau in der Mitte der Spanne liegt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"150.0\" y1=\"12.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"70.0\" width=\"16\" height=\"2.0\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Rickshaw Man: extrem lange, symmetrische Dochte mit winzigem mittigem Körper</p>"
+   },
+   {
+    "t": "Worin unterscheidet er sich vom Long-Legged Doji?",
+    "b": "<p>Der Rickshaw Man ist <strong style=\"color:#CC66FF\">spezifischer</strong> — er verlangt nicht nur lange Dochte, sondern dass der Körper genau in der Mitte liegt.</p>"
+   },
+   {
+    "t": "Was signalisiert der Rickshaw Man?",
+    "b": "<p>Extreme <strong style=\"color:#CC66FF\">Unentschlossenheit</strong> und Gleichgewicht zwischen Käufern und Verkäufern — der Markt kann sich in keine Richtung dauerhaft bewegen.</p>"
+   },
+   {
+    "t": "Warum zählt auch bei diesem Muster der Kontext?",
+    "b": "<p>Ein Rickshaw Man an einem wichtigen Niveau (Unterstützung/Widerstand) ist <strong style=\"color:#CC66FF\">bedeutsamer</strong> als an einer zufälligen Stelle, wie bei anderen Doji-Varianten.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kennzeichnet das Rickshaw-Man-Muster?",
+    "o": [
+     "Nur ein oberer Docht ohne unteren, was dem Muster eine asymmetrische Form gibt",
+     "Eine Doji-Variante mit extrem langen, ungefähr gleich langen oberen und unteren Dochten",
+     "Eine großkörperige Kerze mit kurzen Dochten",
+     "Eine langkörperige Kerze ohne Dochte"
+    ],
+    "e": "Der Rickshaw Man ist eine Doji-Variante mit extrem langen, ungefähr gleich langen Dochten und dem Körper genau in der Mitte."
+   },
+   {
+    "q": "Worin unterscheidet sich der Rickshaw Man vom Long-Legged Doji?",
+    "o": [
+     "Der Rickshaw Man ist stets kleiner als jeder Long-Legged Doji",
+     "Er ist spezifischer und verlangt neben langen Dochten einen genau mittigen Körper",
+     "Der Rickshaw Man verlangt kurze Dochte",
+     "Der Long-Legged Doji kommt in der echten Marktpraxis nie vor"
+    ],
+    "e": "Der Rickshaw Man ist spezifischer: Er verlangt nicht nur lange Dochte, sondern einen genau in der Mitte liegenden Körper."
+   },
+   {
+    "q": "Was signalisiert das Rickshaw-Man-Muster?",
+    "o": [
+     "Starken, einseitigen Kaufdruck",
+     "Extreme Unentschlossenheit und Gleichgewicht zwischen Käufern und Verkäufern",
+     "Einseitige, entschiedene Verkäuferdominanz",
+     "Einen in der nächsten Periode garantiert weiterlaufenden starken Trend"
+    ],
+    "e": "Der Rickshaw Man signalisiert extreme Unentschlossenheit und Gleichgewicht zwischen Käufern und Verkäufern, der Markt kann sich in keine Richtung dauerhaft bewegen."
+   },
+   {
+    "q": "Warum zählt auch beim Rickshaw Man der Kontext?",
+    "o": [
+     "Ein Rickshaw Man an einem wichtigen Niveau ist bedeutsamer als an einer zufälligen Stelle",
+     "Weil der Kontext die Bedeutung von Doji-Varianten nie beeinflusst",
+     "Weil der Rickshaw Man nie mit einem technischen Niveau zusammenhängt",
+     "Tut er nicht; jeder Rickshaw Man ist stets ein gleich starkes Signal"
+    ],
+    "e": "Ein Rickshaw Man an einem wichtigen Niveau (Unterstützung/Widerstand) ist bedeutsamer als an einer zufälligen Stelle, wie andere Doji-Varianten."
+   }
+  ]
+ },
+ "432": {
+  "t": "Der Zig-Zag-Indikator",
+  "s": "Filtert kleine Schwankungen heraus und zeigt nur bedeutende Bewegungen",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Zig-Zag-Indikators?",
+    "b": "<p><strong style=\"color:#CC66FF\">Zig Zag</strong> zeichnet nur jene Kursänderungen, die eine <strong style=\"color:#CC66FF\">festgelegte Schwelle</strong> überschreiten, und filtert kleinere, rauschartige Schwankungen heraus.</p>"
+   },
+   {
+    "t": "Warum ist er zum Erkennen von Chartmustern nützlich?",
+    "b": "<p>Die vereinfachte „Zickzack“-Linie <strong style=\"color:#CC66FF\">zeigt die bedeutenden Hochs und Tiefs klarer</strong>, was die Mustererkennung erleichtert.</p>"
+   },
+   {
+    "t": "Warum ist er im Grunde ein „nachlaufender“ Indikator?",
+    "b": "<p>Zig Zag zeichnet Wendepunkte erst <strong style=\"color:#CC66FF\">im Nachhinein</strong>, sobald bestätigt ist, dass die Bewegung wirklich bedeutend war.</p>"
+   },
+   {
+    "t": "Warum eignet er sich nicht allein als Handelssignal?",
+    "b": "<p>Weil er <strong style=\"color:#CC66FF\">rückwirkend</strong> gezeichnet wird, liefert Zig Zag keine Echtzeit-Einstiegssignale — er ist eher ein optisches, analytisches Hilfsmittel.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des Zig-Zag-Indikators?",
+    "o": [
+     "Er verbindet jede winzige Kursänderung mit einer Linie",
+     "Er zeichnet jede winzige Kursänderung und filtert nichts aus der Bewegung heraus",
+     "Er zeichnet nur Kursänderungen über einer festgelegten Schwelle und filtert Rauschen heraus",
+     "Er verbindet jede kleine Bewegung ganz ohne Filterung"
+    ],
+    "e": "Zig Zag zeichnet nur Kursänderungen, die eine festgelegte Schwelle überschreiten, und filtert kleinere, rauschartige Schwankungen heraus."
+   },
+   {
+    "q": "Warum ist Zig Zag zum Erkennen von Chartmustern nützlich?",
+    "o": [
+     "Weil Zig Zag nie mit dem Erkennen eines Chartmusters zusammenhängt",
+     "Die vereinfachte Linie zeigt die bedeutenden Hochs und Tiefs klarer",
+     "Ist er nicht; er macht Muster stets schwerer erkennbar",
+     "Weil Zig Zag die bedeutenden Hochs und Tiefs stets verbirgt"
+    ],
+    "e": "Die vereinfachte Zickzacklinie zeigt bedeutende Hochs und Tiefs klarer, was die Mustererkennung erleichtert."
+   },
+   {
+    "q": "Warum ist Zig Zag ein „nachlaufender“ Indikator?",
+    "o": [
+     "Er zeichnet Wendepunkte erst nachträglich, sobald eine bedeutende Bewegung bestätigt ist",
+     "Weil Zig Zag nie einen Wendepunkt im Chart zeichnet",
+     "Ist er nicht; er zeichnet Wendepunkte stets sofort, in Echtzeit",
+     "Weil Zig Zag künftige Wendepunkte stets vorhersagt, statt sie nachträglich zu zeichnen"
+    ],
+    "e": "Zig Zag zeichnet Wendepunkte erst nachträglich, sobald bestätigt ist, dass die Bewegung wirklich bedeutend war."
+   },
+   {
+    "q": "Warum eignet sich Zig Zag nicht allein als Handelssignal?",
+    "o": [
+     "Er wird rückwirkend gezeichnet und liefert daher keine Echtzeit-Einstiegssignale",
+     "Weil Zig Zag stets falsche, unverlässliche Signale gibt",
+     "Tut er; er gibt stets genaue Echtzeit-Einstiegssignale",
+     "Weil Zig Zag nie mit einer Handelsentscheidung zusammenhängt"
+    ],
+    "e": "Weil er rückwirkend gezeichnet wird, liefert Zig Zag keine Echtzeit-Einstiegssignale; er ist eher ein optisches, analytisches Hilfsmittel."
+   }
+  ]
+ },
+ "435": {
+  "t": "Das Elder Impulse System",
+  "s": "Farbcodierte Kerzen, die zwei Indikatoren optisch verbinden",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee des Elder Impulse System?",
+    "b": "<p>Alexander Elders System färbt Kerzen <strong style=\"color:#CC66FF\">grün, rot oder blau</strong>, je nach gemeinsamem Zustand des früher gelernten EMA-Trends und MACD-Histogramms.</p>"
+   },
+   {
+    "t": "Was bedeutet eine grüne Kerze in diesem System?",
+    "b": "<p>Eine grüne Kerze zeigt, dass <strong style=\"color:#CC66FF\">Trend und Momentum beide</strong> bullisch zeigen — starke Kauf-Konfluenz.</p>"
+   },
+   {
+    "t": "Was bedeutet eine rote Kerze?",
+    "b": "<p>Eine rote Kerze zeigt, dass Trend und Momentum beide <strong style=\"color:#CC66FF\">bärisch</strong> zeigen — starke Verkaufs-Konfluenz.</p>"
+   },
+   {
+    "t": "Was bedeutet eine blaue Kerze?",
+    "b": "<p>Bei einer blauen Kerze <strong style=\"color:#CC66FF\">widersprechen sich Trend und Momentum</strong> — viele Trader verzichten dann auf einen Einstieg in diese Richtung.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee des Elder Impulse System?",
+    "o": [
+     "Es färbt Kerzen allein nach dem Volumen",
+     "Es färbt Kerzen nur nach Eröffnung und Schluss",
+     "Es färbt Kerzen ausschließlich nach dem Volumen",
+     "Es färbt Kerzen nach dem gemeinsamen Zustand von EMA-Trend und MACD-Histogramm"
+    ],
+    "e": "Das Elder Impulse System färbt Kerzen grün, rot oder blau nach dem gemeinsamen Zustand von EMA-Trend und MACD-Histogramm."
+   },
+   {
+    "q": "Was signalisiert eine grüne Kerze im Elder Impulse System?",
+    "o": [
+     "Bärische Konfluenz, im Widerspruch zur üblichen Bedeutung von Grün",
+     "Ein gemischtes Signal: Trend und Momentum sind uneins",
+     "Trend und Momentum zeigen beide bullisch — starke Kauf-Konfluenz",
+     "Nichts, die Kerzenfarbe hat in diesem System nie echte Bedeutung"
+    ],
+    "e": "Eine grüne Kerze zeigt, dass Trend und Momentum beide bullisch zeigen, was starke Kauf-Konfluenz signalisiert."
+   },
+   {
+    "q": "Was signalisiert eine rote Kerze im Elder Impulse System?",
+    "o": [
+     "Einen neutralen Zustand, in dem Trend und Momentum uneins sind",
+     "Ein gemischtes Signal: Trend bullisch, Momentum bärisch",
+     "Bullische Konfluenz, im Widerspruch zur üblichen Bedeutung von Rot",
+     "Trend und Momentum zeigen beide bärisch — starke Verkaufs-Konfluenz"
+    ],
+    "e": "Eine rote Kerze zeigt, dass Trend und Momentum beide bärisch zeigen, was starke Verkaufs-Konfluenz signalisiert."
+   },
+   {
+    "q": "Was signalisiert eine blaue Kerze im Elder Impulse System?",
+    "o": [
+     "Dass Trend und Momentum stets völlig übereinstimmen und ein klares Signal geben",
+     "Stets sofortige, extreme Volatilität in der nächsten Minute",
+     "Nichts, eine blaue Kerze kommt in diesem System nie vor",
+     "Trend und Momentum widersprechen sich, daher verzichten viele auf einen Einstieg in diese Richtung"
+    ],
+    "e": "Bei einer blauen Kerze widersprechen sich Trend und Momentum, daher verzichten viele Trader auf einen Einstieg in diese Richtung."
+   }
+  ]
+ },
+ "437": {
+  "t": "Das Three-Outside-Up-Muster",
+  "s": "Die bestätigte Drei-Kerzen-Version des bullischen Engulfing",
+  "cards": [
+   {
+    "t": "Was ist das Three-Outside-Up-Muster?",
+    "b": "<p>Ein <strong style=\"color:#CC66FF\">bullisches Engulfing</strong>, gefolgt von einer dritten, <strong style=\"color:#CC66FF\">weiter steigenden</strong> grünen Kerze, die die Umkehr bestätigt.</p><svg viewBox=\"0 0 300 140\" xmlns=\"http://www.w3.org/2000/svg\" style=\"background:#0b0e14;border-radius:8px;margin:8px 0\"><line x1=\"118.0\" y1=\"56.2\" x2=\"118.0\" y2=\"122.5\" stroke=\"#ff1744\" stroke-width=\"1.5\"/><rect x=\"110.0\" y=\"67.2\" width=\"16\" height=\"44.2\" fill=\"#ff1744\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"150.0\" y1=\"39.6\" x2=\"150.0\" y2=\"128.0\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"142.0\" y=\"50.7\" width=\"16\" height=\"71.8\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/><line x1=\"182.0\" y1=\"12.0\" x2=\"182.0\" y2=\"56.2\" stroke=\"#00e676\" stroke-width=\"1.5\"/><rect x=\"174.0\" y=\"23.0\" width=\"16\" height=\"27.6\" fill=\"#00e676\" stroke=\"#ffffff\" stroke-opacity=\"0.6\" stroke-width=\"0.7\"/></svg><p style=\"font-size:10px;color:#64748b\">Three Outside Up: eine rote Kerze, eine umschließende grüne, dann ein bestätigender Anstieg</p>"
+   },
+   {
+    "t": "Warum ist es stärker als das Engulfing allein?",
+    "b": "<p>Wie beim früher gelernten <strong style=\"color:#CC66FF\">Three-Inside-Up</strong>-Muster liefert die dritte Kerze dem Signal konkrete Bestätigung.</p>"
+   },
+   {
+    "t": "Worin unterscheidet es sich von Three Inside Up?",
+    "b": "<p>Three Inside Up beruht auf dem <strong style=\"color:#CC66FF\">Harami</strong> (kleinere zweite Kerze), Three Outside Up auf dem <strong style=\"color:#CC66FF\">Engulfing</strong> (größere, umschließende zweite Kerze).</p>"
+   },
+   {
+    "t": "Was ist Three Outside Down?",
+    "b": "<p>Das <strong style=\"color:#CC66FF\">Spiegelbild</strong> von Three Outside Up: ein bärisches Engulfing, gefolgt von einer dritten, weiter fallenden roten Kerze, die die bärische Umkehr bestätigt.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist das Three-Outside-Up-Muster?",
+    "o": [
+     "Ein bärisches Harami, auf das nie eine bestätigende Kerze folgt",
+     "Ein bullisches Engulfing, gefolgt von einer dritten, weiter steigenden grünen Kerze",
+     "Ein bullisches Harami, gefolgt von einer roten Kerze",
+     "Ein bärisches Engulfing, gefolgt von einer dritten roten Kerze"
+    ],
+    "e": "Three Outside Up ist ein bullisches Engulfing, gefolgt von einer dritten, weiter steigenden grünen Kerze, die die Umkehr bestätigt."
+   },
+   {
+    "q": "Warum ist Three Outside Up ein stärkeres Signal als das Engulfing allein?",
+    "o": [
+     "Weil die dritte Kerze stets rot ist",
+     "Wie bei Three Inside Up liefert die dritte Kerze konkrete Bestätigung",
+     "Weil das Engulfing stets Fehlsignale gibt, Three Outside Up nie",
+     "Weil die dritte Kerze kleiner ist als die ersten beiden"
+    ],
+    "e": "Wie beim früher gelernten Three Inside Up liefert die dritte Kerze dem Signal konkrete Bestätigung."
+   },
+   {
+    "q": "Worin unterscheidet sich Three Outside Up von Three Inside Up?",
+    "o": [
+     "Three Inside Up beruht auf dem Harami, Three Outside Up auf dem Engulfing",
+     "Three Outside Up ist stets kleiner als jedes Three Inside Up",
+     "Three Inside Up kommt in der echten Marktpraxis nie vor",
+     "Beide beruhen auf dem Engulfing-Muster"
+    ],
+    "e": "Three Inside Up beruht auf dem Harami (kleinere zweite Kerze), Three Outside Up auf dem Engulfing (größere, umschließende zweite Kerze)."
+   },
+   {
+    "q": "Was ist Three Outside Down?",
+    "o": [
+     "Ein bullisches Harami mit einer dritten grünen Kerze",
+     "Ein bullisches Engulfing mit einer dritten grünen Kerze",
+     "In jeder Hinsicht genau dasselbe wie Three Outside Up",
+     "Das Spiegelbild von Three Outside Up: ein bärisches Engulfing mit bestätigender fallender Kerze"
+    ],
+    "e": "Three Outside Down spiegelt Three Outside Up: ein bärisches Engulfing, gefolgt von einer dritten, weiter fallenden roten Kerze."
+   }
+  ]
+ },
+ "440": {
+  "t": "Twiggs Money Flow",
+  "s": "Eine Mischung aus OBV und CMF mit exponentieller Glättung",
+  "cards": [
+   {
+    "t": "Was ist die Grundidee von Twiggs Money Flow?",
+    "b": "<p>Colin Twiggs’ Indikator verbindet die früher gelernte <strong style=\"color:#CC66FF\">CMF-Logik</strong> mit exponentieller Glättung und liefert so ein glatteres, weniger verrauschtes Signal.</p>"
+   },
+   {
+    "t": "Warum ist er glatter als der klassische CMF?",
+    "b": "<p>Die Anwendung eines <strong style=\"color:#CC66FF\">exponentiellen gleitenden Durchschnitts</strong> verringert das Rauschen täglicher Schwankungen und zeigt den Trend klarer.</p>"
+   },
+   {
+    "t": "In welchem Bereich bewegt er sich?",
+    "b": "<p>Wie der CMF auf einer Skala <strong style=\"color:#CC66FF\">von −1 bis +1</strong> — ein positiver Wert signalisiert Kaufdruck, ein negativer Verkaufsdruck.</p>"
+   },
+   {
+    "t": "Wofür nutzt man ihn praktisch?",
+    "b": "<p>Viele nutzen ihn zum <strong style=\"color:#CC66FF\">Erkennen von Divergenzen</strong> und Beobachten von Nulllinienkreuzungen, mit weniger Fehlsignalen dank seiner glatteren Ausgabe.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist die Grundidee von Twiggs Money Flow?",
+    "o": [
+     "Er verbindet CMF-Logik mit exponentieller Glättung für ein glatteres Signal",
+     "Eine einfache, ungeglättete Version des CMF",
+     "Der CMF, berechnet mit einem einfachen, ungewichteten Durchschnitt",
+     "Er misst nur den Tagesdurchschnittskurs und ignoriert alle anderen Faktoren"
+    ],
+    "e": "Twiggs Money Flow verbindet die früher gelernte CMF-Logik mit exponentieller Glättung und liefert ein glatteres, weniger verrauschtes Signal."
+   },
+   {
+    "q": "Warum ist Twiggs Money Flow glatter als der klassische CMF?",
+    "o": [
+     "Weil der CMF nie verrauscht sein kann, anders als Twiggs Money Flow",
+     "Ist er nicht; er bleibt so verrauscht wie der klassische CMF",
+     "Der exponentielle gleitende Durchschnitt verringert das Rauschen täglicher Schwankungen",
+     "Weil Twiggs Money Flow nie eine Glättungstechnik anwendet"
+    ],
+    "e": "Die Anwendung eines exponentiellen gleitenden Durchschnitts verringert das Rauschen täglicher Schwankungen und zeigt den Trend klarer."
+   },
+   {
+    "q": "Auf welcher Skala bewegt sich Twiggs Money Flow?",
+    "o": [
+     "0 bis 100, wie der Stochastik",
+     "−100 bis +100, wie der Aroon",
+     "−1 bis +1, wie der CMF",
+     "0 bis 1, nur mit positiven Werten"
+    ],
+    "e": "Wie der CMF bewegt er sich von −1 bis +1; positiv bedeutet Kaufdruck, negativ Verkaufsdruck."
+   },
+   {
+    "q": "Wofür wird Twiggs Money Flow praktisch genutzt?",
+    "o": [
+     "Allein zum Erkennen von Volumenspitzen",
+     "Zur Prognose von Kerzenfarben",
+     "Zur genauen Prognose des Endes eines Trends",
+     "Zum Erkennen von Divergenzen und Beobachten von Nulllinienkreuzungen, mit weniger Fehlsignalen"
+    ],
+    "e": "Viele nutzen ihn zum Erkennen von Divergenzen und Beobachten von Nulllinienkreuzungen, mit weniger Fehlsignalen dank glatterer Ausgabe."
+   }
+  ]
+ },
+ "443": {
+  "t": "Divergenz beim Elder Force Index",
+  "s": "Wenn der Force Index das neue Hoch/Tief des Kurses nicht bestätigt",
+  "cards": [
+   {
+    "t": "Was ist Force-Index-Divergenz?",
+    "b": "<p>Wie andere Momentum-Oszillatoren kann auch der früher gelernte <strong style=\"color:#CC66FF\">Force Index</strong> eine Divergenz zum Kurs zeigen.</p>"
+   },
+   {
+    "t": "Was bedeutet bärische Divergenz beim Force Index?",
+    "b": "<p>Macht der Kurs ein <strong style=\"color:#CC66FF\">neues Hoch</strong>, der Force Index aber ein tieferes Hoch, kann das nachlassende Kaufkraft signalisieren.</p>"
+   },
+   {
+    "t": "Warum ist sie beim Force Index ein besonders starkes Signal?",
+    "b": "<p>Weil der Force Index <strong style=\"color:#CC66FF\">auch das Volumen einbezieht</strong>, signalisiert seine Divergenz eine Schwächung nicht nur der Kursänderung, sondern der zugrunde liegenden Marktkraft.</p>"
+   },
+   {
+    "t": "Wie sollte man sie mit anderen Signalen kombinieren?",
+    "b": "<p>Nach dem Konfluenzprinzip wird das Signal verlässlicher, wenn Force-Index-Divergenz <strong style=\"color:#CC66FF\">mit anderen Signalen zusammenfällt</strong> (z. B. RSI-Divergenz).</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was kann Force-Index-Divergenz zum Kurs bedeuten?",
+    "o": [
+     "Steigende Hochs bei Kurs und Force Index signalisieren starkes Kaufen",
+     "Sie kann nie vorkommen; der Force Index folgt dem Kurs stets perfekt",
+     "Ein neues Kurshoch bei tieferem Force-Index-Hoch kann nachlassende Kaufkraft signalisieren",
+     "Sich mit dem Kurs verstärkenden Kaufdruck"
+    ],
+    "e": "Macht der Kurs ein neues Hoch, der Force Index aber ein tieferes Hoch, kann das nachlassende Kaufkraft signalisieren."
+   },
+   {
+    "q": "Warum ist Force-Index-Divergenz ein besonders starkes Signal?",
+    "o": [
+     "Weil Force-Index-Divergenz ausnahmslos stets Fehlsignale gibt",
+     "Da sie das Volumen einbezieht, signalisiert sie schwächere Marktkraft, nicht nur Kursänderung",
+     "Weil der Force Index entgegen seinem Namen nie Volumen enthält",
+     "Ist sie nicht; sie ist stets schwächer als jede andere Momentum-Divergenz"
+    ],
+    "e": "Weil sie das Volumen einbezieht, signalisiert Force-Index-Divergenz eine Schwächung der zugrunde liegenden Marktkraft, nicht nur der Kursänderung."
+   },
+   {
+    "q": "Wie sollte Force-Index-Divergenz mit anderen Signalen kombiniert werden?",
+    "o": [
+     "Nach Konfluenz: Fällt sie mit anderen Signalen zusammen, wird sie verlässlicher",
+     "Weil Force-Index-Divergenz stets jedes andere Signal übersteuert",
+     "Gar nicht kombinieren; sie reicht stets für sich",
+     "Weil Kombinieren die Verlässlichkeit eines Signals nie verbessert"
+    ],
+    "e": "Nach Konfluenz wird Force-Index-Divergenz verlässlicher, wenn sie mit anderen Signalen (z. B. RSI-Divergenz) zusammenfällt."
+   },
+   {
+    "q": "Mit welchen früheren Indikatoren hängt Force-Index-Divergenz zusammen?",
+    "o": [
+     "Nur mit dem Force Index; mit keinem anderen Momentum-Oszillator",
+     "Wie bei anderen Momentum-Oszillatoren, etwa RSI oder MACD",
+     "Nur mit Durchschnittskurs-Indikatoren, nicht mit Momentum-Werkzeugen",
+     "Allein mit der Brokerprovision, mit keinem anderen Indikator"
+    ],
+    "e": "Wie andere Momentum-Oszillatoren (RSI, MACD) kann auch der Force Index eine Divergenz zum Kurs zeigen."
+   }
+  ]
+ },
+ "446": {
+  "t": "Wilder-Glättung",
+  "s": "Die klassische Glättungstechnik hinter vielen anderen Indikatoren",
+  "cards": [
+   {
+    "t": "Was ist Wilder-Glättung?",
+    "b": "<p>J. Welles Wilder entwickelte eine besondere, <strong style=\"color:#CC66FF\">exponentialähnliche Glättungstechnik</strong>, die er in mehreren seiner eigenen Indikatoren (RSI, ATR) nutzte.</p>"
+   },
+   {
+    "t": "Worin unterscheidet sie sich vom klassischen EMA?",
+    "b": "<p>Die Wilder-Glättung nutzt eine leicht <strong style=\"color:#CC66FF\">andere Gewichtungsformel</strong> und reagiert langsamer als ein Standard-EMA derselben Periode.</p>"
+   },
+   {
+    "t": "Warum ist es wichtig, diese Technik zu kennen?",
+    "b": "<p>Weil <strong style=\"color:#CC66FF\">mehrere früher gelernte Indikatoren</strong> (RSI, ATR) sie nutzen, hilft das Verständnis der Wilder-Glättung, diese Werkzeuge tiefer zu verstehen.</p>"
+   },
+   {
+    "t": "Warum heißt sie manchmal „Wilder’s Moving Average“?",
+    "b": "<p>Obwohl sie sich <strong style=\"color:#CC66FF\">technisch</strong> von einem klassischen gleitenden Durchschnitt unterscheidet, ist ihre Funktion ähnlich — sie liefert einen geglätteten, nachlaufenden Durchschnittswert.</p>"
+   }
+  ],
+  "qs": [
+   {
+    "q": "Was ist Wilder-Glättung?",
+    "o": [
+     "Das einfachste, ungewichtete arithmetische Mittel",
+     "Eine besondere, exponentialähnliche Glättungstechnik, die Wilder in mehreren Indikatoren nutzte",
+     "Ein einfacher, ungewichteter gleitender Durchschnitt",
+     "Der Name eines bestimmten Indikators, ein Werkzeug ohne andere Funktion"
+    ],
+    "e": "J. Welles Wilder entwickelte eine besondere, exponentialähnliche Glättungstechnik, die in mehreren seiner Indikatoren (RSI, ATR) steckt."
+   },
+   {
+    "q": "Worin unterscheidet sich die Wilder-Glättung vom klassischen EMA?",
+    "o": [
+     "Sie nutzt eine andere Gewichtungsformel und reagiert langsamer als ein Standard-EMA",
+     "Die Wilder-Glättung reagiert in jedem Fall stets schneller als jeder EMA",
+     "Sie reagiert schneller als ein Standard-EMA",
+     "Der EMA nutzt nie eine Gewichtungstechnik, anders als die Wilder-Glättung"
+    ],
+    "e": "Die Wilder-Glättung nutzt eine leicht andere Gewichtungsformel und reagiert langsamer als ein Standard-EMA derselben Periode."
+   },
+   {
+    "q": "Warum ist es wichtig, die Technik der Wilder-Glättung zu kennen?",
+    "o": [
+     "Weil die Wilder-Glättung die einzig wirklich verlässliche Glättungsmethode ist",
+     "Weil jeder Trader verpflichtet ist, diese Technik aktiv anzuwenden",
+     "Mehrere früher gelernte Indikatoren (RSI, ATR) nutzen sie, ihr Verständnis vertieft also das Verständnis",
+     "Es ist egal; für jeden Trader gleichermaßen überflüssiges Wissen"
+    ],
+    "e": "Weil mehrere früher gelernte Indikatoren (RSI, ATR) sie nutzen, vertieft das Verständnis der Wilder-Glättung das Verständnis dieser Werkzeuge."
+   },
+   {
+    "q": "Warum heißt die Technik manchmal „Wilder’s Moving Average“?",
+    "o": [
+     "Weil der Begriff des gleitenden Durchschnitts nie mit einer Glättungstechnik zusammenhängt",
+     "Obwohl technisch anders als ein klassischer gleitender Durchschnitt, ist ihre Funktion ähnlich",
+     "Weil die Wilder-Glättung nie einen geglätteten, nachlaufenden Durchschnittswert liefert",
+     "Weil sie genau dasselbe ist wie ein klassischer gleitender Durchschnitt, ohne Unterschied"
+    ],
+    "e": "Obwohl technisch anders als ein klassischer gleitender Durchschnitt, ist ihre Funktion ähnlich: ein geglätteter, nachlaufender Durchschnittswert."
+   }
+  ]
+ }
+});
