@@ -2165,6 +2165,13 @@
                                 <div class="text-[10px] text-slate-400">Ugyanazok a trade-ek, eltérő sorrend, eltérő végkimenet</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('survivorship-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-neon-blue/10 text-neon-blue border border-neon-blue/30 flex items-center justify-center text-sm"><i class="fa-solid fa-ghost"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Survivorship Bias Szimulátor</div>
+                                <div class="text-[10px] text-slate-400">Miért tűnik torzítva magasabbnak a "látható" sikerarány</div>
+                            </div>
+                        </button>
                         <button onclick="closeToolsDropdown(); openToolModal('multikelly-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
                             <span class="w-8 h-8 rounded-lg bg-amber-400/10 text-amber-400 border border-amber-400/30 flex items-center justify-center text-sm"><i class="fa-solid fa-layer-group"></i></span>
                             <div>
@@ -8315,6 +8322,63 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
 
             <div id="pathdep-result" role="status" aria-live="polite" class="mt-4"></div>
             <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Ha nincs stop-out küszöb (0%-ra állítva), a végeredmény MATEMATIKAILAG AZONOS lesz mindkét sorrendben — a szorzás felcserélhető (kommutatív). A path dependency pontosan a stop-out (vagy más, útközbeni korlát) miatt jelenik meg, nem a puszta compoundolás miatt.</p>
+        </div>
+    </div>
+
+    <!-- ================= SURVIVORSHIP BIAS SZIMULÁTOR (OKTATÁSI) =================
+         A 257. lecke ("Survivorship Bias a Sikertörténetekben") jelenségét
+         teszi SZÁMSZERŰVÉ: egy kezdő kereskedői populációból a NYERTESEK
+         (feltételezve, hogy a nyereséges kereskedők nem hagynak fel a
+         kereskedéssel) mindig láthatók maradnak, míg a VESZTESEK egy
+         része évről évre csendben feladja és eltűnik a látómezőből (pl.
+         nem posztol tovább "guru"-tartalmat). Zárt képlet, nincs véletlen
+         szám (determinisztikus, Monte Carlo NÉLKÜL — a kerekítetlen
+         eredmény pontosan reprodukálható):
+             W   = N0 · p            (nyertesek — állandó, nem lépnek ki)
+             L0  = N0 · (1 − p)      (induló vesztesek)
+             Lt  = L0 · (1 − c)^t    (t év múlva MÉG látható vesztesek)
+             St  = W + Lt            (teljes LÁTHATÓ/"túlélő" populáció t év múlva)
+             látható nyerési arány   = W / St
+             torzítási szorzó        = (W / St) / p
+         ahol p = valós, TELJES populációs nyerési arány, c = vesztesek
+         éves kilépési/feladási aránya, t = eltelt évek száma. A
+         "torzítási szorzó" mutatja meg, hányszorosára tűnik nagyobbnak a
+         sikeresség esélye, ha valaki csak a MÉG LÁTHATÓ (túlélő, aktívan
+         posztoló) kereskedőket nézi a teljes, valaha elindult populáció
+         helyett. -->
+    <div id="survivorship-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="survivorship-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="survivorship-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-ghost text-neon-blue"></i> Survivorship Bias Szimulátor
+                </h3>
+                <button onclick="closeToolModal('survivorship-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-4 leading-relaxed">A survivorship bias (túlélési torzítás) azt jelenti, hogy csak a sikeres "túlélőket" látjuk — a veszteséges kereskedők nagy része csendben feladja és eltűnik, nem posztol tovább. A kalkulátor egy kezdő kereskedői populációból kiindulva megmutatja, hogy néhány év múlva, amikor a vesztesek egy része már feladta, a MÉG LÁTHATÓ (túlélő) kereskedők között mekkora az arány a valós, teljes populációs nyerési arányhoz képest.</p>
+
+            <label class="text-[11px] font-semibold text-slate-400" for="survivorship-pop">Kezdő populáció mérete (pl. hányan kezdenek neki egy évben)</label>
+            <input type="number" inputmode="numeric" id="survivorship-pop" value="1000" step="1" min="1" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-blue/50">
+
+            <div class="grid grid-cols-2 gap-2 mb-3">
+                <div>
+                    <label class="text-[10.5px] font-semibold text-slate-400" for="survivorship-winrate">Valós, TELJES populációs nyerési arány (%)</label>
+                    <input type="number" inputmode="decimal" id="survivorship-winrate" value="10" step="0.1" min="0" max="100" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-blue/50">
+                </div>
+                <div>
+                    <label class="text-[10.5px] font-semibold text-slate-400" for="survivorship-churn">Vesztesek éves "feladási" aránya (%)</label>
+                    <input type="number" inputmode="decimal" id="survivorship-churn" value="40" step="0.1" min="0" max="100" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-blue/50">
+                </div>
+            </div>
+
+            <label class="text-[11px] font-semibold text-slate-400" for="survivorship-years">Eltelt évek száma</label>
+            <input type="number" inputmode="decimal" id="survivorship-years" value="3" step="1" min="0" max="50" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-neon-blue/50">
+
+            <button onclick="calcSurvivorshipBias()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-blue text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition">
+                Kiszámolás
+            </button>
+
+            <div id="survivorship-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">EGYSZERŰSÍTETT, oktatási modell: feltételezi, hogy a nyertesek sosem hagynak fel a kereskedéssel/posztolással, és a vesztesek éves feladási aránya állandó. Nem modellezi az újrabelépést, a kohorszok keveredését vagy a nyertesek esetleges kiégését — a cél a MECHANIZMUS (miért torzul felfelé a látható sikerarány), nem egy valós populáció pontos előrejelzése.</p>
         </div>
     </div>
 
@@ -15556,6 +15620,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Path Dependency Szimulátor</div>
                             <div class="text-[10px] text-slate-400">Ugyanazok a trade-ek, eltérő sorrend, eltérő végkimenet</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('survivorship-modal')" data-tool-title="survivorship bias szimulátor" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-ghost"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Survivorship Bias Szimulátor</div>
+                            <div class="text-[10px] text-slate-400">Miért tűnik torzítva magasabbnak a "látható" sikerarány</div>
                         </div>
                     </button>
                     <button onclick="closeMobileToolsModal(); openToolModal('var-modal')" data-tool-title="value at risk (var) kalkulátor" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
@@ -41483,6 +41554,100 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
+        // ================= SURVIVORSHIP BIAS SZIMULÁTOR (OKTATÁSI) =================
+        // Zárt képlet, NINCS véletlenszám (determinisztikus):
+        // W = N0·p (nyertesek, állandó) ; L0 = N0·(1-p) (induló vesztesek) ;
+        // Lt = L0·(1-c)^t (t év múlva még látható vesztesek) ;
+        // St = W + Lt (teljes látható populáció) ;
+        // láthatóNyerésiArány = W/St ; torzításiSzorzó = (W/St) / p.
+        function calcSurvivorshipBias() {
+            const popEl = document.getElementById('survivorship-pop');
+            const winRateEl = document.getElementById('survivorship-winrate');
+            const churnEl = document.getElementById('survivorship-churn');
+            const yearsEl = document.getElementById('survivorship-years');
+            const out = document.getElementById('survivorship-result');
+            if (!popEl || !winRateEl || !churnEl || !yearsEl || !out) return;
+
+            const n0 = parseFloat(popEl.value);
+            const winRatePct = parseFloat(winRateEl.value);
+            const churnPct = parseFloat(churnEl.value);
+            const years = parseFloat(yearsEl.value);
+
+            if (!Number.isFinite(n0) || n0 < 1 ||
+                !Number.isFinite(winRatePct) || winRatePct < 0 || winRatePct > 100 ||
+                !Number.isFinite(churnPct) || churnPct < 0 || churnPct > 100 ||
+                !Number.isFinite(years) || years < 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg egy legalább 1 fős kezdő populációt, egy 0 és 100 közötti valós nyerési arányt, egy 0 és 100 közötti éves feladási arányt, és egy nullánál nem kisebb, eltelt évszámot!</div>`;
+                return;
+            }
+
+            const p = winRatePct / 100;
+            const c = churnPct / 100;
+
+            const winners = n0 * p;
+            const losersStart = n0 * (1 - p);
+            const losersRemaining = losersStart * Math.pow(1 - c, years);
+            const visiblePopulation = winners + losersRemaining;
+            const disappeared = losersStart - losersRemaining;
+
+            if (!Number.isFinite(visiblePopulation) || !Number.isFinite(losersRemaining)) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A megadott évszám/feladási arány kombináció szélsőséges — adj meg reálisabb nagyságrendű értékeket!</div>`;
+                return;
+            }
+
+            // JAVÍTÁS: ha a teljes látható populáció (gyakorlatilag) nulla —
+            // pl. 0% valós nyerési arány ÉS 100%-os éves feladási arány,
+            // legalább 1 év után — a "látható nyerési arány" 0/0 alakú
+            // lenne (NaN), ezért ezt külön, érthető üzenettel kezeljük,
+            // ahelyett hogy a kalkulátor NaN-t írna ki.
+            const VISIBLE_EPS = 1e-9;
+            if (visiblePopulation <= VISIBLE_EPS) {
+                out.innerHTML = `
+                    <div class="glass-card rounded-xl p-3 space-y-2 font-mono text-xs">
+                        <div class="flex justify-between"><span class="text-slate-400">Látható (túlélő) populáció ${years} év múlva:</span><span class="text-neon-red font-extrabold">0</span></div>
+                    </div>
+                    <p class="text-[10px] font-semibold mt-2 text-neon-red">🚨 Ebben a forgatókönyvben (0%-hoz közeli valós nyerési arány és ~100%-os éves feladási arány) ennyi év múlva gyakorlatilag SENKI nem maradt látható a kezdő populációból — a modell ezen a ponton nem értelmezhető (0 túlélőre nincs "látható nyerési arány").</p>
+                `;
+                return;
+            }
+
+            const visibleWinRate = (winners / visiblePopulation) * 100;
+            const visiblePctOfOriginal = (visiblePopulation / n0) * 100;
+
+            let inflationLine, verdict, colorClass;
+            if (winRatePct <= 0) {
+                inflationLine = `<div class="flex justify-between"><span class="text-slate-400">Torzítási szorzó:</span><span class="text-slate-500">nem értelmezhető (0% a valós nyerési arány)</span></div>`;
+                colorClass = visibleWinRate > 0 ? 'text-neon-red' : 'text-slate-400';
+                verdict = visibleWinRate > 0
+                    ? '🚨 A valós, teljes populációban 0% a nyerési arány, mégis a MÉG LÁTHATÓ (túlélő) kereskedők között van néhány nyertes — extrém esetben ez a survivorship bias legszélsőségesebb formája: a teljes kudarc-populációból is "sikersztori" látszik kiemelkedni, pusztán mert a vesztesek jó része már feladta és eltűnt.'
+                    : 'A valós, teljes populációban és a még látható (túlélő) kereskedők között is 0% a nyerési arány ebben a forgatókönyvben — torzítás nélküli eset.';
+            } else {
+                const inflationFactor = visibleWinRate / winRatePct;
+                inflationLine = `<div class="flex justify-between"><span class="text-slate-400">Torzítási szorzó (látható / valós):</span><span class="font-extrabold ${inflationFactor >= 3 ? 'text-neon-red' : (inflationFactor >= 1.5 ? 'text-amber-400' : 'text-neon-green')}">${inflationFactor.toLocaleString('en-US', { maximumFractionDigits: 2 })}×</span></div>`;
+                if (inflationFactor >= 3) {
+                    colorClass = 'text-neon-red';
+                    verdict = `🚨 A MÉG LÁTHATÓ (túlélő) kereskedők között a sikerarány ${inflationFactor.toLocaleString('en-US', { maximumFractionDigits: 1 })}-szorosára tűnik nagyobbnak, mint a valós, teljes populációban — minél tovább telik az idő, és minél gyorsabban adják fel a vesztesek, annál drámaibban eltúlzottnak tűnik a siker esélye annak, aki csak a még aktív/posztoló kereskedőket nézi.`;
+                } else if (inflationFactor >= 1.5) {
+                    colorClass = 'text-amber-400';
+                    verdict = `⚠️ A MÉG LÁTHATÓ (túlélő) kereskedők között a sikerarány érzékelhetően, ${inflationFactor.toLocaleString('en-US', { maximumFractionDigits: 2 })}-szorosára torzul a valós, teljes populációhoz képest — a "mindenki, akit most látok, sikeres" benyomás félrevezető lehet.`;
+                } else {
+                    colorClass = 'text-neon-green';
+                    verdict = `✅ A MÉG LÁTHATÓ (túlélő) kereskedők sikerarány-torzulása ebben a forgatókönyvben kicsi (${inflationFactor.toLocaleString('en-US', { maximumFractionDigits: 2 })}×) — vagy mert kevés idő telt el, vagy mert a vesztesek feladási aránya alacsony.`;
+                }
+            }
+
+            out.innerHTML = `
+                <div class="glass-card rounded-xl p-3 space-y-2 font-mono text-xs">
+                    <div class="flex justify-between"><span class="text-slate-400">Látható (túlélő) populáció ${years} év múlva:</span><span class="text-white num-wrap-safe">${visiblePopulation.toLocaleString('en-US', { maximumFractionDigits: 1 })} (${visiblePctOfOriginal.toLocaleString('en-US', { maximumFractionDigits: 1 })}%)</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Eltűnt (feladó) vesztesek száma:</span><span class="text-white num-wrap-safe">${disappeared.toLocaleString('en-US', { maximumFractionDigits: 1 })}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Látható (túlélő) nyerési arány:</span><span class="font-extrabold text-white">${visibleWinRate.toLocaleString('en-US', { maximumFractionDigits: 2 })}%</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Valós, teljes populációs nyerési arány:</span><span class="text-slate-300">${winRatePct.toLocaleString('en-US', { maximumFractionDigits: 2 })}%</span></div>
+                    ${inflationLine}
+                </div>
+                <p class="text-[10px] font-semibold mt-2 ${colorClass}">${verdict}</p>
+            `;
+        }
+
         // ================= TÖBB POZÍCIÓS KELLY KALKULÁTOR (OKTATÁSI) =================
         // f_i = W_i - L_i/RR_i (nullára vágva, ha negatív). naiveSum =
         // Σf_i. N_eff = N / (1 + (N-1)×átlagKorreláció), [1,N] közé
@@ -60336,6 +60501,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
         // valódi kereskedési terminállal, nem hagyva a tudást elszigetelt tényként.
         const LESSON_TOOL_MAP = {
             214: { tool: 'illusorycorr-modal', cta: 'Számold ki élesben az Illuzórikus Korreláció Kalkulátorral, hogy egy "mindig egybeeső" jel valójában mutat-e statisztikai kapcsolatot' },
+            257: { tool: 'survivorship-modal', cta: 'Futtasd le élesben a Survivorship Bias Szimulátort, és lásd számokban, mennyire torzulhat felfelé a "látható" sikerarány, mire a vesztesek egy része feladja' },
             169: { tool: 'oco-practice', cta: 'Helyezz el élesben két függő megbízást, és kösd össze őket egy OCO-párba a kereskedési jegyen' },
             1: { tool: 'longshortpnl-modal', cta: 'Számold ki élesben egy Long és egy Short pozíció nyereségét/veszteségét, és lásd a kockázat-aszimmetriát' },
             22: { tool: 'brokerscore-modal', cta: 'Pontozd ki élesben a Bróker Összehasonlító Pontozóval a számba jöhető brókereket, súlyozott szempontok szerint' },
@@ -60796,7 +60962,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal', 'illusorycorr-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal', 'illusorycorr-modal', 'survivorship-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
