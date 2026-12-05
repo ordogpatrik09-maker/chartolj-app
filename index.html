@@ -38405,8 +38405,19 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                 return;
             }
 
-            let probNote;
-            if (impliedProb >= 85) probNote = 'A piac nagy biztonsággal (≥85%) árazza be az ügylet sikeres lezárását.';
+            // JAVÍTÁS (tartomány-audit): az impliedProb képlet ((current-pre)/(offer-pre))
+            // matematikailag NEM korlátozódik 100%-ra, pedig a kijelzett mező neve
+            // "siker-valószínűség" — ha a jelenlegi piaci ár az ajánlati ár FÖLÉ
+            // emelkedik (versengő, magasabb ellenajánlatra spekuláló piac — ez
+            // valós, gyakori merger-arb helyzet), az eredmény 100% fölé megy.
+            // Korábban ez simán az ">= 85" ágba esett ("nagy biztonsággal beárazott
+            // siker"), ami félrevezető: ilyenkor nem egyszerűen "biztos" az ügylet,
+            // hanem a piac egy MÁSIK (magasabb) kimenetelre áraz. Külön ág + eltérő
+            // szín jelzi ezt, hogy a szám ne szó szerinti 0-100%-os valószínűségként
+            // tűnjön fel.
+            let probNote, probColor = 'text-neon-cyan';
+            if (impliedProb > 100) { probNote = 'A jelenlegi ár az ajánlati ár FÖLÖTT van — ez nem egy 0-100%-os "siker-valószínűségként" értelmezhető innentől, hanem azt jelzi, hogy a piac egy versengő, magasabb ellenajánlatra (bidding war) spekulál.'; probColor = 'text-amber-400'; }
+            else if (impliedProb >= 85) probNote = 'A piac nagy biztonsággal (≥85%) árazza be az ügylet sikeres lezárását.';
             else if (impliedProb >= 60) probNote = 'A piac közepesen magas (60-85%) sikerességi esélyt áraz be — van még bizonytalanság.';
             else if (impliedProb >= 0) probNote = 'A piac alacsony vagy bizonytalan sikerességi esélyt áraz be — jelentős kockázatot lát (szabályozói, finanszírozási, szavazási) az ügylet körül.';
             else probNote = 'A jelenlegi ár a bejelentés előtti ár ALATT van — a piac szerint az ügylet meghiúsulásának esélye és/vagy egy általánosabb árfolyam-visszaesés dominál.';
@@ -38416,7 +38427,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     <div class="flex justify-between"><span class="text-slate-400">Felvásárlási prémium:</span><span class="text-neon-green">+${premiumPct.toLocaleString('en-US', { maximumFractionDigits: 2 })}%</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400">Jelenlegi merger-arb spread:</span><span class="text-white">${zeroSafeRound(spreadPct, 2).toLocaleString('en-US', { maximumFractionDigits: 2 })}%</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400">Annualizált spread-hozam:</span><span class="text-white">${zeroSafeRound(annualizedPct, 2).toLocaleString('en-US', { maximumFractionDigits: 2 })}%</span></div>
-                    <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400">Beárazott siker-valószínűség:</span><span class="text-neon-cyan">${zeroSafeRound(impliedProb, 1).toLocaleString('en-US', { maximumFractionDigits: 1 })}%</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400">Beárazott siker-valószínűség:</span><span class="${probColor}">${zeroSafeRound(impliedProb, 1).toLocaleString('en-US', { maximumFractionDigits: 1 })}%</span></div>
                 </div>
                 <p class="text-[10px] text-slate-400 leading-relaxed">${probNote} A beárazott valószínűség abból a feltételezésből számol, hogy sikertelen ügylet esetén az árfolyam visszaesne a bejelentés előtti szintre — ez egyszerűsítés, a valóságban a "deal-break" ár máshol is lehet.</p>
             `;
