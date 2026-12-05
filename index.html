@@ -2186,6 +2186,13 @@
                                 <div class="text-[10px] text-slate-400">Matematikai optimum vs. elviselhető visszaesés</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('illusorycorr-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-amber-400/10 text-amber-400 border border-amber-400/30 flex items-center justify-center text-sm"><i class="fa-solid fa-link-slash"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Illuzórikus Korreláció Kalkulátor</div>
+                                <div class="text-[10px] text-slate-400">Phi-együttható: valós kapcsolat vagy véletlen egybeesés?</div>
+                            </div>
+                        </button>
                         <button onclick="closeToolsDropdown(); openToolModal('rmultiple-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
                             <span class="w-8 h-8 rounded-lg bg-neon-purple/10 text-neon-purple border border-neon-purple/30 flex items-center justify-center text-sm"><i class="fa-solid fa-list-ol"></i></span>
                             <div>
@@ -8446,6 +8453,66 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
 
             <div id="kellydd-result" role="status" aria-live="polite" class="mt-4"></div>
             <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Mielőtt egy Kelly-alapú tétméretet választanál, érdemes megbecsülni a hozzá tartozó várható drawdownt, és megkérdezni magadtól: elviselném-e ezt érzelmileg? Ha nem, csökkentsd a Kelly-frakciót, amíg a becsült drawdown a komfortzónádba esik.</p>
+        </div>
+    </div>
+
+    <!-- ================= ILLUZÓRIKUS KORRELÁCIÓ (PHI-EGYÜTTHATÓ) KALKULÁTOR (OKTATÁSI) =================
+         A 214. lecke ("Illusory Correlation Kereskedésben") jelenségét teszi
+         SZÁMSZERŰVÉ: néhány véletlen EGYBEESÉS (pl. egy adott gyertyaminta ÉS
+         egy adott RSI-szint EGYÜTT jelenik meg egy veszteséges trade előtt)
+         könnyen erős, megbízható jelzésnek TŰNIK, miközben statisztikailag
+         nincs valós összefüggés. Egy 2×2 kontingencia-táblából (A esemény
+         bekövetkezett-e, B esemény bekövetkezett-e) Phi-együtthatót (φ)
+         számolunk — ez a bináris/kategorikus változókra vonatkozó
+         Pearson-korreláció egzakt megfelelője:
+             φ = (a·d − b·c) / √((a+b)·(c+d)·(a+c)·(b+d))
+         ahol a = A ÉS B együtt (ez a "emlékezetes", szem előtt lévő eset),
+         b = A megtörtént, de B nem, c = B megtörtént, de A nem, d = sem A,
+         sem B nem történt meg. Emellett a két feltételes valószínűséget is
+         megmutatjuk — P(B|A) és P(B|¬A) —, mert az illusory correlation
+         klasszikus mechanizmusa pont az, hogy valaki csak az "a" cellát (a
+         "találatokat") méri/emlékszik rá, és NEM hasonlítja össze azzal,
+         hogy B enélkül, A nélkül is milyen gyakran következik be. Ha a két
+         feltételes valószínűség közel egyenlő, A gyakorlatilag NEM
+         befolyásolja B esélyét, még akkor sem, ha az "a" cella önmagában
+         soknak tűnik. -->
+    <div id="illusorycorr-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="illusorycorr-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="illusorycorr-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-link-slash text-amber-400"></i> Illuzórikus Korreláció Kalkulátor
+                </h3>
+                <button onclick="closeToolModal('illusorycorr-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-4 leading-relaxed">Néhány véletlen egybeesés (pl. "mindig veszítek, amikor ez a gyertyaminta megjelenik") könnyen erős, megbízható mintázatnak tűnik — pedig statisztikailag lehet, hogy nincs is valós kapcsolat. Add meg, hányszor fordult elő a 4 lehetséges kombináció egy A esemény/jel és egy B esemény/kimenetel között, és a kalkulátor kiszámolja a VALÓS statisztikai kapcsolat erősségét (Phi-együttható).</p>
+
+            <div class="grid grid-cols-2 gap-2 mb-1">
+                <div>
+                    <label class="text-[10.5px] font-semibold text-slate-400" for="illusorycorr-a">A ÉS B együtt (a) — "emlékezetes" eset</label>
+                    <input type="number" inputmode="numeric" id="illusorycorr-a" value="5" step="1" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-amber-400/50">
+                </div>
+                <div>
+                    <label class="text-[10.5px] font-semibold text-slate-400" for="illusorycorr-b">A igen, B nem (b) — könnyen elfelejtett</label>
+                    <input type="number" inputmode="numeric" id="illusorycorr-b" value="15" step="1" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-amber-400/50">
+                </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2 mb-4">
+                <div>
+                    <label class="text-[10.5px] font-semibold text-slate-400" for="illusorycorr-c">B igen, A nem (c) — könnyen elfelejtett</label>
+                    <input type="number" inputmode="numeric" id="illusorycorr-c" value="15" step="1" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-amber-400/50">
+                </div>
+                <div>
+                    <label class="text-[10.5px] font-semibold text-slate-400" for="illusorycorr-d">Sem A, sem B (d)</label>
+                    <input type="number" inputmode="numeric" id="illusorycorr-d" value="65" step="1" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-amber-400/50">
+                </div>
+            </div>
+
+            <button onclick="calcIllusoryCorrelation()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-amber-400 text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition">
+                Kiszámolás
+            </button>
+
+            <div id="illusorycorr-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">A négy darabszám összegének legalább 20-30-nak kell lennie ahhoz, hogy a φ-érték megbízható legyen — kis mintán a véletlen egybeesések aránytalanul nagy hatással lehetnek az észlelt mintázatra. A legjobb védekezés a nagy mintaszámú, szisztematikus backtesting.</p>
         </div>
     </div>
 
@@ -16142,7 +16209,7 @@ Mean-reversion,2.5</textarea>
             </div>
             <div class="mobile-tools-category rounded-xl border border-dark-750 overflow-hidden" data-cat-id="tools-cat-patterns">
                 <button type="button" onclick="toggleAnalyzerCategory('tools-cat-patterns')" class="w-full flex items-center justify-between px-3 py-2.5 bg-dark-850 hover:bg-dark-800 transition">
-                    <span class="text-[11px] font-bold text-white flex items-center gap-2"><i class="fa-solid fa-draw-polygon text-amber-400 w-4 text-center"></i> Fibonacci, Mintázatok & Piaci Struktúra <span class="text-[9px] font-mono text-slate-500">(16)</span></span>
+                    <span class="text-[11px] font-bold text-white flex items-center gap-2"><i class="fa-solid fa-draw-polygon text-amber-400 w-4 text-center"></i> Fibonacci, Mintázatok & Piaci Struktúra <span class="text-[9px] font-mono text-slate-500">(17)</span></span>
                     <i class="fa-solid fa-chevron-down text-[10px] text-slate-500 transition-transform" id="tools-cat-patterns-chevron"></i>
                 </button>
                 <div id="tools-cat-patterns" class="hidden p-2 pt-2 space-y-1.5 bg-dark-900/30 border-t border-dark-800">
@@ -16298,6 +16365,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Twiggs Money Flow Kalkulátor</div>
                             <div class="text-[10px] text-slate-400">Simább, EMA-alapú változata a CMF-nek</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('illusorycorr-modal')" data-tool-title="illuzórikus korreláció kalkulátor" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-link-slash"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Illuzórikus Korreláció Kalkulátor</div>
+                            <div class="text-[10px] text-slate-400">Phi-együttható: valós kapcsolat vagy véletlen egybeesés?</div>
                         </div>
                     </button>
                 </div>
@@ -41638,6 +41712,91 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
+        // ================= ILLUZÓRIKUS KORRELÁCIÓ (PHI-EGYÜTTHATÓ) KALKULÁTOR (OKTATÁSI) =================
+        // 2×2 kontingencia-tábla: a = A ÉS B együtt, b = A igen/B nem,
+        // c = B igen/A nem, d = sem A sem B. n = a+b+c+d.
+        // rowA = a+b, rowNotA = c+d, colB = a+c, colNotB = b+d.
+        // phi = (a*d - b*c) / sqrt(rowA*rowNotA*colB*colNotB)  — ha a nevező 0
+        //       (bármelyik sor/oszlop-összeg 0), phi nem értelmezhető (null).
+        // P(B|A) = a/rowA (ha rowA>0), P(B|¬A) = c/rowNotA (ha rowNotA>0).
+        // "naiveHitShare" = a/n — a nyers "találat-arány", amit valaki
+        // könnyen "bizonyítéknak" érezhet, miközben önmagában nem veti
+        // össze a bázis-rátával (ez maga az illusory correlation csapdája).
+        function calcIllusoryCorrelation() {
+            const ids = ['illusorycorr-a', 'illusorycorr-b', 'illusorycorr-c', 'illusorycorr-d'];
+            const els = ids.map(id => document.getElementById(id));
+            const out = document.getElementById('illusorycorr-result');
+            if (els.some(el => !el) || !out) return;
+
+            const [a, b, c, d] = els.map(el => parseInt(el.value, 10));
+
+            if (![a, b, c, d].every(v => Number.isFinite(v)) || [a, b, c, d].some(v => v < 0)) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg négy nemnegatív egész darabszámot mind a négy mezőben!</div>`;
+                return;
+            }
+
+            const n = a + b + c + d;
+            if (n === 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Legalább egy megfigyelést adj meg — a négy darabszám összege nem lehet nulla!</div>`;
+                return;
+            }
+
+            const rowA = a + b;
+            const rowNotA = c + d;
+            const colB = a + c;
+            const colNotB = b + d;
+
+            const denomSq = rowA * rowNotA * colB * colNotB;
+            const phi = denomSq > 0 ? (a * d - b * c) / Math.sqrt(denomSq) : null;
+
+            const pBGivenA = rowA > 0 ? (a / rowA) * 100 : null;
+            const pBGivenNotA = rowNotA > 0 ? (c / rowNotA) * 100 : null;
+            const naiveHitSharePct = (a / n) * 100;
+
+            let strengthLabel, strengthClass;
+            if (phi === null) {
+                strengthLabel = 'Nem értelmezhető (az egyik sor vagy oszlop összege 0)';
+                strengthClass = 'text-slate-500';
+            } else {
+                const absPhi = Math.abs(phi);
+                if (absPhi < 0.1) { strengthLabel = 'Elhanyagolható — gyakorlatilag nincs valós kapcsolat'; strengthClass = 'text-neon-cyan'; }
+                else if (absPhi < 0.3) { strengthLabel = 'Gyenge kapcsolat'; strengthClass = 'text-neon-cyan'; }
+                else if (absPhi < 0.5) { strengthLabel = 'Közepes kapcsolat'; strengthClass = 'text-amber-400'; }
+                else { strengthLabel = 'Erős kapcsolat'; strengthClass = phi > 0 ? 'text-neon-red' : 'text-neon-green'; }
+            }
+
+            let warningHtml = '';
+            if (n < 30) {
+                warningHtml = `<div class="mt-3 rounded-lg bg-amber-400/10 border border-amber-400/30 px-3 py-2 text-[10.5px] text-amber-300 leading-relaxed"><i class="fa-solid fa-triangle-exclamation mr-1"></i> Mindössze ${n} megfigyelésed van — ilyen kis mintán a véletlen egybeesések aránytalanul nagy hatással lehetnek a φ-re. Legalább 20-30+ megfigyelésen érdemes megerősíteni bármilyen mintázatot, mielőtt stratégiát építesz rá.</div>`;
+            }
+
+            out.innerHTML = `
+                <div class="rounded-xl bg-dark-850/60 border border-dark-750 p-3 mb-2">
+                    <div class="flex items-center justify-between mb-1">
+                        <span class="text-[11px] text-slate-400">Phi-együttható (φ) — valós statisztikai kapcsolat</span>
+                        <span class="font-mono text-sm font-bold ${strengthClass}">${phi === null ? 'N/A' : phi.toFixed(3)}</span>
+                    </div>
+                    <div class="text-[10.5px] ${strengthClass}">${strengthLabel}</div>
+                </div>
+                <div class="grid grid-cols-2 gap-2 mb-2">
+                    <div class="rounded-xl bg-dark-850/60 border border-dark-750 p-3">
+                        <div class="text-[10px] text-slate-500 mb-0.5">P(B | A megtörtént)</div>
+                        <div class="font-mono text-xs font-bold text-white">${pBGivenA === null ? 'N/A' : pBGivenA.toFixed(1) + '%'}</div>
+                    </div>
+                    <div class="rounded-xl bg-dark-850/60 border border-dark-750 p-3">
+                        <div class="text-[10px] text-slate-500 mb-0.5">P(B | A NEM történt meg)</div>
+                        <div class="font-mono text-xs font-bold text-white">${pBGivenNotA === null ? 'N/A' : pBGivenNotA.toFixed(1) + '%'}</div>
+                    </div>
+                </div>
+                <div class="rounded-xl bg-dark-850/60 border border-dark-750 p-3">
+                    <div class="text-[10px] text-slate-500 mb-0.5">"Találat"-arány, amit emlékezetből soknak érezhetsz (a / n)</div>
+                    <div class="font-mono text-xs font-bold text-white">${naiveHitSharePct.toFixed(1)}% (${a} / ${n} eset)</div>
+                </div>
+                ${warningHtml}
+                <p class="text-[9.5px] text-slate-600 mt-3 leading-relaxed">Ha a két feltételes valószínűség (P(B|A) és P(B|¬A)) közel egyenlő, A gyakorlatilag NEM befolyásolja B esélyét — az "a" cella önmagában megtévesztő, mert nem veti össze a bázis-rátával.</p>
+            `;
+        }
+
         // ================= GARANTÁLT STOP-LOSS (GSL) DÍJ VS. MEGTAKARÍTÁS KALKULÁTOR (OKTATÁSI) =================
         // feeFrac  = gslFeePct / 100     (GSL felár a névleges érték %-ában, trade-enként)
         // probFrac = gapProbPct / 100    (gap/slippage esemény esélye EGY trade-nél)
@@ -60176,6 +60335,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
         // AZONNAL alkalmazhatóvá tesszük a tudást — ez köti össze az Akadémiát a
         // valódi kereskedési terminállal, nem hagyva a tudást elszigetelt tényként.
         const LESSON_TOOL_MAP = {
+            214: { tool: 'illusorycorr-modal', cta: 'Számold ki élesben az Illuzórikus Korreláció Kalkulátorral, hogy egy "mindig egybeeső" jel valójában mutat-e statisztikai kapcsolatot' },
             169: { tool: 'oco-practice', cta: 'Helyezz el élesben két függő megbízást, és kösd össze őket egy OCO-párba a kereskedési jegyen' },
             1: { tool: 'longshortpnl-modal', cta: 'Számold ki élesben egy Long és egy Short pozíció nyereségét/veszteségét, és lásd a kockázat-aszimmetriát' },
             22: { tool: 'brokerscore-modal', cta: 'Pontozd ki élesben a Bróker Összehasonlító Pontozóval a számba jöhető brókereket, súlyozott szempontok szerint' },
@@ -60636,7 +60796,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal', 'illusorycorr-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
