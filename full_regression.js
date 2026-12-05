@@ -293,7 +293,13 @@ check('lesson_tool_map_integrity', () => {
     // a mobil kereskedési jegyet, és rákapcsol a TP/SL mezőkre (lásd a
     // Pozícióméret/RR kalkulátor-modalok eltávolítását, amik helyett ez a
     // már létező, élő kereskedési-jegy kalkulátorra irányít át).
-    const sentinelTools = new Set(['alerts-modal', 'trade-risk-live']);
+    // 'oco-practice' ugyanaz a mintázat az OCO (One-Cancels-Other) leckéhez
+    // (#169): nincs önálló "kalkulátor" modalja, mert az OCO gyakorlati
+    // eszköze maga a szimulátor élő OCO-pár-létrehozása (promptLinkOco()) —
+    // a tryToolFromLesson() ezt az ágat is külön kezeli: megnyitja a
+    // kereskedési jegyet, limit módba vált, és egy értesítésben elmagyarázza
+    // a következő (két függő megbízás összekötésének) lépését.
+    const sentinelTools = new Set(['alerts-modal', 'trade-risk-live', 'oco-practice']);
 
     const dmtMatch = html.match(/const DIRECT_MODAL_TOOLS = (\[[^\]]*\]);/);
     if (!dmtMatch) throw new Error('DIRECT_MODAL_TOOLS tömb nem található');

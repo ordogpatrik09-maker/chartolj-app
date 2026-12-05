@@ -60176,6 +60176,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
         // AZONNAL alkalmazhatóvá tesszük a tudást — ez köti össze az Akadémiát a
         // valódi kereskedési terminállal, nem hagyva a tudást elszigetelt tényként.
         const LESSON_TOOL_MAP = {
+            169: { tool: 'oco-practice', cta: 'Helyezz el élesben két függő megbízást, és kösd össze őket egy OCO-párba a kereskedési jegyen' },
             1: { tool: 'longshortpnl-modal', cta: 'Számold ki élesben egy Long és egy Short pozíció nyereségét/veszteségét, és lásd a kockázat-aszimmetriát' },
             22: { tool: 'brokerscore-modal', cta: 'Pontozd ki élesben a Bróker Összehasonlító Pontozóval a számba jöhető brókereket, súlyozott szempontok szerint' },
             125: { tool: 'brokerscore-modal', cta: 'Nézd meg élesben a Bróker Összehasonlító Pontozóban, mekkora súlyt kap a szabályozottság egy bróker összértékelésében' },
@@ -60611,6 +60612,24 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     if (toggle && !toggle.checked) { toggle.checked = true; toggleTPSLInputs(); }
                 }, 50);
                 showNotification('Most próbáld ki élesben a kereskedési jegyen, a Stop Loss / Take Profit mezőknél!');
+                return;
+            }
+
+            // Az OCO (One-Cancels-Other) lecke gyakorlati CTA-ja: ennek nincs
+            // önálló "kalkulátor" modalja — maga a szimulátor valós, élő
+            // OCO-pár létrehozása (lásd promptLinkOco()/a Függőben lévő
+            // megbízások listájának lánc-ikonja) a gyakorlati eszköz. A
+            // trade-risk-live mintáját követve: megnyitjuk a kereskedési
+            // jegyet, limit módba váltunk (hiszen OCO-párt csak két FÜGGŐ
+            // megbízásból lehet képezni), és egy értesítésben elmagyarázzuk
+            // a következő lépést — piaci (market) megbízásnál ugyanis nincs
+            // mit összekapcsolni.
+            if (mapping.tool === 'oco-practice') {
+                closeAcademy();
+                switchMobileTab('trade');
+                if (typeof openOrderSheetMobile === 'function') openOrderSheetMobile();
+                if (typeof setOrderMode === 'function') setOrderMode('limit');
+                showNotification('Helyezz el KÉT függő (limit) megbízást, majd a "Függőben" listánál a lánc-ikonnal kösd össze őket élő OCO-párba!');
                 return;
             }
 
