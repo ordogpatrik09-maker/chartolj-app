@@ -1857,6 +1857,13 @@
                                 <div class="text-[10px] text-slate-400">Mennyit "ér" átlagosan egy trade-ed?</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('convexity-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-neon-cyan/10 text-neon-cyan border border-neon-cyan/30 flex items-center justify-center text-sm"><i class="fa-solid fa-bolt"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Konvexitás / Kifizetési Profil Kalkulátor</div>
+                                <div class="text-[10px] text-slate-400">Breakeven, edge és vesztes-sorozat valószínűség</div>
+                            </div>
+                        </button>
                         <button onclick="closeToolsDropdown(); openMultiTimeframe()" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
                             <span class="w-8 h-8 rounded-lg bg-neon-cyan/10 text-neon-cyan border border-neon-cyan/30 flex items-center justify-center text-sm"><i class="fa-solid fa-layer-group"></i></span>
                             <div>
@@ -10880,6 +10887,42 @@ Arany: -0.5,1.0,-0.9,0.4,-1.2,0.8,-0.3,1.3,-1.9,-2.3,-1.6,-2.8,-2.0,-2.6,-1.3,-3
         </div>
     </div>
 
+    <!-- ================= KONVEXITÁS / KIFIZETÉSI PROFIL KALKULÁTOR =================
+         A "Convexity a Kereskedési Kifizetési Profilban" leckéhez (400. lecke, 3.
+         modul) kapcsolódó, önálló numerikus eszköz — megmutatja, hogyan lehet egy
+         ALACSONY találati arány mellett is pozitív a statisztikai várható érték, ha
+         a Risk:Reward arány elég magas (konvex kifizetési profil), VALAMINT
+         számszerűsíti a lecke által említett "pszichológiai terhet": mekkora
+         eséllyel fordul elő egy N egymást követő vesztes trade-ből álló sorozat
+         ennél a találati aránynál. Nem fedi az Expectancy Kalkulátort (az $ átlagos
+         nyereség/veszteségből számol) — ez tisztán a találati arány és a R:R arány
+         alapján, R-multiplikátorban dolgozik, és a breakeven-/edge-/sorozat-
+         valószínűség nézetre fókuszál. -->
+    <div id="convexity-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="convexity-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="convexity-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-bolt text-neon-cyan"></i> Konvexitás / Kifizetési Profil Kalkulátor
+                </h3>
+                <button onclick="closeToolModal('convexity-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-4 leading-relaxed">Egy <strong class="text-neon-cyan">konvex kifizetési profilnál</strong> a lehetséges nyereség aránytalanul nagyobb, mint a lehetséges veszteség — ettől akár ALACSONY találati arány mellett is pozitív lehet a statisztikai várható érték. Add meg a találati arányodat és az átlagos Risk/Reward arányodat: a kalkulátor megmutatja a breakeven szintet, az "edge"-edet, és azt is, mekkora eséllyel futsz bele egy hosszú vesztes sorozatba.</p>
+
+            <label class="text-[11px] font-semibold text-slate-400" for="cvx-winrate">Találati arány (win rate, %)</label>
+            <input type="number" inputmode="decimal" id="cvx-winrate" value="35" step="1" min="1" max="99" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="cvx-rr">Átlagos Risk/Reward arány (pl. 3 = 1:3)</label>
+            <input type="number" inputmode="decimal" id="cvx-rr" value="3" step="0.1" min="0.1" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <button onclick="calcConvexity()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-cyan text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition">
+                Kiszámolás
+            </button>
+
+            <div id="convexity-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">A vesztes-sorozat valószínűsége azt feltételezi, hogy az egymást követő trade-ek kimenetele FÜGGETLEN egymástól (a találati arány állandó) — ez oktatási közelítés, a valóságban a kimenetelek korrelálhatnak (pl. hasonló piaci körülmények miatt).</p>
+        </div>
+    </div>
+
     <!-- ================= STRATÉGIA BACKTESTER (OKTATÁSI) =================
          A cél megtanítani a backtesting ALAPGONDOLATÁT egy olyan egyszerű,
          mechanikus szabályon (EMA-keresztezés), amit a felhasználó maga is
@@ -15213,6 +15256,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Trade Expectancy Kalkulátor</div>
                             <div class="text-[10px] text-slate-400">Mennyit "ér" átlagosan egy trade-ed?</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('convexity-modal')" data-tool-title="konvexitás kifizetési profil kalkulátor" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-bolt"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Konvexitás / Kifizetési Profil Kalkulátor</div>
+                            <div class="text-[10px] text-slate-400">Breakeven, edge és vesztes-sorozat valószínűség</div>
                         </div>
                     </button>
                     <button onclick="closeMobileToolsModal(); openToolModal('sharpe-modal')" data-tool-title="sharpe-ráta kalkulátor" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
@@ -48106,6 +48156,86 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
+        // ================= KONVEXITÁS / KIFIZETÉSI PROFIL KALKULÁTOR =================
+        function calcConvexity() {
+            const winRatePct = parseFloat(document.getElementById('cvx-winrate').value);
+            const rr = parseFloat(document.getElementById('cvx-rr').value);
+            const out = document.getElementById('convexity-result');
+
+            if (!winRatePct || winRatePct <= 0 || winRatePct >= 100 || !rr || rr <= 0 || !Number.isFinite(winRatePct) || !Number.isFinite(rr)) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg érvényes találati arányt (1-99%) és pozitív, véges Risk/Reward arányt!</div>`;
+                return;
+            }
+            // JAVÍTÁS (ugyanaz a hibaosztály, mint az Expectancy/Risk of Ruin
+            // kalkulátoroknál): a Risk/Reward mezőnek nincs HTML max attribútuma,
+            // így egy extrém (pl. "1e308") érték átmegy a fenti `rr <= 0` /
+            // `Number.isFinite` ellenőrzésen (önmagában véges), de a lenti `W * rr`
+            // szorzás és a kijelzett érték túlcsordulhatna / tudományos jelölésre
+            // válthatna. Egy ésszerű felső korlát (10 000 000 = legfeljebb 1:10 000 000
+            // arány, minden reális oktatási szcenáriót bőven lefedve) garantáltan
+            // elkerüli ezt.
+            if (rr > 1e7) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A Risk/Reward arány legfeljebb 10 000 000 lehet egy reális számításhoz!</div>`;
+                return;
+            }
+
+            const W = winRatePct / 100;
+            const L = 1 - W;
+            const expectancyR = (W * rr) - L;
+            const breakEvenWinRatePct = (1 / (1 + rr)) * 100;
+            const edgePct = winRatePct - breakEvenWinRatePct;
+
+            if (!Number.isFinite(expectancyR) || !Number.isFinite(breakEvenWinRatePct) || !Number.isFinite(edgePct)) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A megadott kombináció túl szélsőséges egy érvényes számításhoz — adj meg reálisabb értékeket!</div>`;
+                return;
+            }
+
+            // JAVÍTÁS-stílusú védelem (ugyanaz a hibaosztály, mint az Expectancy
+            // Kalkulátornál): az előjelet a KEREKÍTÉS ELŐTTI, nyers értékből olvassuk,
+            // a megjelenített stringet pedig explicit "0"-ra igazítjuk, ha a kerekített
+            // abszolútérték nullának adódna — így elkerülve egy hamis "-0.00R"/"-0.0 pp"
+            // kijelzést egy ténylegesen nem-negatív (vagy elhanyagolhatóan kicsi) értéknél.
+            const isPositive = expectancyR > 0;
+            const expRAbsFixed = Math.abs(expectancyR).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            const expRSign = (expectancyR >= 0 || expRAbsFixed === '0.00') ? '+' : '-';
+            const edgeAbsFixed = Math.abs(edgePct).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+            const edgeSign = (edgePct >= 0 || edgeAbsFixed === '0.0') ? '+' : '-';
+
+            const streakNs = [3, 5, 7, 10];
+            const streakRows = streakNs.map(n => {
+                const p = Math.pow(L, n) * 100;
+                const pDisplay = (p > 0 && p < 0.01) ? '&lt;0.01' : p.toLocaleString('en-US', { maximumFractionDigits: 2 });
+                return `<div class="flex items-center justify-between font-mono text-[11px] py-1 border-t border-dark-750 first:border-t-0 first:pt-0">
+                    <span class="text-slate-400">${n} egymást követő vesztés:</span>
+                    <span class="font-bold text-white">${pDisplay}%</span>
+                </div>`;
+            }).join('');
+
+            out.innerHTML = `
+                <div class="glass-card rounded-xl border ${isPositive ? 'border-neon-green/30 bg-neon-green/[0.05]' : 'border-neon-red/30 bg-neon-red/[0.05]'} p-3 mb-3">
+                    <div class="text-[11px] text-slate-400 mb-1">Statisztikai várható érték / trade</div>
+                    <div class="text-xl font-extrabold ${isPositive ? 'text-neon-green' : 'text-neon-red'}">${expRSign}${expRAbsFixed}R</div>
+                </div>
+                <div class="glass-card rounded-xl p-3 space-y-2 mb-3">
+                    <div class="flex items-center justify-between font-mono text-xs">
+                        <span class="text-slate-400">Breakeven találati arány:</span>
+                        <span class="font-extrabold text-amber-400 text-sm">${breakEvenWinRatePct.toLocaleString('en-US', { maximumFractionDigits: 1 })}%</span>
+                    </div>
+                    <div class="flex items-center justify-between font-mono text-xs border-t border-dark-750 pt-2">
+                        <span class="text-slate-400">Edge a breakeven fölött/alatt:</span>
+                        <span class="font-extrabold ${edgeSign === '+' ? 'text-neon-green' : 'text-neon-red'} text-sm">${edgeSign}${edgeAbsFixed} pp</span>
+                    </div>
+                </div>
+                <div class="glass-card rounded-xl p-3">
+                    <div class="text-[11px] text-slate-400 mb-1 font-semibold">Vesztes sorozat valószínűsége (ennél a találati aránynál)</div>
+                    ${streakRows}
+                </div>
+                <p class="text-[10px] font-semibold mt-3 ${isPositive ? 'text-neon-green' : 'text-neon-red'}">${isPositive
+                    ? `Konvex a kifizetési profilod: ${winRatePct.toLocaleString('en-US', { maximumFractionDigits: 4 })}%-os találati arány mellett is pozitív a várható érték, mert a nyertes trade-ek átlagosan ${rr.toLocaleString('en-US', { maximumFractionDigits: 2 })}x nagyobbak a vesztes trade-eknél. Ugyanakkor a fenti táblázat mutatja, hogy egy hosszabb vesztes sorozat ennél az aránynál sem elhanyagolható eséllyel fordul elő — erre pszichológiailag is fel kell készülni.`
+                    : `A jelenlegi találati arány a breakeven (${breakEvenWinRatePct.toLocaleString('en-US', { maximumFractionDigits: 1 })}%) alatt van ehhez a Risk/Reward arányhoz — ez a kombináció hosszú távon veszteséget termel, hiába "konvex" a kifizetési profil, ha a találati arány nem éri el a matematikailag szükséges szintet.`}</p>
+            `;
+        }
+
         // ================= GAZDASÁGI HÍRNAPTÁR (OKTATÁSI, SZIMULÁLT) =================
         // Visszatérő makrogazdasági esemény-típusok sablonjai. A tényleges
         // hét-eseményeit a dateSeedShuffle-lel (már létező, dátum-alapú
@@ -60049,7 +60179,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             386: { tool: 'liquidation-modal', cta: 'Számold ki élesben a likvidációs árat' },
             51: { tool: 'trailingstop-modal', cta: 'Szimuláld élesben a Trailing Stop-ot' },
             192: { tool: 'trailingstop-modal', cta: 'Szimuláld élesben az ATR Trailing Stop-ot' },
-            400: { tool: 'expectancy-modal', cta: 'Számold ki élesben a konvex kifizetési profil expectancyjét' },
+            400: { tool: 'convexity-modal', cta: 'Számold ki élesben a konvex kifizetési profil breakeven szintjét és a vesztes-sorozat valószínűségét' },
             39: { tool: 'spreadcost-modal', cta: 'Számold ki élesben a spread rejtett költségét' },
             537: { tool: 'yieldcurve-modal', cta: 'Ellenőrizd élesben a hozamgörbe inverzióját' },
             104: { tool: 'goldencross-modal', cta: 'Ellenőrizd élesben a Golden/Death Cross keresztezést' },
@@ -60210,7 +60340,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
