@@ -43991,6 +43991,17 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     } else if (w.oos <= 0) {
                         flag = 'overfitting jel (OOS veszteséges)';
                         flagColor = 'text-neon-red';
+                    } else if (wfeI > 150) {
+                        // JAVÍTÁS (tartomány-audit, ugyanaz a hibaosztály, mint a Merger
+                        // Arb kalkulátornál): a WFE_i = oos/is*100 képlet nem korlátozódik
+                        // 100%-ra — ha egy szakaszban az out-of-sample hozam jóval
+                        // meghaladja az in-sample hozamot, az eredmény könnyen 150-200%+
+                        // is lehet. Ez korábban simán a ">= 70" ágba esett ("erős
+                        // konzisztencia"), ami félrevezető: ilyenkor az OOS nem egyszerűen
+                        // "tartja a szintet", hanem szokatlanul felülteljesít — ez külön
+                        // jelzést érdemel, nem a megszokott "konzisztencia" címkét.
+                        flag = 'OOS szokatlanul felülteljesített';
+                        flagColor = 'text-amber-400';
                     } else if (wfeI >= 70) {
                         flag = 'erős konzisztencia';
                         flagColor = 'text-neon-green';
@@ -44060,9 +44071,20 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             } else if (wfe < 70) {
                 wfeColor = 'text-amber-400';
                 wfeVerdict = `🙂 ELFOGADHATÓ: a WFE ${wfe.toLocaleString('en-US', { maximumFractionDigits: 1 })}% — a Pardo-féle 50%-os küszöb felett, de a teljes konzisztenciától (100%) még távol. Van némi teljesítmény-visszaesés (${degradation.toLocaleString('en-US', { maximumFractionDigits: 1 })} százalékpont) az out-of-sample szakaszon, ami normális mértékű — érdemes óvatos (pl. csökkentett) pozícióméretezéssel élőben tesztelni, nem azonnal teljes tőkével.`;
-            } else {
+            } else if (wfe <= 150) {
                 wfeColor = 'text-neon-green';
                 wfeVerdict = `✅ ERŐS KONZISZTENCIA: a WFE ${wfe.toLocaleString('en-US', { maximumFractionDigits: 1 })}% — az out-of-sample teljesítmény közel áll az in-sample eredményhez, ami arra utal, hogy a stratégia valódi, ismétlődő mintázatot ragadott meg, nem a múltbeli adat véletlen zaját.`;
+            } else {
+                // JAVÍTÁS (tartomány-audit, ugyanaz a hibaosztály, mint a Merger Arb
+                // kalkulátornál): a WFE = sumOOS/sumIS*100 képlet nem korlátozódik
+                // 100%-ra — ha az összesített out-of-sample hozam jelentősen meghaladja
+                // az összesített in-sample hozamot, a WFE 150-200%+ is lehet. Ez korábban
+                // simán az "else" (>=70) ágba esett, és a "közel áll az in-sample
+                // eredményhez" megfogalmazás ekkor FÉLREVEZETŐ: a valóságban az OOS nem
+                // "közel áll" az IS-hez, hanem jelentősen felülmúlja azt — ez egy más,
+                // külön figyelmet érdemlő (bár nem feltétlenül rossz) helyzet.
+                wfeColor = 'text-amber-400';
+                wfeVerdict = `📈 OOS SZOKATLANUL FELÜLTELJESÍTETT: a WFE ${wfe.toLocaleString('en-US', { maximumFractionDigits: 1 })}% — az out-of-sample eredmény jelentősen MEGHALADJA az in-sample eredményt (ez nem "közel áll" hozzá, hanem felülteljesítés). Ez önmagában nem feltétlenül rossz jel, de szokatlan: érdemes megvizsgálni, nem egy kiugróan szerencsés out-of-sample szakaszról van-e szó, vagy hogy az in-sample optimalizálás esetleg túl konzervatív paramétereket választott. Ne tekintsd automatikusan "még jobbnak, mint vártam" jelzésnek — nézd meg az egyes szakaszokat is egyenként.`;
             }
 
             let consistencyNote = '';
