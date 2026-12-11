@@ -3431,6 +3431,13 @@
                                 <div class="text-[10px] text-slate-400">Saját biztonsági gyakorlatok 0-100 pontszámra, kompromittálódás-jelzővel</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('accsecurity-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-sky-400/10 text-sky-400 border border-sky-400/30 flex items-center justify-center text-sm"><i class="fa-solid fa-user-shield"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Fiók- és API-Kulcs Biztonsági Pontszám</div>
+                                <div class="text-[10px] text-slate-400">2FA-típus + jó gyakorlatok 0-100 pontszámra, kompromittálódás-jelzővel</div>
+                            </div>
+                        </button>
                         <button onclick="closeToolsDropdown(); openToolModal('psychrisk-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
                             <span class="w-8 h-8 rounded-lg bg-neon-purple/10 text-neon-purple border border-neon-purple/30 flex items-center justify-center text-sm"><i class="fa-solid fa-brain"></i></span>
                             <div>
@@ -10499,6 +10506,79 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
 
             <div id="seedsecurity-result" role="status" aria-live="polite" class="mt-4"></div>
             <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Ez az ellenőrzőlista oktatási célú ÖNÉRTÉKELÉS, nem biztonsági audit — a pontszám csak a felsorolt gyakorlatokat tükrözi, nem garantálja a teljes biztonságot (pl. fizikai lopás, végrendelet nélküli öröklés elvesztése). "Not your keys, not your coins": a seed phrase az egyetlen dolog, amiből minden visszaállítható — aki ismeri, ugyanolyan hozzáféréssel bír, mint te.</p>
+        </div>
+    </div>
+
+    <!-- ================= FIÓK- ÉS API-KULCS BIZTONSÁGI PONTSZÁM KALKULÁTOR (OKTATÁSI) =================
+         Három eddig lefedetlen lecke köthető össze itt: #218 "Fiók-biztonság és
+         Kétfaktoros Hitelesítés" (általános fiókbiztonság + 2FA), #472 "Kereskedési
+         Fiók Kétfaktoros Hitelesítés Típusai" (SMS vs authenticator app vs hardveres
+         kulcs összehasonlítása) és #445 "Kereskedési Platform API Kulcsok Biztonsága"
+         (API-kulcs jogosultságok, IP-korlátozás, rotáció). A Bróker Összehasonlító
+         Pontozó / Seed Phrase Önőrzés-Ellenőrző mintáját követi: bejelölhető (és egy
+         esetben legördülő, kategorikus) jó gyakorlatok → súlyozott 0-100 pontszám,
+         egy "feltört API kulcs" jelölőnégyzettel, ami a pontszámtól FÜGGETLENÜL
+         azonnal "Kritikus" besorolást ad (ugyanaz a logika, mint a seedsecurity
+         "compromised" ága: egy már kiszivárgott/visszaélésre használt kulcsot semmilyen
+         utólagos jó gyakorlat nem tesz biztonságossá, csak az azonnali visszavonás). -->
+    <div id="accsecurity-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="accsecurity-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="accsecurity-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-user-shield text-sky-400"></i> Fiók- és API-Kulcs Biztonsági Pontszám
+                </h3>
+                <button onclick="closeToolModal('accsecurity-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-3 leading-relaxed">Válaszd ki a 2FA-típusodat, és pipáld be, mely jó gyakorlatokat követed a fiókod és (ha használsz ilyet) a kereskedési API-kulcsaid védelmében — a kalkulátor egy 0-100-as biztonsági pontszámot ad. Ha valaha kiszivárgott vagy visszaélésre használt API-kulcsod volt, az a pontszámtól FÜGGETLENÜL azonnal "Kritikus" besorolást jelent.</p>
+
+            <label class="text-[11px] font-semibold text-slate-400" for="accsecurity-2fa">Melyik kétfaktoros hitelesítést (2FA) használod?</label>
+            <select id="accsecurity-2fa" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 text-xs text-white focus:outline-none focus:border-sky-400/50">
+                <option value="0">Nincs 2FA (csak jelszó)</option>
+                <option value="10">SMS-alapú 2FA</option>
+                <option value="20" selected>Authenticator app / TOTP (pl. Google/Microsoft Authenticator)</option>
+                <option value="25">Hardveres biztonsági kulcs (pl. YubiKey, FIDO2/U2F)</option>
+            </select>
+
+            <div class="space-y-2 mb-3">
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="accsecurity-cb-uniquepass" class="accent-sky-400 mt-0.5 shrink-0" checked>
+                    <span>Egyedi, kizárólag erre a fiókra használt jelszó (jelszókezelőből, nem újrahasznosított)</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="accsecurity-cb-whitelist" class="accent-sky-400 mt-0.5 shrink-0">
+                    <span>Kifizetési/kiutalási cím-engedélyezési lista (withdrawal whitelist) aktív és bekapcsolva</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="accsecurity-cb-sessions" class="accent-sky-400 mt-0.5 shrink-0">
+                    <span>Rendszeresen ellenőrzöd az aktív munkameneteket/bejelentkezéseket, és azonnal kiléptetsz ismeretlen eszközt</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="accsecurity-cb-apiperm" class="accent-sky-400 mt-0.5 shrink-0" checked>
+                    <span>Az API-kulcs csak a ténylegesen szükséges jogosultsággal rendelkezik (pl. "csak olvasás"/"kereskedés"), SOHA "kiutalás"</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="accsecurity-cb-apiip" class="accent-sky-400 mt-0.5 shrink-0">
+                    <span>Az API-kulcs IP-címhez van korlátozva (IP whitelist), nem használható bárhonnan</span>
+                </label>
+                <label class="flex items-start gap-2 text-[11px] text-slate-300">
+                    <input type="checkbox" id="accsecurity-cb-apirotate" class="accent-sky-400 mt-0.5 shrink-0">
+                    <span>Rendszeresen rotálod az API-kulcsaidat, és azonnal törlöd a már nem használtakat</span>
+                </label>
+            </div>
+
+            <div class="mb-3 pt-2 border-t border-dark-750">
+                <label class="flex items-start gap-2 text-[11px] text-neon-red">
+                    <input type="checkbox" id="accsecurity-cb-compromised" class="accent-neon-red mt-0.5 shrink-0">
+                    <span>Valaha kiszivárgott (pl. nyilvános kódtárban/képernyőmegosztásban megjelent) vagy visszaélésre használt API-kulcsod/jelszavad volt</span>
+                </label>
+            </div>
+
+            <button onclick="calcAccSecurity()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-sky-400 text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition mt-2">
+                Pontszám kiszámítása
+            </button>
+
+            <div id="accsecurity-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Ez az ellenőrzőlista oktatási célú ÖNÉRTÉKELÉS, nem biztonsági audit — a pontszám csak a felsorolt gyakorlatokat tükrözi. A hardveres kulcs a legerősebb 2FA-forma (phishing-ellenálló), az SMS a leggyengébb (SIM-swap kockázat) — de BÁRMELYIK 2FA jobb, mint a nulla. Egy "kiutalás" jogú, IP-korlátozás nélküli API-kulcs gyakorlatilag ugyanolyan kockázatot jelent, mintha megosztanád a fiókod jelszavát.</p>
         </div>
     </div>
 
@@ -18164,6 +18244,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Seed Phrase Önőrzés-Ellenőrző</div>
                             <div class="text-[10px] text-slate-400">Saját biztonsági gyakorlatok 0-100 pontszámra, kompromittálódás-jelzővel</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('accsecurity-modal')" data-tool-title="fiók api kulcs biztonsági pontszám 2fa autentikáció kétfaktoros" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-user-shield"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Fiók- és API-Kulcs Biztonsági Pontszám</div>
+                            <div class="text-[10px] text-slate-400">2FA-típus + jó gyakorlatok 0-100 pontszámra, kompromittálódás-jelzővel</div>
                         </div>
                     </button>
                     <button onclick="closeMobileToolsModal(); openToolModal('psychrisk-modal')" data-tool-title="kereskedési pszichológia kockázat önteszt torzítás bias tilt overtrading" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
@@ -49437,6 +49524,70 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
+        // ================= FIÓK- ÉS API-KULCS BIZTONSÁGI PONTSZÁM KALKULÁTOR (OKTATÁSI) =================
+        const ACCSECURITY_ITEMS = [
+            { id: 'accsecurity-cb-uniquepass', points: 15, label: 'Egyedi, nem újrahasznosított jelszó' },
+            { id: 'accsecurity-cb-whitelist', points: 15, label: 'Kiutalási cím-engedélyezési lista aktív' },
+            { id: 'accsecurity-cb-sessions', points: 10, label: 'Aktív munkamenetek rendszeres ellenőrzése' },
+            { id: 'accsecurity-cb-apiperm', points: 15, label: 'API-kulcs csak szükséges jogosultsággal (soha "kiutalás")' },
+            { id: 'accsecurity-cb-apiip', points: 10, label: 'API-kulcs IP-korlátozással' },
+            { id: 'accsecurity-cb-apirotate', points: 10, label: 'API-kulcsok rendszeres rotációja' },
+        ];
+        function calcAccSecurity() {
+            const out = document.getElementById('accsecurity-result');
+            if (!out) return;
+
+            const tfaEl = document.getElementById('accsecurity-2fa');
+            const tfaPoints = tfaEl ? (parseInt(tfaEl.value, 10) || 0) : 0;
+            const tfaLabelMap = { '0': 'Nincs 2FA', '10': 'SMS-alapú 2FA', '20': 'Authenticator app / TOTP', '25': 'Hardveres biztonsági kulcs' };
+            const tfaLabel = tfaLabelMap[String(tfaPoints)] || 'Nincs 2FA';
+
+            const compromisedEl = document.getElementById('accsecurity-cb-compromised');
+            const compromised = !!(compromisedEl && compromisedEl.checked);
+
+            let score = tfaPoints;
+            let checkedCount = 0;
+            ACCSECURITY_ITEMS.forEach(item => {
+                const el = document.getElementById(item.id);
+                if (el && el.checked) { score += item.points; checkedCount++; }
+            });
+            const scorePct = Math.min(100, Math.max(0, score));
+
+            let level, levelClass, barClass, advice;
+            if (compromised) {
+                level = 'Kritikus — feltételezd kompromittáltnak'; levelClass = 'text-neon-red'; barClass = 'bg-neon-red';
+                advice = 'Valaha kiszivárgott vagy visszaélésre használt API-kulcsod/jelszavad volt — ettől kezdve bárki, aki hozzáférhetett, ugyanazokkal a jogosultságokkal bír, mint a kulcs/jelszó eredeti tulajdonosa. Ez VISSZAFORDÍTHATATLAN: egyetlen további jó gyakorlat sem teszi biztonságossá a már megosztott hitelesítő adatot. A teendő: AZONNAL vond vissza/töröld az érintett API-kulcsot a tőzsde/bróker felületén, generálj újat (szűkebb jogosultsággal, IP-korlátozással), és ha jelszóról van szó, azonnal cseréld le, minden más fiókon is, ahol újrahasznosítottad.';
+            } else if (scorePct >= 90) {
+                level = 'Kiváló fiók- és API-biztonság'; levelClass = 'text-neon-green'; barClass = 'bg-neon-green';
+                advice = 'A felsorolt jó gyakorlatok szinte mindegyikét követed, és erős 2FA-t használsz — ez nem garancia minden kockázatra (pl. a bróker/tőzsde saját adatvédelmi incidense), de a tipikus, elkerülhető hibák (gyenge/újrahasznosított jelszó, hiányzó 2FA, túl tág API-jogosultság) ellen jól védett vagy.';
+            } else if (scorePct >= 65) {
+                level = 'Jó, de van mit javítani'; levelClass = 'text-neon-cyan'; barClass = 'bg-neon-cyan';
+                advice = 'A legfontosabb gyakorlatok megvannak, de maradt néhány rés — nézd át a bejelöletlen pontokat, különösen ha ezek az API-kulcs jogosultságát ("kiutalás" letiltása) vagy az IP-korlátozást érintik.';
+            } else if (scorePct >= 35) {
+                level = 'Közepes — komoly rések vannak'; levelClass = 'text-amber-400'; barClass = 'bg-amber-400';
+                advice = 'Több alapvető biztonsági gyakorlat is hiányzik — minél nagyobb összeget vagy minél szélesebb API-jogosultságot tartasz így, annál sürgetőbb ezek pótlása (elsősorban az erősebb 2FA és a "csak szükséges jogosultság" elv az API-kulcsnál).';
+            } else {
+                level = 'Gyenge — magas kockázatnak vagy kitéve'; levelClass = 'text-neon-red'; barClass = 'bg-neon-red';
+                advice = 'Szinte egyik alapvető biztonsági gyakorlatot sem követed — egy gyenge 2FA (vagy annak hiánya) és egy túl tág jogosultságú, kiutalásra is képes API-kulcs kombinációja gyakorlatilag ugyanolyan kockázat, mintha megosztanád a fiókod jelszavát. Kezdd az erősebb 2FA bekapcsolásával és azzal, hogy minden API-kulcsról leveszed a "kiutalás" jogosultságot.';
+            }
+
+            out.innerHTML = `
+                <div class="rounded-xl bg-dark-900/60 border border-dark-750 p-3 mb-2">
+                    <div class="flex items-center justify-between mb-1.5">
+                        <span class="text-[10px] uppercase font-bold text-slate-400">Fiók- és API-biztonsági pontszám</span>
+                        <span class="text-sm font-extrabold font-mono text-white">${compromised ? '0' : scorePct}/100</span>
+                    </div>
+                    <div class="w-full h-2 rounded-full bg-dark-800 overflow-hidden">
+                        <div class="h-full ${barClass}" style="width:${compromised ? 100 : scorePct}%"></div>
+                    </div>
+                    <div class="text-xs font-bold mt-1.5 ${levelClass}"><i class="fa-solid ${compromised ? 'fa-triangle-exclamation' : 'fa-user-shield'} mr-1"></i>${level}</div>
+                </div>
+                <div class="text-[11px] text-slate-300 leading-relaxed mb-2">${escapeHtml(advice)}</div>
+                <div class="text-[10px] text-slate-500">2FA-típus: ${escapeHtml(tfaLabel)} • ${checkedCount} további jó gyakorlat bejelölve a 6-ból.</div>
+                <div class="text-[9.5px] text-slate-600 mt-3 pt-2 border-t border-dark-750">Súlyok (max 100): 2FA-típus 0-25 (hardveres kulcs a legtöbb) • Egyedi jelszó 15 • Kiutalási whitelist 15 • API "csak szükséges" jogosultság 15 • Munkamenet-ellenőrzés 10 • API IP-korlátozás 10 • API-rotáció 10</div>
+            `;
+        }
+
         // ================= KERESKEDÉSI PSZICHOLÓGIA KOCKÁZAT-ÖNTESZT (OKTATÁSI) =================
         const PSYCHRISK_ITEMS = [
             { id: 'psychrisk-cb-tilt', points: 18, label: 'Trading tilt (bosszú-kereskedés veszteség után)', tip: 'A tilt egyenes út a tervtől eltérő, nagyobb tétméretű, érzelem-vezérelt kereskedéshez — ha felismered magadon, a legjobb azonnali lépés egy előre meghatározott időre (pl. a nap hátralévő részére) teljesen leállni a kereskedéssel.' },
@@ -63009,6 +63160,9 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
         // AZONNAL alkalmazhatóvá tesszük a tudást — ez köti össze az Akadémiát a
         // valódi kereskedési terminállal, nem hagyva a tudást elszigetelt tényként.
         const LESSON_TOOL_MAP = {
+            218: { tool: 'accsecurity-modal', cta: 'Pontozd ki élesben a saját fiókbiztonságodat (2FA-típus, egyedi jelszó, munkamenet-ellenőrzés) a Fiók- és API-Kulcs Biztonsági Pontszám Kalkulátorral' },
+            472: { tool: 'accsecurity-modal', cta: 'Hasonlítsd össze élesben a SMS / authenticator app / hardveres kulcs 2FA-típusokat a Fiók- és API-Kulcs Biztonsági Pontszám Kalkulátorban, és nézd meg, mennyi pontot ér mindegyik' },
+            445: { tool: 'accsecurity-modal', cta: 'Ellenőrizd élesben az API-kulcsaid jogosultságát, IP-korlátozását és rotációját a Fiók- és API-Kulcs Biztonsági Pontszám Kalkulátorral' },
             421: { tool: 'psychrisk3-modal', cta: 'Mérd fel élesben a Kereskedési Pszichológia Kockázat-Önteszt III.-mal, mennyire jellemző rád, hogy pont azért szeged meg egy saját szabályodat, mert korlátozónak érzed (reactance)' },
             165: { tool: 'psychrisk3-modal', cta: 'Pontozd ki élesben a Kereskedési Pszichológia Kockázat-Önteszt III.-mal, mennyire vezérli a megbánástól való félelem a ki- és belépési döntéseidet (regret aversion)' },
             286: { tool: 'psychrisk3-modal', cta: 'Mérd fel élesben a Kereskedési Pszichológia Kockázat-Önteszt III.-mal, mennyire vezérli a megbánástól való félelem a döntéseidet, mielőtt a regret minimization keretet tudatosan alkalmaznád (regret aversion)' },
@@ -63555,7 +63709,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal', 'datasub-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'accsecurity-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal', 'datasub-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
