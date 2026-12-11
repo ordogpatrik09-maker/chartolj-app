@@ -3494,6 +3494,13 @@
                                 <div class="text-[10px] text-slate-400">8 újabb torzítás (érzelmi fertőzés, guru-követés, cheerleader effect, feedback overload, stb.) 0-100 pontszámra</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('distinctionbias-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-neon-purple/10 text-neon-purple border border-neon-purple/30 flex items-center justify-center text-sm"><i class="fa-solid fa-not-equal"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Setup Összehasonlító Kalkulátor (Distinction Bias)</div>
+                                <div class="text-[10px] text-slate-400">Független vs. side-by-side érzett különbség — mekkora a torzítás?</div>
+                            </div>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -10966,6 +10973,55 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
         </div>
     </div>
 
+    <!-- ================= SETUP ÖSSZEHASONLÍTÓ KALKULÁTOR / DISTINCTION BIAS (OKTATÁSI) =================
+         A lecke (#366, "Distinction Bias Kereskedési Döntéseknél") szerint két
+         opciót EGYMÁS MELLETT (joint evaluation) összehasonlítva hajlamosak
+         vagyunk túlértékelni a köztük lévő különbséget ahhoz képest, mint ha
+         mindkettőt KÜLÖN-KÜLÖN (single evaluation), egymástól függetlenül
+         ítélnénk meg. A kalkulátor két bemenetet hasonlít össze: a két setup
+         FÜGGETLEN (0-10-es) pontszáma alapján adódó tényleges különbséget
+         (függetlenAbsKülönbség = |pontA - pontB| / 10 × 100, 0-100 pontos
+         skálán), és azt, amit a felhasználó ÉRZETT preferenciaként megad,
+         amikor a kettőt side-by-side nézi (érzettElőjelesKülönbség, -100..100,
+         pozitív = A-t érzi jobbnak, negatív = B-t). Ha a kettő iránya egyezik,
+         a torzítás erősségét a nagyítási arány (érzettAbs / függetlenAbs) adja
+         meg; ha a független értékelés gyakorlatilag döntetlen volt, de mégis
+         erős side-by-side preferencia jelenik meg, az önmagában is erős
+         distinction bias jel; ha a két irány eltér (a független jobbnak
+         ítélt opció NEM az, amit side-by-side jobbnak érez), az egy még
+         élesebb figyelmeztető jel. -->
+    <div id="distinctionbias-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="distinctionbias-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="distinctionbias-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-not-equal text-neon-purple"></i> Setup Összehasonlító Kalkulátor (Distinction Bias)
+                </h3>
+                <button onclick="closeToolModal('distinctionbias-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-4 leading-relaxed">A <strong class="text-neon-purple">distinction bias</strong> miatt két opciót egymás mellett (side-by-side) nézve hajlamosak vagyunk túlértékelni a köztük lévő különbséget ahhoz képest, mintha mindkettőt külön-külön, egymástól függetlenül ítélnénk meg. Értékeld a két setupot ELŐSZÖR egymástól FÜGGETLENÜL (0-10), majd add meg, side-by-side nézve mennyivel érzed jobbnak az egyiket a másiknál — a kalkulátor összeveti a kettőt.</p>
+
+            <div class="grid grid-cols-2 gap-2 mb-2">
+                <div>
+                    <label class="text-[10.5px] font-semibold text-slate-400" for="distinctionbias-ratingA">A setup — önálló pontszám (0-10)</label>
+                    <input type="number" inputmode="decimal" id="distinctionbias-ratingA" value="7" step="0.1" min="0" max="10" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-purple/50">
+                </div>
+                <div>
+                    <label class="text-[10.5px] font-semibold text-slate-400" for="distinctionbias-ratingB">B setup — önálló pontszám (0-10)</label>
+                    <input type="number" inputmode="decimal" id="distinctionbias-ratingB" value="6.5" step="0.1" min="0" max="10" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-purple/50">
+                </div>
+            </div>
+            <label class="text-[11px] font-semibold text-slate-400" for="distinctionbias-jointfelt">Side-by-side ÉRZETT preferencia (-100 = B egyértelműen jobb, 0 = egyformának érződik, 100 = A egyértelműen jobb)</label>
+            <input type="number" inputmode="decimal" id="distinctionbias-jointfelt" value="70" step="1" min="-100" max="100" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-neon-purple/50">
+
+            <button onclick="calcDistinctionBias()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-purple text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition">
+                Összehasonlítás
+            </button>
+
+            <div id="distinctionbias-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">EGYSZERŰSÍTETT, oktatási modell: a "független" pontszámot magad adod meg, így a kalkulátor nem küszöböli ki, csak TUDATOSÍTJA a torzítást — a cél az, hogy egy előre rögzített, kritériumalapú (és lehetőleg a másik setup ismerete NÉLKÜL elvégzett) értékelés segítsen elkerülni, hogy egy apró, de jól látható különbség eluralja a döntést.</p>
+        </div>
+    </div>
+
     <div id="dca-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="dca-modal-title">
         <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
             <div class="flex items-center justify-between mb-1">
@@ -17501,7 +17557,7 @@ Mean-reversion,2.5</textarea>
             </div>
             <div class="mobile-tools-category rounded-xl border border-dark-750 overflow-hidden" data-cat-id="tools-cat-costs">
                 <button type="button" onclick="toggleAnalyzerCategory('tools-cat-costs')" class="w-full flex items-center justify-between px-3 py-2.5 bg-dark-850 hover:bg-dark-800 transition">
-                    <span class="text-[11px] font-bold text-white flex items-center gap-2"><i class="fa-solid fa-receipt text-amber-400 w-4 text-center"></i> Költségek, Hozamok & Kripto-specifikus <span class="text-[9px] font-mono text-slate-500">(24)</span></span>
+                    <span class="text-[11px] font-bold text-white flex items-center gap-2"><i class="fa-solid fa-receipt text-amber-400 w-4 text-center"></i> Költségek, Hozamok & Kripto-specifikus <span class="text-[9px] font-mono text-slate-500">(25)</span></span>
                     <i class="fa-solid fa-chevron-down text-[10px] text-slate-500 transition-transform" id="tools-cat-costs-chevron"></i>
                 </button>
                 <div id="tools-cat-costs" class="hidden p-2 pt-2 space-y-1.5 bg-dark-900/30 border-t border-dark-800">
@@ -17887,6 +17943,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Kereskedési Pszichológia Kockázat-Önteszt X.</div>
                             <div class="text-[10px] text-slate-400">8 újabb torzítás (érzelmi fertőzés, guru-követés, cheerleader effect, feedback overload, stb.) 0-100 pontszámra</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('distinctionbias-modal')" data-tool-title="setup összehasonlító kalkulátor distinction bias" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-not-equal"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Setup Összehasonlító Kalkulátor (Distinction Bias)</div>
+                            <div class="text-[10px] text-slate-400">Független vs. side-by-side érzett különbség — mekkora a torzítás?</div>
                         </div>
                     </button>
                 </div>
@@ -49539,6 +49602,103 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
+        // ================= SETUP ÖSSZEHASONLÍTÓ KALKULÁTOR / DISTINCTION BIAS (OKTATÁSI) =================
+        // függetlenAbsKülönbség = |pontA - pontB| / 10 × 100  (0-100 pontos skála,
+        //   a két setup FÜGGETLEN, 0-10-es önértékelése alapján)
+        // érzettElőjelesKülönbség = a felhasználó által megadott -100..100 érték
+        //   (pozitív = A-t érzi jobbnak side-by-side nézve, negatív = B-t)
+        // irányEgyezik = (pontA - pontB) és érzettElőjelesKülönbség előjele
+        //   megegyezik (vagy valamelyik gyakorlatilag nulla)
+        // nagyításiArány = érzettAbsKülönbség / függetlenAbsKülönbség (csak ha
+        //   irányEgyezik és függetlenAbsKülönbség > 0)
+        // A torzítás erősségét a nagyítási arány adja: ~1× körül reális, jóval
+        // 1× fölött egyre erősebb distinction bias jel. Ha a független
+        // értékelés gyakorlatilag döntetlen (függetlenAbsKülönbség ~ 0), de
+        // mégis erős side-by-side preferencia jelenik meg, az önmagában
+        // maximális torzítás-jel (nincs tényleges különbség, amit a nagyított
+        // érzet tükrözhetne). Ha a két irány ELTÉR (a független értékelés
+        // szerint jobb opció NEM az, amit side-by-side jobbnak érez), az egy
+        // még élesebb figyelmeztetés — ilyenkor nem egyszerű nagyításról, hanem
+        // a döntést uraló, de nem feltétlenül releváns különbségről van szó.
+        function calcDistinctionBias() {
+            const ratingAEl = document.getElementById('distinctionbias-ratingA');
+            const ratingBEl = document.getElementById('distinctionbias-ratingB');
+            const jointFeltEl = document.getElementById('distinctionbias-jointfelt');
+            const out = document.getElementById('distinctionbias-result');
+            if (!ratingAEl || !ratingBEl || !jointFeltEl || !out) return;
+
+            const ratingA = parseFloat(ratingAEl.value);
+            const ratingB = parseFloat(ratingBEl.value);
+            const jointFelt = parseFloat(jointFeltEl.value);
+
+            if (!Number.isFinite(ratingA) || ratingA < 0 || ratingA > 10) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Az A setup önálló pontszáma 0 és 10 közötti szám legyen!</div>`;
+                return;
+            }
+            if (!Number.isFinite(ratingB) || ratingB < 0 || ratingB > 10) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A B setup önálló pontszáma 0 és 10 közötti szám legyen!</div>`;
+                return;
+            }
+            if (!Number.isFinite(jointFelt) || jointFelt < -100 || jointFelt > 100) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A side-by-side érzett preferencia -100 és 100 közötti szám legyen!</div>`;
+                return;
+            }
+
+            const signedIndependentDiff = (ratingA - ratingB) / 10 * 100;
+            const independentAbsDiff = Math.abs(signedIndependentDiff);
+            const jointAbsDiff = Math.abs(jointFelt);
+
+            const EPS = 1e-9;
+            const independentIsTie = independentAbsDiff <= EPS;
+            const jointIsTie = jointAbsDiff <= EPS;
+            // Az irány csak akkor "ellentétes", ha MINDKÉT oldal ténylegesen
+            // nem-nulla, és a szorzatuk negatív.
+            const directionConflict = !independentIsTie && !jointIsTie && (signedIndependentDiff * jointFelt < 0);
+
+            const fmtPts = (v) => `${v.toLocaleString('en-US', { maximumFractionDigits: 1 })} pont`;
+            let colorClass, verdict, ratioLine = '';
+
+            if (independentIsTie && jointIsTie) {
+                colorClass = 'text-slate-400';
+                verdict = 'Önállóan nézve gyakorlatilag egyformán pontoztad a két setupot, és side-by-side sem érzel preferenciát — nincs jele distinction biasnak ebben a döntésben.';
+            } else if (independentIsTie && !jointIsTie) {
+                colorClass = 'text-neon-red';
+                verdict = `🚨 Önállóan, egymástól függetlenül értékelve a két setup gyakorlatilag egyenlő (${fmtPts(independentAbsDiff)} különbség), mégis ${fmtPts(jointAbsDiff)} erősségű preferenciát érzel, amikor egymás mellett nézed őket — ez tankönyvi distinction bias: a tényleges különbség nem indokolja az érzett preferencia erősségét. Értékeld mindkét setupot ismét, de most a másik ismerete NÉLKÜL, előre rögzített kritériumlista alapján.`;
+            } else if (directionConflict) {
+                const independentWinner = signedIndependentDiff > 0 ? 'A' : 'B';
+                const jointWinner = jointFelt > 0 ? 'A' : 'B';
+                colorClass = 'text-neon-red';
+                verdict = `🚨 Önállóan értékelve a(z) ${independentWinner} setupot ítélted jobbnak (${fmtPts(independentAbsDiff)} különbség), mégis side-by-side nézve a(z) ${jointWinner} setupot érzed jobbnak — ez arra utalhat, hogy az összehasonlítás során egy könnyen észrevehető, de nem feltétlenül fontos különbségre fókuszálsz, nem a setupok tényleges, összesített minőségére (distinction bias). Mielőtt döntenél, nézd át újra a független pontszámok mögötti kritériumokat.`;
+            } else {
+                const ratio = jointAbsDiff / independentAbsDiff;
+                const ratioFmt = Number.isFinite(ratio) ? `${ratio.toLocaleString('en-US', { maximumFractionDigits: 2 })}×` : 'rendkívül sokszoros';
+                ratioLine = `<div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Nagyítási arány (érzett / független):</span><span class="font-extrabold text-white">${ratioFmt}</span></div>`;
+
+                if (ratio < 0.7) {
+                    colorClass = 'text-sky-400';
+                    verdict = `A side-by-side érzett különbség (${fmtPts(jointAbsDiff)}) KISEBB, mint amit a független pontszámok (${fmtPts(independentAbsDiff)}) indokolnának — ez nem a distinction bias klasszikus mintázata (ami inkább felnagyít), de érdemes átgondolni, miért tűnik kisebbnek a különbség, mint amekkora az adatok alapján valójában van.`;
+                } else if (ratio <= 1.3) {
+                    colorClass = 'text-neon-green';
+                    verdict = `✅ A side-by-side érzett különbség (${fmtPts(jointAbsDiff)}) nagyjából megegyezik a független pontszámok alapján számolt különbséggel (${fmtPts(independentAbsDiff)}) — alacsony a distinction bias kockázata ennél a döntésnél.`;
+                } else if (ratio <= 2.5) {
+                    colorClass = 'text-amber-400';
+                    verdict = `A side-by-side érzett különbség (${fmtPts(jointAbsDiff)}) kb. ${ratioFmt}-szorosa a független pontszámok alapján indokolt különbségnek (${fmtPts(independentAbsDiff)}) — mérsékelt distinction bias jel. Mielőtt döntenél, érdemes újra átgondolni a független kritériumokat.`;
+                } else {
+                    colorClass = 'text-neon-red';
+                    verdict = `🚨 A side-by-side érzett különbség (${fmtPts(jointAbsDiff)}) kb. ${ratioFmt}-szorosa a független pontszámok alapján indokolt különbségnek (${fmtPts(independentAbsDiff)}) — erős distinction bias jel: valószínűleg egy jól látható, de nem feltétlenül döntő fontosságú részletre fókuszálsz. Értékeld mindkét setupot ismét, a másik ismerete NÉLKÜL, előre rögzített kritériumlista alapján.`;
+                }
+            }
+
+            out.innerHTML = `
+                <div class="glass-card rounded-xl p-3 space-y-2 font-mono text-xs">
+                    <div class="flex justify-between"><span class="text-slate-400">Független pontszám-különbség:</span><span class="font-extrabold text-white">${fmtPts(independentAbsDiff)}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Side-by-side érzett különbség:</span><span class="font-extrabold text-white">${fmtPts(jointAbsDiff)}</span></div>
+                    ${ratioLine}
+                </div>
+                <p class="text-[10px] font-semibold mt-2 ${colorClass}">${verdict}</p>
+            `;
+        }
+
         // ================= DRAWDOWN VISSZANYERÉSI KALKULÁTOR (OKTATÁSI) =================
         function calcDrawdownRecovery() {
             const lossEl = document.getElementById('recovery-loss');
@@ -62286,6 +62446,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             437: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Three Outside Up felismerését' },
             449: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Three Outside Down felismerését' },
             441: { tool: 'zeroriskbias-modal', cta: 'Hasonlítsd össze élesben: éri-e meg jobban egy kis kockázat teljes megszüntetése, vagy egy nagyobb kockázat részleges csökkentése' },
+            366: { tool: 'distinctionbias-modal', cta: 'Mérd fel élesben a Setup Összehasonlító Kalkulátorral, mennyire nagyítja fel a side-by-side nézet két setup közti tényleges különbségét (distinction bias)' },
             140: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Tweezer Top/Bottom felismerését' },
             212: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Belt Hold felismerését' },
             173: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Three Line Strike felismerését' },
@@ -62655,7 +62816,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
