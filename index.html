@@ -3515,6 +3515,13 @@
                                 <div class="text-[10px] text-slate-400">Mennyire tér el a tényleges kockázatod a másolt kereskedőétől?</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('datalag-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-neon-cyan/10 text-neon-cyan border border-neon-cyan/30 flex items-center justify-center text-sm"><i class="fa-solid fa-satellite-dish"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Adatkésés Vakfolt-Kockázat Kalkulátor</div>
+                                <div class="text-[10px] text-slate-400">Mennyit mozdulhat az ár, amíg késleltetett adatot nézel?</div>
+                            </div>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -9404,6 +9411,71 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
 
             <div id="copytraderisk-result" role="status" aria-live="polite" class="mt-4"></div>
             <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Oktatási egyszerűsítés: a modell egyetlen "átlagos" trade-et feltételez, állandó díj/csúszás%-kal — a valóságban a követett kereskedő kockázata és a platform költségei trade-enként eltérhetnek. A cél nem egy pontos előrejelzés, hanem annak TUDATOSÍTÁSA, hogy a copy trading sosem "automatikusan ugyanannyi kockázat", mint amit a követett kereskedő vállal.</p>
+        </div>
+    </div>
+
+    <!-- ================= ADATKÉSÉS VAKFOLT-KOCKÁZAT KALKULÁTOR (OKTATÁSI) =================
+         A lecke (#219, "Valós idejű vs Késleltetett Adatfolyam") elmagyarázza,
+         hogy a sok platformon ingyenesen elérhető, gyakran 15-20 perces
+         KÉSLELTETETT adat day tradingnél "gyakorlatilag HASZNÁLHATATLAN", mert
+         "teljesen más árat láthatsz, mint ami valójában érvényes a piacon" —
+         de ez eddig csak elvont állítás volt, szám nélkül. Ez a kalkulátor a
+         2. kártya állítását teszi KONKRÉTTÁ: mekkora árelmozdulás "fér bele"
+         reálisan egy ekkora késleltetési ablakba, és ez hogyan viszonyul a
+         felhasználó szokásos stop-loss távolságához.
+         Módszertan: a napi (egész kereskedési munkamenetre vonatkozó)
+         volatilitás%-ot egy EGYSZERŰ négyzetgyök-idő skálázással (a véletlen
+         bolyongás / Brown-mozgás standard közelítése, amit a pénzügyben pl.
+         az éves volatilitás √252-es annualizálásánál is használnak) vetítjük
+         rá a (sokkal rövidebb) késleltetési ablakra:
+             drift% = napiVolatilitás% × √(késleltetésPerc / munkamenetPerc)
+         Ez egy durva, 1-szórásnyi ("tipikus", nem szélsőséges) becslés arra,
+         mekkora árelmozdulás történhet ÉSZREVÉTLENÜL, amíg a felhasználó a
+         késleltetett adatot nézi. A kalkulátor ezt összeveti a megadott
+         szokásos stop-loss távolsággal: ha a vakfolt várható mozgása eléri
+         vagy meghaladja a stop távolságát, ez konkrétan megmutatja, hogy a
+         tényleges ár simán átléphette (vagy messze túlléphette) volna a
+         stop-szintet, MIRE a felhasználó a késleltetett adaton ezt észlelné —
+         ez pontosan az a kockázat, amit a lecke 2. kártyája elvontan leír. -->
+    <div id="datalag-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="datalag-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="datalag-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-satellite-dish text-neon-cyan"></i> Adatkésés Vakfolt-Kockázat Kalkulátor
+                </h3>
+                <button onclick="closeToolModal('datalag-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-4 leading-relaxed">Amíg KÉSLELTETETT adatfolyamot nézel, az ár a háttérben ÉSZREVÉTLENÜL elmozdulhat — ez a kalkulátor megbecsüli, mekkora ez a "vakfolt"-mozgás, és összeveti a szokásos stop-loss távolságoddal, hogy lásd, mekkora a tétje.</p>
+
+            <label class="text-[11px] font-semibold text-slate-400" for="datalag-price">Eszköz jelenlegi ára ($)</label>
+            <input type="number" inputmode="decimal" id="datalag-price" value="100" step="0.01" min="0.0001" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="datalag-vol">Jellemző napi volatilitás (%, pl. ATR% a napi záróárhoz képest)</label>
+            <input type="number" inputmode="decimal" id="datalag-vol" value="2.5" step="0.1" min="0.01" max="100" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <div class="grid grid-cols-2 gap-2 mb-3">
+                <div>
+                    <label class="text-[11px] font-semibold text-slate-400" for="datalag-session">Kereskedési munkamenet (perc)</label>
+                    <input type="number" inputmode="decimal" id="datalag-session" value="390" step="1" min="1" max="1440" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                </div>
+                <div>
+                    <label class="text-[11px] font-semibold text-slate-400" for="datalag-delay">Adatkésleltetés (perc)</label>
+                    <input type="number" inputmode="decimal" id="datalag-delay" value="15" step="1" min="0" max="1440" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                </div>
+            </div>
+
+            <label class="text-[11px] font-semibold text-slate-400" for="datalag-position">Pozícióméret ($)</label>
+            <input type="number" inputmode="decimal" id="datalag-position" value="5000" step="100" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="datalag-stop">Szokásos stop-loss távolságod (%, az ártól)</label>
+            <input type="number" inputmode="decimal" id="datalag-stop" value="1" step="0.1" min="0.0001" max="100" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <button onclick="calcDataLagRisk()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-cyan text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition">
+                Kiszámolás
+            </button>
+
+            <div id="datalag-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Ez egy EGYSZERŰSÍTETT, négyzetgyök-idő (véletlen bolyongás) alapú becslés a TIPIKUS ("1-szórásnyi") elmozdulásra, NEM egy konkrét előrejelzés — egy hírvezérelt pillanatban az ár ennél sokkal nagyobbat is mozdulhat. A cél nem a pontos szám, hanem annak TUDATOSÍTÁSA, hogy a "csak 15-20 perc" nem elhanyagolható egy olyan időtávon, ahol a stop-loss távolságod méretű mozgás simán megtörténhet, mielőtt észlelnéd.</p>
         </div>
     </div>
 
@@ -18120,6 +18192,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Copy Trading Kockázat-Illesztési Kalkulátor</div>
                             <div class="text-[10px] text-slate-400">Mennyire tér el a tényleges kockázatod a másolt kereskedőétől?</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('datalag-modal')" data-tool-title="adatkésés vakfolt-kockázat kalkulátor" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-satellite-dish"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Adatkésés Vakfolt-Kockázat Kalkulátor</div>
+                            <div class="text-[10px] text-slate-400">Mennyit mozdulhat az ár, amíg késleltetett adatot nézel?</div>
                         </div>
                     </button>
                 </div>
@@ -50124,6 +50203,99 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
+        // ================= ADATKÉSÉS VAKFOLT-KOCKÁZAT KALKULÁTOR (OKTATÁSI) =================
+        function calcDataLagRisk() {
+            const priceEl = document.getElementById('datalag-price');
+            const volEl = document.getElementById('datalag-vol');
+            const sessionEl = document.getElementById('datalag-session');
+            const delayEl = document.getElementById('datalag-delay');
+            const positionEl = document.getElementById('datalag-position');
+            const stopEl = document.getElementById('datalag-stop');
+            const out = document.getElementById('datalag-result');
+            if (!priceEl || !volEl || !sessionEl || !delayEl || !positionEl || !stopEl || !out) return;
+
+            const price = parseFloat(priceEl.value);
+            const volPctRaw = parseFloat(volEl.value);
+            const sessionRaw = parseFloat(sessionEl.value);
+            const delayRaw = parseFloat(delayEl.value);
+            const position = parseFloat(positionEl.value);
+            const stopPctRaw = parseFloat(stopEl.value);
+
+            if (!Number.isFinite(price) || price <= 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Az eszköz ára nullánál nagyobb szám legyen!</div>`;
+                return;
+            }
+            if (!Number.isFinite(volPctRaw) || volPctRaw <= 0 || volPctRaw > 100) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A napi volatilitás 0 és 100% közötti (nullánál nagyobb) szám legyen!</div>`;
+                return;
+            }
+            if (!Number.isFinite(sessionRaw) || sessionRaw <= 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A kereskedési munkamenet hossza nullánál nagyobb perc legyen!</div>`;
+                return;
+            }
+            if (!Number.isFinite(delayRaw) || delayRaw < 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Az adatkésleltetés nem lehet negatív!</div>`;
+                return;
+            }
+            if (!Number.isFinite(position) || position <= 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A pozícióméret nullánál nagyobb szám legyen!</div>`;
+                return;
+            }
+            if (!Number.isFinite(stopPctRaw) || stopPctRaw <= 0 || stopPctRaw > 100) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A stop-loss távolság 0 és 100% közötti (nullánál nagyobb) szám legyen!</div>`;
+                return;
+            }
+
+            const fraction = delayRaw / sessionRaw;
+            const driftPct = volPctRaw * Math.sqrt(fraction);
+            const priceDrift = price * (driftPct / 100);
+            const dollarRisk = position * (driftPct / 100);
+            const stopCoverageRatio = driftPct / stopPctRaw;
+
+            if (![fraction, driftPct, priceDrift, dollarRisk, stopCoverageRatio].every(Number.isFinite)) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A megadott értékek kombinációja olyan extrém, hogy az eredmény nem fejezhető ki véges számmal — adj meg reálisabb értékeket!</div>`;
+                return;
+            }
+
+            const fmtUsd = (n) => '$' + n.toLocaleString('en-US', { maximumFractionDigits: 2 });
+            const fmtPct = (n) => n.toLocaleString('en-US', { maximumFractionDigits: 3 }) + '%';
+            const fmtRatio = (n) => n.toLocaleString('en-US', { maximumFractionDigits: 2 }) + '×';
+
+            let coverageColor, coverageVerdict;
+            if (stopCoverageRatio < 0.3) {
+                coverageColor = 'text-neon-green';
+                coverageVerdict = `✅ A vakfolt várható mozgása a stop-loss távolságod töredéke (${fmtRatio(stopCoverageRatio)}) — ennyi késleltetés mellett önmagában valószínűtlen, hogy ez a mozgás átlépje a stopodat.`;
+            } else if (stopCoverageRatio < 0.8) {
+                coverageColor = 'text-amber-400';
+                coverageVerdict = `A vakfolt várható mozgása a stop-loss távolságod ${fmtRatio(stopCoverageRatio)}-a — jelentős hányada, de tipikus esetben még nem haladja meg.`;
+            } else if (stopCoverageRatio <= 1.5) {
+                coverageColor = 'text-neon-red';
+                coverageVerdict = `🚨 A vakfolt várható mozgása már ELÉRI vagy megközelíti a teljes stop-loss távolságodat (${fmtRatio(stopCoverageRatio)}) — tipikus esetben is simán megtörténhet, hogy az ár átlépi a stopodat, MIRE a késleltetett adaton ezt észlelnéd.`;
+            } else {
+                coverageColor = 'text-neon-red';
+                coverageVerdict = `🚨 A vakfolt várható mozgása ${fmtRatio(stopCoverageRatio)}-szorosa a stop-loss távolságodnak — ennyi késleltetés mellett a stopod méretű (vagy annál nagyobb) elmozdulás tipikus esetben is simán megtörténhet, mielőtt a késleltetett adaton látnád.`;
+            }
+
+            out.innerHTML = `
+                <div class="grid grid-cols-2 gap-3 mb-3">
+                    <div class="rounded-xl bg-dark-850/60 border border-dark-750 p-3 min-w-0">
+                        <div class="text-[10px] text-slate-500 uppercase font-bold mb-1" style="overflow-wrap:anywhere;">Várható "vakfolt" árelmozdulás</div>
+                        <div class="text-sm font-extrabold text-white" style="overflow-wrap:anywhere;">${fmtPct(driftPct)}</div>
+                        <div class="text-[10px] text-slate-500" style="overflow-wrap:anywhere;">≈ ${fmtUsd(priceDrift)} / darab</div>
+                    </div>
+                    <div class="rounded-xl bg-neon-cyan/5 border border-neon-cyan/30 p-3 min-w-0">
+                        <div class="text-[10px] text-neon-cyan uppercase font-bold mb-1" style="overflow-wrap:anywhere;">Becsült $ kockázat a pozíción</div>
+                        <div class="text-sm font-extrabold text-white" style="overflow-wrap:anywhere;">${fmtUsd(dollarRisk)}</div>
+                        <div class="text-[10px] text-slate-500" style="overflow-wrap:anywhere;">${fmtPct(fraction * 100)} a teljes munkamenetből</div>
+                    </div>
+                </div>
+                <div class="glass-card rounded-xl p-3 space-y-2 font-mono text-xs mb-1">
+                    <div class="flex justify-between"><span class="text-slate-400">Stop-loss-lefedettségi arány (vakfolt / stop):</span><span class="font-extrabold text-white">${fmtRatio(stopCoverageRatio)}</span></div>
+                </div>
+                <p class="text-[10px] font-semibold mt-2 ${coverageColor}">${coverageVerdict}</p>
+            `;
+        }
+
         // ================= DRAWDOWN VISSZANYERÉSI KALKULÁTOR (OKTATÁSI) =================
         function calcDrawdownRecovery() {
             const lossEl = document.getElementById('recovery-loss');
@@ -62875,6 +63047,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             441: { tool: 'zeroriskbias-modal', cta: 'Hasonlítsd össze élesben: éri-e meg jobban egy kis kockázat teljes megszüntetése, vagy egy nagyobb kockázat részleges csökkentése' },
             366: { tool: 'distinctionbias-modal', cta: 'Mérd fel élesben a Setup Összehasonlító Kalkulátorral, mennyire nagyítja fel a side-by-side nézet két setup közti tényleges különbségét (distinction bias)' },
             133: { tool: 'copytraderisk-modal', cta: 'Mérd fel élesben, mennyire illeszkedik a copy trading kockázatod a követett kereskedőéhez, és mennyit visz el a díj/csúszás' },
+            219: { tool: 'datalag-modal', cta: 'Számold ki élesben, mekkora "vakfolt"-árelmozdulás fér bele egy adott adatkésleltetésbe, és ez hogyan viszonyul a stop-loss távolságodhoz' },
             140: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Tweezer Top/Bottom felismerését' },
             212: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Belt Hold felismerését' },
             173: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Three Line Strike felismerését' },
@@ -63244,7 +63417,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
