@@ -3522,6 +3522,13 @@
                                 <div class="text-[10px] text-slate-400">Mennyit mozdulhat az ár, amíg késleltetett adatot nézel?</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('datasub-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-neon-cyan/10 text-neon-cyan border border-neon-cyan/30 flex items-center justify-center text-sm"><i class="fa-solid fa-tower-broadcast"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Piaci Adat Előfizetés Megtérülési Kalkulátor</div>
+                                <div class="text-[10px] text-slate-400">Mikor térül meg a prémium adatfolyam havi díja?</div>
+                            </div>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -9476,6 +9483,55 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
 
             <div id="datalag-result" role="status" aria-live="polite" class="mt-4"></div>
             <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Ez egy EGYSZERŰSÍTETT, négyzetgyök-idő (véletlen bolyongás) alapú becslés a TIPIKUS ("1-szórásnyi") elmozdulásra, NEM egy konkrét előrejelzés — egy hírvezérelt pillanatban az ár ennél sokkal nagyobbat is mozdulhat. A cél nem a pontos szám, hanem annak TUDATOSÍTÁSA, hogy a "csak 15-20 perc" nem elhanyagolható egy olyan időtávon, ahol a stop-loss távolságod méretű mozgás simán megtörténhet, mielőtt észlelnéd.</p>
+        </div>
+    </div>
+
+    <!-- ================= PIACI ADAT ELŐFIZETÉS MEGTÉRÜLÉSI KALKULÁTOR =================
+         A "Piaci Adat Előfizetési Szintek Összehasonlítása" lecke (327.) explicit
+         módon felveti, hogy a prémium (pl. valós idejű / Level 2) adatfolyam
+         költségét a VÁRHATÓ ELŐNNYEL kellene összevetni, és hogy kis tétméret
+         mellett a felár "aránytalan lehet" — ez eddig csak elvont állítás volt,
+         szám nélkül. Ez a kalkulátor a l2fee-modal "N tranzakció után térül meg
+         a díj" mintáját követi, de az előfizetési díjra: a felhasználó megadja
+         a havi díjat, a havi kötésszámát, és a kötésenkénti becsült előnyt
+         (pl. kisebb csúszás/jobb entry a gyorsabb/mélyebb adatból), a kalkulátor
+         pedig kiszámolja a megtérüléshez szükséges kötésszámot és a nettó havi
+         hasznot/veszteséget.
+         FORMULA:
+           totalMonthlyBenefit = kötésszám × kötésenkénti előny
+           netMonthlyBenefit   = totalMonthlyBenefit − havi díj
+           breakevenTrades     = havi díj / kötésenkénti előny   (csak ha előny > 0)
+    -->
+    <div id="datasub-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="datasub-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="datasub-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-tower-broadcast text-neon-cyan"></i> Piaci Adat Előfizetés Megtérülési Kalkulátor
+                </h3>
+                <button onclick="closeToolModal('datasub-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-4 leading-relaxed">Megéri-e fizetni a prémium (valós idejű / mélyebb könyvű) piaci adatfolyamért? Add meg a havi díjat, a jellemző havi kötésszámodat és a kötésenkénti becsült előnyt (pl. kisebb csúszás vagy jobb belépő a gyorsabb adatból) — a kalkulátor megmutatja, hány kötés után térül meg a díj, és mi a nettó havi hatása.</p>
+
+            <label class="text-[11px] font-semibold text-slate-400" for="datasub-fee">Havi előfizetési díj ($)</label>
+            <input type="number" inputmode="decimal" id="datasub-fee" value="50" step="1" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <div class="grid grid-cols-2 gap-2 mb-3">
+                <div>
+                    <label class="text-[11px] font-semibold text-slate-400" for="datasub-trades">Havi kötésszám (db)</label>
+                    <input type="number" inputmode="decimal" id="datasub-trades" value="20" step="1" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                </div>
+                <div>
+                    <label class="text-[11px] font-semibold text-slate-400" for="datasub-edge">Becsült előny / kötés ($)</label>
+                    <input type="number" inputmode="decimal" id="datasub-edge" value="3" step="0.1" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                </div>
+            </div>
+
+            <button onclick="calcDataSubPayback()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-cyan text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition">
+                Kiszámolás
+            </button>
+
+            <div id="datasub-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Ez egy EGYSZERŰSÍTETT megtérülési modell — a "kötésenkénti előny" a TE saját becslésed kell legyen (pl. a napló alapján, mennyivel jobb entry-t/kevesebb csúszást érsz el gyorsabb adattal), nem egy garantált szám. Kisebb tétméret és ritkább kereskedés mellett a lecke is kiemeli: a felár könnyen aránytalanná válhat.</p>
         </div>
     </div>
 
@@ -18199,6 +18255,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Adatkésés Vakfolt-Kockázat Kalkulátor</div>
                             <div class="text-[10px] text-slate-400">Mennyit mozdulhat az ár, amíg késleltetett adatot nézel?</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('datasub-modal')" data-tool-title="piaci adat előfizetés megtérülési kalkulátor" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-tower-broadcast"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Piaci Adat Előfizetés Megtérülési Kalkulátor</div>
+                            <div class="text-[10px] text-slate-400">Mikor térül meg a prémium adatfolyam havi díja?</div>
                         </div>
                     </button>
                 </div>
@@ -50296,6 +50359,77 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
+        // ================= PIACI ADAT ELŐFIZETÉS MEGTÉRÜLÉSI KALKULÁTOR =================
+        // Lásd a modal fölötti HTML-kommentet a pontos formuláért (327. lecke).
+        function calcDataSubPayback() {
+            const feeEl = document.getElementById('datasub-fee');
+            const tradesEl = document.getElementById('datasub-trades');
+            const edgeEl = document.getElementById('datasub-edge');
+            const out = document.getElementById('datasub-result');
+            if (!feeEl || !tradesEl || !edgeEl || !out) return;
+
+            const fee = parseFloat(feeEl.value);
+            const trades = parseFloat(tradesEl.value);
+            const edge = parseFloat(edgeEl.value);
+
+            if (!Number.isFinite(fee) || fee < 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A havi előfizetési díj nem lehet negatív!</div>`;
+                return;
+            }
+            if (!Number.isFinite(trades) || trades < 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A havi kötésszám nem lehet negatív!</div>`;
+                return;
+            }
+            if (!Number.isFinite(edge) || edge < 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A kötésenkénti becsült előny nem lehet negatív!</div>`;
+                return;
+            }
+
+            const totalMonthlyBenefit = trades * edge;
+            const netMonthlyBenefit = totalMonthlyBenefit - fee;
+            const breakevenTrades = edge > 0 ? fee / edge : null;
+
+            if (![totalMonthlyBenefit, netMonthlyBenefit].every(Number.isFinite) || (breakevenTrades !== null && !Number.isFinite(breakevenTrades))) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A megadott értékek kombinációja olyan extrém, hogy az eredmény nem fejezhető ki véges számmal — adj meg reálisabb értékeket!</div>`;
+                return;
+            }
+
+            // JAVÍTÁS: a lebegőpontos kerekítés miatt a netMonthlyBenefit nagyon
+            // közeli nullaértékeknél (pl. fee === totalMonthlyBenefit) tetszőlegesen
+            // kis negatív maradék lehet, ami 2 tizedesjegyre kerekítve "-$0.00"-t
+            // adna a tényleges 0 helyett — az előjelet a KEREKÍTETT magnitúdó
+            // alapján döntjük el, konzisztensen az app többi kalkulátorával.
+            const fmtUsd = (n) => {
+                const abs = Math.abs(n);
+                const rounded = parseFloat(abs.toFixed(2));
+                const sign = (n < 0 && rounded !== 0) ? '-' : '';
+                return `${sign}$${abs.toLocaleString('en-US', { maximumFractionDigits: 2 })}`;
+            };
+
+            let verdictColor, verdict;
+            if (edge <= 0) {
+                verdictColor = 'text-neon-red';
+                verdict = fee > 0
+                    ? '🚨 0 (vagy ismeretlen) kötésenkénti előny mellett a díj SOHA nem térül meg — ha nem tudsz reális előnyt becsülni a napló alapján, egyelőre ne válts prémium adatra.'
+                    : 'A havi díj 0, és nincs becsült előny sem — ebben az esetben nincs mit megtéríteni, a döntés semleges.';
+            } else if (breakevenTrades <= trades) {
+                verdictColor = 'text-neon-green';
+                verdict = `✅ A havi díj már a(z) ${Math.ceil(breakevenTrades).toLocaleString('en-US')}. kötés után megtérül a tervezett ${trades.toLocaleString('en-US')} havi kötésedhez képest — ennyi aktivitás mellett a prémium adat NETTÓ nyereséges.`;
+            } else {
+                verdictColor = 'text-amber-400';
+                verdict = `⚠️ A tervezett ${trades.toLocaleString('en-US')} havi kötés KEVÉS a megtérüléshez — ehhez a díjhoz és előnyhöz havonta legalább ${Math.ceil(breakevenTrades).toLocaleString('en-US')} kötés kellene. Kisebb aktivitás mellett a lecke is figyelmeztet: a felár aránytalanná válhat.`;
+            }
+
+            out.innerHTML = `
+                <div class="glass-card rounded-xl p-3 space-y-2 font-mono text-xs mb-3">
+                    <div class="flex justify-between gap-2"><span class="text-slate-400 min-w-0" style="overflow-wrap:anywhere;">Becsült havi összhaszon (kötésszám × előny):</span><span class="text-white min-w-0 text-right" style="overflow-wrap:anywhere;">${fmtUsd(totalMonthlyBenefit)}</span></div>
+                    <div class="flex justify-between gap-2"><span class="text-slate-400 min-w-0" style="overflow-wrap:anywhere;">Megtérülési pont:</span><span class="text-white min-w-0 text-right" style="overflow-wrap:anywhere;">${breakevenTrades !== null ? Math.ceil(breakevenTrades).toLocaleString('en-US') + ' kötés/hónap' : 'soha (0 előny)'}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2 gap-2"><span class="text-slate-400 min-w-0" style="overflow-wrap:anywhere;">Nettó havi haszon/veszteség:</span><span class="font-extrabold ${netMonthlyBenefit >= 0 ? 'text-neon-green' : 'text-neon-red'} text-sm min-w-0 text-right" style="overflow-wrap:anywhere;">${fmtUsd(netMonthlyBenefit)}</span></div>
+                </div>
+                <p class="text-[10px] font-semibold ${verdictColor}">${verdict}</p>
+            `;
+        }
+
         // ================= DRAWDOWN VISSZANYERÉSI KALKULÁTOR (OKTATÁSI) =================
         function calcDrawdownRecovery() {
             const lossEl = document.getElementById('recovery-loss');
@@ -63048,6 +63182,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             366: { tool: 'distinctionbias-modal', cta: 'Mérd fel élesben a Setup Összehasonlító Kalkulátorral, mennyire nagyítja fel a side-by-side nézet két setup közti tényleges különbségét (distinction bias)' },
             133: { tool: 'copytraderisk-modal', cta: 'Mérd fel élesben, mennyire illeszkedik a copy trading kockázatod a követett kereskedőéhez, és mennyit visz el a díj/csúszás' },
             219: { tool: 'datalag-modal', cta: 'Számold ki élesben, mekkora "vakfolt"-árelmozdulás fér bele egy adott adatkésleltetésbe, és ez hogyan viszonyul a stop-loss távolságodhoz' },
+            327: { tool: 'datasub-modal', cta: 'Számold ki élesben a Piaci Adat Előfizetés Megtérülési Kalkulátorral, hány kötés után térülne meg a prémium adatfolyam havi díja a saját kötésszámodhoz és becsült előnyödhöz képest' },
             140: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Tweezer Top/Bottom felismerését' },
             212: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Belt Hold felismerését' },
             173: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Three Line Strike felismerését' },
@@ -63420,7 +63555,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal', 'datasub-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
