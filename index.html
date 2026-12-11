@@ -3508,6 +3508,13 @@
                                 <div class="text-[10px] text-slate-400">Független vs. side-by-side érzett különbség — mekkora a torzítás?</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('copytraderisk-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-neon-cyan/10 text-neon-cyan border border-neon-cyan/30 flex items-center justify-center text-sm"><i class="fa-solid fa-user-group"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Copy Trading Kockázat-Illesztési Kalkulátor</div>
+                                <div class="text-[10px] text-slate-400">Mennyire tér el a tényleges kockázatod a másolt kereskedőétől?</div>
+                            </div>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -9327,6 +9334,76 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
 
             <div id="feeimpact-result" role="status" aria-live="polite" class="mt-4"></div>
             <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">A break-even árfolyammozgás a díj/oldal × 2 (belépés + kilépés) — ennyit KELL mozdulnia az árnak a kedvező irányba, csak hogy a díjak nullára jöjjenek ki, mielőtt egyáltalán nyereségről beszélhetnél. Magas kereskedési gyakoriságnál (pl. scalping) ez komoly, könnyen alábecsült akadály.</p>
+        </div>
+    </div>
+
+    <!-- ================= COPY TRADING KOCKÁZAT-ILLESZTÉSI KALKULÁTOR (OKTATÁSI) =================
+         A lecke (#133, "Copy Trading Kockázatai") szerint a vak másolás két
+         külön problémát rejt: (1) a kockázat ILLESZTÉSE — a követett
+         kereskedő a SAJÁT számlájához méretezi a pozícióit, ami, ha nem
+         skálázod a SAJÁT (elkülönített) tőkédhez, torz kockázatot
+         eredményezhet nálad; (2) a bemutatott múltbeli hozam félrevezető,
+         mert nem tartalmazza a platform díját/csúszását, amit TE fizetsz.
+         A kalkulátor két copy-módot különböztet meg: "fix" (szó szerint
+         ugyanakkora dollár-pozíciót nyitsz, mint a követett kereskedő —
+         ekkor a tényleges kockázatod az ELKÜLÖNÍTETT tőkédhez képest a
+         providerAccount/allocated aránnyal torzul el a követett kereskedő
+         kockázat%-ához képest) és "arányos" (a pozíciómeretet a saját
+         elkülönített tőkédhez skálázod, így az elkülönített tőkédön belüli
+         kockázat% MINDIG megegyezik a követett kereskedőével — ez a
+         matematikailag "illesztett" eset, illesztési arány = 1×). Az
+         illesztési arány (illesztettKockázat% / követettKockázat%) mutatja,
+         mennyire tér el a tényleges kockázatod attól, amit a követett
+         kereskedő maga vállal — ez NEM ugyanaz, mint a teljes számládhoz
+         viszonyított koncentráció (lásd külön sorban), amit a lecke 4.
+         kártyája ("sosem szabad az egész tőkédet egyetlen, mások irányította
+         stratégiára bízni") expliciten kér számon: ha az elkülönített összeg
+         a teljes számlád 25%-át meghaladja, külön figyelmeztetést kap a
+         felhasználó, FÜGGETLENÜL az illesztési aránytól. A kumulatív díj/
+         csúszás-erózió ((1-díj%)^trade-szám) a lecke 3. kártyáját
+         ("a bemutatott múltbeli hozam félrevezető") teszi számszerűvé: ennyi
+         VESZIK EL a te tényleges eredményedből a bemutatott, díj nélküli
+         teljesítményhez képest. -->
+    <div id="copytraderisk-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="copytraderisk-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="copytraderisk-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-user-group text-neon-cyan"></i> Copy Trading Kockázat-Illesztési Kalkulátor
+                </h3>
+                <button onclick="closeToolModal('copytraderisk-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-4 leading-relaxed">Amikor egy másik kereskedő pozícióit másolod, a kockázatod attól függ, HOGYAN skálázod a pozícióméretet a saját tőkédhez — ez a kalkulátor megmutatja, mennyire tér el a tényleges kockázatod a követett kereskedőétől, és mennyit visz el a hozamodból a platform díja/csúszása.</p>
+
+            <label class="text-[11px] font-semibold text-slate-400" for="ctr-provideraccount">Követett kereskedő számlamérete ($)</label>
+            <input type="number" inputmode="decimal" id="ctr-provideraccount" value="50000" step="1000" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="ctr-providerriskpct">Követett kereskedő kockázata / trade (a SAJÁT számlája %-ában)</label>
+            <input type="number" inputmode="decimal" id="ctr-providerriskpct" value="2" step="0.1" min="0.01" max="100" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="ctr-myaccount">Saját TELJES számlaméreted ($)</label>
+            <input type="number" inputmode="decimal" id="ctr-myaccount" value="10000" step="100" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="ctr-allocated">Copy tradingre SZÁNT, elkülönített összeg ($)</label>
+            <input type="number" inputmode="decimal" id="ctr-allocated" value="2000" step="100" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="ctr-mode">Copy mód</label>
+            <select id="ctr-mode" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                <option value="proportional" selected>Arányos (a saját elkülönített tőkédhez skálázva)</option>
+                <option value="fixed">Fix (ugyanakkora $ pozíció, mint a követett kereskedőé)</option>
+            </select>
+
+            <label class="text-[11px] font-semibold text-slate-400" for="ctr-feepct">Platform díj/csúszás összesen (%, trade-enként)</label>
+            <input type="number" inputmode="decimal" id="ctr-feepct" value="0.5" step="0.1" min="0" max="100" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="ctr-trades">Várható trade-ek száma (vizsgált időszakban)</label>
+            <input type="number" inputmode="decimal" id="ctr-trades" value="50" step="1" min="1" max="100000" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <button onclick="calcCopyTradeRisk()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-cyan text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition">
+                Kiszámolás
+            </button>
+
+            <div id="copytraderisk-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Oktatási egyszerűsítés: a modell egyetlen "átlagos" trade-et feltételez, állandó díj/csúszás%-kal — a valóságban a követett kereskedő kockázata és a platform költségei trade-enként eltérhetnek. A cél nem egy pontos előrejelzés, hanem annak TUDATOSÍTÁSA, hogy a copy trading sosem "automatikusan ugyanannyi kockázat", mint amit a követett kereskedő vállal.</p>
         </div>
     </div>
 
@@ -18036,6 +18113,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Setup Összehasonlító Kalkulátor (Distinction Bias)</div>
                             <div class="text-[10px] text-slate-400">Független vs. side-by-side érzett különbség — mekkora a torzítás?</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('copytraderisk-modal')" data-tool-title="copy trading kockázat-illesztési kalkulátor" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-user-group"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Copy Trading Kockázat-Illesztési Kalkulátor</div>
+                            <div class="text-[10px] text-slate-400">Mennyire tér el a tényleges kockázatod a másolt kereskedőétől?</div>
                         </div>
                     </button>
                 </div>
@@ -49921,6 +50005,125 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
+        // ================= COPY TRADING KOCKÁZAT-ILLESZTÉSI KALKULÁTOR (OKTATÁSI) =================
+        function calcCopyTradeRisk() {
+            const providerAccountEl = document.getElementById('ctr-provideraccount');
+            const providerRiskPctEl = document.getElementById('ctr-providerriskpct');
+            const myAccountEl = document.getElementById('ctr-myaccount');
+            const allocatedEl = document.getElementById('ctr-allocated');
+            const modeEl = document.getElementById('ctr-mode');
+            const feePctEl = document.getElementById('ctr-feepct');
+            const tradesEl = document.getElementById('ctr-trades');
+            const out = document.getElementById('copytraderisk-result');
+            if (!providerAccountEl || !providerRiskPctEl || !myAccountEl || !allocatedEl || !modeEl || !feePctEl || !tradesEl || !out) return;
+
+            const providerAccount = parseFloat(providerAccountEl.value);
+            const providerRiskPctRaw = parseFloat(providerRiskPctEl.value);
+            const myAccount = parseFloat(myAccountEl.value);
+            const allocated = parseFloat(allocatedEl.value);
+            const mode = modeEl.value === 'fixed' ? 'fixed' : 'proportional';
+            const feePctRaw = parseFloat(feePctEl.value);
+            const tradesRaw = parseFloat(tradesEl.value);
+
+            if (!Number.isFinite(providerAccount) || providerAccount <= 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A követett kereskedő számlamérete nullánál nagyobb szám legyen!</div>`;
+                return;
+            }
+            if (!Number.isFinite(providerRiskPctRaw) || providerRiskPctRaw <= 0 || providerRiskPctRaw > 100) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A követett kereskedő kockázata 0 és 100% közötti (nullánál nagyobb) szám legyen!</div>`;
+                return;
+            }
+            if (!Number.isFinite(myAccount) || myAccount <= 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A saját teljes számlaméreted nullánál nagyobb szám legyen!</div>`;
+                return;
+            }
+            if (!Number.isFinite(allocated) || allocated <= 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A copy tradingre szánt összeg nullánál nagyobb szám legyen!</div>`;
+                return;
+            }
+            if (allocated > myAccount) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A copy tradingre szánt összeg nem lehet nagyobb, mint a teljes számlaméreted!</div>`;
+                return;
+            }
+            if (!Number.isFinite(feePctRaw) || feePctRaw < 0 || feePctRaw > 100) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A platform díj/csúszás 0 és 100% közötti szám legyen!</div>`;
+                return;
+            }
+            if (!Number.isFinite(tradesRaw) || tradesRaw < 1) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A trade-ek száma legalább 1 legyen!</div>`;
+                return;
+            }
+
+            const providerRiskPct = providerRiskPctRaw;
+            const feePct = feePctRaw === 0 ? 0 : feePctRaw;
+            const trades = Math.round(tradesRaw);
+
+            const providerPositionUsd = providerAccount * (providerRiskPct / 100);
+            const yourPositionUsd = mode === 'fixed' ? providerPositionUsd : allocated * (providerRiskPct / 100);
+            const yourRiskPctAllocated = (yourPositionUsd / allocated) * 100;
+            const yourRiskPctTotal = (yourPositionUsd / myAccount) * 100;
+            const mismatchRatio = yourRiskPctAllocated / providerRiskPct;
+            const concentrationPct = (allocated / myAccount) * 100;
+            const dragFactor = Math.pow(1 - feePct / 100, trades);
+            const cumulativeDragPct = (1 - dragFactor) * 100;
+
+            if (![providerPositionUsd, yourPositionUsd, yourRiskPctAllocated, yourRiskPctTotal, mismatchRatio, concentrationPct, dragFactor, cumulativeDragPct].every(Number.isFinite)) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A megadott értékek kombinációja olyan extrém, hogy az eredmény nem fejezhető ki véges számmal — adj meg reálisabb értékeket!</div>`;
+                return;
+            }
+
+            const fmtUsd = (n) => '$' + n.toLocaleString('en-US', { maximumFractionDigits: 2 });
+            const fmtPct = (n) => n.toLocaleString('en-US', { maximumFractionDigits: 2 }) + '%';
+            const fmtRatio = (n) => n.toLocaleString('en-US', { maximumFractionDigits: 2 }) + '×';
+
+            let mismatchColor, mismatchVerdict;
+            if (mismatchRatio >= 0.8 && mismatchRatio <= 1.25) {
+                mismatchColor = 'text-neon-green';
+                mismatchVerdict = `✅ Az illesztési arány (${fmtRatio(mismatchRatio)}) közel 1×, vagyis az elkülönített tőkédhez képest nagyjából UGYANAKKORA %-os kockázatot vállalsz, mint amekkorát a követett kereskedő a saját számlájához képest vállal.`;
+            } else if ((mismatchRatio >= 0.5 && mismatchRatio < 0.8) || (mismatchRatio > 1.25 && mismatchRatio <= 2)) {
+                mismatchColor = 'text-amber-400';
+                mismatchVerdict = mismatchRatio > 1
+                    ? `Az illesztési arány ${fmtRatio(mismatchRatio)} — az elkülönített tőkédhez képest NAGYOBB %-os kockázatot vállalsz, mint a követett kereskedő a sajátjához képest. Mérsékelt eltérés.`
+                    : `Az illesztési arány ${fmtRatio(mismatchRatio)} — az elkülönített tőkédhez képest KISEBB %-os kockázatot vállalsz, mint a követett kereskedő a sajátjához képest. Mérsékelt eltérés.`;
+            } else {
+                mismatchColor = 'text-neon-red';
+                mismatchVerdict = mismatchRatio > 2
+                    ? `🚨 Az illesztési arány ${fmtRatio(mismatchRatio)} — az elkülönített tőkédhez képest JÓVAL NAGYOBB %-os kockázatot vállalsz, mint amit a követett kereskedő a saját számlájához képest vállal. Ez a "vak", nem skálázott másolás tipikus veszélye (lásd: fix $ másolás egy nálad nagyobb számlájú kereskedőtől).`
+                    : `🚨 Az illesztési arány ${fmtRatio(mismatchRatio)} — az elkülönített tőkédhez képest JÓVAL KISEBB %-os kockázatot vállalsz, mint amit a követett kereskedő a saját számlájához képest vállal, így a bemutatott hozamszázalékok nálad valószínűleg nem reprodukálhatók ugyanúgy.`;
+            }
+
+            const overAllocatedWarning = yourPositionUsd > allocated
+                ? `<p class="text-[10px] font-semibold mt-2 text-neon-red">🚨 A számolt pozícióméreted (${fmtUsd(yourPositionUsd)}) MEGHALADJA az elkülönített tőkédet (${fmtUsd(allocated)}) — ez csak tőkeáttétellel vagy a teljes számládból való pótlással lenne kivitelezhető, ami tovább növeli a tényleges kockázatodat a fentieken felül.</p>`
+                : '';
+
+            const concentrationWarning = concentrationPct > 25
+                ? `<p class="text-[10px] font-semibold mt-2 text-neon-red">🚨 A copy tradingre szánt összeg a teljes számlád ${fmtPct(concentrationPct)}-a — a lecke szerint sosem szabad az egész (vagy annak nagy részét kitevő) tőkédet egyetlen, mások irányította stratégiára bízni.</p>`
+                : `<p class="text-[10px] mt-2 text-slate-500">A copy tradingre szánt összeg a teljes számlád ${fmtPct(concentrationPct)}-a — ez önmagában nem haladja meg a szokásos, egy stratégiára ajánlott koncentrációs határt (~25%).</p>`;
+
+            out.innerHTML = `
+                <div class="grid grid-cols-2 gap-3 mb-3">
+                    <div class="rounded-xl bg-dark-850/60 border border-dark-750 p-3 min-w-0">
+                        <div class="text-[10px] text-slate-500 uppercase font-bold mb-1" style="overflow-wrap:anywhere;">Követett kereskedő kockázata</div>
+                        <div class="text-sm font-extrabold text-white" style="overflow-wrap:anywhere;">${fmtUsd(providerPositionUsd)}</div>
+                        <div class="text-[10px] text-slate-500" style="overflow-wrap:anywhere;">${fmtPct(providerRiskPct)} a saját számlájából</div>
+                    </div>
+                    <div class="rounded-xl bg-neon-cyan/5 border border-neon-cyan/30 p-3 min-w-0">
+                        <div class="text-[10px] text-neon-cyan uppercase font-bold mb-1" style="overflow-wrap:anywhere;">A te copy pozícióméreted</div>
+                        <div class="text-sm font-extrabold text-white" style="overflow-wrap:anywhere;">${fmtUsd(yourPositionUsd)}</div>
+                        <div class="text-[10px] text-slate-500" style="overflow-wrap:anywhere;">${fmtPct(yourRiskPctAllocated)} az elkülönített tőkédből</div>
+                    </div>
+                </div>
+                <div class="glass-card rounded-xl p-3 space-y-2 font-mono text-xs mb-1">
+                    <div class="flex justify-between"><span class="text-slate-400">Kockázat a TELJES számládból:</span><span class="font-extrabold text-white">${fmtPct(yourRiskPctTotal)}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Illesztési arány (te / követett):</span><span class="font-extrabold text-white">${fmtRatio(mismatchRatio)}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Kumulatív díj/csúszás-erózió (${trades.toLocaleString('en-US')} trade):</span><span class="font-extrabold text-white">${fmtPct(cumulativeDragPct)}</span></div>
+                </div>
+                <p class="text-[10px] font-semibold mt-2 ${mismatchColor}">${mismatchVerdict}</p>
+                ${overAllocatedWarning}
+                ${concentrationWarning}
+            `;
+        }
+
         // ================= DRAWDOWN VISSZANYERÉSI KALKULÁTOR (OKTATÁSI) =================
         function calcDrawdownRecovery() {
             const lossEl = document.getElementById('recovery-loss');
@@ -62671,6 +62874,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             449: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Three Outside Down felismerését' },
             441: { tool: 'zeroriskbias-modal', cta: 'Hasonlítsd össze élesben: éri-e meg jobban egy kis kockázat teljes megszüntetése, vagy egy nagyobb kockázat részleges csökkentése' },
             366: { tool: 'distinctionbias-modal', cta: 'Mérd fel élesben a Setup Összehasonlító Kalkulátorral, mennyire nagyítja fel a side-by-side nézet két setup közti tényleges különbségét (distinction bias)' },
+            133: { tool: 'copytraderisk-modal', cta: 'Mérd fel élesben, mennyire illeszkedik a copy trading kockázatod a követett kereskedőéhez, és mennyit visz el a díj/csúszás' },
             140: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Tweezer Top/Bottom felismerését' },
             212: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Belt Hold felismerését' },
             173: { tool: 'candlepattern-modal', cta: 'Próbáld ki élesben a Three Line Strike felismerését' },
@@ -63040,7 +63244,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
