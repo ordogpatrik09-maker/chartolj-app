@@ -2893,6 +2893,13 @@
                                 <div class="text-[10px] text-slate-400">Hozzáférnek a hozzátartozóid a fiókodhoz, ha kell?</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('acatstransfer-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-amber-400/10 text-amber-400 border border-amber-400/30 flex items-center justify-center text-sm"><i class="fa-solid fa-right-left"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Bróker-váltás (ACATS) Költség-Haszon Kalkulátor</div>
+                                <div class="text-[10px] text-slate-400">Közvetlen átvitel vs eladás-újravásárlás — melyik olcsóbb valójában?</div>
+                            </div>
+                        </button>
                         <button onclick="closeToolsDropdown(); openToolModal('heat-modal'); renderPortfolioHeat();" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
                             <span class="w-8 h-8 rounded-lg bg-amber-400/10 text-amber-400 border border-amber-400/30 flex items-center justify-center text-sm"><i class="fa-solid fa-fire"></i></span>
                             <div>
@@ -13361,6 +13368,78 @@ Arany: -0.5,1.0,-0.9,0.4,-1.2,0.8,-0.3,1.3,-1.9,-2.3,-1.6,-2.8,-2.0,-2.6,-1.3,-3
         </div>
     </div>
 
+    <!-- ================= BRÓKER-VÁLTÁS (ACATS) KÖLTSÉG-HASZON KALKULÁTOR =================
+         A "Bróker Áthelyezés (Account Transfer) Folyamata" lecke (381.) két
+         konkrét érvet hoz fel a közvetlen (ACATS-jellegű) pozícióátvitel
+         mellett a "zárd le mindent, majd vásárold vissza az új brókernél"
+         megoldással szemben: (1) a közvetlen átvitel elkerüli az esetleges
+         adóvonzatot (nincs realizált nyereség → nincs azonnali adófizetési
+         kötelezettség), és (2) elkerüli a piaci kitettség ideiglenes
+         elvesztését zárás és újravásárlás között. A lecke csak elméleti
+         szinten mondja ezt ki — ez a kalkulátor $ összegben teszi láthatóvá
+         mindkét hatást, a tényleges (becsült) átviteli díj mellett.
+
+         Módszer A — Közvetlen (ACATS-jellegű) átvitel:
+           costA = max(0, díj − új bróker visszatérítése)
+           (nincs adóesemény, nincs piaci kitettség-kiesés, mert a pozíciók
+           mindvégig nyitva/befektetve maradnak).
+
+         Módszer B — Eladás, majd újravásárlás az új brókernél:
+           adóköltség = max(0, nem realizált nyereség) × adókulcs
+           csúszás/spread-költség = portfólióérték × (oda-vissza becsült % / 100)
+           kiesett piaci kitettség várható költsége =
+             portfólióérték × (várható éves hozam / 100 / 365) × piacon-kívüli napok
+           costB = adóköltség + csúszás-költség + kitettség-kiesés várható költsége
+
+         A "kiesett piaci kitettség" sorban EXPLICIT jelezzük, hogy ez egy
+         VÁRHATÓ ÉRTÉK (irányfüggetlen kockázat, nem garantált veszteség) —
+         rossz napokon épp előnyt is jelenthetne kimaradni, ezért a kalkulátor
+         nem állítja be tényként, csak a hosszú távú statisztikai várakozást
+         mutatja be, pontosan ugyanazzal az epistemikus óvatossággal, mint a
+         többi "várható érték" jellegű kalkulátor (pl. Kelly-kritérium). -->
+    <div id="acatstransfer-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="acatstransfer-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="acatstransfer-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-right-left text-amber-400"></i> Bróker-váltás (ACATS) Költség-Haszon Kalkulátor
+                </h3>
+                <button onclick="closeToolModal('acatstransfer-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-4 leading-relaxed">Mennyivel jár jobban egy <strong class="text-amber-400">közvetlen, ACATS-jellegű pozícióátvitel</strong> egyik brókertől a másikig, ahhoz képest, mintha mindent eladnál és az új brókernél visszavásárolnál? A kalkulátor a tényleges átviteli díjat ÉS a lezárás-újravásárlás rejtett költségeit (adó, csúszás, kiesett piaci kitettség) is $ összegben hasonlítja össze.</p>
+
+            <label class="text-[11px] font-semibold text-slate-400" for="acatstransfer-value">Áthelyezendő portfólió értéke ($)</label>
+            <input type="number" inputmode="decimal" id="acatstransfer-value" value="20000" step="1" min="0.01" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-amber-400/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="acatstransfer-fee">Átviteli (kiléptetési) díj a jelenlegi brókernél ($)</label>
+            <input type="number" inputmode="decimal" id="acatstransfer-fee" value="75" step="0.01" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-amber-400/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="acatstransfer-reimburse">Új bróker visszatérítése ($, ha van ilyen ajánlat)</label>
+            <input type="number" inputmode="decimal" id="acatstransfer-reimburse" value="50" step="0.01" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-amber-400/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="acatstransfer-gain">Nem realizált nyereség a pozíciókban, ha MOST eladnád ($, 0 ha nincs vagy veszteségben állsz)</label>
+            <input type="number" inputmode="decimal" id="acatstransfer-gain" value="3000" step="1" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-amber-400/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="acatstransfer-taxrate">Tőkenyereség-adó kulcs (%)</label>
+            <input type="number" inputmode="decimal" id="acatstransfer-taxrate" value="15" step="0.1" min="0" max="100" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-amber-400/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="acatstransfer-slippage">Eladás + újravásárlás becsült csúszás/spread költsége (%, oda-vissza összesen)</label>
+            <input type="number" inputmode="decimal" id="acatstransfer-slippage" value="0.3" step="0.01" min="0" max="100" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-amber-400/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="acatstransfer-return">Várható éves hozam (%, a kiesett piaci kitettség becsléséhez)</label>
+            <input type="number" inputmode="decimal" id="acatstransfer-return" value="8" step="0.1" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-3 font-mono text-xs text-white focus:outline-none focus:border-amber-400/50">
+
+            <label class="text-[11px] font-semibold text-slate-400" for="acatstransfer-gapdays">Becsült piacon-kívüli napok száma eladás-újravásárlásnál (nap)</label>
+            <input type="number" inputmode="decimal" id="acatstransfer-gapdays" value="3" step="1" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-amber-400/50">
+
+            <button onclick="calcAcatsTransfer()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-amber-400 text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition">
+                Kiszámolás
+            </button>
+
+            <div id="acatstransfer-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">A "kiesett piaci kitettség" sor egy hosszú távú STATISZTIKAI VÁRHATÓ ÉRTÉK, nem garantált veszteség — rossz napokon épp előnyt is jelenthetne a piacon kívül lenni. Az átviteli folyamat tényleges időtartama és feltételei brókerenként és eszközosztályonként eltérnek, és nem minden eszközosztály vihető át közvetlenül — ezeket mindig ellenőrizd mindkét brókernél az átvitel elindítása előtt.</p>
+        </div>
+    </div>
+
     <!-- ================= PORTFOLIO HEAT (OKTATÁSI, ÖSSZESÍTETT KOCKÁZAT) =================
          A Kockázatkezelés Akadémia-modul tanítja a "Portfolio Heat" fogalmát
          (az ÖSSZES nyitott pozíció együttes, egyidejű kockázata), de eddig
@@ -18423,6 +18502,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Fiók Örökösödési Terv Ellenőrzőlista</div>
                             <div class="text-[10px] text-slate-400">Hozzáférnek a hozzátartozóid a fiókodhoz, ha kell?</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('acatstransfer-modal')" data-tool-title="bróker-váltás (acats) költség-haszon kalkulátor" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-right-left"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Bróker-váltás (ACATS) Költség-Haszon Kalkulátor</div>
+                            <div class="text-[10px] text-slate-400">Közvetlen átvitel vs eladás-újravásárlás — melyik olcsóbb valójában?</div>
                         </div>
                     </button>
                 </div>
@@ -34268,6 +34354,121 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     <div class="flex justify-between"><span class="text-slate-400">Összesen ennyi bankjegy:</span><span class="text-white">${totalBillCountFmt} db</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">"Nagy címlet" keretezés:</span><span class="text-white">${singleBigBillCountFmt}×$100${singleBigBillCount > 1 ? ' (felfelé kerekítve)' : ''}</span></div>
                     <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Vesztes trade-ek a ${maxLossPctFmt}%-os határig:</span><span class="font-extrabold ${colorClass} text-sm">${tradesToMaxLossFmt} db</span></div>
+                </div>
+                <p class="text-[10px] font-semibold mt-2 ${colorClass}">${verdict}</p>
+            `;
+        }
+
+        // ================= BRÓKER-VÁLTÁS (ACATS) KÖLTSÉG-HASZON KALKULÁTOR (OKTATÁSI) =================
+        // Módszer A (közvetlen/ACATS-jellegű átvitel): costA = max(0, díj − visszatérítés).
+        // Módszer B (eladás + újravásárlás):
+        //   adóköltség = max(0, nem realizált nyereség) × (adókulcs/100)
+        //   csúszásköltség = portfólióérték × (oda-vissza csúszás% / 100)
+        //   kitettség-kiesés várható költsége = portfólióérték × (éves hozam%/100/365) × piacon-kívüli napok
+        //   costB = adóköltség + csúszásköltség + kitettség-kiesés várható költsége
+        function calcAcatsTransfer() {
+            const valueEl = document.getElementById('acatstransfer-value');
+            const feeEl = document.getElementById('acatstransfer-fee');
+            const reimburseEl = document.getElementById('acatstransfer-reimburse');
+            const gainEl = document.getElementById('acatstransfer-gain');
+            const taxRateEl = document.getElementById('acatstransfer-taxrate');
+            const slippageEl = document.getElementById('acatstransfer-slippage');
+            const returnEl = document.getElementById('acatstransfer-return');
+            const gapDaysEl = document.getElementById('acatstransfer-gapdays');
+            const out = document.getElementById('acatstransfer-result');
+            if (!valueEl || !feeEl || !reimburseEl || !gainEl || !taxRateEl || !slippageEl || !returnEl || !gapDaysEl || !out) return;
+
+            const value = parseFloat(valueEl.value);
+            const fee = parseFloat(feeEl.value);
+            const reimburse = parseFloat(reimburseEl.value);
+            const gain = parseFloat(gainEl.value);
+            const taxRate = parseFloat(taxRateEl.value);
+            const slippagePct = parseFloat(slippageEl.value);
+            const expectedReturnPct = parseFloat(returnEl.value);
+            const gapDays = parseFloat(gapDaysEl.value);
+
+            if (!Number.isFinite(value) || value <= 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg egy nullánál nagyobb portfólióértéket!</div>`;
+                return;
+            }
+            if (!Number.isFinite(fee) || fee < 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Az átviteli díj nem lehet negatív!</div>`;
+                return;
+            }
+            if (!Number.isFinite(reimburse) || reimburse < 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A visszatérítés nem lehet negatív!</div>`;
+                return;
+            }
+            if (!Number.isFinite(gain) || gain < 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A nem realizált nyereség nem lehet negatív — ha veszteségben állsz, adj meg 0-t!</div>`;
+                return;
+            }
+            if (!Number.isFinite(taxRate) || taxRate < 0 || taxRate > 100) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Az adókulcs 0 és 100% között kell legyen!</div>`;
+                return;
+            }
+            if (!Number.isFinite(slippagePct) || slippagePct < 0 || slippagePct > 100) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A csúszás/spread becslés 0 és 100% között kell legyen!</div>`;
+                return;
+            }
+            if (!Number.isFinite(expectedReturnPct)) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg egy érvényes várható éves hozam %-ot!</div>`;
+                return;
+            }
+            if (!Number.isFinite(gapDays) || gapDays < 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A piacon-kívüli napok száma nem lehet negatív!</div>`;
+                return;
+            }
+
+            // JAVÍTÁS (audit — ua. a hibaosztály, mint a Denomination Effect
+            // és több más kalkulátornál): rendkívül nagy (de egyenként véges)
+            // bemenetek szorzata (pl. value=1e300 × gapDays=1e300) túlcsordulna
+            // Infinity-re, amit a verdict sablonsztring szó szerint "Infinity"
+            // ként jelenítene meg. A costA/costB kiszámítása UTÁN, a kiírás
+            // ELŐTT ellenőrizzük mindkét végeredmény végességét.
+            const costA = Math.max(0, fee - reimburse);
+
+            const taxCost = gain * (taxRate / 100);
+            const slippageCost = value * (slippagePct / 100);
+            const exposureGapCost = value * (expectedReturnPct / 100 / 365) * gapDays;
+            const costB = taxCost + slippageCost + exposureGapCost;
+
+            if (!Number.isFinite(costA) || !Number.isFinite(costB)) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A megadott értékek túl nagyok egy érvényes költség-összehasonlításhoz (a számítás túlcsordulna) — adj meg reálisabb nagyságrendű bemeneteket!</div>`;
+                return;
+            }
+
+            const diff = costB - costA;
+            const costAFmt = costA.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            const costBFmt = costB.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            const taxCostFmt = taxCost.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            const slippageCostFmt = slippageCost.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            const exposureGapCostFmt = exposureGapCost.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            const diffAbsFmt = Math.abs(diff).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+            let colorClass, verdict;
+            // A "közel azonos" sávot a két nagyobbik költség max(costA, costB)
+            // 2%-ában húzzuk meg, hogy ne egy önkényes fix $ küszöb döntsön.
+            const closeBand = Math.max(costA, costB, 1) * 0.02;
+            if (Math.abs(diff) <= closeBand) {
+                colorClass = 'text-amber-400';
+                verdict = `⚖️ A két módszer becsült költsége közel azonos (±$${diffAbsFmt} a különbség) — ilyenkor az egyéb szempontok (adminisztráció kényelme, mennyi ideig lennél kitéve a piacon kívüli kockázatnak, melyik eszközosztályt fogadja az új bróker) dönthetnek.`;
+            } else if (diff > 0) {
+                colorClass = 'text-neon-green';
+                verdict = `✅ A közvetlen (ACATS-jellegű) átvitel kb. $${diffAbsFmt}-lal olcsóbb (becsülve), mint az eladás-újravásárlás — elsősorban az elkerült adóesemény és a meg nem szakadó piaci kitettség miatt.`;
+            } else {
+                colorClass = 'text-neon-red';
+                verdict = `🚨 A becslés szerint az eladás-újravásárlás kb. $${diffAbsFmt}-lal olcsóbb — ez jellemzően akkor fordulhat elő, ha az átviteli díj (visszatérítés nélkül) magas, miközben nincs érdemi nem realizált nyereség, ami adót vonna maga után.`;
+            }
+
+            out.innerHTML = `
+                <div class="glass-card rounded-xl p-3 space-y-2 font-mono text-xs">
+                    <div class="flex justify-between"><span class="text-slate-400">A) Közvetlen (ACATS) átvitel költsége:</span><span class="font-extrabold text-white">$${costAFmt}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">B) Adóköltség (eladás esetén):</span><span class="text-white">$${taxCostFmt}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">B) Csúszás/spread költség (oda-vissza):</span><span class="text-white">$${slippageCostFmt}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">B) Kiesett piaci kitettség (várható érték):</span><span class="text-white">$${exposureGapCostFmt}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">B) Eladás-újravásárlás teljes költsége:</span><span class="font-extrabold text-white">$${costBFmt}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-2"><span class="text-slate-400">Különbség (B − A):</span><span class="font-extrabold ${colorClass} text-sm">${diff >= 0 ? '+' : '−'}$${diffAbsFmt}</span></div>
                 </div>
                 <p class="text-[10px] font-semibold mt-2 ${colorClass}">${verdict}</p>
             `;
@@ -64893,6 +65094,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             496: { tool: 'psychrisk7-modal', cta: 'Ellenőrizd élesben a Kereskedési Pszichológia Kockázat-Önteszt VII.-tel, mennyire hajszolsz egy önmagában szép számot (pl. találati arány) a tényleges hosszú távú elvárt érték helyett (surrogation)' },
             323: { tool: 'nettinghedge-modal', cta: 'Próbáld ki élesben a Netting vs Hedge Fiók Szimulátort: adj meg egy Long és egy Short kereskedést ugyanarra az eszközre, és nézd meg, mennyire másként kezelné a két fióktípus' },
             243: { tool: 'datafeedconsensus-modal', cta: 'Próbáld ki élesben az Adatfeed Konszenzus-Ellenőrzőt: add meg ugyanannak az eszköznek az árát 2-3 forrásból, és nézd meg, a médián alapján melyik lógna ki gyanúsan' },
+            381: { tool: 'acatstransfer-modal', cta: 'Számold ki élesben a Bróker-váltás (ACATS) Költség-Haszon Kalkulátorral, mennyivel jár jobban (vagy rosszabbul) $ összegben a közvetlen átvitel az eladás-újravásárláshoz képest — pontosan a leckében tárgyalt adó- és kitettség-kiesés kvantifikálva' },
         };
 
         function tryToolFromLesson(lessonIdx) {
@@ -64960,7 +65162,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'accsecurity-modal', 'apiratelimit-modal', 'datafeedconsensus-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal', 'datasub-modal', 'platformdown-modal', 'platformready-modal', 'nettinghedge-modal', 'postmarket-modal', 'inheritance-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'accsecurity-modal', 'apiratelimit-modal', 'datafeedconsensus-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal', 'datasub-modal', 'platformdown-modal', 'platformready-modal', 'nettinghedge-modal', 'postmarket-modal', 'inheritance-modal', 'acatstransfer-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
