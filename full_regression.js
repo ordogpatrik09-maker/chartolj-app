@@ -141,11 +141,36 @@ check('academy_modules_count', () => {
 // (btcdom-modal, option-strategy-modal, stb.) való eltávolításukat —
 // ezért a várt szám szándékosan VISSZACSÖKKENT 101-ről 95-re (nem
 // regresszió, hanem egy korábbi bővítés tudatos visszavonása).
+// MEGJEGYZÉS (2026-12-12): ellenőriztem — a felsorolt 6 szószedet-tétel
+// (Mass Index, Denomination Effect, RVI, Path Dependency, Volatility
+// Ratio, Trend Exhaustion) továbbra sincs a Szószedetben (ez helyes,
+// összhangban a fenti visszavonással), VISZONT a hozzájuk tartozó 6
+// kalkulátor-modal (massindex-modal, rvi-modal, volratio-modal,
+// trendexhaustion-modal, denomeffect-modal, pathdep-modal) és a hozzájuk
+// tartozó 6 lecke jelenleg MÉGIS léteznek az index.html-ben/LESSONS_DATA-
+// ban — ellentmondásban a fenti megjegyzés "a kalkulátorokkal/leckékkel
+// együtt" eltávolítási kérésével. Ez vagy azt jelenti, hogy a felhasználó
+// döntése valójában csak a Szószedet-bejegyzésekre vonatkozott (és a
+// kalkulátorok/leckék szándékosan megmaradtak), vagy egy korábbi körben
+// elmaradt a teljes végrehajtás. Mivel ez 552 lecke újraindexelését
+// (LESSON_TOOL_MAP, LESSON_DRILL_MAP, EN/DE fordítások, vizsgakérdés-
+// bank) érintené — visszafordíthatatlan, nagy kockázatú, és a döntés
+// maga félreérthető —, NEM nyúltam hozzá automatikusan; ezt a
+// felhasználónak kell tisztáznia/jóváhagynia.
+// JAVÍTÁS (2026-12-12): a Bróker API Rate Limit Tervező Kalkulátorhoz
+// (348/389-es lecke, apiratelimit-modal) tartozó "API Rate Limit"
+// fogalomnak eddig NEM volt szószedet-tétele, pedig a lecke első kártyája
+// explicit, önálló definícióként vezeti be ("A rate limit egy technikai
+// korlát..."), és van hozzá önálló, formula-alapú kalkulátor (nem
+// checklist/önteszt jellegű eszköz) — ugyanaz a hiányosság-osztály, mint
+// a fenti Netting vs Hedge Fiók esetében. Ez tartalmi hiányosság volt,
+// nem duplikátum-tisztítás, ezért a várt szám szándékosan 96-ról 97-re
+// NŐTT (ez sem regresszió).
 check('glossary_terms_count', () => {
     const src = extractBalanced(html, 'const GLOSSARY_TERMS = ', '[', ']');
     const data = new Function('return ' + src)();
     if (!Array.isArray(data)) throw new Error('GLOSSARY_TERMS nem tömb');
-    if (data.length !== 96) throw new Error(`Várt 96 szószedet-tétel, kapott ${data.length}`);
+    if (data.length !== 97) throw new Error(`Várt 97 szószedet-tétel, kapott ${data.length}`);
     const terms = data.map(t => t.term.toLowerCase().replace(/\([^)]*\)/g, '').replace(/[^a-z0-9áéíóöőúüű]+/g, ''));
     const dupes = terms.filter((t, i) => terms.indexOf(t) !== i);
     if (dupes.length > 0) throw new Error(`Duplikált szószedet-tétel(ek): ${[...new Set(dupes)].join(', ')}`);
