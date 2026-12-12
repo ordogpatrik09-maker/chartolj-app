@@ -3417,6 +3417,13 @@
                                 <div class="text-[10px] text-slate-400">Súlyozott 0-100 pontszám 6 szempont szerint, red flag-ekkel</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('nettinghedge-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-neon-purple/10 text-neon-purple border border-neon-purple/30 flex items-center justify-center text-sm"><i class="fa-solid fa-layer-group"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Netting vs Hedge Fiók Szimulátor</div>
+                                <div class="text-[10px] text-slate-400">Ugyanaz a kereskedés-sorozat, két eltérő fiókszámviteli logikával</div>
+                            </div>
+                        </button>
                         <button onclick="closeToolsDropdown(); openToolModal('scamcheck-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
                             <span class="w-8 h-8 rounded-lg bg-neon-red/10 text-neon-red border border-neon-red/30 flex items-center justify-center text-sm"><i class="fa-solid fa-user-secret"></i></span>
                             <div>
@@ -10481,6 +10488,73 @@ GOLD: -1.1,0.4,-0.7,-1.9,0.9,-0.2,-1.3,0.8</textarea>
 
             <div id="longshortpnl-result" role="status" aria-live="polite" class="mt-4"></div>
             <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Long pozíciónál az ár elméletileg nem mehet 0 alá, tehát a maximális veszteséged a befektetett tőke 100%-a — ennél rosszabb nem lehet. Short pozíciónál viszont az árfolyamnak NINCS felső határa, így minél magasabbra megy az ár ellened, annál nagyobb (elméletileg korlátlan) a veszteséged — ezért kritikus, hogy short pozíciót sosem nyiss stop-loss nélkül.</p>
+        </div>
+    </div>
+
+    <!-- ================= NETTING VS HEDGE FIÓK SZIMULÁTOR ================= -->
+    <div id="nettinghedge-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="nettinghedge-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="nettinghedge-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-layer-group text-neon-cyan"></i> Netting vs Hedge Fiók Szimulátor
+                </h3>
+                <button onclick="closeToolModal('nettinghedge-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-3 leading-relaxed">Add meg ugyanazt a kereskedés-sorozatot (max. 4 lépés — egy üresen/0-n hagyott mennyiségű sor kimarad a számításból), és nézd meg, mi lenne a végeredmény egy <strong class="text-neon-cyan">Netting</strong> fiókon (a Long/Short automatikusan EGYETLEN nettó pozícióba vonódik össze) és egy <strong class="text-neon-cyan">Hedge</strong> fiókon (a Long és Short könyv teljesen független, egyik sem zárja automatikusan a másikat).</p>
+
+            <div class="grid grid-cols-3 gap-2 mb-1 text-[9.5px] font-semibold text-slate-500 uppercase">
+                <div>Irány</div><div>Menny.</div><div>Ár</div>
+            </div>
+
+            <div class="text-[10px] font-semibold text-slate-500 mb-1">1. kereskedés</div>
+            <div class="grid grid-cols-3 gap-2 mb-2">
+                <select id="nh-dir-1" aria-label="1. kereskedés iránya" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-2 py-2 text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                    <option value="buy" selected>Vétel</option>
+                    <option value="sell">Eladás</option>
+                </select>
+                <input type="number" inputmode="decimal" id="nh-qty-1" aria-label="1. kereskedés mennyisége" value="2" step="0.01" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-2 py-2 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                <input type="number" inputmode="decimal" id="nh-price-1" aria-label="1. kereskedés ára" value="100" step="0.01" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-2 py-2 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+            </div>
+
+            <div class="text-[10px] font-semibold text-slate-500 mb-1">2. kereskedés</div>
+            <div class="grid grid-cols-3 gap-2 mb-2">
+                <select id="nh-dir-2" aria-label="2. kereskedés iránya" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-2 py-2 text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                    <option value="buy">Vétel</option>
+                    <option value="sell" selected>Eladás</option>
+                </select>
+                <input type="number" inputmode="decimal" id="nh-qty-2" aria-label="2. kereskedés mennyisége" value="1" step="0.01" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-2 py-2 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                <input type="number" inputmode="decimal" id="nh-price-2" aria-label="2. kereskedés ára" value="108" step="0.01" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-2 py-2 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+            </div>
+
+            <div class="text-[10px] font-semibold text-slate-500 mb-1">3. kereskedés</div>
+            <div class="grid grid-cols-3 gap-2 mb-2">
+                <select id="nh-dir-3" aria-label="3. kereskedés iránya" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-2 py-2 text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                    <option value="buy" selected>Vétel</option>
+                    <option value="sell">Eladás</option>
+                </select>
+                <input type="number" inputmode="decimal" id="nh-qty-3" aria-label="3. kereskedés mennyisége" value="1" step="0.01" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-2 py-2 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                <input type="number" inputmode="decimal" id="nh-price-3" aria-label="3. kereskedés ára" value="95" step="0.01" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-2 py-2 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+            </div>
+
+            <div class="text-[10px] font-semibold text-slate-500 mb-1">4. kereskedés (opcionális)</div>
+            <div class="grid grid-cols-3 gap-2 mb-3">
+                <select id="nh-dir-4" aria-label="4. kereskedés iránya" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-2 py-2 text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                    <option value="buy" selected>Vétel</option>
+                    <option value="sell">Eladás</option>
+                </select>
+                <input type="number" inputmode="decimal" id="nh-qty-4" aria-label="4. kereskedés mennyisége" placeholder="0" step="0.01" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-2 py-2 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+                <input type="number" inputmode="decimal" id="nh-price-4" aria-label="4. kereskedés ára" placeholder="—" step="0.01" min="0" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-2 py-2 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+            </div>
+
+            <label class="text-[11px] font-semibold text-slate-400" for="nh-mark">Jelenlegi / referencia ár (mark price)</label>
+            <input type="number" inputmode="decimal" id="nh-mark" value="105" step="0.01" min="0.00000001" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-neon-cyan/50">
+
+            <button onclick="calcNettingHedge()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-cyan text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition">
+                Kiszámolás
+            </button>
+
+            <div id="nettinghedge-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Egyszerűsített modell: Hedge fiókban minden Vétel a Long könyvet, minden Eladás a Short könyvet növeli — egyik sem zárja/csökkenti automatikusan a másikat (ez pontosan a lecke lényege: a két könyv teljesen független). A Netting fiók ezzel szemben minden ellentétes irányú kereskedést azonnal a meglévő nettó pozíció csökkentéseként/realizálásaként kezel, és szükség esetén "fordul" (iránya megváltozik).</p>
         </div>
     </div>
 
@@ -18491,6 +18565,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Bróker Összehasonlító Pontozó</div>
                             <div class="text-[10px] text-slate-400">Súlyozott 0-100 pontszám 6 szempont szerint, red flag-ekkel</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('nettinghedge-modal')" data-tool-title="netting vs hedge fiók szimulátor long short könyv" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-layer-group"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Netting vs Hedge Fiók Szimulátor</div>
+                            <div class="text-[10px] text-slate-400">Ugyanaz a kereskedés-sorozat, két eltérő fiókszámviteli logikával</div>
                         </div>
                     </button>
                     <button onclick="closeMobileToolsModal(); openToolModal('scamcheck-modal')" data-tool-title="kripto csalás kockázat ellenőrző phishing rug pull pump and dump" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
@@ -49524,6 +49605,153 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
+        // ================= NETTING VS HEDGE FIÓK SZIMULÁTOR (323. lecke) =================
+        // Egyszerűsített, de pénzügyileg korrekt modell:
+        //  - NETTING fiók: egyetlen nettó (átlagáras) pozíció. Egy ellentétes
+        //    irányú kereskedés a meglévő pozíció egy részét/egészét lezárja
+        //    (realizált P&L), a maradék (ha a kereskedés mérete meghaladja a
+        //    nyitott pozíciót) a kereskedés árán nyit egy ÚJ, ellentétes irányú
+        //    pozíciót ("fordulás").
+        //  - HEDGE fiók: a Long és a Short könyv TELJESEN FÜGGETLEN — minden
+        //    Vétel kizárólag a Long könyvet, minden Eladás kizárólag a Short
+        //    könyvet bővíti (átlagáras nyilvántartással), egyik sem zárja/
+        //    csökkenti a másikat automatikusan. (Ez pontosan a lecke lényege:
+        //    hedge módban a két könyv egymástól elkülönítve fut.)
+        //
+        // MATEMATIKAI INVARIÁNS (amit a független Python-reimplementáció is
+        // ellenőriz néhány konkrét, köztük "fordulós", sorozaton): ugyanazon
+        // ársorozat és mark price mellett a két fiókmód VÉGSŐ összesített
+        // (realizált + nem realizált) eredménye azonos, mert mindkettő
+        // ugyanazt a "Σ eladási bevétel − Σ vételi költség + végső nettó
+        // mennyiség × mark ár" értéket adja ki — csak a köztes realizált/nem
+        // realizált bontás és az egyszerre nyitva tartott bruttó kitettség
+        // különbözik a két mód között.
+        function calcNettingHedge() {
+            const out = document.getElementById('nettinghedge-result');
+            if (!out) return;
+
+            const markEl = document.getElementById('nh-mark');
+            const mark = parseFloat(markEl ? markEl.value : NaN);
+            if (!Number.isFinite(mark) || mark <= 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg érvényes, nullánál nagyobb referencia (mark) árat!</div>`;
+                return;
+            }
+
+            const trades = [];
+            for (let i = 1; i <= 4; i++) {
+                const dirEl = document.getElementById(`nh-dir-${i}`);
+                const qtyEl = document.getElementById(`nh-qty-${i}`);
+                const priceEl = document.getElementById(`nh-price-${i}`);
+                if (!dirEl || !qtyEl || !priceEl) continue;
+                const qtyRaw = qtyEl.value.trim();
+                if (qtyRaw === '') continue;
+                const qty = parseFloat(qtyRaw);
+                if (!Number.isFinite(qty) || qty === 0) continue;
+                if (qty < 0) {
+                    out.innerHTML = `<div class="text-xs text-neon-red font-semibold">${i}. kereskedés: a mennyiség nem lehet negatív!</div>`;
+                    return;
+                }
+                const priceRaw = priceEl.value.trim();
+                const price = parseFloat(priceRaw);
+                if (priceRaw === '' || !Number.isFinite(price) || price <= 0) {
+                    out.innerHTML = `<div class="text-xs text-neon-red font-semibold">${i}. kereskedés: adj meg érvényes, nullánál nagyobb árat!</div>`;
+                    return;
+                }
+                trades.push({ dir: dirEl.value, qty, price });
+            }
+
+            if (trades.length === 0) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg legalább egy kereskedést (mennyiséggel és árral)!</div>`;
+                return;
+            }
+
+            // ---- NETTING: egyetlen nettó, átlagáras pozíció ----
+            let netQty = 0, netAvg = 0, realizedPnl = 0;
+            trades.forEach(t => {
+                const d = t.dir === 'buy' ? t.qty : -t.qty;
+                if (netQty === 0) {
+                    netQty = d;
+                    netAvg = t.price;
+                } else if ((netQty > 0 && d > 0) || (netQty < 0 && d < 0)) {
+                    const totalQty = Math.abs(netQty) + t.qty;
+                    netAvg = (Math.abs(netQty) * netAvg + t.qty * t.price) / totalQty;
+                    netQty += d;
+                } else {
+                    const reduceQty = Math.min(t.qty, Math.abs(netQty));
+                    realizedPnl += netQty > 0 ? reduceQty * (t.price - netAvg) : reduceQty * (netAvg - t.price);
+                    const remaining = t.qty - reduceQty;
+                    const newNetQty = netQty + d;
+                    if (remaining > 0) {
+                        netQty = d > 0 ? remaining : -remaining;
+                        netAvg = t.price;
+                    } else {
+                        netQty = newNetQty;
+                        if (netQty === 0) netAvg = 0;
+                    }
+                }
+            });
+            const unrealizedNetting = netQty > 0 ? netQty * (mark - netAvg) : netQty < 0 ? Math.abs(netQty) * (netAvg - mark) : 0;
+            const totalNetting = realizedPnl + unrealizedNetting;
+
+            // ---- HEDGE: teljesen független Long / Short könyv ----
+            let qtyL = 0, avgL = 0, qtyS = 0, avgS = 0;
+            trades.forEach(t => {
+                if (t.dir === 'buy') {
+                    avgL = qtyL === 0 ? t.price : (qtyL * avgL + t.qty * t.price) / (qtyL + t.qty);
+                    qtyL += t.qty;
+                } else {
+                    avgS = qtyS === 0 ? t.price : (qtyS * avgS + t.qty * t.price) / (qtyS + t.qty);
+                    qtyS += t.qty;
+                }
+            });
+            const unrealizedL = qtyL * (mark - avgL);
+            const unrealizedS = qtyS * (avgS - mark);
+            const totalHedge = unrealizedL + unrealizedS;
+
+            if (![netQty, netAvg, realizedPnl, unrealizedNetting, totalNetting, qtyL, avgL, qtyS, avgS, unrealizedL, unrealizedS, totalHedge].every(v => Number.isFinite(v))) {
+                out.innerHTML = `<div class="text-xs text-neon-red font-semibold">A megadott értékek kombinációja túl szélsőséges érvényes számításhoz — adj meg reálisabb nagyságrendű értékeket!</div>`;
+                return;
+            }
+
+            const fmt = (n) => { const nn = zeroSafeRound(n, 2); return (nn >= 0 ? '+' : '') + '$' + nn.toLocaleString('en-US', { maximumFractionDigits: 2, minimumFractionDigits: 2 }); };
+            const fmtQty = (n) => zeroSafeRound(n, 4).toLocaleString('en-US', { maximumFractionDigits: 4 });
+            const fmtPrice = (n) => '$' + zeroSafeRound(n, 2).toLocaleString('en-US', { maximumFractionDigits: 2, minimumFractionDigits: 2 });
+
+            const nettingPosLabel = netQty > 0 ? `${fmtQty(netQty)} Long` : netQty < 0 ? `${fmtQty(Math.abs(netQty))} Short` : 'Flat (nincs nyitott pozíció)';
+            const nettingColor = totalNetting > 0 ? 'text-neon-green' : totalNetting < 0 ? 'text-neon-red' : 'text-slate-300';
+            const hedgeColor = totalHedge > 0 ? 'text-neon-green' : totalHedge < 0 ? 'text-neon-red' : 'text-slate-300';
+            const realizedColor = realizedPnl > 0 ? 'text-neon-green' : realizedPnl < 0 ? 'text-neon-red' : 'text-slate-300';
+            const unrealNettingColor = unrealizedNetting > 0 ? 'text-neon-green' : unrealizedNetting < 0 ? 'text-neon-red' : 'text-slate-300';
+
+            const sameTotal = Math.abs(totalNetting - totalHedge) < 0.005;
+            const exposureNote = (qtyL > 0 && qtyS > 0)
+                ? `Hedge módban most EGYSZERRE van nyitva ${fmtQty(qtyL)} Long ÉS ${fmtQty(qtyS)} Short (${fmtQty(qtyL + qtyS)} bruttó kitettség) — ezt a Netting fiók azonnal összevonta volna egyetlen ${nettingPosLabel} pozícióra.`
+                : `Ebben a sorozatban eddig csak egy irányba (vagy teljesen lezárva) kereskedtél, így a két fiókmód nyitott pozíciója hasonló — adj hozzá egy ellentétes irányú kereskedést, hogy lásd az igazi eltérést!`;
+            const totalsNote = sameTotal
+                ? `A végső ÖSSZESÍTETT (realizált + nem realizált) eredmény (${fmt(totalNetting)}) matematikailag AZONOS a két fiókmódban — csak a köztes bontás és a bruttó kitettség különbözik.`
+                : `A végső összesített eredmény a két fiókmódban gyakorlatilag megegyezik (${fmt(totalNetting)} vs ${fmt(totalHedge)}, az apró eltérés kerekítési zaj) — csak a köztes bontás és a bruttó kitettség különbözik.`;
+
+            out.innerHTML = `
+                <div class="glass-card rounded-xl p-3 space-y-1.5 mb-3 font-mono text-xs">
+                    <div class="text-[10px] font-bold text-neon-cyan uppercase mb-1">Netting fiók (1 nettó pozíció)</div>
+                    <div class="flex justify-between"><span class="text-slate-400">Végső pozíció:</span><span class="text-white font-bold">${nettingPosLabel}</span></div>
+                    ${netQty !== 0 ? `<div class="flex justify-between"><span class="text-slate-400">Átlagár:</span><span class="text-white">${fmtPrice(netAvg)}</span></div>` : ''}
+                    <div class="flex justify-between"><span class="text-slate-400">Realizált (köztes zárásokból):</span><span class="${realizedColor}">${fmt(realizedPnl)}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Nem realizált (mark-on):</span><span class="${unrealNettingColor}">${fmt(unrealizedNetting)}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400 font-bold">Összesen:</span><span class="${nettingColor} font-extrabold text-sm">${fmt(totalNetting)}</span></div>
+                </div>
+                <div class="glass-card rounded-xl p-3 space-y-1.5 mb-3 font-mono text-xs">
+                    <div class="text-[10px] font-bold text-neon-purple uppercase mb-1">Hedge fiók (2 külön könyv)</div>
+                    <div class="flex justify-between"><span class="text-slate-400">Long könyv:</span><span class="text-white">${fmtQty(qtyL)} @ ${qtyL > 0 ? fmtPrice(avgL) : '—'}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Short könyv:</span><span class="text-white">${fmtQty(qtyS)} @ ${qtyS > 0 ? fmtPrice(avgS) : '—'}</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Bruttó kitettség (Long+Short):</span><span class="text-white">${fmtQty(qtyL + qtyS)}</span></div>
+                    <div class="flex justify-between border-t border-dark-750 pt-1.5"><span class="text-slate-400 font-bold">Összesen (nem realizált):</span><span class="${hedgeColor} font-extrabold text-sm">${fmt(totalHedge)}</span></div>
+                </div>
+                <p class="text-[10px] text-slate-400 leading-relaxed mb-1">${exposureNote}</p>
+                <p class="text-[10px] text-slate-400 leading-relaxed">${totalsNote}</p>
+            `;
+        }
+
         // ================= BRÓKER ÖSSZEHASONLÍTÓ PONTOZÓ (OKTATÁSI) =================
         // pontszám = Σ(1-5 értékelés_i × súly_i) × 20, ahol Σsúly_i = 1.00 —
         // ezért a legjobb lehetséges pontszám (mind az 5 szempont 5-ös) PONTOSAN
@@ -64256,6 +64484,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             14: { tool: 'psychrisk8-modal', cta: 'Mérd fel élesben a Kereskedési Pszichológia Kockázat-Önteszt VIII.-cal, mennyire hajt egy kimaradástól való félelem azonnali, terv nélküli belépésre (FOMO)' },
             318: { tool: 'psychrisk2-modal', cta: 'Pontozd ki élesben a Kereskedési Pszichológia Kockázat-Önteszt II.-vel, mennyire tulajdonítasz egy vesztes trade-et külső okoknak ("a piac ellenem fordult"), miközben a nyerőket a saját érdemednek (self-serving bias)' },
             496: { tool: 'psychrisk7-modal', cta: 'Ellenőrizd élesben a Kereskedési Pszichológia Kockázat-Önteszt VII.-tel, mennyire hajszolsz egy önmagában szép számot (pl. találati arány) a tényleges hosszú távú elvárt érték helyett (surrogation)' },
+            323: { tool: 'nettinghedge-modal', cta: 'Próbáld ki élesben a Netting vs Hedge Fiók Szimulátort: adj meg egy Long és egy Short kereskedést ugyanarra az eszközre, és nézd meg, mennyire másként kezelné a két fióktípus' },
         };
 
         function tryToolFromLesson(lessonIdx) {
@@ -64323,7 +64552,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'accsecurity-modal', 'apiratelimit-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal', 'datasub-modal', 'platformdown-modal', 'platformready-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'accsecurity-modal', 'apiratelimit-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal', 'datasub-modal', 'platformdown-modal', 'platformready-modal', 'nettinghedge-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
