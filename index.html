@@ -2879,6 +2879,13 @@
                                 <div class="text-[10px] text-slate-400">Fegyelmezett vagy, vagy csak sietsz?</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('postmarket-modal'); postmarketChecked = {}; renderPostmarketChecklist();" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-neon-cyan/10 text-neon-cyan border border-neon-cyan/30 flex items-center justify-center text-sm"><i class="fa-solid fa-moon"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Zárás Utáni Rutin Ellenőrzőlista</div>
+                                <div class="text-[10px] text-slate-400">A Belépés Előtti lista párja — hogyan zártad a napot?</div>
+                            </div>
+                        </button>
                         <button onclick="closeToolsDropdown(); openToolModal('heat-modal'); renderPortfolioHeat();" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
                             <span class="w-8 h-8 rounded-lg bg-amber-400/10 text-amber-400 border border-amber-400/30 flex items-center justify-center text-sm"><i class="fa-solid fa-fire"></i></span>
                             <div>
@@ -13209,6 +13216,43 @@ Arany: -0.5,1.0,-0.9,0.4,-1.2,0.8,-0.3,1.3,-1.9,-2.3,-1.6,-2.8,-2.0,-2.6,-1.3,-3
         </div>
     </div>
 
+    <!-- ================= ZÁRÁS UTÁNI RUTIN ELLENŐRZŐLISTA (OKTATÁSI) =================
+         A "Napi Piaci Áttekintés — Mit Nézz Meg Zárás Után" (305. lecke) és a
+         "Kereskedési Jelenlét Egyensúlya — Élet a Képernyő Mellett" (281.
+         lecke) eddig fedetlen volt a LESSON_TOOL_MAP-ban: mindkettő definíciós/
+         viselkedési jellegű tartalom (napi záró rutin kialakítása, ill. a
+         folyamatos képernyő-monitorozás kockázata), amihez NEM illik egy
+         objektív matematikai kalkulátor — DE pontosan ugyanaz a minta illik
+         rájuk, mint a Belépés Előtti Ellenőrzőlistára (preflight-modal) vagy a
+         Demo→Élő Átállás Ellenőrzőre: egy checkbox-lista + szöveges verdikt,
+         ami a "Belépés Előtt" rutin természetes PÁRJA — "Zárás Után" rutin.
+         Az 5 tétel a két lecke konkrét, kártyákban szereplő ajánlásait fedi
+         le (napló kitöltése frissen, holnapi naptár átnézése, fáradt fejjel
+         NEM új elemzésbe kezdeni, tudatos képernyő-elhagyás zárás után,
+         objektív — nem a napi P&L-től függő — önértékelés). Minden
+         megnyitáskor újraindul, mert friss, az adott napra vonatkozó
+         önellenőrzés a cél, nem egyszeri kitöltés — ugyanúgy, mint a
+         preflight-modalnál. -->
+    <div id="postmarket-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="postmarket-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="postmarket-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-moon text-neon-cyan"></i> Zárás Utáni Rutin Ellenőrzőlista
+                </h3>
+                <button onclick="closeToolModal('postmarket-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-4 leading-relaxed">A "Belépés Előtti Ellenőrzőlista" párja: miután zártad a piacot napra, menj végig ezen a listán. Egy nyugodt, tudatos záró rutin segít feldolgozni a napot és felkészülni a következőre — nem helyettesíti a naplót, hanem kiegészíti azt.</p>
+
+            <div id="postmarket-checkboxes" class="space-y-2 mb-4"></div>
+
+            <div id="postmarket-verdict" class="hidden mb-3"></div>
+
+            <button onclick="closeToolModal('postmarket-modal')" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-dark-800 border border-dark-700 text-slate-300 hover:bg-dark-750 transition">
+                Bezárás
+            </button>
+        </div>
+    </div>
+
     <!-- ================= PORTFOLIO HEAT (OKTATÁSI, ÖSSZESÍTETT KOCKÁZAT) =================
          A Kockázatkezelés Akadémia-modul tanítja a "Portfolio Heat" fogalmát
          (az ÖSSZES nyitott pozíció együttes, egyidejű kockázata), de eddig
@@ -18257,6 +18301,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">Belépés Előtti Ellenőrzőlista</div>
                             <div class="text-[10px] text-slate-400">Fegyelmezett vagy, vagy csak sietsz?</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('postmarket-modal')" data-tool-title="zárás utáni rutin ellenőrzőlista" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-moon"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Zárás Utáni Rutin Ellenőrzőlista</div>
+                            <div class="text-[10px] text-slate-400">A Belépés Előtti lista párja — hogyan zártad a napot?</div>
                         </div>
                     </button>
                 </div>
@@ -28588,6 +28639,14 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             if (id === 'demolive-modal') {
                 const el = document.getElementById('demolive-checkboxes');
                 if (el && !el.children.length && typeof renderDemoliveChecklist === 'function') renderDemoliveChecklist();
+            }
+            if (id === 'postmarket-modal' && typeof renderPostmarketChecklist === 'function') {
+                // Ugyanaz az elv, mint a preflight-modalnál: minden megnyitáskor
+                // FRISS önellenőrzés a cél, nem egy egyszeri kitöltés — ezért itt,
+                // az összes belépési pont (desktop dropdown, mobil eszköztár,
+                // lecke-CTA) közös pontján mindig nullázzuk az állapotot.
+                postmarketChecked = {};
+                renderPostmarketChecklist();
             }
             const modalEl = document.getElementById(id);
             modalEl.classList.remove('hidden');
@@ -52355,6 +52414,59 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             }
         }
 
+        // ================= ZÁRÁS UTÁNI RUTIN ELLENŐRZŐLISTA =================
+        // A preflight-modal (Belépés Előtti Ellenőrzőlista) pontos párja, de a
+        // nap ZÁRÁSÁRA: a "Napi Piaci Áttekintés — Mit Nézz Meg Zárás Után"
+        // (305. lecke) kártyáinak konkrét ajánlásait (napló kitöltése frissen,
+        // holnapi naptár átnézése, fáradt fejjel NEM új elemzésbe kezdeni) és a
+        // "Kereskedési Jelenlét Egyensúlya" (281. lecke) fő üzenetét (tudatos
+        // képernyő-elhagyás, objektív — nem a napi P&L-hangulat vezérelte —
+        // önértékelés) fedi le ugyanazzal a checkbox + verdikt mintával. Minden
+        // megnyitáskor nullázódik (lásd openToolModal), mert a cél egy friss,
+        // aznapi önellenőrzés, nem egyszeri kitöltés.
+        let postmarketChecked = {};
+        function getPostmarketItems() {
+            return [
+                { id: 'journal', label: 'Kitöltöttem a mai kereskedés(ek) napló-bejegyzését, amíg frissek az emlékek — nem halasztom holnapra.' },
+                { id: 'calendar', label: 'Átnéztem a holnapi gazdasági naptárat / fontos híreket, amik befolyásolhatják a holnapi watchlistemet.' },
+                { id: 'norush', label: 'NEM kezdek új, részletes elemzésbe fáradtan — a részletes tervezést pihenten, holnap reggel folytatom.' },
+                { id: 'screenoff', label: 'Tudatosan elhagytam a képernyőt zárás után — nem figyelem tovább megállás nélkül az árat este is.' },
+                { id: 'objective', label: 'Objektíven, a mai P&L-hangulattól függetlenül értékeltem magam — egy nap eredménye nem a kereskedői képességem mérőszáma.' }
+            ];
+        }
+        function togglePostmarketItem(id) {
+            postmarketChecked[id] = !postmarketChecked[id];
+            renderPostmarketChecklist();
+        }
+        function renderPostmarketChecklist() {
+            const items = getPostmarketItems();
+            const boxEl = document.getElementById('postmarket-checkboxes');
+            boxEl.innerHTML = items.map(item => {
+                const checked = !!postmarketChecked[item.id];
+                return `
+                    <button type="button" onclick="togglePostmarketItem('${item.id}')" class="w-full flex items-start gap-2.5 p-2.5 rounded-xl border text-left transition ${checked ? 'bg-neon-cyan/[0.07] border-neon-cyan/30' : 'bg-dark-850/60 border-dark-750 hover:border-dark-600'}">
+                        <span class="shrink-0 w-4.5 h-4.5 rounded-md border flex items-center justify-center mt-0.5 ${checked ? 'bg-neon-cyan border-neon-cyan text-dark-950' : 'border-dark-600 text-transparent'}"><i class="fa-solid fa-check text-[9px]"></i></span>
+                        <span class="text-[11px] leading-snug ${checked ? 'text-slate-200' : 'text-slate-400'}">${item.label}</span>
+                    </button>
+                `;
+            }).join('');
+
+            const checkedCount = items.filter(i => postmarketChecked[i.id]).length;
+            const verdictEl = document.getElementById('postmarket-verdict');
+            if (checkedCount === 0) {
+                verdictEl.classList.add('hidden');
+                return;
+            }
+            verdictEl.classList.remove('hidden');
+            if (checkedCount === items.length) {
+                verdictEl.className = 'mb-3 glass-card rounded-xl border border-neon-cyan/30 bg-neon-cyan/[0.05] p-3 text-center';
+                verdictEl.innerHTML = `<span class="text-xs font-extrabold text-neon-cyan">✅ Minden pontot megerősítettél — tudatosan, fenntartható módon zártad a napot.</span>`;
+            } else {
+                verdictEl.className = 'mb-3 glass-card rounded-xl border border-amber-400/30 bg-amber-400/[0.05] p-3 text-center';
+                verdictEl.innerHTML = `<span class="text-xs font-bold text-amber-400">⚠️ Még ${items.length - checkedCount} pont nincs megerősítve — érdemes befejezni a záró rutint, mielőtt teljesen elengeded a napot.</span>`;
+            }
+        }
+
         // ================= DEMO→ÉLŐ ÁTÁLLÁSI KÉSZENLÉT ELLENŐRZŐ =================
         // Ugyanaz a checkbox-lista minta, mint a Belépés Előtti Ellenőrzőlistánál
         // (lásd fent), de a "Demo-Élő Átállás Ellenőrzőlista" lecke 3 konkrét
@@ -63960,6 +64072,8 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             461: { tool: 'platformready-modal', cta: 'Töltsd ki élesben a Kereskedési Platform Felkészültségi Öntesztet, és nézd meg, mekkora pontot ér, ha nem igazítottad a widget-elrendezést a saját munkafolyamatodhoz' },
             469: { tool: 'platformready-modal', cta: 'Nézd meg élesben a Kereskedési Platform Felkészültségi Öntesztben, mekkora (alacsony) súllyal esik latba a sötét/világos mód tudatos megválasztásának hiánya' },
             479: { tool: 'platformready-modal', cta: 'Pontozd ki élesben a Kereskedési Platform Felkészültségi Öntesztben az order ticket átnézésére/testreszabására vonatkozó pontot — ez a második legmagasabb súlyú tétel a listában' },
+            305: { tool: 'postmarket-modal', cta: 'Töltsd ki élesben a Zárás Utáni Rutin Ellenőrzőlistát — ez a leckében ajánlott esti checklist napi, kézzelfogható eszköze' },
+            281: { tool: 'postmarket-modal', cta: 'Nézd meg élesben a Zárás Utáni Rutin Ellenőrzőlistában a tudatos képernyő-elhagyásra vonatkozó pontot, és gondold át, mennyire jellemző rád, hogy megállás nélkül monitorozol zárás után is' },
             179: { tool: 'trade-journal-modal', cta: 'Nézd meg élesben a szimulátor saját Kereskedési Riportját — ez pontosan egy olyan "dedikált naplózó eszköz", ami automatikusan importálja és összesíti a lezárt demó-pozícióidat' },
             433: { tool: 'trade-journal-modal', cta: 'Nyisd meg élesben a Kereskedési Riportot, és próbáld ki a mellette lévő CSV-exportálás gombot — ezzel tudnád rendszeresen biztonsági mentésbe tenni a kereskedési adataidat' },
             483: { tool: 'trade-journal-modal', cta: 'Nézd meg élesben a Lezárt Pozíciók fülön a CSV-exportálás és Másolás gombokat, és gondold át, melyik formátum illene a saját adatmentési rutinodhoz' },
@@ -64553,7 +64667,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'accsecurity-modal', 'apiratelimit-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal', 'datasub-modal', 'platformdown-modal', 'platformready-modal', 'nettinghedge-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'accsecurity-modal', 'apiratelimit-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal', 'datasub-modal', 'platformdown-modal', 'platformready-modal', 'nettinghedge-modal', 'postmarket-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
