@@ -3180,6 +3180,13 @@
                                 <div class="text-[10px] text-slate-400">Mikor számol el (settle) tényleg egy kötés?</div>
                             </div>
                         </button>
+                        <button onclick="closeToolsDropdown(); openToolModal('marketholiday-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
+                            <span class="w-8 h-8 rounded-lg bg-neon-amber/10 text-neon-amber border border-neon-amber/30 flex items-center justify-center text-sm"><i class="fa-solid fa-calendar-day"></i></span>
+                            <div>
+                                <div class="text-xs font-bold text-white">Piaci Szünnap &amp; Félnapos Nap Kalkulátor</div>
+                                <div class="text-[10px] text-slate-400">US tőzsdei munkaszüneti- és korai zárási naptár</div>
+                            </div>
+                        </button>
                         <button onclick="closeToolsDropdown(); openToolModal('circuitbreaker-modal')" class="w-full flex items-center gap-2.5 p-2 rounded-lg hover:bg-dark-800 transition text-left">
                             <span class="w-8 h-8 rounded-lg bg-neon-red/10 text-neon-red border border-neon-red/30 flex items-center justify-center text-sm"><i class="fa-solid fa-traffic-light"></i></span>
                             <div>
@@ -9990,6 +9997,49 @@ Hírportál,150.28</textarea>
 
             <div id="settlement-result" role="status" aria-live="polite" class="mt-4"></div>
             <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">A kalkulátor csak a hétvégéket (szombat/vasárnap) ugorja át munkanapként — tőzsdei/nemzeti munkaszüneti napokat (pl. karácsony, Thanksgiving) NEM veszi figyelembe, ezért egy valódi piaci munkaszüneti nap körül a tényleges elszámolás akár 1 nappal később is csúszhat. T+0-nál a "piac" maga a kriptó spot-piac, ahol nincs hagyományos elszámolási késleltetés.</p>
+            <!-- JAVÍTÁS (kereszthivatkozás): a fenti figyelmeztetés pontosan
+                 arra a hézagra mutat rá, amit az új Piaci Szünnap & Félnapos
+                 Nap Kalkulátor tölt be — innen egy kattintással elérhető. -->
+            <button type="button" onclick="closeToolModal('settlement-modal'); openToolModal('marketholiday-modal');" class="mt-3 text-[11px] font-bold text-neon-amber hover:underline"><i class="fa-solid fa-arrow-right mr-1"></i>Pontosan mikor van a legközelebbi tőzsdei munkaszüneti nap? → Piaci Szünnap Kalkulátor</button>
+        </div>
+    </div>
+
+    <!-- ================= PIACI SZÜNNAP & FÉLNAPOS KERESKEDÉS KALKULÁTOR (OKTATÁSI) =================
+         A 337. lecke ("Mikor Van Piaci Szünnap — Nemzeti Ünnepek Hatása")
+         eddig fedetlen volt a LESSON_TOOL_MAP-ban: elmagyarázza, miért fontos
+         ismerni a kereskedési naptárt, és hogy a szünnap előtti nap jellemzően
+         alacsonyabb, az utáni nap pedig magasabb volumenű — de csak elméleti
+         szinten, konkrét, kiszámolható dátumok nélkül. Ez az eszköz az amerikai
+         (NYSE/Nasdaq) tőzsdei munkaszüneti- és félnapos (korai zárás, 13:00 ET)
+         naptárat SZABÁLY ALAPÚ, bármely évre általánosítható logikával számolja
+         (nem fix, egy adott évre kódolt lista) — a tíz fix tőzsdei ünnep
+         dátumszámítási szabályaival (hétfő-alapúak, fix naptári dátumúak
+         hétvégi eltolással, ill. a húsvét-függő Nagypéntek a Meeus/Jones/
+         Butcher-algoritmussal), amiket a 2026/2027/2028-ra a tőzsde hivatalos,
+         2025. decemberi közleményével (NYSE Group Holiday and Early Closings
+         Calendar) egyenként leellenőriztünk. A "Következő/Előző esemény"
+         szekció pontosan a lecke két fő üzenetét teszi gyakorlativá: a szünnap
+         ELŐTTI napra alacsonyabb, az UTÁNI napra magasabb volumen-figyelmeztetést
+         ad, ha a kiválasztott nap pontosan 1 napra van egy eseménytől. -->
+    <div id="marketholiday-modal" class="hidden fixed inset-0 z-[96] flex items-center justify-center bg-black/60 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="marketholiday-modal-title">
+        <div class="glass-dropdown rounded-2xl w-96 max-w-[92vw] p-5 max-h-[85%] overflow-y-auto">
+            <div class="flex items-center justify-between mb-1">
+                <h3 id="marketholiday-modal-title" class="text-sm font-bold text-white flex items-center gap-2">
+                    <i class="fa-solid fa-calendar-day text-neon-amber"></i> Piaci Szünnap &amp; Félnapos Nap Kalkulátor
+                </h3>
+                <button onclick="closeToolModal('marketholiday-modal')" class="text-slate-400 hover:text-white transition" aria-label="Bezárás"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <p class="text-[11px] text-slate-400 mb-4 leading-relaxed">Add meg a dátumot, és a kalkulátor megmondja, az amerikai (NYSE/Nasdaq) piac aznap zárva van-e (teljes tőzsdei munkaszüneti nap), csak félnapos (korai zárás 13:00-kor, ET), vagy normál kereskedési nap — plusz a legközelebbi/legutóbbi eseményt és a teljes éves naptárat.</p>
+
+            <label class="text-[11px] font-semibold text-slate-400" for="marketholiday-date">Vizsgálandó dátum</label>
+            <input type="date" id="marketholiday-date" aria-label="Vizsgálandó dátum" min="1950-01-01" max="2099-12-31" class="w-full bg-dark-850 border border-dark-750 rounded-xl px-3 py-2 mt-1 mb-4 font-mono text-xs text-white focus:outline-none focus:border-neon-amber/50">
+
+            <button onclick="calcMarketHoliday()" class="w-full py-2.5 rounded-xl text-xs font-extrabold uppercase bg-neon-amber text-dark-950 shadow-lg hover:brightness-110 active:scale-[0.98] transition">
+                Ellenőrzés
+            </button>
+
+            <div id="marketholiday-result" role="status" aria-live="polite" class="mt-4"></div>
+            <p class="text-[9.5px] text-slate-600 mt-4 leading-relaxed">Kizárólag az amerikai (NYSE/Nasdaq) tőzsdei naptárat modellezi — az európai és ázsiai piacok eltérő nemzeti ünnepeket tartanak (lásd a lecke 2. kártyáját), ott ez a naptár NEM érvényes. A Juneteenth csak 2022-től hivatalos tőzsdei munkaszüneti nap. A félnapos (korai zárás) napok ritka, hivatalosan nem minden évre előre közölt határesetei (pl. amikor júl. 3. vagy dec. 24. épp hétvégére esik) a valós tőzsdei közleménytől minimálisan eltérhetnek — ez egy oktatási célú, szabály alapú közelítés, nem hivatalos tőzsdei naptár.</p>
         </div>
     </div>
 
@@ -18552,6 +18602,13 @@ Mean-reversion,2.5</textarea>
                         <div>
                             <div class="text-xs font-bold text-white">T+n Elszámolási Nap Kalkulátor</div>
                             <div class="text-[10px] text-slate-400">Mikor számol el (settle) tényleg egy kötés?</div>
+                        </div>
+                    </button>
+                    <button onclick="closeMobileToolsModal(); openToolModal('marketholiday-modal')" data-tool-title="piaci szünnap &amp; félnapos nap kalkulátor" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
+                        <span class="w-8 h-8 rounded-lg bg-dark-800 text-slate-300 border border-dark-700 flex items-center justify-center text-sm shrink-0"><i class="fa-solid fa-calendar-day"></i></span>
+                        <div>
+                            <div class="text-xs font-bold text-white">Piaci Szünnap &amp; Félnapos Nap Kalkulátor</div>
+                            <div class="text-[10px] text-slate-400">US tőzsdei munkaszüneti- és korai zárási naptár</div>
                         </div>
                     </button>
                     <button onclick="closeMobileToolsModal(); openToolModal('circuitbreaker-modal')" data-tool-title="circuit breaker &amp; luld szint kalkulátor" class="mobile-tool-item w-full flex items-center gap-2.5 p-2.5 rounded-lg glass-card hover:border-neon-cyan/30 transition text-left">
@@ -28812,6 +28869,15 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
                     dEl.value = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
                 }
                 document.getElementById('settlement-result').innerHTML = '';
+            }
+            if (id === 'marketholiday-modal') {
+                const mhEl = document.getElementById('marketholiday-date');
+                if (mhEl && !mhEl.value) {
+                    const now = new Date();
+                    const pad = (n) => String(n).padStart(2, '0');
+                    mhEl.value = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+                }
+                document.getElementById('marketholiday-result').innerHTML = '';
             }
             if (id === 'dailylimit-modal') {
                 document.getElementById('dl-balance').value = Math.round(accountBalance);
@@ -48346,6 +48412,267 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             `;
         }
 
+        // ================= PIACI SZÜNNAP & FÉLNAPOS KERESKEDÉS KALKULÁTOR MOTORJA =================
+        // Amerikai (NYSE/Nasdaq) tőzsdei munkaszüneti- és félnapos (korai
+        // zárás, 13:00 ET) naptár, SZABÁLY ALAPÚ számítással — nem egy fix,
+        // adott évekre kódolt lista. A 2026/2027/2028-as hivatalos NYSE
+        // közleménnyel egyezően ellenőrizve (ld. a fenti HTML-komment).
+        // Minden dátumszámítás UTC-ben történik, délben (12:00) rögzítve —
+        // ugyanaz a konvenció, mint a T+n Elszámolási Nap Kalkulátornál,
+        // hogy a get/set UTC függvények SOHA ne csúszhassanak a felhasználó
+        // időzónája miatt.
+        function mhAddUTCDays(date, n) {
+            const d = new Date(date.getTime());
+            d.setUTCDate(d.getUTCDate() + n);
+            return d;
+        }
+
+        function mhEasterSundayUTC(year) {
+            // Anonymous Gregorian (Meeus/Jones/Butcher) algoritmus — kizárólag
+            // egész szám aritmetika, minden Gergely-naptáras évre érvényes.
+            const a = year % 19;
+            const b = Math.floor(year / 100);
+            const c = year % 100;
+            const d = Math.floor(b / 4);
+            const e = b % 4;
+            const f = Math.floor((b + 8) / 25);
+            const g = Math.floor((b - f + 1) / 3);
+            const h = (19 * a + b - d - g + 15) % 30;
+            const i = Math.floor(c / 4);
+            const k = c % 4;
+            const l = (32 + 2 * e + 2 * i - h - k) % 7;
+            const m = Math.floor((a + 11 * h + 22 * l) / 451);
+            const month = Math.floor((h + l - 7 * m + 114) / 31); // 3 = március, 4 = április
+            const day = ((h + l - 7 * m + 114) % 31) + 1;
+            return new Date(Date.UTC(year, month - 1, day, 12, 0, 0));
+        }
+
+        function mhNthWeekdayOfMonthUTC(year, monthIdx0, weekday, n) {
+            // weekday: 0=vasárnap..6=szombat. Az n-edik előfordulás a hónapban.
+            const first = new Date(Date.UTC(year, monthIdx0, 1, 12, 0, 0));
+            const firstDow = first.getUTCDay();
+            const dayOfMonth = 1 + ((weekday - firstDow + 7) % 7) + (n - 1) * 7;
+            return new Date(Date.UTC(year, monthIdx0, dayOfMonth, 12, 0, 0));
+        }
+
+        function mhLastWeekdayOfMonthUTC(year, monthIdx0, weekday) {
+            const lastDay = new Date(Date.UTC(year, monthIdx0 + 1, 0, 12, 0, 0));
+            const diff = (lastDay.getUTCDay() - weekday + 7) % 7;
+            return mhAddUTCDays(lastDay, -diff);
+        }
+
+        function mhObservedFixedDateUTC(year, monthIdx0, day, isNewYears) {
+            // Hétvégére eső fix dátumú ünnep "megfigyelt" (observed) napja:
+            // szombatra eső ünnep -> előző péntek, vasárnapra eső -> következő
+            // hétfő. KIVÉTEL: Újév napja, ha szombatra esik, a tőzsde NEM
+            // tartja meg az előző pénteki (azaz az ELŐZŐ ÉV utolsó kereskedési
+            // napjára eső) megfigyelést — a hivatalos NYSE 2026-2028 naptár
+            // szerint ekkor egyszerűen NINCS megfigyelt Újév-ünnep azon az
+            // évben (ld. 2028: jan. 1. szombat -> nincs megfigyelt Újév-ünnep).
+            const actual = new Date(Date.UTC(year, monthIdx0, day, 12, 0, 0));
+            const dow = actual.getUTCDay();
+            if (dow === 6) {
+                if (isNewYears) return null;
+                return { date: mhAddUTCDays(actual, -1), actual };
+            }
+            if (dow === 0) {
+                return { date: mhAddUTCDays(actual, 1), actual };
+            }
+            return { date: actual, actual };
+        }
+
+        function getUSMarketCalendarUTC(year) {
+            const holidays = [];
+            const halfDays = [];
+
+            // --- Fix naptári dátumú ünnepek (hétvégi eltolással) ---
+            const newYears = mhObservedFixedDateUTC(year, 0, 1, true);
+            if (newYears) holidays.push({ date: newYears.date, name: 'Újév napja' });
+
+            let juneteenth = null;
+            if (year >= 2022) {
+                juneteenth = mhObservedFixedDateUTC(year, 5, 19, false);
+                holidays.push({ date: juneteenth.date, name: 'Juneteenth (a rabszolgaság végének nemzeti ünnepe)' });
+            }
+
+            const independence = mhObservedFixedDateUTC(year, 6, 4, false);
+            holidays.push({ date: independence.date, name: 'Függetlenség Napja' });
+
+            const christmas = mhObservedFixedDateUTC(year, 11, 25, false);
+            holidays.push({ date: christmas.date, name: 'Karácsony' });
+
+            // --- Hétfő-alapú ünnepek (sosem esnek hétvégére, nincs eltolás) ---
+            holidays.push({ date: mhNthWeekdayOfMonthUTC(year, 0, 1, 3), name: 'Martin Luther King Jr. napja' });
+            holidays.push({ date: mhNthWeekdayOfMonthUTC(year, 1, 1, 3), name: 'Washington szülinapja (Elnökök napja)' });
+            holidays.push({ date: mhLastWeekdayOfMonthUTC(year, 4, 1), name: 'Emléknap (Memorial Day)' });
+            holidays.push({ date: mhNthWeekdayOfMonthUTC(year, 8, 1, 1), name: 'Munka Napja (Labor Day)' });
+
+            // --- Csütörtök-alapú ünnep ---
+            const thanksgiving = mhNthWeekdayOfMonthUTC(year, 10, 4, 4);
+            holidays.push({ date: thanksgiving, name: 'Hálaadás Napja' });
+
+            // --- Mozgó, húsvét-függő ünnep ---
+            const goodFriday = mhAddUTCDays(mhEasterSundayUTC(year), -2);
+            holidays.push({ date: goodFriday, name: 'Nagypéntek' });
+
+            // --- Félnapos (korai zárás, 13:00 ET) kereskedési napok ---
+            // Hálaadás utáni péntek: mindig munkanap (a Hálaadás mindig csütörtök).
+            halfDays.push({ date: mhAddUTCDays(thanksgiving, 1), name: 'Hálaadás utáni péntek' });
+
+            // Július 3.: csak akkor félnapos, ha munkanapra esik ÉS nem esik
+            // egybe a megfigyelt Függetlenség Napjával (ami akkor történne, ha
+            // júl. 4. szombatra esne, és a megfigyelt ünnep már maga júl. 3.
+            // lenne — ekkor TELJES szünnap, nem félnap).
+            const july3 = new Date(Date.UTC(year, 6, 3, 12, 0, 0));
+            const july3Dow = july3.getUTCDay();
+            if (july3Dow !== 0 && july3Dow !== 6 && july3.getTime() !== independence.date.getTime()) {
+                halfDays.push({ date: july3, name: 'Függetlenség Napja előtti nap' });
+            }
+
+            // December 24.: csak akkor félnapos, ha munkanapra esik ÉS nem
+            // esik egybe a megfigyelt Karácsonnyal (ami akkor történne, ha
+            // dec. 25. szombatra esne).
+            const dec24 = new Date(Date.UTC(year, 11, 24, 12, 0, 0));
+            const dec24Dow = dec24.getUTCDay();
+            if (dec24Dow !== 0 && dec24Dow !== 6 && dec24.getTime() !== christmas.date.getTime()) {
+                halfDays.push({ date: dec24, name: 'Szenteste' });
+            }
+
+            holidays.sort((x, y) => x.date - y.date);
+            halfDays.sort((x, y) => x.date - y.date);
+            return { holidays, halfDays };
+        }
+
+        function calcMarketHoliday() {
+            const dateEl = document.getElementById('marketholiday-date');
+            const resultEl = document.getElementById('marketholiday-result');
+            if (!dateEl || !resultEl) return;
+
+            const dateStr = dateEl.value;
+            if (!dateStr) {
+                resultEl.innerHTML = `<div class="text-xs text-neon-red font-semibold">Adj meg egy érvényes dátumot!</div>`;
+                return;
+            }
+            // Ugyanaz a manuális szétszedés + UTC-dél konstrukció, mint a T+n
+            // Elszámolási Nap Kalkulátornál — lásd az ottani kommentet arról,
+            // miért NEM new Date(dateStr)-tel parsolunk.
+            const parts = dateStr.split('-').map(Number);
+            if (parts.length !== 3 || parts.some(p => !Number.isFinite(p))) {
+                resultEl.innerHTML = `<div class="text-xs text-neon-red font-semibold">Érvénytelen dátum formátum!</div>`;
+                return;
+            }
+            const selected = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2], 12, 0, 0));
+            if (isNaN(selected.getTime())) {
+                resultEl.innerHTML = `<div class="text-xs text-neon-red font-semibold">Érvénytelen dátum!</div>`;
+                return;
+            }
+
+            const year = selected.getUTCFullYear();
+            // A kiválasztott év ELŐTTI és UTÁNI naptárat is bevonjuk, hogy az
+            // évforduló körüli napoknál (pl. dec. 31. -> jan. 1-i ünnep) a
+            // "következő/előző esemény" keresés sose álljon meg egy év
+            // határán üresen.
+            const cals = [year - 1, year, year + 1].map(getUSMarketCalendarUTC);
+            const allHolidays = cals.flatMap(c => c.holidays).sort((x, y) => x.date - y.date);
+            const allHalfDays = cals.flatMap(c => c.halfDays).sort((x, y) => x.date - y.date);
+
+            const selDow = selected.getUTCDay();
+            const isWeekend = (selDow === 0 || selDow === 6);
+            const dayNames = ['vasárnap', 'hétfő', 'kedd', 'szerda', 'csütörtök', 'péntek', 'szombat'];
+            const fmtDate = (d) => `${d.getUTCFullYear()}. ${String(d.getUTCMonth() + 1).padStart(2, '0')}. ${String(d.getUTCDate()).padStart(2, '0')}. (${dayNames[d.getUTCDay()]})`;
+
+            const matchedHoliday = allHolidays.find(h => h.date.getTime() === selected.getTime());
+            const matchedHalf = allHalfDays.find(h => h.date.getTime() === selected.getTime());
+
+            let statusHtml = '';
+            if (matchedHoliday) {
+                statusHtml = `
+                <div class="rounded-xl bg-neon-red/10 border border-neon-red/30 p-3 mb-3">
+                    <div class="text-[10px] text-neon-red uppercase font-bold mb-1">🔴 Teljes piaci szünnap</div>
+                    <div class="text-sm font-extrabold text-white">${matchedHoliday.name}</div>
+                </div>`;
+            } else if (matchedHalf) {
+                statusHtml = `
+                <div class="rounded-xl bg-neon-amber/10 border border-neon-amber/30 p-3 mb-3">
+                    <div class="text-[10px] text-neon-amber uppercase font-bold mb-1">🟡 Félnapos kereskedés — korai zárás 13:00-kor (ET)</div>
+                    <div class="text-sm font-extrabold text-white">${matchedHalf.name}</div>
+                </div>`;
+            } else if (isWeekend) {
+                statusHtml = `
+                <div class="rounded-xl bg-dark-850/60 border border-dark-700 p-3 mb-3">
+                    <div class="text-[10px] text-slate-400 uppercase font-bold mb-1">⚪ Hétvége</div>
+                    <div class="text-sm font-extrabold text-white">A piac ettől függetlenül is zárva — nincs kereskedési nap</div>
+                </div>`;
+            } else {
+                statusHtml = `
+                <div class="rounded-xl bg-neon-green/10 border border-neon-green/30 p-3 mb-3">
+                    <div class="text-[10px] text-neon-green uppercase font-bold mb-1">🟢 Normál kereskedési nap</div>
+                    <div class="text-sm font-extrabold text-white">Nincs tőzsdei ünnep vagy korai zárás ezen a napon</div>
+                </div>`;
+            }
+
+            const allEvents = [
+                ...allHolidays.map(h => ({ ...h, kind: 'holiday' })),
+                ...allHalfDays.map(h => ({ ...h, kind: 'half' })),
+            ].sort((x, y) => x.date - y.date);
+
+            const future = allEvents.filter(e => e.date.getTime() > selected.getTime());
+            const past = allEvents.filter(e => e.date.getTime() < selected.getTime());
+            const next = future[0];
+            const prev = past.length ? past[past.length - 1] : null;
+            const daysBetween = (a, b) => Math.round((b.getTime() - a.getTime()) / 86400000);
+
+            let proximityHtml = '';
+            if (next) {
+                const diff = daysBetween(selected, next.date);
+                proximityHtml += `
+                <div class="flex items-center justify-between font-mono text-xs mb-1.5 gap-2">
+                    <span class="text-slate-400 shrink-0">Következő esemény:</span>
+                    <span class="font-bold text-white text-right">${next.kind === 'holiday' ? '🔴' : '🟡'} ${next.name} — ${fmtDate(next.date)} (${diff} nap múlva)</span>
+                </div>`;
+                if (diff === 1 && !matchedHoliday && !matchedHalf) {
+                    proximityHtml += `
+                <div class="mt-1 mb-2 rounded-lg bg-amber-400/10 border border-amber-400/30 p-2 text-[10px] text-amber-300 leading-relaxed">
+                    Szünnap/félnap ELŐTTI nap — a korai zárás vagy a másnapi teljes leállás miatt a volumen gyakran alacsonyabb a szokásosnál.
+                </div>`;
+                }
+            }
+            if (prev) {
+                const diff = daysBetween(prev.date, selected);
+                proximityHtml += `
+                <div class="flex items-center justify-between font-mono text-xs mb-1.5 gap-2">
+                    <span class="text-slate-400 shrink-0">Előző esemény:</span>
+                    <span class="font-bold text-white text-right">${prev.kind === 'holiday' ? '🔴' : '🟡'} ${prev.name} — ${fmtDate(prev.date)} (${diff} napja)</span>
+                </div>`;
+                if (diff === 1 && prev.kind === 'holiday' && !matchedHoliday && !matchedHalf) {
+                    proximityHtml += `
+                <div class="mt-1 mb-2 rounded-lg bg-neon-cyan/10 border border-neon-cyan/30 p-2 text-[10px] text-neon-cyan leading-relaxed">
+                    Teljes szünnap UTÁNI nap — a felgyülemlett hírek feldolgozása miatt a volumen gyakran magasabb a szokásosnál.
+                </div>`;
+                }
+            }
+
+            const yearEvents = [
+                ...cals[1].holidays.map(h => ({ ...h, kind: 'holiday' })),
+                ...cals[1].halfDays.map(h => ({ ...h, kind: 'half' })),
+            ].sort((x, y) => x.date - y.date);
+            const calendarListHtml = yearEvents.map(e => `
+                <div class="flex items-center justify-between font-mono text-[10.5px] py-1 border-b border-dark-800/60 last:border-0 gap-2">
+                    <span class="text-slate-500 shrink-0">${fmtDate(e.date)}</span>
+                    <span class="${e.kind === 'holiday' ? 'text-neon-red' : 'text-neon-amber'} font-semibold text-right">${e.kind === 'holiday' ? '🔴' : '🟡'} ${e.name}</span>
+                </div>
+            `).join('');
+
+            resultEl.innerHTML = `
+                ${statusHtml}
+                ${proximityHtml}
+                <div class="mt-3 rounded-xl bg-dark-850/60 border border-dark-750 p-3">
+                    <div class="text-[10px] text-slate-400 uppercase font-bold mb-2">${year}. teljes naptár (US piac)</div>
+                    <div class="max-h-48 overflow-y-auto pr-1">${calendarListHtml}</div>
+                </div>
+            `;
+        }
+
         // ================= CIRCUIT BREAKER & LULD SZINT KALKULÁTOR MOTORJA =================
         let currentCbMode = 'mwcb';
 
@@ -65095,6 +65422,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             323: { tool: 'nettinghedge-modal', cta: 'Próbáld ki élesben a Netting vs Hedge Fiók Szimulátort: adj meg egy Long és egy Short kereskedést ugyanarra az eszközre, és nézd meg, mennyire másként kezelné a két fióktípus' },
             243: { tool: 'datafeedconsensus-modal', cta: 'Próbáld ki élesben az Adatfeed Konszenzus-Ellenőrzőt: add meg ugyanannak az eszköznek az árát 2-3 forrásból, és nézd meg, a médián alapján melyik lógna ki gyanúsan' },
             381: { tool: 'acatstransfer-modal', cta: 'Számold ki élesben a Bróker-váltás (ACATS) Költség-Haszon Kalkulátorral, mennyivel jár jobban (vagy rosszabbul) $ összegben a közvetlen átvitel az eladás-újravásárláshoz képest — pontosan a leckében tárgyalt adó- és kitettség-kiesés kvantifikálva' },
+            337: { tool: 'marketholiday-modal', cta: 'Nézd meg élesben a Piaci Szünnap & Félnapos Nap Kalkulátorral, mikor van a legközelebbi amerikai tőzsdei munkaszüneti vagy korai zárási nap — pontosan a leckében tárgyalt szünnap-közeli volumen-figyelmeztetéssel' },
         };
 
         function tryToolFromLesson(lessonIdx) {
@@ -65162,7 +65490,7 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             // Néhány lecke egy felugró eszköz-modalt nyit meg (pl. Backtester),
             // nem a chart egy overlay-jét kapcsolja be — ezeket külön ágon
             // kezeljük, mert nem igénylik a lenti chart-fókuszálási logikát.
-            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'accsecurity-modal', 'apiratelimit-modal', 'datafeedconsensus-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal', 'datasub-modal', 'platformdown-modal', 'platformready-modal', 'nettinghedge-modal', 'postmarket-modal', 'inheritance-modal', 'acatstransfer-modal'];
+            const DIRECT_MODAL_TOOLS = ['backtest-modal', 'montecarlo-modal', 'funding-modal', 'var-modal', 'liquiditysize-modal', 'massindex-modal', 'rvi-modal', 'volratio-modal', 'trendexhaustion-modal', 'roc-modal', 'wildersmooth-modal', 'corrmatrix-modal', 'ddduration-modal', 'ruinprob-modal', 'pathdep-modal', 'multikelly-modal', 'milestone-modal', 'kellydd-modal', 'sortino-modal', 'ulcer-modal', 'martin-modal', 'vwap-modal', 'avwap-modal', 'omega-modal', 'gaintopain-modal', 'treynor-modal', 'skewkurt-modal', 'betasize-modal', 'volscale-modal', 'scaling-modal', 'optimalf-modal', 'fixedratio-modal', 'sterling-modal', 'mfi-modal', 'cci-modal', 'pe-modal', 'elderray-modal', 'forceindex-modal', 'tii-modal', 'atr-modal', 'expectancy-modal', 'convexity-modal', 'statementrecon-modal', 'demolive-modal', 'ruin-modal', 'rmultiple-modal', 'martingale-modal', 'pivot-modal', 'cmf-modal', 'adx-modal', 'obv-modal', 'rsicalc-modal', 'williamsr-modal', 'demarker-modal', 'stochastic-modal', 'bbwidth-modal', 'psar-modal', 'fibext-modal', 'tmf-modal', 'vortex-modal', 'denomeffect-modal', 'aroon-modal', 'elderimpulse-modal', 'donchian-modal', 'keltner-modal', 'chandelier-modal', 'supertrend-modal', 'camarilla-modal', 'gmma-modal', 'zigzag-modal', 'kelly-modal', 'pipvalue-modal', 'tickvalue-modal', 'heat-modal', 'optionpayoff-modal', 'coveredcall-modal', 'iv-modal', 'dca-modal', 'pairs-modal', 'confluence-modal', 'feeimpact-modal', 'greeks-modal', 'gex-modal', 'recovery-modal', 'ichimoku-modal', 'heikinashi-modal', 'harmonic-modal', 'renko-modal', 'volumedelta-modal', 'fibtime-modal', 'fibfan-modal', 'm2-modal', 'cmo-modal', 'ppo-modal', 'dpo-modal', 'trix-modal', 'qstick-modal', 'bop-modal', 'uo-modal', 'cog-modal', 'mcclellan-modal', 'klinger-modal', 'fibretr-modal', 'emv-modal', 'fisher-modal', 'kst-modal', 'tsi-modal', 'divergence-modal', 'vwma-modal', 'maribbon-modal', 'hma-modal', 'orb-modal', 'rsc-modal', 'vwmacd-modal', 'betacalc-modal', 'divrisk-modal', 'measuredmove-modal', 'rejectionwick-modal', 'liquidation-modal', 'trailingstop-modal', 'timeexit-modal', 'spreadcost-modal', 'spreadbet-modal', 'stoplimitgap-modal', 'yieldcurve-modal', 'goldencross-modal', 'donchianwidth-modal', 'coppock-modal', 'levdecay-modal', 'rebalance-modal', 'dividend-modal', 'certeq-modal', 'envelope-modal', 'autoenv-modal', 'stc-modal', 'chopzone-modal', 'choppiness-modal', 'feargreed-modal', 'szjatax-modal', 'il-modal', 'candlepattern-modal', 'fvg-modal', 'pyramid-modal', 'mergerarb-modal', 'vp-modal', 'riskbudget-modal', 'propchallenge-modal', 'wfe-modal', 'histvolatr-modal', 'split-buyback-modal', 'vsa-modal', 'orderbook-modal', 'seqsim-modal', 'tailhedge-modal', 'feestruct-modal', 'makertaker-modal', 'stresstest-modal', 'nakedoption-modal', 'rsifailure-modal', 'mtfrsi-modal', 'premdisc-modal', 'riskparity-modal', 'depeg-modal', 'exchflow-modal', 'shortsqueeze-modal', 'gapclass-modal', 'abcd-modal', 'ladderbreak-modal', 'pitchfork-modal', 'eqhl-modal', 'structure-modal', 'gridopt-modal', 'wfo-modal', 'portfoliocombiner-modal', 'robustmap-modal', 'mtffilter-modal', 'weightopt-modal', 'seasonality-modal', 'regimeswitch-modal', 'voltarget-modal', 'leveragesweep-modal', 'sessions-modal', 'dailylimit-modal', 'newscal-modal', 'elliottwave-modal', 'preflight-modal', 'rollover-modal', 'realizedvol-modal', 'circuitbreaker-modal', 'gsl-modal', 'halving-modal', 'pdt-modal', 'discount-modal', 'l2fee-modal', 'trendline-modal', 'corrshift-modal', 'stakingapy-modal', 'taxharvest-modal', 'hedgeratio-modal', 'emergencyfund-modal', 'gordon-modal', 'settlement-modal', 'execlatency-modal', 'linreg-modal', 'newscandle-modal', 'bayesrate-modal', 'longshortpnl-modal', 'brokerscore-modal', 'scamcheck-modal', 'seedsecurity-modal', 'accsecurity-modal', 'apiratelimit-modal', 'datafeedconsensus-modal', 'psychrisk-modal', 'psychrisk2-modal', 'psychrisk3-modal', 'psychrisk4-modal', 'psychrisk5-modal', 'psychrisk6-modal', 'psychrisk7-modal', 'psychrisk8-modal', 'psychrisk9-modal', 'psychrisk10-modal', 'illusorycorr-modal', 'survivorship-modal', 'zeroriskbias-modal', 'distinctionbias-modal', 'copytraderisk-modal', 'datalag-modal', 'datasub-modal', 'platformdown-modal', 'platformready-modal', 'nettinghedge-modal', 'postmarket-modal', 'inheritance-modal', 'acatstransfer-modal', 'marketholiday-modal'];
             if (DIRECT_MODAL_TOOLS.includes(mapping.tool)) {
                 closeAcademy();
                 openToolModal(mapping.tool);
