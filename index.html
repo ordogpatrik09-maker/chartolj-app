@@ -63534,6 +63534,13 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
         // AZONNAL alkalmazhatóvá tesszük a tudást — ez köti össze az Akadémiát a
         // valódi kereskedési terminállal, nem hagyva a tudást elszigetelt tényként.
         const LESSON_TOOL_MAP = {
+            179: { tool: 'trade-journal-modal', cta: 'Nézd meg élesben a szimulátor saját Kereskedési Riportját — ez pontosan egy olyan "dedikált naplózó eszköz", ami automatikusan importálja és összesíti a lezárt demó-pozícióidat' },
+            433: { tool: 'trade-journal-modal', cta: 'Nyisd meg élesben a Kereskedési Riportot, és próbáld ki a mellette lévő CSV-exportálás gombot — ezzel tudnád rendszeresen biztonsági mentésbe tenni a kereskedési adataidat' },
+            483: { tool: 'trade-journal-modal', cta: 'Nézd meg élesben a Lezárt Pozíciók fülön a CSV-exportálás és Másolás gombokat, és gondold át, melyik formátum illene a saját adatmentési rutinodhoz' },
+            410: { tool: 'datalag-modal', cta: 'Számold ki élesben az Adatkésés Vakfolt-Kockázat Kalkulátorral, mekkora árelmozdulás fér bele egy lassabb frissítési gyakoriságú platform adatkésésébe' },
+            494: { tool: 'datalag-modal', cta: 'Nézd meg élesben az Adatkésés Vakfolt-Kockázat Kalkulátorral, mekkora "vakfolt" fér bele egy néhány másodperces egyenleg-frissítési késésbe' },
+            442: { tool: 'platformdown-modal', cta: 'Becsüld meg élesben a Platform Kiesés Kockázat-Kitettség Kalkulátorral, mekkora kontrollálatlan kitettséged lehetne, ha egy tervezett karbantartási ablak váratlanul elhúzódna, miközben nyitott pozíciód van' },
+            348: { tool: 'apiratelimit-modal', cta: 'Számold ki élesben a Bróker API Rate Limit Tervező Kalkulátorral, hogy egy automatizált naplózó szkripted API-hívásai mennyire közelítik meg a bróker rate limitjét' },
             389: { tool: 'apiratelimit-modal', cta: 'Számold ki élesben a saját automatizált naplózó/lekérdező szkripted kérés/perc terhelését a Bróker API Rate Limit Tervező Kalkulátorral, és nézd meg, mennyire közelíted meg a limitet' },
             218: { tool: 'accsecurity-modal', cta: 'Pontozd ki élesben a saját fiókbiztonságodat (2FA-típus, egyedi jelszó, munkamenet-ellenőrzés) a Fiók- és API-Kulcs Biztonsági Pontszám Kalkulátorral' },
             472: { tool: 'accsecurity-modal', cta: 'Hasonlítsd össze élesben a SMS / authenticator app / hardveres kulcs 2FA-típusokat a Fiók- és API-Kulcs Biztonsági Pontszám Kalkulátorban, és nézd meg, mennyi pontot ér mindegyik' },
@@ -64056,6 +64063,18 @@ const WHATIF_SCENARIOS = [{"id": "gapup_earnings", "year": 1, "name": "Gap-up ny
             if (mapping.tool === 'alerts-modal') {
                 closeAcademy();
                 if (typeof openAlertsModal === 'function') openAlertsModal();
+                showNotification('Most próbáld ki élesben, amit az imént tanultál!');
+                return;
+            }
+
+            // A Kereskedési Riport (trade-journal-modal) sem openToolModal()-on
+            // keresztül nyílik — saját nyitó függvénye van (openTradeJournalDashboard()),
+            // ami a modal megjelenítése MELLETT azonnal renderel is a felhasználó
+            // SAJÁT, lezárt demó-pozícióiból (lásd renderTradeJournalDashboard()) —
+            // ezért ez is külön ág, az alerts-modal mintáját követve.
+            if (mapping.tool === 'trade-journal-modal') {
+                closeAcademy();
+                if (typeof openTradeJournalDashboard === 'function') openTradeJournalDashboard();
                 showNotification('Most próbáld ki élesben, amit az imént tanultál!');
                 return;
             }

@@ -299,7 +299,12 @@ check('lesson_tool_map_integrity', () => {
     // a tryToolFromLesson() ezt az ágat is külön kezeli: megnyitja a
     // kereskedési jegyet, limit módba vált, és egy értesítésben elmagyarázza
     // a következő (két függő megbízás összekötésének) lépését.
-    const sentinelTools = new Set(['alerts-modal', 'trade-risk-live', 'oco-practice']);
+    // 'trade-journal-modal' is valóban létező modal id (akárcsak 'alerts-modal'),
+    // de nem a generikus openToolModal()-on keresztül nyílik, hanem saját
+    // nyitó függvénye van (openTradeJournalDashboard()), ami rögtön renderel is
+    // a felhasználó saját, lezárt demó-pozícióiból — ezért ez is külön ágon
+    // fut a tryToolFromLesson()-ben, nem a DIRECT_MODAL_TOOLS-on keresztül.
+    const sentinelTools = new Set(['alerts-modal', 'trade-risk-live', 'oco-practice', 'trade-journal-modal']);
 
     const dmtMatch = html.match(/const DIRECT_MODAL_TOOLS = (\[[^\]]*\]);/);
     if (!dmtMatch) throw new Error('DIRECT_MODAL_TOOLS tömb nem található');
